@@ -1,0 +1,11 @@
+[
+ {"id":"l01","text":"[say urgently, like warning a friend] Você encaixou dois pentes de RAM lado a lado? Então seu PC pode estar usando só metade da banda de memória.","legenda":"Você encaixou dois pentes de RAM lado a lado? Então seu PC pode estar usando só metade da banda de memória."},
+ {"id":"l02","text":"[say confidently, like explaining a secret] A maioria das placas-mãe tem quatro slots, divididos em dois canais: o canal A e o canal B."},
+ {"id":"l03","text":"Os dois slots mais perto do processador costumam ser do canal A. Os outros dois, do canal B."},
+ {"id":"l04","text":"Com os pentes colados, no slot um e no dois, os dois ficam no mesmo canal, e o processador recebe dados por um caminho só."},
+ {"id":"l05","text":"[say excitedly] Agora, no segundo e no quarto slot, cada pente fica num canal. Isso é o dual channel: dois caminhos ao mesmo tempo e o dobro de banda."},
+ {"id":"l06","text":"[say confidently] Na prática, isso pode dar mais quadros por segundo nos jogos, principalmente no vídeo integrado, que usa a RAM como memória de vídeo."},
+ {"id":"l07","text":"Sempre confere no manual da sua placa quais slots usar."},
+ {"id":"l08","text":"Depois, entra na BIOS e ativa o XMP ou o EXPO, pra memória rodar na velocidade que está na caixa.","legenda":"Depois, entra na BIOS e ativa o XMP ou o EXPO, pra memória rodar na velocidade que está na caixa."},
+ {"id":"l09","text":"[say playfully] Comenta ram que eu te mando o checklist completo de upgrade.","legenda":"Comenta RAM que eu te mando o checklist completo de upgrade."}
+]
