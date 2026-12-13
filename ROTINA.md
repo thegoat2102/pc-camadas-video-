@@ -23,3 +23,9 @@ Se algo falhar, marca `"status": "erro"` com o motivo e NÃO publica um vídeo q
 O plano grátis do Windsor permite só 1 upload no YouTube por dia (zera à meia-noite, horário do Pacífico).
 Se o YouTube recusar por esse limite, isso NÃO é erro: o vídeo fica publicado só no Instagram,
 o item recebe "status": "publicado" e "youtube": "pulado: limite diário do Windsor".
+
+## Qual vídeo vai pro YouTube (1 por dia)
+Na PRIMEIRA execução do dia (08:12): se o relatório mais recente das métricas (APRENDIZADOS.md) apontar o vídeo
+de melhor desempenho do dia anterior (views + salvamentos no Instagram/TikTok) e ele ainda não estiver no YouTube,
+suba ESSE vídeo no YouTube (arquivo já em videos/) e publique o vídeo do calendário só no Instagram.
+Senão, suba o vídeo do calendário. Nas outras execuções do dia, só Instagram.

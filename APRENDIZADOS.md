@@ -13,4 +13,6 @@ Regras:
 4. Recap visual de 2 s antes do fim: antes x depois lado a lado.
 5. Cada parte mostrada se amarra a uma consequência prática para quem assiste (não só "o que é").
 6. Rótulos e legenda grandes, palavra-chave destacada, legível sem som.
-7. CTA final: seguir o perfil + uma pergunta simples que dá para responder em uma palavra (sem prometer enviar link).
+7. Um pedido forte por vez: o "segue" entra rápido no recap, amarrado à próxima dica; o CTA final é só a pergunta simples, que dá para responder em uma palavra (sem prometer link).
+8. O recap final termina no MESMO quadro visual da abertura, para criar loop e incentivar rever.
+9. Controle: manter 1 vídeo de curiosidade por semana (sem gancho de erro), para comparar formatos com dados. Nesta semana: item 24 (núcleos da placa de vídeo).
