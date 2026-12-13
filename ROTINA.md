@@ -1,6 +1,7 @@
 # Rotina automática do PC em Camadas
 
 Cada execução agendada:
+0. Lê APRENDIZADOS.md primeiro: as regras de lá valem acima do modelo e do guia de ganchos.
 1. Abre `calendario.json` e pega o PRIMEIRO item com `"status": "pendente"`.
 2. Faz o vídeo vertical 1080x1920 no estilo Infográfico isométrico (skill Vídeos Animados, modo Estilos de cinema),
    usando `modelo/` como base: copiar a pasta, trocar `lines.json` pelas `falas` do item (ids l01, l02...),
