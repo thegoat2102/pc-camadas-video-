@@ -1,5 +1,5 @@
 // RAM no slot certo — Isometric Infographic, vertical 1080x1920.
-import { Iso, PAL, tri, pin, inset, ring, haloText, iconGrid, ICON, clamp, lerp, seg, ss, eo, eio, back, TAU, FONT } from './engine.js';
+import { Iso, PAL, tri, pin, inset, ring, haloText, iconGrid, ICON, clamp, lerp, seg, ss, eo, eio, back, TAU, FONT, hash } from './engine.js';
 
 const W = 1080, H = 1920;
 // voice line starts (s) and durations come from voices/dur.json
@@ -43,14 +43,15 @@ function partial(p, u) { // polyline cut at fraction u
 
 // ---------- camera: world point at screen centre + log zoom ----------
 const KEYS = [ // t, x, y, z, k
-  [0, 7.6, 6.2, 0, 37], [6.6, 7.6, 6.2, 0, 37], [8.6, 7.0, 6.0, 0, 31.5], [19.9, 7.0, 6.0, 0, 31.5],
-  [21.0, 7.6, 4.6, 0, 35], [27.8, 7.6, 4.6, 0, 35], [28.6, 8.0, 5.0, 0, 34], [36.8, 8.0, 5.0, 0, 34],
+  [0, 9.0, 7.0, 0, 52], [5.6, 7.6, 6.2, 0, 37], [6.6, 7.6, 6.2, 0, 37], [8.6, 7.0, 6.0, 0, 31.5], [13.2, 7.0, 6.0, 0, 31.5],
+  [14.4, 4.4, 4.8, 0, 46], [16.2, 4.4, 4.8, 0, 46], [17.4, 7.0, 6.0, 0, 31.5], [19.9, 7.0, 6.0, 0, 31.5],
+  [21.0, 7.6, 4.6, 0, 35], [27.8, 7.6, 4.6, 0, 35], [28.6, 9.4, 6.6, 0, 44], [33.0, 9.4, 6.6, 0, 44], [34.4, 8.0, 5.0, 0, 34], [36.8, 8.0, 5.0, 0, 34],
   [38.0, 7.0, 6.0, 0, 31.5], [56.6, 7.0, 6.0, 0, 31.5], [57.6, 7.0, 6.0, 0, 29], [DUR, 7.0, 6.0, 0, 29],
 ];
 function cam(t) {
   let i = 0; while (i < KEYS.length - 2 && t > KEYS[i + 1][0]) i++;
   const a = KEYS[i], b = KEYS[i + 1], f = eio(seg(t, a[0], b[0]));
-  return { x: lerp(a[1], b[1], f), y: lerp(a[2], b[2], f), z: lerp(a[3], b[3], f), k: Math.exp(lerp(Math.log(a[4]), Math.log(b[4]), f)) };
+  return { x: lerp(a[1], b[1], f), y: lerp(a[2], b[2], f), z: lerp(a[3], b[3], f), k: Math.exp(lerp(Math.log(a[4]), Math.log(b[4]), f)) * (1 + .025 * Math.sin(t * .45)) };
 }
 
 // ---------- state over time ----------
@@ -74,6 +75,23 @@ function drawBoard(iso, t) {
   // copper traces on the board (flat decals)
   for (let j = 0; j < 9; j++) { const yy = 7.5 + j * .62; iso.flat([[.4, yy], [5.6, yy], [5.6, yy + .1], [.4, yy + .1]], 0, '#5E9A78', { depth: -50, layer: 1 }); }
   for (let j = 0; j < 6; j++) { const xx = .6 + j * .8; iso.flat([[xx, -1.6], [xx + .1, -1.6], [xx + .1, 1.6], [xx, 1.6]], 0, '#5E9A78', { depth: -50, layer: 1 }); }
+  // VRM heatsinks with fins around the CPU
+  const hs = tri('#7C8597'), fin = tri('#9AA3B2');
+  iso.box(CPU.x - 1.5, CPU.y - .2, 0, 1.0, 4.8, .7, hs); for (let k = 0; k < 8; k++) iso.box(CPU.x - 1.45, CPU.y - .1 + k * .6, .7, .9, .22, .5, fin);
+  iso.box(CPU.x - .2, CPU.y - 1.7, 0, 4.8, 1.0, .7, hs); for (let k = 0; k < 8; k++) iso.box(CPU.x - .1 + k * .6, CPU.y - 1.65, .7, .22, .9, .5, fin);
+  // rear I/O block
+  iso.box(-.3, -2.0, 0, 1.2, 3.2, 1.6, tri('#8A93A3')); iso.box(-.25, -1.7, 1.6, 1.1, .5, .2, tri('#5A5F6E'));
+  // chipset heatsink, M.2 SSD, PCIe x16 slot
+  iso.box(.4, 12.3, 0, 2.2, 1.5, .5, tri('#5A6274')); iso.box(.7, 12.6, .5, 1.6, .9, .06, tri('#E9BE5C'));
+  iso.box(.3, 10.4, 0, 2.6, .9, .1, tri('#2E3340')); iso.box(.5, 10.5, .1, 1.0, .7, .05, tri('#3C7FB1')); iso.box(1.7, 10.5, .1, .5, .7, .06, tri('#22252E'));
+  iso.box(.2, 8.6, 0, 2.7, .45, .4, tri('#3B404C')); iso.box(2.75, 8.55, 0, .25, .55, .5, tri('#D9D3C7'));
+  // 24-pin power connector
+  iso.box(13.3, 5.0, 0, .7, 2.6, .9, tri('#E9E5DA'));
+  for (let j = 0; j < 12; j++) for (let q = 0; q < 2; q++) iso.flat([[13.38 + q * .32, 5.12 + j * .2], [13.58 + q * .32, 5.12 + j * .2], [13.58 + q * .32, 5.26 + j * .2], [13.38 + q * .32, 5.26 + j * .2]], .9, '#2E3340', { depth: 50, layer: 1 });
+  // small SMD parts scattered on free board areas
+  for (let n = 0; n < 46; n++) { const hx = hash(n * 3.1), hy = hash(n * 7.7); const zone = n % 2 ? [12.2, 14.2, -1.6, 4.4] : [6.4, 7.4, -1.6, 0.4]; const x = lerp(zone[0], zone[1], hx), y = lerp(zone[2], zone[3], hy); iso.box(x, y, 0, .22, .34, .12, n % 3 ? tri('#2E3340') : tri('#C9A46A')); }
+  // silkscreen slot labels
+  ['A1', 'A2', 'B1', 'B2'].forEach((l, i) => iso.text3(l, SX[i] - .05, SY0 - 1.05, .01, { plane: 'xy', size: .55, tri: ['#CFE3D6', '#CFE3D6', '#CFE3D6'], face: '#CFE3D6', depth: -40, weight: 700 }));
   // CPU socket + chip
   iso.box(CPU.x, CPU.y, 0, CPU.w, CPU.d, .3, C.sock);
   const glow = seg(t, L.l03 + .3, L.l03 + 1) * (1 - seg(t, L.l09, L.l09 + 1));
@@ -96,8 +114,13 @@ function drawSticks(iso, t) {
     if (t < [.5, .85][i]) continue;
     const h = 3.0 * sq;
     iso.keep = true;
-    iso.box(x + .05, SY0 + .25, z, .3, SLEN - .5, h, C.stick, { decal: (I, b) => {} });
+    iso.box(x + .07, SY0 + .35, z, .26, SLEN - .7, .22, tri('#D4A640'));
+    iso.box(x + .05, SY0 + .25, z + .22, .3, SLEN - .5, h - .22, C.stick);
+    for (let k = 0; k < 8; k++) iso.box(x + .35, SY0 + .75 + k * 1.15, z + .75 * sq, .08, .85, 1.25 * sq, tri('#22252E'));
+    iso.box(x + .35, SY0 + .5, z + 2.15 * sq, .05, SLEN - 1.0, .35 * sq, tri('#F2E6D0'));
+    const lit = dual => dual ? (i === 0 ? C.B : C.A) : C.A;
     iso.box(x + .02, SY0 + .2, z + h, .36, SLEN - .4, .22, C.stickTop);
+    iso.box(x + .1, SY0 + .4, z + h + .22, .16, SLEN - .8, .06, tri(t >= T4 ? lit(true) : (t > L.l04 ? C.A : '#9AA3B2')));
     iso.keep = false;
   }
 }
@@ -123,7 +146,10 @@ function drawRoute(iso, t, pts, drops, col, grow, alpha, nPk, speed, endDrop) {
     for (let i = 0; i < nPk; i++) {
       const u = ((t * speed + i / nPk) % 1 + 1) % 1, [x, y] = along(path, u);
       const pop = seg(u, 0, .06) * (1 - seg(u, .94, 1));
-      if (pop > 0) iso.box(x - .22, y - .22, .06, .44, .44, .44 * pop, tri(col));
+      if (pop > 0) {
+        iso.box(x - .22, y - .22, .06, .44, .44, .44 * pop, tri(col));
+        for (let k = 1; k <= 3; k++) { const [tx, ty] = along(path, Math.max(0, u - k * .018)); const s2 = .3 - k * .06; iso.alpha = .55 - k * .14; iso.box(tx - s2 / 2, ty - s2 / 2, .06, s2, s2, s2 * pop, tri(col)); iso.alpha = 1; }
+      }
     }
   }
   iso.keep = false;
@@ -189,6 +215,17 @@ function insetFPS(g, cx, cy, R, c, t) {
   } });
   I.flush(); g.restore();
   haloText(g, 'VÍDEO INTEGRADO', cx, cy + R * .72, { font: `600 30px ${FONT}`, align: 'center', track: 3 });
+}
+function insetStick(g, cx, cy, R, c, t) {
+  const I = new Iso(g, W, H); I.cam = { x: 0, y: 0, z: 1.6, k: R / 3.0 };
+  g.save(); g.translate(cx - W / 2, cy - H / 2);
+  const op = eo(seg(t, L.l02 + 1.6, L.l02 + 2.4));                       // heat spreader slides away
+  I.box(-.2, -3.2, 0, .3, 6.4, .3, tri('#D4A640'));
+  I.box(-.2, -3.2, .3, .25, 6.4, 3.0, tri('#2F6B4F'));
+  for (let k = 0; k < 4; k++) I.box(.05, -2.8 + k * 1.55, .9, .25, 1.2, 1.6, tri('#22252E'));
+  I.box(.35 + op * 2.2, -3.3, .25, .12, 6.6, 3.1, tri('#E0715A'));
+  I.flush(); g.restore();
+  haloText(g, 'CHIPS DE MEMÓRIA', cx, cy + R * .78, { font: `600 30px ${FONT}`, align: 'center', track: 3 });
 }
 function insetBIOS(g, cx, cy, R, c, t) {
   g.save(); g.fillStyle = '#26304A'; g.fillRect(cx - R, cy - R, 2 * R, 2 * R);
@@ -275,6 +312,9 @@ export function render(g, t) {
   title(g, 'DUAL CHANNEL', 330, seg(t, T4 + .3, T4 + 1.0) * (1 - seg(t, L.l06 - .3, L.l06)), 92, C.A);
   isoBar(g, 500, clamp((t - (L.l05 + 5.4)) / .15 + 4, 4, 8) * (t > L.l05 + 5.2 ? 1 : 0) || 4, 'BANDA DE MEMÓRIA', t > L.l05 + 6 ? '2×' : '50%', seg(t, L.l05 + 4.6, L.l05 + 5.2) * (1 - seg(t, L.l06 - .3, L.l06)));
   if (t > T4 && t < L.l06) _texts.push({ id: 'dual', text: 'DUAL CHANNEL', x0: 150, y0: 250, x1: 930, y1: 360 });
+  // inside the stick: heat spreader slides off, chips revealed
+  const sa = seg(t, L.l02 + .6, L.l02 + 1.4) * (1 - seg(t, L.l02 + 3.4, L.l02 + 3.9));
+  if (sa > 0) { const sp = P(SX[1] + .2, SY0 + SLEN * .5, 2.0); inset(iso, sp[0], sp[1], 540, 640, 250, sa, (g, cx, cy, R, c) => insetStick(g, cx, cy, R, c, t)); }
   // iGPU inset
   const cp = P(CPU.x + CPU.w / 2, CPU.y + CPU.d / 2, .8);
   const ia = seg(t, L.l06 + .3, L.l06 + 1.3) * (1 - seg(t, L.l07 - .4, L.l07));

@@ -6,12 +6,13 @@ Cada execução agendada:
    usando `modelo/` como base: copiar a pasta, trocar `lines.json` pelas `falas` do item (ids l01, l02...),
    reescrever as cenas de `film.js` para o tema (título da tela = `titulo_tela`), voz Inworld
    `witty-fox-8958__design-voice-65875397`, velocidade 1.05, legenda queimada com destaque da palavra, sem música, sem CTA de comentário.
-3. Confere 4 a 6 quadros antes do render final (nada cortado, texto legível).
-4. Salva em `videos/<n>-<slug>.mp4`, faz commit e push.
-5. Publica com o conector Windsor.ai for Social Media:
+3. Nível de detalhe (o dono aprovou assim): placa-mãe cheia de peças (dissipadores com aletas, I/O, chipset, M.2, PCIe, conector 24 pinos, componentes pequenos, serigrafia), peças com partes reais (chips, contatos dourados, faixas de luz), dados com rastro, câmera que se aproxima do assunto de cada fala e pelo menos um corte ou detalhe em círculo mostrando o interior de uma peça. Use modelo/film.js como referência desse nível.
+4. Confere 4 a 6 quadros antes do render final (nada cortado, texto legível).
+5. Salva em `videos/<n>-<slug>.mp4`, faz commit e push.
+6. Publica com o conector Windsor.ai for Social Media:
    - Instagram `pcemcamadas` (create_video_post, share_to_feed true, legenda = `legenda`).
    - YouTube conta 197006 (upload_video, público, made_for_kids false, título = `youtube_titulo`, categoria 28).
    - Link do vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/<arquivo>
    - TikTok não aceita esse link: fica para postagem manual.
-6. Marca o item com `"status": "publicado"`, guarda os ids e o link, faz commit e push.
+7. Marca o item com `"status": "publicado"`, guarda os ids e o link, faz commit e push.
 Se algo falhar, marca `"status": "erro"` com o motivo e NÃO publica um vídeo quebrado.
