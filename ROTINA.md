@@ -17,3 +17,8 @@ Cada execução agendada:
    - TikTok não aceita esse link: fica para postagem manual.
 7. Marca o item com `"status": "publicado"`, guarda os ids e o link, faz commit e push.
 Se algo falhar, marca `"status": "erro"` com o motivo e NÃO publica um vídeo quebrado.
+
+## Limite do YouTube no plano atual do Windsor
+O plano grátis do Windsor permite só 1 upload no YouTube por dia (zera à meia-noite, horário do Pacífico).
+Se o YouTube recusar por esse limite, isso NÃO é erro: o vídeo fica publicado só no Instagram,
+o item recebe "status": "publicado" e "youtube": "pulado: limite diário do Windsor".
