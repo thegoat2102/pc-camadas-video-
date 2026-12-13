@@ -6,7 +6,8 @@ Cada execução agendada:
    usando `modelo/` como base: copiar a pasta, trocar `lines.json` pelas `falas` do item (ids l01, l02...),
    reescrever as cenas de `film.js` para o tema (título da tela = `titulo_tela`), voz Inworld
    `witty-fox-8958__design-voice-65875397`, velocidade 1.05, legenda queimada com destaque da palavra, sem música, sem CTA de comentário.
-3. Nível de detalhe (o dono aprovou assim): placa-mãe cheia de peças (dissipadores com aletas, I/O, chipset, M.2, PCIe, conector 24 pinos, componentes pequenos, serigrafia), peças com partes reais (chips, contatos dourados, faixas de luz), dados com rastro, câmera que se aproxima do assunto de cada fala e pelo menos um corte ou detalhe em círculo mostrando o interior de uma peça. Use modelo/film.js como referência desse nível.
+3. Gancho: siga GANCHOS.md (primeira fala e titulo_tela já vêm prontos no calendário; o primeiro quadro mostra a peça do assunto de perto, já em movimento).
+   Nível de detalhe (o dono aprovou assim): placa-mãe cheia de peças (dissipadores com aletas, I/O, chipset, M.2, PCIe, conector 24 pinos, componentes pequenos, serigrafia), peças com partes reais (chips, contatos dourados, faixas de luz), dados com rastro, câmera que se aproxima do assunto de cada fala e pelo menos um corte ou detalhe em círculo mostrando o interior de uma peça. Use modelo/film.js como referência desse nível.
 4. Confere 4 a 6 quadros antes do render final (nada cortado, texto legível).
 5. Salva em `videos/<n>-<slug>.mp4`, faz commit e push.
 6. Publica com o conector Windsor.ai for Social Media:
