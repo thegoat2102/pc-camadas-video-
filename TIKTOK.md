@@ -22,9 +22,12 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
 - [ ] Seg 14/12 13:30 · SSD x RAM: quem baixa primeiro (item 3) · janela NOITE 14/12 (17:40–22:00) · notícia de preço: postar depois dos vídeos de erro prático
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/3-ssd-x-ram-quem-baixa-primeiro.mp4
   Legenda: `O SSD vai baratear antes da RAM, e o motivo é a inteligência artificial. #pcgamer #dicasdepc #hardware #pcemcamadas`
+- [ ] Seg 14/12 17:30 · ⭐ POSTAR PRIMEIRO · XMP e EXPO: velocidade da caixa (item 4) · janela NOITE 14/12 (17:40–22:00) · erro prático
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/4-xmp-e-expo-velocidade-da-caixa.mp4
+  Legenda: `Sua RAM pode estar rodando bem abaixo da velocidade que você pagou. #pcgamer #dicasdepc #hardware #pcemcamadas`
 
 Ordem sugerida para a NOITE de seg 14/12, quando os vídeos estiverem prontos:
-1. ⭐ XMP e EXPO (item 4) — erro prático, mesmo tipo do vídeo da RAM, o único que gerou salvamento.
+1. ⭐ XMP e EXPO (item 4, pronto) — erro prático, mesmo tipo do vídeo da RAM, o único que gerou salvamento.
 2. Ventilador que esquenta o PC (item 1).
 3. VRAM (item 5), se ficar pronto até 22:00; senão, MANHÃ 15/12.
 4. Mito: desligar na tomada (item 2).
