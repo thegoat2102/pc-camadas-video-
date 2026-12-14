@@ -4,8 +4,7 @@ Janelas livres do Diogo, de segunda a sexta: MANHÃ 05:30–06:40 e NOITE 17:40�
 Os vídeos ficam em `videos/`. Toque no link, baixe e poste no TikTok copiando a legenda.
 
 Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda pronta e janela.
-- Vídeos das 08:30, 11:30, 13:30 e 17:30 → janela da NOITE do mesmo dia.
-- Vídeo das 20:30 → NOITE do mesmo dia se der tempo até 22:00; senão, MANHÃ do dia seguinte.
+- Vídeos das 08:30 e 17:30 → janela da NOITE do mesmo dia (2 por dia).
 - Se houver vídeo urgente (notícia com data), marque ⚡ e poste primeiro.
 - Dentro de cada janela, a ordem é por força: primeiro o vídeo de erro/consequência mais prático (o que a pessoa
   confere no próprio PC), marcado com ⭐ POSTAR PRIMEIRO; depois os outros na ordem do calendário; mito e notícia por último.
@@ -26,9 +25,9 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/4-xmp-e-expo-velocidade-da-caixa.mp4
   Legenda: `Sua RAM pode estar rodando bem abaixo da velocidade que você pagou. #pcgamer #dicasdepc #hardware #pcemcamadas`
 
-Ordem sugerida para a NOITE de seg 14/12, quando os vídeos estiverem prontos:
-1. ⭐ XMP e EXPO (item 4, pronto) — erro prático, mesmo tipo do vídeo da RAM, o único que gerou salvamento.
-2. Ventilador que esquenta o PC (item 1).
-3. VRAM (item 5), se ficar pronto até 22:00; senão, MANHÃ 15/12.
-4. Mito: desligar na tomada (item 2).
-5. SSD x RAM: quem baixa primeiro (item 3).
+Hoje, seg 14/12, NOITE (17:40–22:00): postar SÓ 2 (ritmo novo: 2 por dia).
+1. ⭐ XMP e EXPO (item 4)
+2. Ventilador que esquenta o PC (item 1)
+Itens 2 e 3 ficam de reserva: poste só se sobrar tempo, ou num dia em que faltar vídeo.
+
+A partir de ter 15/12: 2 vídeos por dia (08:30 e 17:30), os 2 prontos antes das 17:40 para a janela da NOITE.
