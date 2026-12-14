@@ -44,3 +44,6 @@ Regras:
 7. Um pedido forte por vez: o "segue" entra rápido no recap, amarrado à próxima dica; o CTA final é só a pergunta simples, que dá para responder em uma palavra (sem prometer link).
 8. O recap final termina no MESMO quadro visual da abertura, para criar loop e incentivar rever.
 9. Controle: manter 1 vídeo de curiosidade por semana (sem gancho de erro), para comparar formatos com dados. Nesta semana: item 24 (núcleos da placa de vídeo).
+
+## Registro de uploads no YouTube
+- 2026-12-14: placa de vídeo (extra-dentro-da-placa-de-video.mp4) → YouTube HpfZNW2-W90, título "Sua placa de vídeo esquenta? Veja as 5 camadas por dentro #shorts".

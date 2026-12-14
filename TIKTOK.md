@@ -13,7 +13,9 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
 - Quando o Diogo avisar que postou, o item pode ser marcado como postado.
 
 ## Fila
-(vazia — os vídeos de segunda entram aqui conforme forem publicados)
+- [ ] Seg 14/12 08:30 · Ventilador que esquenta o PC (item 1) · janela NOITE 14/12 (17:40–22:00)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/1-ventilador-que-esquenta-o-pc.mp4
+  Legenda: `Esse ventilador está roubando o ar frio do seu PC. #pcgamer #dicasdepc #hardware #pcemcamadas`
 
 Ordem sugerida para a NOITE de seg 14/12, quando os vídeos estiverem prontos:
 1. ⭐ XMP e EXPO (item 4) — erro prático, mesmo tipo do vídeo da RAM, o único que gerou salvamento.
