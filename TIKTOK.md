@@ -7,7 +7,17 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
 - Vídeos das 08:30, 11:30, 13:30 e 17:30 → janela da NOITE do mesmo dia.
 - Vídeo das 20:30 → NOITE do mesmo dia se der tempo até 22:00; senão, MANHÃ do dia seguinte.
 - Se houver vídeo urgente (notícia com data), marque ⚡ e poste primeiro.
+- Dentro de cada janela, a ordem é por força: primeiro o vídeo de erro/consequência mais prático (o que a pessoa
+  confere no próprio PC), marcado com ⭐ POSTAR PRIMEIRO; depois os outros na ordem do calendário; mito e notícia por último.
+- Cada item traz a data do vídeo e a janela com data (ex.: NOITE 14/12, MANHÃ 15/12), pra o das 20:30 não se confundir.
 - Quando o Diogo avisar que postou, o item pode ser marcado como postado.
 
 ## Fila
 (vazia — os vídeos de segunda entram aqui conforme forem publicados)
+
+Ordem sugerida para a NOITE de seg 14/12, quando os vídeos estiverem prontos:
+1. ⭐ XMP e EXPO (item 4) — erro prático, mesmo tipo do vídeo da RAM, o único que gerou salvamento.
+2. Ventilador que esquenta o PC (item 1).
+3. VRAM (item 5), se ficar pronto até 22:00; senão, MANHÃ 15/12.
+4. Mito: desligar na tomada (item 2).
+5. SSD x RAM: quem baixa primeiro (item 3).

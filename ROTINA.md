@@ -26,7 +26,14 @@ Se o YouTube recusar por esse limite, isso NÃO é erro: o vídeo fica publicado
 o item recebe "status": "publicado" e "youtube": "pulado: limite diário do Windsor".
 
 ## Qual vídeo vai pro YouTube (1 por dia)
-Na PRIMEIRA execução do dia (08:12): se o relatório mais recente das métricas (APRENDIZADOS.md) apontar o vídeo
-de melhor desempenho do dia anterior (views + salvamentos no Instagram/TikTok) e ele ainda não estiver no YouTube,
-suba ESSE vídeo no YouTube (arquivo já em videos/) e publique o vídeo do calendário só no Instagram.
+Na PRIMEIRA execução do dia (08:12): pegue, no relatório mais recente das métricas (APRENDIZADOS.md), o vídeo
+de melhor desempenho do dia anterior (views + salvamentos no Instagram/TikTok) que ainda NÃO esteja no YouTube.
+Se houver, suba ESSE vídeo no YouTube (arquivo já em videos/) e publique o vídeo do calendário só no Instagram.
+O título no YouTube é de erro/consequência (o que dá errado ou o que a pessoa ganha), nunca de pura curiosidade,
+e só cita número que o próprio vídeo mostra. Termina com #shorts.
 Senão, suba o vídeo do calendário. Nas outras execuções do dia, só Instagram.
+
+## Se a cota do Claude travar a rotina
+Não tente recuperar todos os atrasados de uma vez nem corra o render: um vídeo por execução, na ordem, com a checagem
+de quadros completa. Qualidade de 2-3 vídeos fortes vale mais que forçar os 5 do dia. Avise o Orion na resposta do e-mail
+o que ficou pendente.
