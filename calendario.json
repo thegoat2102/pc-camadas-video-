@@ -90,9 +90,9 @@
  },
  {
   "n": 5,
-  "data": "2026-12-14",
-  "dia": "Seg",
-  "hora": "20:30",
+  "data": "2026-12-15",
+  "dia": "Ter",
+  "hora": "08:30",
   "tema": "O que é VRAM",
   "titulo_tela": "JOGO TRAVANDO? É A VRAM",
   "falas": [
@@ -112,7 +112,7 @@
   "n": 6,
   "data": "2026-12-15",
   "dia": "Ter",
-  "hora": "08:30",
+  "hora": "17:30",
   "tema": "Pressão positiva x negativa",
   "titulo_tela": "POEIRA NO PC? OLHA ISSO",
   "falas": [
@@ -130,9 +130,9 @@
  },
  {
   "n": 7,
-  "data": "2026-12-15",
-  "dia": "Ter",
-  "hora": "11:30",
+  "data": "2026-12-16",
+  "dia": "Qua",
+  "hora": "08:30",
   "tema": "Quanto de pasta térmica usar",
   "titulo_tela": "MAIS PASTA NÃO ESFRIA",
   "falas": [
@@ -150,9 +150,9 @@
  },
  {
   "n": 8,
-  "data": "2026-12-15",
-  "dia": "Ter",
-  "hora": "13:30",
+  "data": "2026-12-16",
+  "dia": "Qua",
+  "hora": "17:30",
   "tema": "NVMe x SATA",
   "titulo_tela": "UM SSD 10X MAIS RÁPIDO",
   "falas": [
@@ -170,9 +170,9 @@
  },
  {
   "n": 9,
-  "data": "2026-12-15",
-  "dia": "Ter",
-  "hora": "17:30",
+  "data": "2026-12-17",
+  "dia": "Qui",
+  "hora": "08:30",
   "tema": "Por que a CPU esquenta",
   "titulo_tela": "POR QUE A CPU ESQUENTA?",
   "falas": [
@@ -189,9 +189,9 @@
  },
  {
   "n": 10,
-  "data": "2026-12-15",
-  "dia": "Ter",
-  "hora": "20:30",
+  "data": "2026-12-17",
+  "dia": "Qui",
+  "hora": "17:30",
   "tema": "Perigo da fonte genérica",
   "titulo_tela": "FONTE GENÉRICA: CUIDADO",
   "falas": [
@@ -209,8 +209,8 @@
  },
  {
   "n": 11,
-  "data": "2026-12-16",
-  "dia": "Qua",
+  "data": "2026-12-18",
+  "dia": "Sex",
   "hora": "08:30",
   "tema": "Windows 11 de dezembro e RAM",
   "titulo_tela": "WINDOWS 11 GASTA MENOS RAM",
@@ -229,9 +229,9 @@
  },
  {
   "n": 12,
-  "data": "2026-12-16",
-  "dia": "Qua",
-  "hora": "11:30",
+  "data": "2026-12-18",
+  "dia": "Sex",
+  "hora": "17:30",
   "tema": "Programas na inicialização",
   "titulo_tela": "SEU PC DEMORA PRA LIGAR?",
   "falas": [
@@ -249,9 +249,9 @@
  },
  {
   "n": 13,
-  "data": "2026-12-16",
-  "dia": "Qua",
-  "hora": "13:30",
+  "data": "2026-12-19",
+  "dia": "Sáb",
+  "hora": "08:30",
   "tema": "Monitor na porta errada",
   "titulo_tela": "SUA GPU ESTÁ DESLIGADA?",
   "falas": [
@@ -269,8 +269,8 @@
  },
  {
   "n": 14,
-  "data": "2026-12-16",
-  "dia": "Qua",
+  "data": "2026-12-19",
+  "dia": "Sáb",
   "hora": "17:30",
   "tema": "Monitor preso em 60 Hz",
   "titulo_tela": "SEU MONITOR NÃO É 144 Hz",
@@ -289,9 +289,9 @@
  },
  {
   "n": 15,
-  "data": "2026-12-16",
-  "dia": "Qua",
-  "hora": "20:30",
+  "data": "2026-12-20",
+  "dia": "Dom",
+  "hora": "08:30",
   "tema": "O que é gargalo",
   "titulo_tela": "SUA GPU ESTÁ ESPERANDO",
   "falas": [
@@ -309,9 +309,9 @@
  },
  {
   "n": 16,
-  "data": "2026-12-17",
-  "dia": "Qui",
-  "hora": "08:30",
+  "data": "2026-12-20",
+  "dia": "Dom",
+  "hora": "17:30",
   "tema": "Quanto de RAM você precisa",
   "titulo_tela": "QUANTA RAM VOCÊ PRECISA?",
   "falas": [
@@ -329,9 +329,9 @@
  },
  {
   "n": 17,
-  "data": "2026-12-17",
-  "dia": "Qui",
-  "hora": "11:30",
+  "data": "2026-12-21",
+  "dia": "Seg",
+  "hora": "08:30",
   "tema": "HD x SSD nos jogos",
   "titulo_tela": "HD OU SSD PRA JOGAR?",
   "falas": [
@@ -349,9 +349,9 @@
  },
  {
   "n": 18,
-  "data": "2026-12-17",
-  "dia": "Qui",
-  "hora": "13:30",
+  "data": "2026-12-21",
+  "dia": "Seg",
+  "hora": "17:30",
   "tema": "Como a CPU executa uma instrução",
   "titulo_tela": "DENTRO DA CPU",
   "falas": [
@@ -369,9 +369,9 @@
  },
  {
   "n": 19,
-  "data": "2026-12-17",
-  "dia": "Qui",
-  "hora": "17:30",
+  "data": "2026-12-22",
+  "dia": "Ter",
+  "hora": "08:30",
   "tema": "Thermal throttling",
   "titulo_tela": "SEU PC FICA LENTO DO NADA?",
   "falas": [
@@ -389,9 +389,9 @@
  },
  {
   "n": 20,
-  "data": "2026-12-17",
-  "dia": "Qui",
-  "hora": "20:30",
+  "data": "2026-12-22",
+  "dia": "Ter",
+  "hora": "17:30",
   "tema": "Como limpar a poeira",
   "titulo_tela": "COMO LIMPAR O PC",
   "falas": [
@@ -409,8 +409,8 @@
  },
  {
   "n": 21,
-  "data": "2026-12-18",
-  "dia": "Sex",
+  "data": "2026-12-23",
+  "dia": "Qua",
   "hora": "08:30",
   "tema": "CES 2027 e a Intel",
   "titulo_tela": "O QUE VEM NA CES 2027",
@@ -429,9 +429,9 @@
  },
  {
   "n": 22,
-  "data": "2026-12-18",
-  "dia": "Sex",
-  "hora": "11:30",
+  "data": "2026-12-23",
+  "dia": "Qua",
+  "hora": "17:30",
   "tema": "Windows 10 ainda vale?",
   "titulo_tela": "WINDOWS 10 AINDA VALE?",
   "falas": [
@@ -449,9 +449,9 @@
  },
  {
   "n": 23,
-  "data": "2026-12-18",
-  "dia": "Sex",
-  "hora": "13:30",
+  "data": "2026-12-24",
+  "dia": "Qui",
+  "hora": "08:30",
   "tema": "VRAM pra IA local",
   "titulo_tela": "IA NO SEU PC: QUANTA VRAM?",
   "falas": [
@@ -469,8 +469,8 @@
  },
  {
   "n": 24,
-  "data": "2026-12-18",
-  "dia": "Sex",
+  "data": "2026-12-24",
+  "dia": "Qui",
   "hora": "17:30",
   "tema": "Núcleos da placa de vídeo",
   "titulo_tela": "POR QUE A GPU TEM MIL NÚCLEOS",
@@ -489,9 +489,9 @@
  },
  {
   "n": 25,
-  "data": "2026-12-18",
+  "data": "2026-12-25",
   "dia": "Sex",
-  "hora": "20:30",
+  "hora": "08:30",
   "tema": "O que a BIOS faz ao ligar",
   "titulo_tela": "O QUE ACONTECE AO LIGAR",
   "falas": [
@@ -509,9 +509,9 @@
  },
  {
   "n": 26,
-  "data": "2026-12-19",
-  "dia": "Sáb",
-  "hora": "08:30",
+  "data": "2026-12-25",
+  "dia": "Sex",
+  "hora": "17:30",
   "tema": "Mito: mais núcleos é sempre melhor",
   "titulo_tela": "MITO: MAIS NÚCLEOS?",
   "falas": [
@@ -529,9 +529,9 @@
  },
  {
   "n": 27,
-  "data": "2026-12-19",
+  "data": "2026-12-26",
   "dia": "Sáb",
-  "hora": "11:30",
+  "hora": "08:30",
   "tema": "Mito: bateria do notebook até zero",
   "titulo_tela": "MITO: BATERIA ATÉ ZERO",
   "falas": [
@@ -549,9 +549,9 @@
  },
  {
   "n": 28,
-  "data": "2026-12-19",
+  "data": "2026-12-26",
   "dia": "Sáb",
-  "hora": "13:30",
+  "hora": "17:30",
   "tema": "Mito: modo escuro economiza energia",
   "titulo_tela": "MITO: MODO ESCURO",
   "falas": [
@@ -569,9 +569,9 @@
  },
  {
   "n": 29,
-  "data": "2026-12-19",
-  "dia": "Sáb",
-  "hora": "17:30",
+  "data": "2026-12-27",
+  "dia": "Dom",
+  "hora": "08:30",
   "tema": "Mito: limpar o registro",
   "titulo_tela": "MITO: LIMPAR O REGISTRO",
   "falas": [
@@ -589,9 +589,9 @@
  },
  {
   "n": 30,
-  "data": "2026-12-19",
-  "dia": "Sáb",
-  "hora": "20:30",
+  "data": "2026-12-27",
+  "dia": "Dom",
+  "hora": "17:30",
   "tema": "Mito: RAM livre é bom",
   "titulo_tela": "MITO: RAM LIVRE",
   "falas": [
@@ -609,8 +609,8 @@
  },
  {
   "n": 31,
-  "data": "2026-12-20",
-  "dia": "Dom",
+  "data": "2026-12-28",
+  "dia": "Seg",
   "hora": "08:30",
   "tema": "Ordem pra montar o PC",
   "titulo_tela": "ORDEM CERTA DE MONTAR",
@@ -629,9 +629,9 @@
  },
  {
   "n": 32,
-  "data": "2026-12-20",
-  "dia": "Dom",
-  "hora": "11:30",
+  "data": "2026-12-28",
+  "dia": "Seg",
+  "hora": "17:30",
   "tema": "O que é PCIe",
   "titulo_tela": "O QUE É PCIe?",
   "falas": [
@@ -649,9 +649,9 @@
  },
  {
   "n": 33,
-  "data": "2026-12-20",
-  "dia": "Dom",
-  "hora": "13:30",
+  "data": "2026-12-29",
+  "dia": "Ter",
+  "hora": "08:30",
   "tema": "Cabo da placa de vídeo",
   "titulo_tela": "CABO DA GPU: CUIDADO",
   "falas": [
@@ -669,8 +669,8 @@
  },
  {
   "n": 34,
-  "data": "2026-12-20",
-  "dia": "Dom",
+  "data": "2026-12-29",
+  "dia": "Ter",
   "hora": "17:30",
   "tema": "Wi-Fi x cabo pra jogar",
   "titulo_tela": "WI-FI OU CABO?",
@@ -689,9 +689,9 @@
  },
  {
   "n": 35,
-  "data": "2026-12-20",
-  "dia": "Dom",
-  "hora": "20:30",
+  "data": "2026-12-30",
+  "dia": "Qua",
+  "hora": "08:30",
   "tema": "3 ajustes rápidos",
   "titulo_tela": "3 AJUSTES EM 1 MINUTO",
   "falas": [

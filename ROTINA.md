@@ -37,3 +37,8 @@ Senão, suba o vídeo do calendário. Nas outras execuções do dia, só Instagr
 Não tente recuperar todos os atrasados de uma vez nem corra o render: um vídeo por execução, na ordem, com a checagem
 de quadros completa. Qualidade de 2-3 vídeos fortes vale mais que forçar os 5 do dia. Avise o Orion na resposta do e-mail
 o que ficou pendente.
+
+## Ritmo atual (desde 14/12, pedido do Diogo)
+- 2 vídeos por dia: 08:30 e 17:30 (execuções às 08:12 e 17:12).
+- Instagram: os 2. YouTube: 1 por dia (regra acima). TikTok: os 2 entram na fila do TIKTOK.md para a janela da NOITE (17:40–22:00).
+- Roteiros novos do Orion (vídeos com mais chance de viralizar) têm prioridade: entram no calendário no lugar dos próximos itens pendentes, que vão para o fim da fila.
