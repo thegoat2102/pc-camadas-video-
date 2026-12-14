@@ -48,3 +48,9 @@ o que ficou pendente.
 - Os itens antigos ficaram com "status": "reserva": só use se faltar roteiro do Orion.
 - Quando o item tiver "cenas" e "animacao_3d", siga essas descrições nas cenas do film.js (tempos, quadros, textos da tela). Número ilustrativo na tela leva "exemplo ilustrativo" em letra pequena.
 - CTA único, que vem nas falas; a última fala religa no gancho (loop) e termina no mesmo quadro da abertura.
+
+## Duas frentes (desde 14/12, cadência fixa de segunda a sexta)
+- Frente Instagram + TikTok ("canal": "instagram_tiktok"): 2 vídeos por dia (08:30 e 17:30). Publica SÓ no Instagram e entra na fila do TIKTOK.md. NÃO sobe no YouTube.
+- Frente YouTube ("canal": "youtube"): 1 vídeo por dia, com roteiro próprio do Orion. Na execução das 08:12, além do vídeo das 08:30, produza o próximo item pendente com "canal": "youtube" e data até hoje e suba no YouTube (title = youtube_titulo, description = legenda). Ele não vai para o Instagram nem para o TikTok.
+- Se não houver item de YouTube para o dia, vale a regra antiga: sobe o vídeo de melhor desempenho do dia anterior que ainda não está no YouTube.
+- Toda sexta o Orion manda o pacote da semana seguinte: 10 roteiros para Instagram/TikTok + 5 exclusivos para o YouTube.
