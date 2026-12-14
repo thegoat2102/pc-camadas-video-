@@ -16,6 +16,9 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
 - [ ] Seg 14/12 08:30 · Ventilador que esquenta o PC (item 1) · janela NOITE 14/12 (17:40–22:00)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/1-ventilador-que-esquenta-o-pc.mp4
   Legenda: `Esse ventilador está roubando o ar frio do seu PC. #pcgamer #dicasdepc #hardware #pcemcamadas`
+- [ ] Seg 14/12 11:30 · Mito: desligar na tomada estraga? (item 2) · janela NOITE 14/12 (17:40–22:00) · mito: postar depois dos vídeos de erro prático
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/2-mito-desligar-na-tomada-estraga.mp4
+  Legenda: `Você tira o PC da tomada pra desligar? Olha o que pode acontecer. #pcgamer #dicasdepc #hardware #pcemcamadas`
 
 Ordem sugerida para a NOITE de seg 14/12, quando os vídeos estiverem prontos:
 1. ⭐ XMP e EXPO (item 4) — erro prático, mesmo tipo do vídeo da RAM, o único que gerou salvamento.
