@@ -42,3 +42,9 @@ o que ficou pendente.
 - 2 vídeos por dia: 08:30 e 17:30 (execuções às 08:12 e 17:12).
 - Instagram: os 2. YouTube: 1 por dia (regra acima). TikTok: os 2 entram na fila do TIKTOK.md para a janela da NOITE (17:40–22:00).
 - Roteiros novos do Orion (vídeos com mais chance de viralizar) têm prioridade: entram no calendário no lugar dos próximos itens pendentes, que vão para o fim da fila.
+
+## Semana de roteiros do Orion (desde 14/12)
+- 2 vídeos por dia, de SEGUNDA a SEXTA (sem fim de semana). Toda sexta o Orion manda 10 roteiros novos para a semana seguinte.
+- Os itens antigos ficaram com "status": "reserva": só use se faltar roteiro do Orion.
+- Quando o item tiver "cenas" e "animacao_3d", siga essas descrições nas cenas do film.js (tempos, quadros, textos da tela). Número ilustrativo na tela leva "exemplo ilustrativo" em letra pequena.
+- CTA único, que vem nas falas; a última fala religa no gancho (loop) e termina no mesmo quadro da abertura.
