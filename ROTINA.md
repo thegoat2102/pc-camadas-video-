@@ -16,7 +16,8 @@ Cada execução agendada:
    - YouTube conta 197006 (upload_video, público, made_for_kids false, título = `youtube_titulo`, categoria 28).
    - Link do vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/<arquivo>
    - TikTok não aceita esse link: fica para postagem manual.
-7. Marca o item com `"status": "publicado"`, guarda os ids e o link, faz commit e push.
+7. Acrescenta o vídeo ao fim da fila em TIKTOK.md: data, hora, link raw do arquivo, legenda + hashtags prontas para copiar e a janela (regras no topo do TIKTOK.md).
+8. Marca o item com `"status": "publicado"`, guarda os ids e o link, faz commit e push.
 Se algo falhar, marca `"status": "erro"` com o motivo e NÃO publica um vídeo quebrado.
 
 ## Limite do YouTube no plano atual do Windsor
