@@ -29,6 +29,9 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
 - [ ] Ter 15/12 08:30 · Filme plástico do cooler (item 36) · janela NOITE 15/12 (17:40–22:00) · erro prático · vídeo pronto; ainda não saiu no Instagram (conexão do Windsor expirou)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/36-filme-plastico-do-cooler.mp4
   Legenda: `Seu cooler pode ter um plástico esquecido esquentando tudo 🔥 Manda pra quem montou o PC esse ano. #pcgamer #processador #dicasdepc #hardware #pcemcamadas`
+- [ ] Ter 15/12 17:30 · Monitor 144Hz rodando a 60Hz (item 37) · janela NOITE 15/12 (17:40–22:00); pelo plano abaixo, postar qua 16/12 · erro prático · vídeo pronto; ainda não saiu no Instagram (conta desconectada no Windsor)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/37-monitor-144hz-rodando-a-60hz.mp4
+  Legenda: `Seu monitor pode estar travado em 60Hz sem você saber 🖥️ Salva pra conferir no seu. #monitor #144hz #pcgamer #dicasdepc #pcemcamadas`
 
 Já no ar no TikTok (coleta de 15/12): itens 2 (tomada) e 4 (XMP/EXPO).
 

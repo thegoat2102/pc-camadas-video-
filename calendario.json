@@ -141,10 +141,13 @@
   "cenas": "0-3s tela dividida já em movimento: esquerda travando com 60 Hz gigante em vermelho, direita fluida com 144 Hz em verde; texto 144Hz A 60Hz? 3-7s zoom no contador preso em 60. 7-14s caminho pelas configurações do Windows, cursor escolhendo 144. 14-22s cabo antigo destacado sendo trocado. 22-29s mesmo movimento de mouse, 60 x 144, e o caminho do menu escrito. Recap de 2 s em UMA tela salvável (antes x depois), com selo SEGUE pequeno no canto. Final no quadro da abertura.",
   "animacao_3d": "Monitor explodido em camadas (painel, placa, portas), pulsos de luz da GPU até a tela, contadores animados.",
   "origem": "Orion 14/12, ajustado em 15/12 (métricas)",
-  "status": "pendente",
+  "status": "erro",
   "instagram": null,
   "youtube": null,
-  "canal": "instagram_tiktok"
+  "canal": "instagram_tiktok",
+  "arquivo": "videos/37-monitor-144hz-rodando-a-60hz.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/37-monitor-144hz-rodando-a-60hz.mp4",
+  "erro": "Instagram não publicou em 15/12 (17h30): a conta pcemcamadas não está mais conectada no Windsor. Vídeo pronto e enviado ao repositório; falta reconectar o Instagram no Windsor e publicar."
  },
  {
   "n": 38,
