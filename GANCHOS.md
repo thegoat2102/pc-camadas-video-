@@ -19,6 +19,13 @@ Base: análise de concorrentes (CarterPCs, Branch Education, META PCs, Hall Of T
 4. O movimento 3D começa no quadro 1, já mostrando a peça do assunto de perto.
 5. Todo número tem que ser verdadeiro e checável.
 
+## O que os nossos dados mostram (15/12/2026)
+- Venceu (skip perto de 27%, watch 13 s): "Esse ventilador está roubando o ar frio do seu PC." e "Você tira o PC da tomada pra desligar? Olha o que pode acontecer."
+  Padrão: objeto ou hábito que a pessoa tem em casa + consequência na mesma frase.
+- Perdeu (skip 56,8%, watch 5 s): "Sua RAM pode estar rodando bem abaixo da velocidade que você pagou." Abstrato, sem prejuízo visível.
+  Conserto: mostrar o número errado na tela ("PAGOU 3200, USA 2133?").
+- Teste em andamento: mesmo erro (cabo na placa-mãe) com duas aberturas. YouTube 15/12: PC caro perdendo pro barato. Instagram 16/12: pergunta sobre o monitor.
+
 ## Pesquisa do Orion (14/12/2026): formato para os vídeos novos
 Vale para roteiros escritos daqui em diante. Os itens já roteirizados no calendário (5 a 35) não mudam por causa disto.
 Regras de APRENDIZADOS.md continuam acima deste guia.

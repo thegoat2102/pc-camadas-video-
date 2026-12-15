@@ -54,3 +54,15 @@ o que ficou pendente.
 - Frente YouTube ("canal": "youtube"): 1 vídeo por dia, com roteiro próprio do Orion. Na execução das 08:12, além do vídeo das 08:30, produza o próximo item pendente com "canal": "youtube" e data até hoje e suba no YouTube (title = youtube_titulo, description = legenda). Ele não vai para o Instagram nem para o TikTok.
 - Se não houver item de YouTube para o dia, vale a regra antiga: sobe o vídeo de melhor desempenho do dia anterior que ainda não está no YouTube.
 - Toda sexta o Orion manda o pacote da semana seguinte: 10 roteiros para Instagram/TikTok + 5 exclusivos para o YouTube.
+
+## Ajustes de 15/12 (métricas do Orion)
+- Fecho dos vídeos de Instagram/TikTok: "Segue pra próxima camada." no fim do recap, depois a pergunta, depois a frase de loop. Já vem nas falas.
+  O CTA único é a pergunta; o "segue" é só um lembrete rápido. O vídeo 46 (YouTube) mantém o CTA próprio dele ("Comenta eu já").
+- Antes do render, confira: o erro está no quadro 1? O número ou a consequência aparece até os 3 s? A correção aparece até os 15 s? O recap cabe em uma tela?
+- YouTube em dia sem roteiro próprio: sobe o vídeo de melhor desempenho que ainda não está no YouTube, mesmo que não seja da véspera
+  (sempre 1 por dia). Fila atual:
+  1. Qua 16/12: item 1, videos/1-ventilador-que-esquenta-o-pc.mp4, título "Esse ventilador está esquentando seu PC? #shorts"
+  2. Qui 17/12: item 2, videos/2-mito-desligar-na-tomada-estraga.mp4, título "Tirar o PC da tomada estraga? #shorts"
+  3. Sex 18/12: o melhor do relatório mais recente que ainda não esteja lá (não use o item 38, é o mesmo erro do vídeo 46).
+  Se chegar roteiro próprio do YouTube para o dia, ele passa na frente.
+- Se a cota travar a produção, marque "status": "erro" com o motivo e avise o Orion na próxima resposta.

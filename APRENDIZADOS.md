@@ -2,6 +2,33 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-15 (coleta das 05h20; primeiros 4 vídeos do formato novo)
+O Orion mandou dois relatórios (2 min de diferença). Números como vieram; onde divergem: relatório 1 (05h36) / relatório 2 (05h38).
+- Instagram (6 reels): 2.647 / 2.630 views, 56 / 55 likes, 2 comentários, 5 compartilhamentos, 8 salvamentos, 1 seguidor.
+  Conta em 30 dias: 2.552 views, 2.023 viewers, 100% não seguidores, 6 visitas ao perfil.
+  - Ventilador (item 1): 1.157 / 1.149 views, 21 likes, 1 comentário, 1 compartilhamento, 4 salvamentos, skip 27,7% / 26,9%, watch médio 13 s.
+  - Tomada (item 2): 985 / 976 views, 27 / 26 likes, 1 comentário, 1 compartilhamento, 2 salvamentos, 1 repost, skip 27,5% / 27,8%, watch médio 13 s, trouxe o 1º seguidor.
+  - SSD x RAM (item 3): 141 views, 2 likes, 3 compartilhamentos, 0 salvamentos, skip 36,4%, watch médio 9 s.
+  - XMP/EXPO (item 4): 117 views, 1 like, 0 salvamentos, skip 56,8%, watch médio 5 s.
+  - Antigos: RAM no slot 130 views; placa de vídeo 117 views.
+- TikTok (4 vídeos): 225 views, 12 likes no perfil, 4 seguidores. XMP/EXPO 60 views, 2 likes, 0 comentários, 1 favorito;
+  tomada 58 views, 2 likes, 0 comentários, 0 favoritos; RAM 55 views; placa de vídeo 52 views.
+- YouTube (2 Shorts): 8 views, 1 inscrito, 0 comentários. Placa de vídeo 7 views e 1 like; RAM 1 view.
+Comparação com 14/12: Instagram 237 → 2.647 / 2.630 views e 0 → 1 seguidor; salvamentos 2 → 8; TikTok 107 → 225 views, likes 8 → 12,
+seguidores 4 → 4; YouTube 0 → 8 views. Skip caiu de 58% (RAM antiga) para cerca de 27% nos dois melhores; watch médio de 10 s para 13 s.
+Melhor vídeo do dia anterior (views + salvamentos): ventilador (item 1). Segundo: tomada (item 2). Nenhum dos dois está no YouTube.
+Leitura: erro do dia a dia que a pessoa reconhece ("isso eu faço em casa") segura; configuração técnica sem prejuízo visível não segura.
+O item 4 saiu às 17:30 e teve menos horas no ar que os outros, então compare pelo skip e pelo watch, não só pelas views.
+O que explode no Reels não explode automaticamente no TikTok. O gargalo agora é conversão: 1 seguidor em mais de 2.600 views.
+Regras novas ou ajustadas:
+1. Quadro 1 = erro cotidiano visível + número ou consequência grande nos 3 primeiros segundos. Tema técnico abre pelo PREJUÍZO, nunca pelo nome
+   da tecnologia. Se não der para mostrar o erro, troca o tema.
+2. Resposta prática falada e visível até os 15 s; vídeo de 28 a 33 s (cerca de 70 a 82 palavras).
+3. Fecho fixo: fim do recap com "Segue pra próxima camada." (rápido) → pergunta sobre o PC de quem assiste, respondível com uma palavra ou número → frase de loop.
+   "Salva" e "manda" ficam só na legenda. Os 2 primeiros comentários vieram de vídeos com essa pergunta.
+4. Recap em UMA tela salvável, antes x depois.
+5. Tema que venceu pode ganhar continuação na mesma semana, com outro mecanismo e nunca em dias seguidos.
+
 ## 2026-12-14 (coleta das 05h20; sem vídeo novo desde a estreia)
 Números (como vieram do Orion, sem estimativa):
 - Instagram (total): 237 views, 4 likes, 0 comentários, 0 compartilhamentos, 2 salvamentos, 0 seguidores. 100% das views de não seguidores.
