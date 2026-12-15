@@ -112,10 +112,13 @@
   "cenas": "0-3s quadro 1 já com o filme plástico visível entre cooler e CPU (contorno amarelo pulsante), CPU em corte vermelha, termômetro subindo, texto 91°C PARADO? ('exemplo ilustrativo' em letra pequena). 3-10s partículas de calor batem no filme e voltam; clock caindo. 10-17s filme arrancado em câmera lenta, pasta nova espalhando, termômetro caindo. 17-24s aperto em X com a ordem dos quatro parafusos. 24-30s recap com filme x sem filme e checklist: 1. Tirou o filme? 2. Pasta nova 3. Aperto em X. Recap de 2 s em UMA tela salvável (antes x depois), com selo SEGUE pequeno no canto. Final no quadro da abertura.",
   "animacao_3d": "Vista explodida vertical (cooler sobe, filme vira camada própria, CPU fica), corte transversal, gradiente térmico azul-vermelho, câmera contínua sem corte duro.",
   "origem": "Orion 14/12, ajustado em 15/12 (métricas)",
-  "status": "pendente",
+  "status": "erro",
   "instagram": null,
   "youtube": null,
-  "canal": "instagram_tiktok"
+  "canal": "instagram_tiktok",
+  "erro": "Instagram recusou em 15/12: a conexão do Instagram no Windsor expirou (senha trocada ou sessão encerrada pelo Facebook). Vídeo pronto e enviado ao repositório; falta reconectar o Instagram no Windsor e publicar.",
+  "arquivo": "videos/36-filme-plastico-do-cooler.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/36-filme-plastico-do-cooler.mp4"
  },
  {
   "n": 37,
@@ -1017,8 +1020,10 @@
   "cenas": "0-3s dois PCs lado a lado: esquerda simples com contador 180 FPS verde; direita cheia de RGB com GPU gigante, 25 FPS vermelho travando; texto gigante PC CARO PERDENDO? (FPS = número ilustrativo, letra pequena). 3-10s câmera gira para o PC caro, peças se separam em camadas (GPU, CPU, RAM) com suspense. 10-20s câmera vai para trás do gabinete, zoom nas portas, círculo vermelho no cabo HDMI da placa-mãe, GPU cinza com texto DE ENFEITE. 20-28s cabo sai e encaixa na GPU em câmera lenta, placa acende, contador 25 para 240 (ilustrativo), jogo fluido. 28-33s os dois PCs lado a lado, agora o caro na frente; último quadro igual ao primeiro (loop).",
   "animacao_3d": "Vista explodida em camadas nos dois PCs, contadores de FPS grandes e animados, sinal como pulso de luz pelo cabo, GPU cinza que acende, câmera contínua sem corte duro, legenda de 2-3 palavras com número em destaque.",
   "origem": "Orion 14/12 (frente YouTube)",
-  "status": "pendente",
+  "status": "publicado",
   "instagram": null,
-  "youtube": null
+  "youtube": "q9u7frAxuuM",
+  "arquivo": "videos/46-pc-barato-ganhando-do-pc-caro.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/46-pc-barato-ganhando-do-pc-caro.mp4"
  }
 ]
