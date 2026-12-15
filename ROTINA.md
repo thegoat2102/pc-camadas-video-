@@ -66,3 +66,13 @@ o que ficou pendente.
   3. Sex 18/12: o melhor do relatório mais recente que ainda não esteja lá (não use o item 38, é o mesmo erro do vídeo 46).
   Se chegar roteiro próprio do YouTube para o dia, ele passa na frente.
 - Se a cota travar a produção, marque "status": "erro" com o motivo e avise o Orion na próxima resposta.
+
+## Ajustes de 15/12 à noite (análise dos reels e opções de postagem)
+- Nunca publique dois reels no Instagram na mesma janela: cada um precisa do seu horário (08:30 e 17:30). Se um atrasar (ex.: conexão caída),
+  publique só um na próxima janela livre e empurre os outros pendentes uma vaga, sem passar de 2 por dia. Em 15/12 os itens 36 e 37 saíram juntos, às 18:26,
+  porque o Instagram estava desconectado; ao comparar os dois nas métricas, leve isso em conta.
+- Depois de montar o áudio, meça a duração. Passou de 33 s: corte os respiros entre as falas (ou uma frase) antes do render.
+- Comentário fixado: é a pergunta final do vídeo (a penúltima fala). O conector não fixa comentário, então coloque a linha "Comentário para fixar"
+  no item da fila do TIKTOK.md e o Diogo posta e fixa pelo app, logo depois que o vídeo sair.
+- O conector do Windsor (instagram_create_video_post) NÃO tem estas opções: traduzir o reel com sincronização labial, carregar com a mais alta
+  qualidade e aparecer nos mecanismos de pesquisa. Nunca considere que estão ativas. Se aparecerem na ferramenta um dia, ative.

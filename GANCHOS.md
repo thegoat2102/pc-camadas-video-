@@ -26,6 +26,16 @@ Base: análise de concorrentes (CarterPCs, Branch Education, META PCs, Hall Of T
   Conserto: mostrar o número errado na tela ("PAGOU 3200, USA 2133?").
 - Teste em andamento: mesmo erro (cabo na placa-mãe) com duas aberturas. YouTube 15/12: PC caro perdendo pro barato. Instagram 16/12: pergunta sobre o monitor.
 
+## Vilão e prejuízo (análise do Orion, 15/12/2026)
+Vale para roteiros novos e já foi aplicado aos pendentes, menos ao de curiosidade (item 42), que fica sem vilão por ser o controle da semana.
+- Nomeie o VILÃO e o que ele tira da pessoa agora: "esse cabo rouba", "essa ventoinha sabota", "o slot errado rouba metade do caminho".
+  Varie o verbo: "rouba" em todo vídeo cansa. Se o problema depende do PC da pessoa, use "pode" em vez de afirmar.
+- Traduza o prejuízo em número que dói, só com conta que fecha: 144 para 60 Hz = 84 Hz perdidos (58%); 3200 para 2133 = um terço a menos.
+- Número ilustrativo não vira prejuízo falado nem legenda. Temperatura: use faixa crível com a condição na tela, ou termômetro sem número.
+  Queda enorme (ex.: 91 para 42 graus) gera descrédito mesmo marcada como ilustrativa.
+- Legenda do post começa pelo gancho ou pela pergunta, nunca pela descrição do vídeo.
+- Sem respiro morto no passo a passo: cada fala entra colada na anterior. O monitor (item 37) ficou com 36,9 s; o alvo é 28 a 33 s.
+
 ## Pesquisa do Orion (14/12/2026): formato para os vídeos novos
 Vale para roteiros escritos daqui em diante. Os itens já roteirizados no calendário (5 a 35) não mudam por causa disto.
 Regras de APRENDIZADOS.md continuam acima deste guia.
