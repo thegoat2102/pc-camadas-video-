@@ -112,13 +112,13 @@
   "cenas": "0-3s quadro 1 já com o filme plástico visível entre cooler e CPU (contorno amarelo pulsante), CPU em corte vermelha, termômetro subindo, texto 91°C PARADO? ('exemplo ilustrativo' em letra pequena). 3-10s partículas de calor batem no filme e voltam; clock caindo. 10-17s filme arrancado em câmera lenta, pasta nova espalhando, termômetro caindo. 17-24s aperto em X com a ordem dos quatro parafusos. 24-30s recap com filme x sem filme e checklist: 1. Tirou o filme? 2. Pasta nova 3. Aperto em X. Recap de 2 s em UMA tela salvável (antes x depois), com selo SEGUE pequeno no canto. Final no quadro da abertura.",
   "animacao_3d": "Vista explodida vertical (cooler sobe, filme vira camada própria, CPU fica), corte transversal, gradiente térmico azul-vermelho, câmera contínua sem corte duro.",
   "origem": "Orion 14/12, ajustado em 15/12 (métricas)",
-  "status": "erro",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "18661711018014806",
   "youtube": null,
   "canal": "instagram_tiktok",
-  "erro": "Instagram recusou em 15/12: a conexão do Instagram no Windsor expirou (senha trocada ou sessão encerrada pelo Facebook). Vídeo pronto e enviado ao repositório; falta reconectar o Instagram no Windsor e publicar.",
   "arquivo": "videos/36-filme-plastico-do-cooler.mp4",
-  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/36-filme-plastico-do-cooler.mp4"
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/36-filme-plastico-do-cooler.mp4",
+  "nota": "Publicado manualmente em 15/12 às 18h30 depois de reconectar o Instagram no Windsor."
  },
  {
   "n": 37,
@@ -141,13 +141,13 @@
   "cenas": "0-3s tela dividida já em movimento: esquerda travando com 60 Hz gigante em vermelho, direita fluida com 144 Hz em verde; texto 144Hz A 60Hz? 3-7s zoom no contador preso em 60. 7-14s caminho pelas configurações do Windows, cursor escolhendo 144. 14-22s cabo antigo destacado sendo trocado. 22-29s mesmo movimento de mouse, 60 x 144, e o caminho do menu escrito. Recap de 2 s em UMA tela salvável (antes x depois), com selo SEGUE pequeno no canto. Final no quadro da abertura.",
   "animacao_3d": "Monitor explodido em camadas (painel, placa, portas), pulsos de luz da GPU até a tela, contadores animados.",
   "origem": "Orion 14/12, ajustado em 15/12 (métricas)",
-  "status": "erro",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "18183981001434990",
   "youtube": null,
   "canal": "instagram_tiktok",
   "arquivo": "videos/37-monitor-144hz-rodando-a-60hz.mp4",
   "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/37-monitor-144hz-rodando-a-60hz.mp4",
-  "erro": "Instagram não publicou em 15/12 (17h30): a conta pcemcamadas não está mais conectada no Windsor. Vídeo pronto e enviado ao repositório; falta reconectar o Instagram no Windsor e publicar."
+  "nota": "Publicado manualmente em 15/12 às 18h30 depois de reconectar o Instagram no Windsor."
  },
  {
   "n": 38,
