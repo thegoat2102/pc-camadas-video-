@@ -105,3 +105,4 @@ Regras:
 
 ## Registro de uploads no YouTube
 - 2026-12-14: placa de vídeo (extra-dentro-da-placa-de-video.mp4) → YouTube HpfZNW2-W90, título "Sua placa de vídeo esquenta? Veja as 5 camadas por dentro #shorts".
+- 2026-12-16: ventilador (1-ventilador-que-esquenta-o-pc.mp4) → YouTube qfdHimS2vNs, título "Esse ventilador está esquentando seu PC? #shorts".
