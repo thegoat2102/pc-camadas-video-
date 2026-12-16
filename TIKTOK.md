@@ -41,10 +41,15 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/37-monitor-144hz-rodando-a-60hz.mp4
   Legenda: `Pagou por 144Hz e está usando só 60? 🖥️ Salva pra conferir no seu. #monitor #144hz #pcgamer #dicasdepc #pcemcamadas`
   Comentário para fixar: `Quantos hertz aparecem aí no seu monitor?`
+- [ ] Qua 16/12 08:30 · Monitor na porta errada (item 38) · janela NOITE 16/12 (17:40–22:00) · erro prático · já no Instagram
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/38-monitor-na-porta-errada.mp4
+  Título: `Seu monitor está ligado em cima ou embaixo?`
+  Legenda: `Seu monitor está ligado em cima ou embaixo? 👀 O erro que deixa a placa de vídeo de enfeite. #placadevideo #pcgamer #dicasdepc #hardware #pcemcamadas`
+  Comentário para fixar: `Em qual está o seu: placa-mãe ou placa de vídeo?`
 
 Já no ar no TikTok (coleta de 16/12): itens 2 (tomada), 4 (XMP/EXPO), 36 (cooler) e 37 (monitor), além dos dois antigos.
 
 Hoje, qua 16/12, NOITE (17:40–22:00): postar 2.
 1. ⭐ Ventilador que esquenta o PC (item 1): um dos dois melhores do Instagram e ainda não está no TikTok.
-2. Monitor na porta errada (item 38): entra nesta fila depois que sair no Instagram às 08:30. Se não estiver aqui, poste só o primeiro.
+2. Monitor na porta errada (item 38): já saiu no Instagram e está na fila acima.
 O Fans brigando (item 43, 17:30) passa para qui 17/12, para não juntar dois vídeos de ventoinha na mesma noite. O item 3 (SSD x RAM) continua de reserva.
