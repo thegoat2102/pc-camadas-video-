@@ -24,7 +24,12 @@ Base: análise de concorrentes (CarterPCs, Branch Education, META PCs, Hall Of T
   Padrão: objeto ou hábito que a pessoa tem em casa + consequência na mesma frase.
 - Perdeu (skip 56,8%, watch 5 s): "Sua RAM pode estar rodando bem abaixo da velocidade que você pagou." Abstrato, sem prejuízo visível.
   Conserto: mostrar o número errado na tela ("PAGOU 3200, USA 2133?").
-- Teste em andamento: mesmo erro (cabo na placa-mãe) com duas aberturas. YouTube 15/12: PC caro perdendo pro barato. Instagram 16/12: pergunta sobre o monitor.
+- Teste em andamento: mesmo erro (cabo na placa-mãe) com duas aberturas. YouTube 15/12: PC caro perdendo pro barato (1.605 views em menos de um dia).
+  Instagram 16/12: vilão + pergunta na mesma fala ("Essa porta pode roubar a placa de vídeo que você pagou. Seu monitor está em cima ou embaixo?").
+- Dados de 16/12: monitor, "Você pagou por 144 hertz e está jogando a 60" (skip 35,0%, watch 9 s); cooler, "Seu processador pode estar cozinhando
+  por causa de um plástico esquecido" (skip 50,9%, watch 6 s). O cooler tinha número no quadro 1, mas o vilão só aparece no fim da fala.
+- Ordem da primeira fala: VILÃO (objeto que se aponta) → o que ele rouba → dor. "Esse slot errado rouba metade do caminho da RAM que você pagou."
+- YouTube: o ângulo de preço/perda (caro x barato, "pagou X, usa Y") é o que viajou até agora.
 
 ## Vilão e prejuízo (análise do Orion, 15/12/2026)
 Vale para roteiros novos e já foi aplicado aos pendentes, menos ao de curiosidade (item 42), que fica sem vilão por ser o controle da semana.

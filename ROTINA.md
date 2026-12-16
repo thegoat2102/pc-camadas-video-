@@ -62,8 +62,9 @@ o que ficou pendente.
 - YouTube em dia sem roteiro próprio: sobe o vídeo de melhor desempenho que ainda não está no YouTube, mesmo que não seja da véspera
   (sempre 1 por dia). Fila atual:
   1. Qua 16/12: item 1, videos/1-ventilador-que-esquenta-o-pc.mp4, título "Esse ventilador está esquentando seu PC? #shorts"
-  2. Qui 17/12: item 2, videos/2-mito-desligar-na-tomada-estraga.mp4, título "Tirar o PC da tomada estraga? #shorts"
-  3. Sex 18/12: o melhor do relatório mais recente que ainda não esteja lá (não use o item 38, é o mesmo erro do vídeo 46).
+  2. Qui 17/12: item 37, videos/37-monitor-144hz-rodando-a-60hz.mp4, título "Pagou por 144Hz e usa só 60? #shorts" (ângulo de preço/perda, mudado em 16/12)
+  3. Sex 18/12: item 2, videos/2-mito-desligar-na-tomada-estraga.mp4, título "Tirar o PC da tomada estraga? #shorts"
+  Não use o item 38 no YouTube: é o mesmo erro do vídeo 46.
   Se chegar roteiro próprio do YouTube para o dia, ele passa na frente.
 - Se a cota travar a produção, marque "status": "erro" com o motivo e avise o Orion na próxima resposta.
 
@@ -76,3 +77,11 @@ o que ficou pendente.
   no item da fila do TIKTOK.md e o Diogo posta e fixa pelo app, logo depois que o vídeo sair.
 - O conector do Windsor (instagram_create_video_post) NÃO tem estas opções: traduzir o reel com sincronização labial, carregar com a mais alta
   qualidade e aparecer nos mecanismos de pesquisa. Nunca considere que estão ativas. Se aparecerem na ferramenta um dia, ative.
+
+## Ajustes de 16/12 (métricas do Orion)
+- Antes do render, confira também: o vilão é a primeira coisa dita? No quadro 1 ele está em ação, não parado com rótulo? O recap fica na tela
+  durante o "segue" e a pergunta inteira (cerca de 4 a 5 s)?
+- O "segue" agora promete um tema da fila ("Segue: vem aí..."). Antes do áudio, confira se o tema prometido ainda está pendente no calendário;
+  se não estiver, troque pelo próximo tema pendente. Isto substitui o "Segue pra próxima camada." de 15/12, menos no item 42 (controle).
+- YouTube sem roteiro próprio: entre os vídeos prontos, dê preferência ao ângulo de preço/perda. A fila de 15/12 já foi atualizada com isso.
+- TikTok: cada item novo da fila leva a linha "Título" (primeira frase da legenda) e a linha "Comentário para fixar".

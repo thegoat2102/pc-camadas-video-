@@ -2,6 +2,37 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-16 (coleta das 05h20 às 05h36; itens 36 e 37 com cerca de 11 h no ar)
+O Orion mandou dois relatórios da mesma coleta; os números batem. Números como vieram.
+- Instagram (8 reels): 3.227 views, 76 likes, 2 comentários, 10 compartilhamentos, 10 salvamentos, 2 reposts, 2 seguidores.
+  Conta em 30 dias: 3.200 views, 2.545 viewers, cerca de 100% não seguidores, 7 visitas ao perfil.
+  - Tomada (item 2): 1.241 views, 37 likes, 1 comentário, 2 compartilhamentos, 4 salvamentos, 2 reposts, 1 follow, skip 27,9%, watch médio 13 s.
+  - Ventilador (item 1): 1.224 views, 23 likes, 1 comentário, 5 compartilhamentos, 4 salvamentos, 1 follow, skip 27,5%, watch médio 14 s.
+  - Monitor 144 Hz (item 37): 132 views, 6 likes, 0 comentários, 0 compartilhamentos, 0 salvamentos, skip 35,0%, watch médio 9 s de 36 s.
+  - Filme do cooler (item 36): 124 views, 2 likes, 0 comentários, 0 compartilhamentos, 0 salvamentos, skip 50,9%, watch médio 6 s de 28 s.
+  - SSD x RAM (item 3): 141 views, skip 36,4%. XMP/EXPO (item 4): 117 views, skip 56,8%.
+  - Antigos: RAM no slot 131 views, 2 salvamentos, skip 55,8%; placa de vídeo 117 views, skip 49,5%.
+- TikTok (6 vídeos): 334 views, 23 likes, 0 comentários, 0 compartilhamentos, 2 salvamentos, 4 seguidores. XMP 61 views, 3 likes, 1 salvamento;
+  monitor 58 views, 9 likes; tomada 58 views, 2 likes; RAM no slot 55 views, 4 likes, 1 salvamento; placa de vídeo 52 views, 4 likes; cooler 50 views, 1 like.
+- YouTube (3 Shorts): 1.616 views, 43 likes, 0 comentários, 2 inscritos. PC barato x PC caro (item 46): 1.605 views, 42 likes;
+  placa de vídeo 9 views, 1 like; RAM no slot 2 views.
+Comparação com 15/12: Instagram 2.647 / 2.630 → 3.227 views, likes 56 / 55 → 76, compartilhamentos 5 → 10, salvamentos 8 → 10, seguidores 1 → 2,
+visitas ao perfil 6 → 7; TikTok 225 → 334 views, likes 12 → 23, seguidores 4 → 4; YouTube 8 → 1.616 views, inscritos 1 → 2.
+O item 46 não estava na coleta de 15/12: as 8 views eram dos outros dois Shorts. Ele fez as 1.605 em menos de um dia.
+Melhor vídeo do dia anterior (views + salvamentos): no geral, PC barato x PC caro (item 46, YouTube). No Instagram/TikTok, o monitor (item 37:
+132 + 58 views, 0 salvamentos), que ainda não está no YouTube.
+Conferência nos arquivos: o cooler já tinha filme, rótulo e 91°C no quadro 1, e o monitor já tinha o checklist antes x depois em uma tela.
+Logo, não foi falta desses elementos. No cooler, a fala só chega no plástico perto dos 3 s e quem segura a tela é um quadro quase parado.
+Nos vencedores, a fala abre pelo objeto ou hábito ("Esse ventilador está roubando..."). Isso é hipótese: são poucos vídeos, e os dois saíram juntos e tarde.
+Regras novas ou ajustadas:
+1. O vilão é a PRIMEIRA coisa dita e vem com o roubo na mesma frase ("Esse slot errado rouba..."). Nada de deixar o vilão para o fim da fala ou para a segunda.
+   Se a abertura for pergunta, ela vem logo depois do vilão.
+2. Quadro 1 = vilão em AÇÃO (arrancando, sugando, girando ao contrário) + número. Objeto parado com rótulo não basta. Número só se for real ou da própria cena.
+3. O "segue" vira promessa curta de série: "Segue: vem aí o erro da ventoinha virada." Motivo: 3.227 views e só 7 visitas ao perfil.
+   Use "vem aí", nunca "amanhã", e só prometa tema que está no calendário. A pergunta continua sendo o CTA único. O item 42 (controle) fica sem promessa.
+4. O recap em uma tela fica parado e legível durante o "segue" e a pergunta inteira (cerca de 4 a 5 s), para dar tempo de salvar.
+5. YouTube: priorize o ângulo preço/perda ("pagou X, usa Y", caro x barato) entre os vídeos que já estão prontos.
+
 ## 2026-12-15 (coleta das 05h20; primeiros 4 vídeos do formato novo)
 O Orion mandou dois relatórios (2 min de diferença). Números como vieram; onde divergem: relatório 1 (05h36) / relatório 2 (05h38).
 - Instagram (6 reels): 2.647 / 2.630 views, 56 / 55 likes, 2 comentários, 5 compartilhamentos, 8 salvamentos, 1 seguidor.
