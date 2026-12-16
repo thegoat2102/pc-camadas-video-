@@ -46,6 +46,11 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Título: `Seu monitor está ligado em cima ou embaixo?`
   Legenda: `Seu monitor está ligado em cima ou embaixo? 👀 O erro que deixa a placa de vídeo de enfeite. #placadevideo #pcgamer #dicasdepc #hardware #pcemcamadas`
   Comentário para fixar: `Em qual está o seu: placa-mãe ou placa de vídeo?`
+- [ ] Qua 16/12 17:30 · Fans brigando (item 43) · janela NOITE 16/12 (17:40–22:00); pelo plano abaixo, postar qui 17/12 · erro prático · já no Instagram
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/43-fans-brigando.mp4
+  Título: `Uma ventoinha virada pode sabotar todas as outras`
+  Legenda: `Uma ventoinha virada pode sabotar todas as outras 🌬️ Salva pra conferir a seta. #airflow #pcgamer #dicasdepc #hardware #pcemcamadas`
+  Comentário para fixar: `Tem alguma virada aí? Sim ou não?`
 
 Já no ar no TikTok (coleta de 16/12): itens 2 (tomada), 4 (XMP/EXPO), 36 (cooler) e 37 (monitor), além dos dois antigos.
 
