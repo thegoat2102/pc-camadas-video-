@@ -56,6 +56,11 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Título: `Esse cabo encaixa perfeito e pode queimar seu PC`
   Legenda: `Esse cabo encaixa perfeito e pode queimar seu PC ⚠️ Salva pra conferir antes de trocar a fonte. #fonte #pcgamer #dicasdepc #hardware #pcemcamadas`
   Comentário para fixar: `Tem cabo de outra fonte aí? Sim ou não?`
+- [ ] Qui 17/12 17:30 · Dois pentes colados (item 45) · janela NOITE 17/12 (17:40–22:00) · erro prático · já no Instagram
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/45-dois-pentes-colados.mp4
+  Título: `Seus pentes de RAM estão colados ou separados?`
+  Legenda: `Seus pentes de RAM estão colados ou separados? 👀 Salva pra conferir os slots. Placa com só 2 slots? Aí lado a lado está certo. #memoriaram #dualchannel #pcgamer #dicasdepc #pcemcamadas`
+  Comentário para fixar: `Os seus estão colados ou separados?`
 
 Já no ar no TikTok (coleta de 17/12): itens 2 (tomada), 4 (XMP/EXPO), 36 (cooler), 37 (monitor), 38 (porta errada) e 43 (ventoinha), além dos dois antigos.
 Quatro posts antigos ainda aparecem com o nome do arquivo: se o app deixar, troque pela primeira frase da legenda.

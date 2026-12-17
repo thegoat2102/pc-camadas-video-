@@ -253,10 +253,12 @@
   "cenas": "TESTE DE EMBALAGEM no mesmo tema do vídeo antigo da RAM. 0-3s placa-mãe de 4 slots vista de cima, dois pentes colados; o pente vilão em vermelho com o rótulo ROUBANDO empurra o outro para fora de uma pista única de dados, a segunda pista apagada; texto 1 PENTE CONTRA O OUTRO. Nada parado. 3-8s slots A1 A2 B1 B2 acendem, engarrafamento no canal A. 8-13s autodiagnóstico: visão pelo vidro do gabinete, contador 1 2 3 4 saindo do processador. 13-17s o pente vermelho pula, fica azul, e os dois param no 2 e no 4; segunda pista abre. 17-21s pulsos nas duas pistas até a CPU ('banda teórica' em letra pequena), manual com os slots marcados. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) CONTE A PARTIR DO PROCESSADOR. 2) 2 PENTES: SLOTS 2 E 4. 3) CONFIRA NO MANUAL. 4) PLACA DE 2 SLOTS: JÁ ESTÁ CERTO. Final no quadro da abertura.",
   "animacao_3d": "Placa-mãe em vista explodida leve, vias de dados como rodovias de luz até a CPU.",
   "origem": "Orion 14/12, ajustado em 15/12, 16/12 e 17/12 (fórmula da ventoinha)",
-  "status": "pendente",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "18108107459161717",
   "youtube": null,
-  "canal": "instagram_tiktok"
+  "canal": "instagram_tiktok",
+  "arquivo": "videos/45-dois-pentes-colados.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/45-dois-pentes-colados.mp4"
  },
  {
   "n": 42,
