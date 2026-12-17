@@ -22,6 +22,31 @@ Erro binário universal + vilão visual com número + autodiagnóstico em 5 s + 
 6. Promessa do próximo erro: "Segue: vem aí o cabo que pode queimar seu PC." Só tema que está no calendário.
 7. 28 a 33 s, 70 a 82 palavras. Meta interna de watch: acima de 45%.
 
+### Fórmula 2: YouTube Shorts (pesquisa do Orion, 17/12/2026; EM TESTE, sem número nosso ainda)
+Sinal que importa: % que escolhe assistir em vez de deslizar e % assistida. Salvar e enviar não entram na lista oficial, segundo o Orion.
+1. 24 a 35 s, um erro por vídeo, sem introdução.
+2. Quadro 1: vilão + número da consequência, falado e escrito. Só número verdadeiro; o ilustrativo leva "exemplo ilustrativo" na tela e sai da fala.
+3. Autodiagnóstico → revelação em 3D, camada por camada → prova.
+4. Final em loop: a última frase religa na primeira.
+5. Série numerada ("erro 1 de 7") no lugar de "se inscreve", só quando os vídeos da série já tiverem roteiro. Não diga "o próximo é pior" sem base.
+6. Pergunta sim/não no comentário fixado. Título buscável, com o sintoma que a pessoa digita ("PC esquentando?", "PC com FPS baixo?"). 3 a 5 hashtags específicas.
+
+### Fórmula 3: TikTok (pesquisa do Orion, 17/12/2026; EM TESTE, sem número nosso ainda)
+1. 45 a 75 s (90 a 150 s só depois deste teste). Mesmo gancho de vilão + número, com uma opinião curta ("Pra mim, ...").
+2. A correção continua começando até os 15 s; o tempo extra vai para o porquê e para o passo a passo de conferir.
+3. Checklist parado por 3 s ou mais, com "Printa isso aqui".
+4. Pergunta sim/não falada. Palavra-chave na fala, na tela e na legenda. 3 a 5 hashtags, sem #fyp.
+5. Chamar para o YouTube só no fim, e só quando o vídeo longo daquele tema estiver publicado.
+
+### Funil para o vídeo longo (guardado; só vale quando existir um longo publicado)
+- Short como teaser, com lacuna honesta, comentário fixado e vídeo relacionado apontando para o longo. Mesma numeração nas 3 plataformas.
+- Longo: título de erro coletivo buscável; thumb com 1 objeto e até 3 palavras; promessa do Short entregue nos primeiros 30 s; 1 erro a cada 90 s;
+  capítulos; maior payoff no terço final; CTA único depois do primeiro payoff.
+
+### Erros que matam (todas as plataformas)
+Marca d'água de outro app; texto na faixa da interface; música comercial em Short com mais de 1 min; template idêntico em massa; CTA genérico cedo;
+pedir like na legenda; excesso de hashtags. Use sempre o arquivo original de videos/, nunca um baixado do TikTok ou do Instagram.
+
 ### Critério de tema
 "Qualquer dono de PC gamer pode ter esse erro agora, sem saber, e conferir em 10 segundos olhando para o gabinete ou a mesa?"
 Sim = candidato a repetir. Exige peça específica, compra recente ou menu escondido = teto menor.

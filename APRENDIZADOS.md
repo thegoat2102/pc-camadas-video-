@@ -2,6 +2,13 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-17 à noite (pesquisa do Orion: uma fórmula para cada plataforma)
+Não é relatório de métricas: é pesquisa, ainda sem teste nosso. O primeiro teste é sex 18/12. Detalhes em GANCHOS.md, Fórmulas 2 e 3.
+1. Instagram: salvamento e envio (checklist + "Salva pra conferir"). Continua em 28 a 33 s.
+2. YouTube Shorts: escolher assistir em vez de deslizar e % assistida. Nada de pedir salvamento; 24 a 35 s e final em loop. Views contam a cada início,
+   então compare também % assistida e inscritos.
+3. TikTok: 45 a 75 s, com opinião, checklist para printar e palavra-chave na fala, na tela e na legenda. A regra de 28 a 33 s não vale para a versão do TikTok.
+
 ## 2026-12-17 (coleta das 05h25 às 06h02; itens 38 e 43 com menos de 24 h no ar)
 Números como vieram do Orion.
 - Instagram (10 reels): cerca de 44,8 mil views, 76 seguidores. Conta em 30 dias, até 16/12: 43.029 views (39.827 só em 16/12), 32.985 viewers,

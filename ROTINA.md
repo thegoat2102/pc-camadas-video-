@@ -93,6 +93,7 @@ o que ficou pendente.
   começa até os 15 s? O card final tem no máximo 4 linhas e fica 4 a 5 s? A legenda pede o salvamento com motivo?
 - Card final = checklist de até 4 linhas (texto em "cenas"). Substitui o antes x depois quando os dois não cabem; o antes x depois pode ficar como fundo.
 - YouTube sem roteiro próprio, fila atualizada (o vídeo pronto não é refeito; só título e descrição seguem a fórmula):
+  (De sex 18/12 em diante, vale a fila de "Ajustes de 17/12 à noite".)
   1. Qui 17/12: item 37, videos/37-monitor-144hz-rodando-a-60hz.mp4, título "Pagou por 144Hz e usa só 60? #shorts".
      Descrição: "Pagou por 144Hz e está usando só 60? Salva pra conferir no seu: Configurações, Sistema, Tela, Tela avançada, taxa de atualização.
      O seu está na taxa máxima? Sim ou não? #monitor #144hz #pcgamer #dicasdepc #pcemcamadas"
@@ -100,3 +101,21 @@ o que ficou pendente.
   3. Seg 21/12: item 43, videos/43-fans-brigando.mp4, título "Uma ventoinha virada pode esquentar seu PC inteiro #shorts".
   Roteiro próprio do YouTube para o dia passa na frente.
 - O calendário de Instagram/TikTok está cheio até seg 21/12. O pacote de sexta do Orion começa na ter 22/12, 08:30.
+
+## Ajustes de 17/12 à noite (Orion: fórmula por plataforma; teste em 18/12)
+- Continua: 2 vídeos por dia no Instagram, 1 por dia no YouTube, de segunda a sexta. Fim de semana sem produção, a não ser que o próprio Diogo mude isso.
+- YouTube sem roteiro próprio, fila nova (substitui a da manhã de 17/12; os vídeos prontos não são refeitos):
+  1. Sex 18/12: item 43, videos/43-fans-brigando.mp4, título "PC esquentando? Pode ser uma ventoinha virada #shorts".
+     Descrição: "PC esquentando no jogo? Uma ventoinha virada pode prender o ar quente dentro do gabinete. Olha a seta na lateral: ela mostra pra onde
+     o ar vai. Sem seta, o ar costuma sair pelo lado das hastes. Tem alguma virada aí? Sim ou não? #airflow #pcgamer #hardware"
+  2. Seg 21/12: item 39, videos/39-cabo-de-outra-fonte.mp4, título "Trocou a fonte? Esse cabo pode queimar seu PC #shorts" (cumpre a promessa do 43).
+     Descrição: "Trocou a fonte e deixou os cabos antigos? O conector pode encaixar igual e ter os fios em outra ordem. Só vale o cabo que veio com a
+     fonte ou o compatível com o modelo exato. Tem cabo de outra fonte aí? Sim ou não? #fonte #pcgamer #hardware"
+  3. Ter 22/12: item 2, videos/2-mito-desligar-na-tomada-estraga.mp4, título "Tirar o PC da tomada estraga? #shorts".
+  Roteiro próprio do YouTube para o dia passa na frente. Na descrição do YouTube não peça salvamento; termine com a pergunta sim/não.
+- Versão do TikTok: se o item tiver "falas_tiktok", primeiro produza e publique a versão principal no Instagram, no horário. Depois faça a versão do TikTok
+  com as mesmas cenas ("cenas_tiktok"), 45 a 75 s, salve em videos/<n>-<slug>-tiktok.mp4 e use esse link e a "legenda_tiktok" na fila do TIKTOK.md.
+  Ela não vai para o Instagram nem para o YouTube. Se a cota ou o render travar, pule: a fila leva a versão principal e o item NÃO vira "erro".
+- Item 41 (sex 18/12, 17:30) é o primeiro com versão do TikTok. O item 42 (sex 08:30) continua como controle, sem mudança.
+- Antes do render, confira: nada importante na faixa de baixo nem colado na borda direita (botões do app).
+- O conector não cria comentário novo no YouTube nem liga o "vídeo relacionado": comentário fixado e link para o longo ficam com o Diogo, pelo app.

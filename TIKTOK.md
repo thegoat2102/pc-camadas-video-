@@ -65,9 +65,13 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
 Já no ar no TikTok (coleta de 17/12): itens 2 (tomada), 4 (XMP/EXPO), 36 (cooler), 37 (monitor), 38 (porta errada) e 43 (ventoinha), além dos dois antigos.
 Quatro posts antigos ainda aparecem com o nome do arquivo: se o app deixar, troque pela primeira frase da legenda.
 
-Hoje, qui 17/12, NOITE (17:40–22:00): postar 2. Os dois entram na fila acima quando saírem no Instagram.
+Qui 17/12, NOITE (17:40–22:00): postar 2. Os dois entram na fila acima quando saírem no Instagram.
 1. ⭐ Cabo de outra fonte (item 39, 08:30): teste principal da fórmula da ventoinha.
 2. Dois pentes colados (item 45, 17:30): segundo teste da fórmula.
 Se o item 45 atrasar, poste no lugar dele o Ventilador que esquenta o PC (item 1).
 
-Sex 18/12, NOITE: 1. ⭐ Ventilador (item 1); 2. VRAM (item 41, 17:30). O item 42 (curiosidade) e o item 3 (SSD x RAM) ficam de reserva.
+Sex 18/12, NOITE: 1. ⭐ VRAM, versão longa do TikTok (item 41, 17:30): primeiro teste da fórmula do TikTok; 2. Ventilador (item 1).
+Se a versão longa não sair, poste a VRAM normal. O item 42 (curiosidade) e o item 3 (SSD x RAM) ficam de reserva.
+
+Fórmula do TikTok (desde 18/12): 3 a 5 hashtags, sem #fyp; baixe sempre pelo link desta fila, nunca do Instagram (marca d'água);
+responder comentário com vídeo, quando o Diogo quiser, é pelo app.
