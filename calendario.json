@@ -143,7 +143,7 @@
   "origem": "Orion 14/12, ajustado em 15/12 (métricas)",
   "status": "publicado",
   "instagram": "18183981001434990",
-  "youtube": null,
+  "youtube": "Qr-ZjF61sGo",
   "canal": "instagram_tiktok",
   "arquivo": "videos/37-monitor-144hz-rodando-a-60hz.mp4",
   "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/37-monitor-144hz-rodando-a-60hz.mp4",
@@ -225,10 +225,12 @@
   "cenas": "TESTE DA FÓRMULA DA VENTOINHA (promessa feita no item 43). 0-3s fonte com vários cabos certos em azul e UM cabo vilão em vermelho com o rótulo OUTRA FONTE, já encaixado e mandando pulso de 12V que bate no SSD, com faísca; texto 1 CABO CONTRA SEU PC. Nada parado. 3-8s corte dos dois conectores iguais por fora, com a ordem dos fios trocada por dentro (esquema, 'exemplo ilustrativo' em letra pequena), 12V chegando ao pino errado e o SSD apagando. 8-13s autodiagnóstico: mão puxa o cabo da fonte, rótulo SOLTA = MODULAR e seta para a caixa da fonte, VEIO COM ELA? 13-20s cabo vermelho sai, cabo da própria fonte entra, PC liga em azul; letra pequena 'confira com o PC desligado e fora da tomada'. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) CABO SOLTA DA FONTE? CONFIRA. 2) SÓ O QUE VEIO COM ELA. 3) TROCOU A FONTE, TROCA OS CABOS. 4) NA DÚVIDA, NÃO LIGA. Final no quadro da abertura.",
   "animacao_3d": "Conectores explodidos pino a pino, fios como tubos coloridos, corrente como pulsos.",
   "origem": "Orion 14/12, ajustado em 15/12, 16/12 e 17/12 (fórmula da ventoinha)",
-  "status": "pendente",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "17915388339666272",
   "youtube": null,
-  "canal": "instagram_tiktok"
+  "canal": "instagram_tiktok",
+  "arquivo": "videos/39-cabo-de-outra-fonte.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/39-cabo-de-outra-fonte.mp4"
  },
  {
   "n": 45,
