@@ -85,3 +85,18 @@ o que ficou pendente.
   se não estiver, troque pelo próximo tema pendente. Isto substitui o "Segue pra próxima camada." de 15/12, menos no item 42 (controle).
 - YouTube sem roteiro próprio: entre os vídeos prontos, dê preferência ao ângulo de preço/perda. A fila de 15/12 já foi atualizada com isso.
 - TikTok: cada item novo da fila leva a linha "Título" (primeira frase da legenda) e a linha "Comentário para fixar".
+
+## Ajustes de 17/12 (métricas do Orion: fórmula da ventoinha)
+- Leia o "Banco de fórmulas provadas" em GANCHOS.md antes de montar as cenas. Os itens 39, 45, 41, 44 e 40 já estão na fórmula. O item 42 é o controle:
+  não aplique nada nele.
+- Antes do render, confira: no quadro 1 o vilão está em vermelho, com nome e em ação, junto do conflito com número? O autodiagnóstico aparece e a correção
+  começa até os 15 s? O card final tem no máximo 4 linhas e fica 4 a 5 s? A legenda pede o salvamento com motivo?
+- Card final = checklist de até 4 linhas (texto em "cenas"). Substitui o antes x depois quando os dois não cabem; o antes x depois pode ficar como fundo.
+- YouTube sem roteiro próprio, fila atualizada (o vídeo pronto não é refeito; só título e descrição seguem a fórmula):
+  1. Qui 17/12: item 37, videos/37-monitor-144hz-rodando-a-60hz.mp4, título "Pagou por 144Hz e usa só 60? #shorts".
+     Descrição: "Pagou por 144Hz e está usando só 60? Salva pra conferir no seu: Configurações, Sistema, Tela, Tela avançada, taxa de atualização.
+     O seu está na taxa máxima? Sim ou não? #monitor #144hz #pcgamer #dicasdepc #pcemcamadas"
+  2. Sex 18/12: item 2, videos/2-mito-desligar-na-tomada-estraga.mp4, título "Tirar o PC da tomada estraga? #shorts".
+  3. Seg 21/12: item 43, videos/43-fans-brigando.mp4, título "Uma ventoinha virada pode esquentar seu PC inteiro #shorts".
+  Roteiro próprio do YouTube para o dia passa na frente.
+- O calendário de Instagram/TikTok está cheio até seg 21/12. O pacote de sexta do Orion começa na ter 22/12, 08:30.

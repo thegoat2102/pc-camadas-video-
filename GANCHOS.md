@@ -7,6 +7,45 @@ Base: análise de concorrentes (CarterPCs, Branch Education, META PCs, Hall Of T
 - "Como funciona por dentro" + um número que surpreende ("The $200M Machine that Prints Microchips", "2 TB in such a TINY space") — Branch Education, milhões de views.
 - Visual forte no primeiro quadro, sem introdução.
 
+## Banco de fórmulas provadas (permanente; só cresce)
+Consulte ANTES de escrever ou ajustar roteiro. Cada fórmula nova entra aqui com os números que a sustentam e a data.
+
+### Fórmula 1: ventoinha virada (item 43, 16/12/2026)
+Prova: 37.490 views em cerca de 13 h, 259 salvamentos, 117 compartilhamentos, 63 follows, watch 15 s de 29 s (52%), skip 34,6%. Amostra de um: em teste.
+Erro binário universal + vilão visual com número + autodiagnóstico em 5 s + checklist salvável + pergunta sim/não + promessa do próximo erro.
+1. Quadro 1: conflito com número ("1 FAN CONTRA 3") e vilão em vermelho, com nome (VIRADA, SABOTANDO), já em ação. Legível sem som.
+2. Primeira fala: vilão + presente contínuo + prejuízo em casa. "Essa ventoinha virada está sabotando as outras e prendendo calor no seu PC."
+   O verbo no presente descreve a cena; a condição real entra na segunda fala.
+3. Meio: como conferir no próprio PC, em passos visuais (seta, posição, cor, número). Correção começa antes dos 15 s.
+4. Card final: regra em até 4 linhas, 4 a 5 s na tela. Legenda: "Salva pra conferir a ___".
+5. Pergunta sim/não: "Tem alguma virada aí? Sim ou não?"
+6. Promessa do próximo erro: "Segue: vem aí o cabo que pode queimar seu PC." Só tema que está no calendário.
+7. 28 a 33 s, 70 a 82 palavras. Meta interna de watch: acima de 45%.
+
+### Critério de tema
+"Qualquer dono de PC gamer pode ter esse erro agora, sem saber, e conferir em 10 segundos olhando para o gabinete ou a mesa?"
+Sim = candidato a repetir. Exige peça específica, compra recente ou menu escondido = teto menor.
+
+### O que NÃO explica o viral
+Hashtag, duração sozinha e skip excepcional (o da ventoinha foi pior que o do ventilador e o da tomada). Não provado: horário das 17:23,
+conta aquecida pelo vídeo da manhã e sorte de distribuição. No TikTok a fórmula ainda não se repetiu (121 views).
+
+### Aberturas reutilizáveis
+- "1 ___ CONTRA ___" (provada: 1 FAN CONTRA 3). Em teste: 1 CABO CONTRA SEU PC, 1 PENTE CONTRA O OUTRO, 1 AJUSTE CONTRA SEU JOGO, 1 SSD CONTRA SUA PLACA.
+- "Esse/essa [objeto] está [roubando, sabotando, segurando, cortando] ___" (provada: itens 1 e 43). Varie o verbo.
+- "Em cima ou embaixo?" (item 38: 3.704 views, 18 salvamentos).
+- YouTube: caro x barato, "pagou X, usa Y" (item 46: 2,1 mil views) e erro de ventilador (item 1: 953 views em um dia).
+- Concorrente (@octaneoptimizer, leitura do Orion em 16/12): vilão roubando FPS agora + checklist + prejuízo em dinheiro ou partida. Mediana de cerca de
+  26,5 mil plays, topo de 235 mil e quedas de 3 a 6 mil com a mesma fórmula.
+
+### Cinco testes da fórmula
+1. Cabo de outra fonte (item 39, 17/12 08:30).
+2. "Suas fans estão brigando?" parte 2: teto de vidro e PC aberto, vindo dos comentários reais. Aguarda roteiro; não em dias seguidos com outro de ventoinha.
+3. Pente contra pente (item 45, 17/12 17:30). Compare com o vídeo antigo da RAM no slot: mesmo tema, 57 s.
+4. "Confere atrás do PC": porta do monitor + cabo certo + taxa ativada. Aguarda roteiro.
+5. "3 erros atrás do PC": checklist de 45 a 60 s, um card só. Exceção de duração só para este teste; aguarda roteiro. Não na mesma semana do teste 4.
+Resultado de cada teste entra aqui: views em 1 h / 6 h / 24 h, skip, watch proporcional, salvamentos, compartilhamentos, follows e comentários, em taxa.
+
 ## Regras para todo gancho
 1. A primeira frase É o gancho: até ~12 palavras, sem "oi", sem contexto.
 2. Use uma destas fórmulas:

@@ -41,20 +41,23 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/37-monitor-144hz-rodando-a-60hz.mp4
   Legenda: `Pagou por 144Hz e está usando só 60? 🖥️ Salva pra conferir no seu. #monitor #144hz #pcgamer #dicasdepc #pcemcamadas`
   Comentário para fixar: `Quantos hertz aparecem aí no seu monitor?`
-- [ ] Qua 16/12 08:30 · Monitor na porta errada (item 38) · janela NOITE 16/12 (17:40–22:00) · erro prático · já no Instagram
+- [x] Qua 16/12 08:30 · Monitor na porta errada (item 38) · janela NOITE 16/12 (17:40–22:00) · erro prático · já no Instagram · no TikTok desde 16/12 (coleta de 17/12)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/38-monitor-na-porta-errada.mp4
   Título: `Seu monitor está ligado em cima ou embaixo?`
   Legenda: `Seu monitor está ligado em cima ou embaixo? 👀 O erro que deixa a placa de vídeo de enfeite. #placadevideo #pcgamer #dicasdepc #hardware #pcemcamadas`
   Comentário para fixar: `Em qual está o seu: placa-mãe ou placa de vídeo?`
-- [ ] Qua 16/12 17:30 · Fans brigando (item 43) · janela NOITE 16/12 (17:40–22:00); pelo plano abaixo, postar qui 17/12 · erro prático · já no Instagram
+- [x] Qua 16/12 17:30 · Fans brigando (item 43) · janela NOITE 16/12 (17:40–22:00); pelo plano abaixo, postar qui 17/12 · erro prático · já no Instagram · no TikTok desde 16/12 (coleta de 17/12)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/43-fans-brigando.mp4
   Título: `Uma ventoinha virada pode sabotar todas as outras`
   Legenda: `Uma ventoinha virada pode sabotar todas as outras 🌬️ Salva pra conferir a seta. #airflow #pcgamer #dicasdepc #hardware #pcemcamadas`
   Comentário para fixar: `Tem alguma virada aí? Sim ou não?`
 
-Já no ar no TikTok (coleta de 16/12): itens 2 (tomada), 4 (XMP/EXPO), 36 (cooler) e 37 (monitor), além dos dois antigos.
+Já no ar no TikTok (coleta de 17/12): itens 2 (tomada), 4 (XMP/EXPO), 36 (cooler), 37 (monitor), 38 (porta errada) e 43 (ventoinha), além dos dois antigos.
+Quatro posts antigos ainda aparecem com o nome do arquivo: se o app deixar, troque pela primeira frase da legenda.
 
-Hoje, qua 16/12, NOITE (17:40–22:00): postar 2.
-1. ⭐ Ventilador que esquenta o PC (item 1): um dos dois melhores do Instagram e ainda não está no TikTok.
-2. Monitor na porta errada (item 38): já saiu no Instagram e está na fila acima.
-O Fans brigando (item 43, 17:30) passa para qui 17/12, para não juntar dois vídeos de ventoinha na mesma noite. O item 3 (SSD x RAM) continua de reserva.
+Hoje, qui 17/12, NOITE (17:40–22:00): postar 2. Os dois entram na fila acima quando saírem no Instagram.
+1. ⭐ Cabo de outra fonte (item 39, 08:30): teste principal da fórmula da ventoinha.
+2. Dois pentes colados (item 45, 17:30): segundo teste da fórmula.
+Se o item 45 atrasar, poste no lugar dele o Ventilador que esquenta o PC (item 1).
+
+Sex 18/12, NOITE: 1. ⭐ Ventilador (item 1); 2. VRAM (item 41, 17:30). O item 42 (curiosidade) e o item 3 (SSD x RAM) ficam de reserva.

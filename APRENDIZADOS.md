@@ -2,6 +2,36 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-17 (coleta das 05h25 às 06h02; itens 38 e 43 com menos de 24 h no ar)
+Números como vieram do Orion.
+- Instagram (10 reels): cerca de 44,8 mil views, 76 seguidores. Conta em 30 dias, até 16/12: 43.029 views (39.827 só em 16/12), 32.985 viewers,
+  741 likes, 9 comentários, 141 compartilhamentos, 282 salvamentos, 19 reposts, 81 visitas ao perfil, 99,7% das views de não seguidores.
+  - Ventoinha virada (item 43, 29 s): 37.490 views, 29.575 viewers, 592 likes, 7 comentários, 117 compartilhamentos, 259 salvamentos, 16 reposts,
+    63 follows, skip 34,6%, watch médio 15 s (52%). Origem: 90,1% aba Reels, 8,1% Explore. Às 23:12 de 16/12 eram 22.881 views e skip 32,8%.
+  - Monitor na porta errada (item 38, 28 s): 3.704 views, 3.224 viewers, 81 likes, 0 comentários, 14 compartilhamentos, 18 salvamentos, 2 reposts,
+    9 follows, skip 31,6%, watch médio 11 s (39%).
+  - Tomada (item 2): 1.292 views, 37 likes. Ventilador (item 1): 1.286 views, 24 likes.
+  - Monitor 60 Hz (item 37) 195 views; SSD x RAM 182; filme do cooler (item 36) 172; RAM no slot 164; XMP 162; placa de vídeo 157.
+- TikTok (8 vídeos): 581 views, 34 likes, 4 seguidores. Porta errada 126 views, 3 likes; ventoinha 121 views, 8 likes, 1 comentário; XMP 61 / 3;
+  monitor 58 / 9; tomada 58 / 2; RAM no slot 55 / 4; placa de vídeo 52 / 4; cooler 50 / 1. Compartilhamentos e salvamentos não vieram.
+- YouTube (4 Shorts): 5 inscritos. PC barato x PC caro (item 46) 2,1 mil views exibidas, 59 likes, 1 comentário; ventilador (item 1) 953 views, 19 likes;
+  placa de vídeo 13 views, 1 like; RAM no slot 4 views.
+Comparação com 16/12: Instagram 3.227 → cerca de 44,8 mil views, seguidores 2 → 76, visitas ao perfil 7 → 81; TikTok 334 → 581 views, likes 23 → 34,
+seguidores 4 → 4; YouTube 1.616 → cerca de 3 mil views (soma aproximada), inscritos 2 → 5.
+Melhor vídeo do dia anterior (views + salvamentos): ventoinha virada (item 43), 37.490 views + 259 salvamentos. Ainda não está no YouTube.
+Leitura: os dois vídeos de 16/12 tiveram skip PIOR que o ventilador e a tomada (cerca de 27%) e muito mais views. Skip sozinho não explica.
+Atenção: o porta errada fez quase 3x as views do ventilador com watch proporcional MENOR (39% contra 44%), então o watch também não explica sozinho.
+O que sobe junto com as views nesses três é a taxa de salvamento (cerca de 0,9%, 0,5% e 0,3%). São poucos vídeos: é hipótese, não prova.
+Cuidado de leitura: as taxas do Orion para os dois vídeos novos são sobre VIEWERS, não sobre views (259 / 37.490 views daria 0,7%). Compare sempre na mesma base.
+Regras novas ou ajustadas (fórmula completa em GANCHOS.md, "Banco de fórmulas provadas"):
+1. Critério de tema: qualquer dono de PC gamer pode ter esse erro agora, sem saber, e conferir em 10 segundos olhando o gabinete ou a mesa.
+   Se exige BIOS, peça específica ou compra recente, espere teto menor.
+2. Abertura no presente contínuo, com o vilão da CENA agindo ("Esse cabo de outra fonte está mandando..."). A condição ("em muitas placas", "pode") vai para
+   a segunda fala, nunca some: o que depende do PC da pessoa não é afirmado como certo.
+3. Card final = checklist de até 4 linhas, por 4 a 5 s. A legenda pede o salvamento com motivo ("Salva pra conferir a seta").
+4. Pergunta final de autodiagnóstico: sim ou não, ou duas opções ("colados ou separados?"). Substitui a pergunta de inventário ("quantos você tem?").
+5. Meta de watch proporcional: acima de 45% (referência interna). Avalie por taxa, junto com salvamento, e não só por skip.
+
 ## 2026-12-16 (coleta das 05h20 às 05h36; itens 36 e 37 com cerca de 11 h no ar)
 O Orion mandou dois relatórios da mesma coleta; os números batem. Números como vieram.
 - Instagram (8 reels): 3.227 views, 76 likes, 2 comentários, 10 compartilhamentos, 10 salvamentos, 2 reposts, 2 seguidores.
