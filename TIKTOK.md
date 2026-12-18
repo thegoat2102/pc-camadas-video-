@@ -61,6 +61,11 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Título: `Seus pentes de RAM estão colados ou separados?`
   Legenda: `Seus pentes de RAM estão colados ou separados? 👀 Salva pra conferir os slots. Placa com só 2 slots? Aí lado a lado está certo. #memoriaram #dualchannel #pcgamer #dicasdepc #pcemcamadas`
   Comentário para fixar: `Os seus estão colados ou separados?`
+- [ ] Sex 18/12 08:30 · Curiosidade: 2.300 transistores (item 42) · janela NOITE 18/12 (17:40–22:00) · curiosidade (controle): reserva, postar depois dos vídeos de erro prático · já no Instagram desde 18/12 às 08:23
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/42-2300-transistores.mp4
+  Título: `O primeiro processador era de calculadora 🤯`
+  Legenda: `O primeiro processador era de calculadora 🤯 Manda pra quem ama curiosidade de PC. #curiosidades #processador #tecnologia #pcemcamadas`
+  Comentário para fixar: `Qual processador tem no seu PC?`
 
 Já no ar no TikTok (coleta de 17/12): itens 2 (tomada), 4 (XMP/EXPO), 36 (cooler), 37 (monitor), 38 (porta errada) e 43 (ventoinha), além dos dois antigos.
 Quatro posts antigos ainda aparecem com o nome do arquivo: se o app deixar, troque pela primeira frase da legenda.
