@@ -2,6 +2,41 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-18 (coleta das 05h21 às 05h32; itens 39 e 45 com cerca de 21 h e 12 h no ar)
+Números como vieram do Orion. Taxas do Instagram agora são as OFICIAIS (base: views iniciais); "manual" = conta do Orion.
+- Instagram: 390 seguidores na coleta. Conta em 30 dias, até 17/12: 124.400 views (81.345 só em 17/12, contra 39.853 em 16/12), 87.332 viewers,
+  2.307 likes, 53 comentários, 690 compartilhamentos, 985 salvamentos, 69 reposts, 279 visitas ao perfil, 98,8% das views de não seguidores.
+  - Ventoinha virada (item 43, 29 s): 106.015 views, 83.073 viewers, 1.776 likes, 46 comentários, 553 compartilhamentos, 844 salvamentos, 51 reposts,
+    301 follows, watch médio 15 s (52%), skip 35,5%, save rate 1%, like rate 2,1%, share rate 0,7%. Origem: 75,1% aba Reels, 17% Feed, 6,8% Explore,
+    99,7% não seguidores. Follows por mil viewers (manual): 3,6.
+  - Cabo de outra fonte (item 39, 28 s): 6.390 views, 5.024 viewers, 168 likes, 0 comentários, 37 compartilhamentos, 49 salvamentos, 33 follows,
+    watch médio 14 s (50%), skip 28%, save rate 0,9%, like rate 3,2%, share rate 0,7%. Follows por mil viewers (manual): 6,6.
+  - HDMI em cima/embaixo (item 38, 28 s): 6.212 views, 5.446 viewers, 143 likes, 0 comentários, 54 compartilhamentos, 38 salvamentos, 37 follows,
+    watch médio 12 s (43%), skip 31,9%, save rate 0,7%, like rate 2,7%, share rate 1%. Follows por mil viewers (manual): 6,8.
+  - Pentes de RAM (item 45, 29 s): 2.426 views, 2.034 viewers, 54 likes, 0 comentários, 10 compartilhamentos, 20 salvamentos, 10 follows,
+    watch médio 12 s (41%), skip 39,1%, save rate 1%, like rate 2,6%, share rate 0,5%. Follows por mil viewers (manual): 4,9.
+  - Demais: ventilador 1.869, tomada 1.531, monitor 60 Hz 701, filme plástico 344, XMP 340, SSD x RAM 323 views (top 10 somam 126.151).
+- YouTube (5 Shorts, público): 8 inscritos. Monitor 144 Hz (17/12) 1.142 views, 19 likes, 2 comentários; ventilador 967 views, 20 likes;
+  PC barato x PC caro 2.222 views, 59 likes, 1 comentário; camadas 14; RAM no slot 9. Retenção e "escolheu assistir": indisponíveis.
+- TikTok (10 vídeos, público): 850 views, 45 curtidas no perfil, 4 seguidores. Cabo 140 views, 4 likes, 1 comentário; HDMI 128 / 4 / 1;
+  pentes 126 / 5 / 0; ventoinha 122 / 9 / 1; antigos entre 50 e 61 views. Compartilhamentos e salvamentos não vieram.
+Comparação com 17/12: Instagram seguidores 76 → 390, visitas ao perfil 81 → 279, conta em 30 dias 43.029 → 124.400 views, salvamentos 282 → 985,
+compartilhamentos 141 → 690, comentários 9 → 53; ventoinha 37.490 → 106.015 views, 259 → 844 salvamentos, 63 → 301 follows;
+HDMI 3.704 → 6.212 views. TikTok 581 → 850 views (8 → 10 vídeos), seguidores 4 → 4. YouTube inscritos 5 → 8.
+Melhor vídeo do dia anterior (publicados em 17/12, views + salvamentos): cabo de outra fonte (item 39), 6.390 views + 49 salvamentos no Instagram,
+140 views no TikTok. Ainda não está no YouTube: já é o da seg 21/12 na fila de ROTINA.md. No YouTube, o monitor 144 Hz (17/12) fez 1.142 views.
+Leitura: a fórmula da ventoinha replicou no save rate (0,9% a 1% no cabo e nos pentes) e no tema slot de RAM (skip de cerca de 53-56% no vídeo antigo
+para 39,1%, em leituras de idades diferentes). O que separa a ventoinha é alcance, não taxa. Parte disso pode ser a conta aquecida: hipótese.
+Ponto fraco novo: 0 comentários em cabo, pentes e HDMI; os 46 da ventoinha são quase todos "e no meu caso?".
+Regras novas ou ajustadas:
+1. Pergunta final = sim/não + VARIAÇÃO DO CASO, na fala e na primeira linha da legenda ("O seu está igual ao da caixa? E é DDR4 ou DDR5?").
+   Ajusta a regra 4 de 17/12. Aplicado nos itens 44 e 40.
+2. Compare taxas sempre pela taxa oficial do Instagram (base: views). Conta manual só rotulada como manual.
+3. Skip muda com a idade do vídeo: compare vídeos com leituras de idade parecida.
+4. YouTube: título com o sintoma que a pessoa busca ("Pagou por 144Hz e usa só 60?") rendeu mais lá do que o mesmo tema no Instagram (1.142 x 701).
+5. TikTok: teto atual de cerca de 122 a 140 views por vídeo novo, mesmo com a fórmula. É teto da conta, não do tema: julgue o teste da versão longa
+   (item 41) contra essa faixa.
+
 ## 2026-12-17 à noite (pesquisa do Orion: uma fórmula para cada plataforma)
 Não é relatório de métricas: é pesquisa, ainda sem teste nosso. O primeiro teste é sex 18/12. Detalhes em GANCHOS.md, Fórmulas 2 e 3.
 1. Instagram: salvamento e envio (checklist + "Salva pra conferir"). Continua em 28 a 33 s.

@@ -38,6 +38,29 @@ Sinal que importa: % que escolhe assistir em vez de deslizar e % assistida. Salv
 4. Pergunta sim/não falada. Palavra-chave na fala, na tela e na legenda. 3 a 5 hashtags, sem #fyp.
 5. Chamar para o YouTube só no fim, e só quando o vídeo longo daquele tema estiver publicado.
 
+### Entradas de 18/12/2026 (métricas do Orion)
+- Réplica da Fórmula 1: cabo (item 39) e pentes (item 45) nasceram com save rate oficial de 0,9% e 1% (igual à ventoinha), watch de 50% e 41%.
+  Tema slot de RAM refeito na fórmula: skip de cerca de 53-56% (vídeo antigo) para 39,1% (leituras de idades diferentes).
+- Comentário: pergunta sim/não sozinha não gera comentário (0 em cabo, pentes e HDMI); a ventoinha tem 46, quase todos "e no meu caso?".
+  Feche com sim/não + variação do caso ("é DDR4 ou DDR5?", "quantos slots M.2 tem a sua placa?", "o seu é aberto ou fechado?").
+- Fórmula 2 (YouTube): título-sintoma buscável funcionou: monitor 144 Hz com 1.142 views no YouTube contra 701 no Instagram.
+- Fórmula 3 (TikTok): teto inicial da conta em cerca de 122 a 140 views por vídeo novo; a fórmula curta não furou. O teste da versão longa (item 41) decide.
+
+### Fórmula 4: carrossel do Instagram (proposta do Orion, 18/12/2026; GUARDADA, ainda não está na rotina)
+Só entra na rotina quando o Diogo confirmar direto qual slot vira carrossel (trocar um reel por carrossel muda a quantidade de vídeos por dia).
+1. 6 a 8 slides, 4:5, identidade 3D camada por camada, texto grande e curto.
+2. Capa: ordem/tensão de 2 a 5 palavras + vilão visual com número ("SUA FAN TÁ SABOTANDO", "144Hz RODANDO A 60"). Nada de título-definição.
+3. Slide 2: autodiagnóstico no próprio PC em 5 s ("olha a setinha na lateral da fan agora"), erro binário.
+4. Slides 3 a 5: vilões-espelho, cada um com nome + número + prejuízo no jogo (RAM 3200 a 2133; monitor 144 Hz preso em 60; fan virada contra as outras).
+5. Slide de checklist salvável (frente entra, trás sai; XMP ligado; Hz no máximo). É o slide do salvamento.
+6. Slide final: sim/não + variação do caso + CTA de pertencimento + promessa do próximo (só tema do calendário).
+7. Legenda: dor, virada, pergunta, CTA. Não repetir só o título com hashtags.
+8. Música sugerida para o Diogo pôr pelo app: "Comptine d'un autre été: l'après-midi" (Yann Tiersen); alternativa "Experience" (Ludovico Einaudi).
+   O conector não põe música.
+9. Medir contra reel por salvamentos, compartilhamentos, comentários e follows (carrossel tende a ganhar em salvamento; reel, em alcance).
+Primeiro candidato: "3 vilões que roubam o PC que você pagou" (porta errada, 144 Hz a 60, RAM 3200 a 2133), juntando temas já publicados.
+Não no mesmo dia nem no dia seguinte ao reel do item 44 (XMP).
+
 ### Funil para o vídeo longo (guardado; só vale quando existir um longo publicado)
 - Short como teaser, com lacuna honesta, comentário fixado e vídeo relacionado apontando para o longo. Mesma numeração nas 3 plataformas.
 - Longo: título de erro coletivo buscável; thumb com 1 objeto e até 3 palavras; promessa do Short entregue nos primeiros 30 s; 1 erro a cada 90 s;

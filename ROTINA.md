@@ -119,3 +119,9 @@ o que ficou pendente.
 - Item 41 (sex 18/12, 17:30) é o primeiro com versão do TikTok. O item 42 (sex 08:30) continua como controle, sem mudança.
 - Antes do render, confira: nada importante na faixa de baixo nem colado na borda direita (botões do app).
 - O conector não cria comentário novo no YouTube nem liga o "vídeo relacionado": comentário fixado e link para o longo ficam com o Diogo, pelo app.
+
+## Ajustes de 18/12 (métricas do Orion)
+- Sem mudança hoje: item 42 (08:30, controle) e item 41 (17:30, com versão longa do TikTok) seguem como estão. YouTube de hoje: item 43, pela fila acima.
+- Antes do áudio, confira: a pergunta final tem o sim/não E a variação do caso? A primeira linha da legenda traz a mesma pergunta?
+- Carrossel: fórmula guardada em GANCHOS.md (Fórmula 4), mas NÃO produza carrossel até o Diogo confirmar direto qual slot de reel ele substitui.
+  Até lá, continuam 2 reels por dia no Instagram.
