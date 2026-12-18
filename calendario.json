@@ -310,8 +310,8 @@
   "cenas": "0-3s bloco vermelho TEXTURA ULTRA (o vilão, rótulo LOTANDO) despejando texturas num tanque de VRAM 8/8 GB que já transborda, jogo engasgando ao lado com FPS alto em verde ('exemplo ilustrativo' em letra pequena); texto 1 AJUSTE CONTRA SEU JOGO. Nada parado. 3-11s placa explodida, chips de VRAM como tanques, texturas vazando para a RAM por um caminho longo. 11-15s controle de texturas desce de ultra para médio, navegador fecha, tanque esvazia. 15-21s Gerenciador de Tarefas, Desempenho, GPU, com a memória dedicada circulada. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) TEXTURA: DE ULTRA PRA MÉDIO. 2) FECHE O NAVEGADOR. 3) VEJA A MEMÓRIA DEDICADA DA GPU. 4) NO LIMITE? BAIXE MAIS. Final no quadro da abertura.",
   "animacao_3d": "GPU em vista explodida, texturas como blocos coloridos, transbordo animado até os pentes de RAM.",
   "origem": "Orion 14/12, ajustado em 15/12, 16/12 e 17/12 (fórmula da ventoinha); versão TikTok em 17/12 à noite (fórmula por plataforma)",
-  "status": "pendente",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "17907888879608871",
   "youtube": null,
   "canal": "instagram_tiktok",
   "falas_tiktok": [
@@ -327,7 +327,12 @@
    "Um ajuste no ultra, e a memória transborda."
   ],
   "cenas_tiktok": "Versão só do TikTok, 45 a 55 s, com as mesmas cenas e peças da versão principal. 0-5s igual à abertura principal (vilão TEXTURA ULTRA em vermelho, tanque de VRAM transbordando). 5-9s jogo engasgando com FPS alto em verde ('exemplo ilustrativo') e ícones de internet, mouse e jogo riscados um a um. 9-16s controle de textura desce, navegador fecha, tanque esvazia. 16-30s placa explodida, chips de VRAM como tanques, textura indo e voltando pelo caminho longo até a RAM, com um engasgo a cada volta. 30-35s controle da textura em zoom, só ele em vermelho. 35-44s Gerenciador de Tarefas, Desempenho, GPU, memória dedicada circulada. Depois, card final (as mesmas 4 linhas da versão principal) parado por pelo menos 3 s, durante 'Printa isso aqui' e a pergunta, sem selo SEGUE. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
-  "legenda_tiktok": "PC travando com FPS alto? Pode ser a memória da placa de vídeo cheia. Printa a lista e confere no seu. #vram #placadevideo #fpsalto #pcgamer #pcemcamadas"
+  "legenda_tiktok": "PC travando com FPS alto? Pode ser a memória da placa de vídeo cheia. Printa a lista e confere no seu. #vram #placadevideo #fpsalto #pcgamer #pcemcamadas",
+  "arquivo": "videos/41-vram-fps-alto-travando.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/41-vram-fps-alto-travando.mp4",
+  "arquivo_tiktok": "videos/41-vram-fps-alto-travando-tiktok.mp4",
+  "link_tiktok": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/41-vram-fps-alto-travando-tiktok.mp4",
+  "publicado_em": "2026-12-18 17:27 (Instagram); versão TikTok 52,8 s na fila do TIKTOK.md"
  },
  {
   "n": 44,
