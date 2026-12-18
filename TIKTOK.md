@@ -66,7 +66,7 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Título: `O primeiro processador era de calculadora 🤯`
   Legenda: `O primeiro processador era de calculadora 🤯 Manda pra quem ama curiosidade de PC. #curiosidades #processador #tecnologia #pcemcamadas`
   Comentário para fixar: `Qual processador tem no seu PC?`
-- [ ] Sex 18/12 17:30 · ⭐ POSTAR PRIMEIRO · VRAM: FPS alto travando, VERSÃO LONGA DO TIKTOK (item 41, 52,8 s) · janela NOITE 18/12 (17:40–22:00) · erro prático · teste da fórmula do TikTok · versão curta já no Instagram desde 18/12 às 17:27
+- [ ] Sex 18/12 17:30 · ⭐ POSTAR PRIMEIRO · VRAM: FPS alto travando, VERSÃO LONGA DO TIKTOK (item 41, 52,8 s) · janela NOITE 18/12 (17:40–22:00) · erro prático · teste da fórmula do TikTok · versão curta já no Instagram desde 18/12 por volta das 17:20
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/41-vram-fps-alto-travando-tiktok.mp4
   Título: `PC travando com FPS alto?`
   Legenda: `PC travando com FPS alto? Pode ser a memória da placa de vídeo cheia. Printa a lista e confere no seu. #vram #placadevideo #fpsalto #pcgamer #pcemcamadas`
