@@ -137,3 +137,11 @@ o que ficou pendente.
 - Vídeo longo (cerca de 10 min, paisagem, sábado ou domingo): não entra no calendário nem na rotina automática; o Diogo faz com o Ultron na conversa.
 - Fim de semana 5+5 e slot do carrossel: continuam SEM aceite. Nada muda até o Diogo confirmar direto. Se o 5+5 fechar, o Windsor grátis
   continua limitado a 1 upload por dia no YouTube: os outros Shorts teriam que subir pelo app/YouTube Studio pelo Diogo ou com plano pago do Windsor.
+
+## Tom da narração (desde 19/12, pedido direto do Diogo; vale para TODOS os vídeos, inclusive os roteiros do Orion)
+- Narração com clima engraçado e mais entusiasmo: uma piada leve ou comparação divertida por vídeo (ex.: "a ventoinha expulsa o ar quente,
+  toda orgulhosa", "as peças respiram o próprio bafo quente", "tá abraçado com a parede?"). Nada de tom sério, seco ou de ordem direta.
+- A explicação continua perfeita e verdadeira: a piada nunca troca o fato, nem inventa número.
+- Ao melhorar um roteiro do Orion, reescreva as falas nesse tom, mantendo o gancho, a ordem das cenas, o CTA único e o loop.
+- Direções de voz em inglês: use "[say playfully, like teasing a friend]", "[say excitedly, like telling a funny story]" e "[say enthusiastically]";
+  evite "[say urgently]" e "[say confidently]" sozinhos. Velocidade 1.1. Depois do áudio, confira a duração (alvo de 30 a 37 s).
