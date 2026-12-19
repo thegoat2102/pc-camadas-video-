@@ -345,7 +345,7 @@
    "Esse perfil desligado está segurando sua RAM de 3200 em 2133.",
    "É um terço a menos. Abre o Gerenciador de Tarefas, em Desempenho, Memória, e olha o número.",
    "Está menor que na caixa? Entra na BIOS e liga o perfil XMP, DOCP ou EXPO.",
-   "Salva, reinicia e confere de novo. Segue: vem aí o SSD que corta a placa de vídeo.",
+   "Salva, reinicia e confere de novo. Segue aí.",
    "O seu está igual ao da caixa? E é DDR4 ou DDR5?",
    "Um perfil desligado, e um terço vai embora."
   ],
@@ -398,7 +398,7 @@
    "O XMP é um overclock: nem toda placa segura o pente na velocidade da caixa.",
    "Tira da tomada e limpa a BIOS: jumper, ou bateria da placa fora por alguns minutos.",
    "Liga o perfil de novo, um degrau abaixo. Estável primeiro, rápido depois.",
-   "Segue: vem aí o plug de LED que pode queimar.",
+   "Segue aí.",
    "Já aconteceu aí? Sim ou não? Intel ou AMD?",
    "Um perfil ligado, e a tela fica preta."
   ],
@@ -424,7 +424,7 @@
    "ARGB é 5 volts, três furos. RGB é 12 volts, quatro pinos.",
    "O de 5 no de 12 leva mais que o dobro da tensão.",
    "Lê a etiqueta na placa-mãe e conta os pinos. Não encaixou fácil? Não força.",
-   "Segue: vem aí o cooler no conector errado.",
+   "Segue aí.",
    "Você confere a etiqueta antes? Sim ou não? ARGB ou RGB?",
    "Um plug errado, e o LED apaga de vez."
   ],
@@ -463,7 +463,7 @@
    "A placa vigia o conector CPU_FAN. Vazio, muitas avisam CPU Fan Error ao ligar.",
    "E a ventoinha pode não acelerar quando o processador esquenta.",
    "Confere: segue o fio do cooler até a placa. Tem que estar no CPU_FAN.",
-   "Segue: vem aí os dois cabos de 8 pinos que parecem iguais.",
+   "Segue aí.",
    "O seu tá no CPU_FAN? Sim ou não? Air ou water cooler?",
    "Um conector errado, e a placa reclama."
   ],
@@ -489,7 +489,7 @@
    "Um é PCIe, da placa de vídeo. O outro é CPU, do processador, no alto da placa-mãe.",
    "Os encaixes mudam de propósito. Entrou forçando? Tá errado.",
    "Lê a etiqueta: PCIe na placa de vídeo, CPU na placa-mãe.",
-   "Segue: vem aí o pente de 16 contra dois de 8.",
+   "Segue aí.",
    "Já confundiu os dois? Sim ou não? Montou sozinho ou mandou montar?",
    "Dois cabos iguais, e só um lugar certo."
   ],
@@ -515,7 +515,7 @@
    "Dois pentes nos slots certos usam dois canais.",
    "Na DDR4 3200, a banda teórica vai de 25,6 pra 51,2 giga por segundo.",
    "Confere: conta os pentes. Dois? O manual mostra o par, geralmente slots 2 e 4.",
-   "Segue: vem aí a placa de vídeo que entorta.",
+   "Segue aí.",
    "Tem dois pentes aí? Sim ou não? Quantos slots tem a placa?",
    "Um pente só, e metade da estrada fica vazia."
   ],
@@ -541,7 +541,7 @@
    "Presa só pelo slot e pelos parafusos, ela tende a cair na ponta com o tempo.",
    "Olha de lado: a ponta está mais baixa que os parafusos?",
    "Põe um suporte embaixo da ponta até ela ficar reta.",
-   "Segue: vem aí o jogo que trava com FPS alto.",
+   "Segue aí.",
    "A sua tá caindo? Sim ou não? Duas ou três ventoinhas?",
    "Uma placa pesada, e o slot paga a conta."
   ],
@@ -567,7 +567,7 @@
    "Aí a textura vai pra RAM do PC, por um caminho bem mais estreito, e vem a travadinha.",
    "Teste: baixa a textura um degrau e joga de novo.",
    "Sumiu? Era isso. Essa memória se chama VRAM.",
-   "Segue: vem aí o gabinete que sufoca o PC.",
+   "Segue aí.",
    "Trava aí? Sim ou não? Sua placa tem quantos giga?",
    "FPS alto, memória cheia, jogo travando."
   ],
@@ -615,7 +615,7 @@
    "Fan colada no vidro gira, faz barulho, e puxa pouco ar: só pelas frestas.",
    "Confere: tem respiro na frente, na lateral ou embaixo?",
    "Não tem? Frente de malha resolve. Entrada lateral? Deixa livre, nada encostado.",
-   "Segue: vem aí o monitor que o Windows deixou em 60.",
+   "Segue aí.",
    "Tem por onde o ar entrar? Sim ou não? Vidro ou malha?",
    "Um vidro bonito, e o ar fica do lado de fora."
   ],
@@ -641,7 +641,7 @@
    "São 84 hertz pagos e parados. O Windows nem sempre escolhe o máximo.",
    "Configurações, Sistema, Tela, Tela avançada: escolhe a maior taxa da lista.",
    "Só aparece 60? Troca o cabo: DisplayPort, ou HDMI compatível.",
-   "Segue: vem aí os três erros que moram atrás do PC.",
+   "Segue aí.",
    "Tava no máximo? Sim ou não? Seu monitor é de quantos hertz?",
    "Um ajuste escondido, e 84 hertz somem."
   ],
