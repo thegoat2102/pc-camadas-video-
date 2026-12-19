@@ -46,6 +46,18 @@ Sinal que importa: % que escolhe assistir em vez de deslizar e % assistida. Salv
 - Fórmula 2 (YouTube): título-sintoma buscável funcionou: monitor 144 Hz com 1.142 views no YouTube contra 701 no Instagram.
 - Fórmula 3 (TikTok): teto inicial da conta em cerca de 122 a 140 views por vídeo novo; a fórmula curta não furou. O teste da versão longa (item 41) decide.
 
+### Entradas de 19/12/2026 (métricas do Orion)
+- Termo técnico antes da dor não segura: controle transistores (item 42) skip 51,7%, save rate 0,2%; VRAM (item 41) skip 49,8%, save rate 0,7%;
+  contra save rate de 0,9% a 1% e skip de 28% a 39% na fórmula (cabo, pentes). Dor + vilão com número primeiro; a sigla entra depois, como nome do vilão.
+- Comentário nasce da variação do caso, não do sim/não sozinho: ventoinha 50 comentários x 0 nos outros reels novos.
+- Distribuição acelera no 2º e 3º dia: pentes 2.426 → 4.571 views; ventoinha +12.226 em 24 h. Leitura justa = 48 a 72 h.
+- TikTok: régua continua 122 a 140 views por vídeo novo. O teste longo (item 41) ainda não foi publicado; próximos testes longos: itens 48 e 56.
+- YouTube: título-sintoma buscável mantido. Ventoinha com 9 views na leitura inicial: sem conclusão antes de 24 a 72 h.
+  Novos títulos-sintoma em teste: "CPU Fan Error ao ligar o PC?", "LED RGB do PC queimou?", "Trocou a fonte?".
+- Pauta de erros binários (certo ou errado em 5 s), roteirizados em 19/12: ARGB 5V x RGB 12V (item 48), cooler fora do CPU_FAN (49),
+  8 pinos PCIe x CPU/EPS (50), 1 pente x 2 pentes (51), placa de vídeo caindo na ponta (52), gabinete com vidro na frente (54).
+- Abertura nova reutilizável: "[sintoma]? [vilão] pode ter [enchido/caído/travado]" para tema com sigla (item 53).
+
 ### Fórmula 4: carrossel do Instagram (proposta do Orion, 18/12/2026; GUARDADA, ainda não está na rotina)
 Só entra na rotina quando o Diogo confirmar direto qual slot vira carrossel (trocar um reel por carrossel muda a quantidade de vídeos por dia).
 1. 6 a 8 slides, 4:5, identidade 3D camada por camada, texto grande e curto.

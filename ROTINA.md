@@ -125,3 +125,15 @@ o que ficou pendente.
 - Antes do áudio, confira: a pergunta final tem o sim/não E a variação do caso? A primeira linha da legenda traz a mesma pergunta?
 - Carrossel: fórmula guardada em GANCHOS.md (Fórmula 4), mas NÃO produza carrossel até o Diogo confirmar direto qual slot de reel ele substitui.
   Até lá, continuam 2 reels por dia no Instagram.
+
+## Ajustes de 19/12 (métricas e pacote do Orion)
+- Calendário cheio até ter 29/12 08:30 na frente Instagram + TikTok (itens 44, 40, 47 a 53, 24, 54 a 56) e até sex 25/12 na frente YouTube (itens 57 a 61).
+- YouTube de 21 a 25/12: os itens 57 a 61 são roteiros próprios e passam na frente da fila de vídeos prontos de 17/12 à noite (itens 39 e 2 não sobem mais
+  no YouTube por essa fila: os temas deles saem como 57 e 58). Não suba no YouTube tema que já tem Short lá (monitor 144 Hz, HDMI/PC caro, ventoinha).
+- Item 24 (sex 25/12, 17:30) é o CONTROLE da semana: curiosidade sem fórmula e sem promessa. Não aplique nada nele.
+- Itens 48 e 56 têm versão longa do TikTok ("falas_tiktok"): siga a regra da versão do TikTok de 17/12 à noite.
+- Antes do áudio, confira também: o termo técnico (sigla, nome de peça) NÃO está na primeira fala nem no quadro 1, a não ser que seja o objeto
+  que a pessoa vê (cabo, plug, placa). A dor vem primeiro.
+- Vídeo longo (cerca de 10 min, paisagem, sábado ou domingo): não entra no calendário nem na rotina automática; o Diogo faz com o Ultron na conversa.
+- Fim de semana 5+5 e slot do carrossel: continuam SEM aceite. Nada muda até o Diogo confirmar direto. Se o 5+5 fechar, o Windsor grátis
+  continua limitado a 1 upload por dia no YouTube: os outros Shorts teriam que subir pelo app/YouTube Studio pelo Diogo ou com plano pago do Windsor.

@@ -2,6 +2,50 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-19 (sábado; coleta Instagram 05:20–05:21, TikTok e YouTube públicos 05:22–05:25; itens 42 e 41 com cerca de 21 h e 12 h no ar)
+Números como vieram do Orion. Taxas do Instagram são as oficiais (base: views iniciais).
+- Instagram: 470 seguidores na coleta (390 ontem de manhã, 442 ontem à tarde). Conta em 30 dias, até 18/12: 144.467 views (20.027 só em 18/12;
+  81.385 em 17/12; 39.853 em 16/12), 98.955 viewers, 2.663 likes, 57 comentários, 805 compartilhamentos, 1.135 salvamentos, 80 reposts,
+  345 visitas ao perfil, 2 toques no link da bio, 98,4% das views de não seguidores. 12 reels no período.
+  - Ventoinha virada (item 43, 29 s): 118.241 views (+12.226 desde ontem), 92.760 viewers, 1.976 likes, 50 comentários, 634 compartilhamentos,
+    959 salvamentos, 58 reposts, 350 follows, watch médio 15 s (52%), skip 36%, save rate 1%, like rate 2,1%, share rate 0,7%.
+    Origem: 72,9% aba Reels, 19,2% Feed, 6,6% Explore, 99,6% não seguidores.
+  - Cabo de outra fonte (item 39): 8.153 views, 192 likes, 0 comentários, 44 compartilhamentos, 3 reposts.
+  - HDMI em cima/embaixo (item 38): 6.748 views, 152 likes, 0 comentários, 54 compartilhamentos, 9 reposts.
+  - Pentes de RAM (item 45): 4.571 views, 105 likes, 0 comentários, 31 compartilhamentos, 1 repost.
+  - Transistores, CONTROLE (item 42, 18/12 08:23, 31 s): 1.467 views, 1.249 viewers, 24 likes, 0 comentários, 0 compartilhamentos, 3 salvamentos,
+    1 repost, 4 follows, watch médio 9 s (29%), skip 51,7%, save rate 0,2%, like rate 1,9%.
+  - VRAM (item 41, 18/12 17:22, 29 s, cerca de 12 h): 1.285 views, 1.096 viewers, 21 likes, 0 comentários, 1 compartilhamento, 8 salvamentos,
+    0 reposts, 1 follow, watch médio 8 s (28%), skip 49,8%, save rate 0,7%, like rate 1,9%, share rate 0,1%.
+    Origem: 84,2% aba Reels, 7,7% Feed, 6,3% Explore, 94,5% não seguidores.
+  - Demais: ventilador 2.056 views (57 likes, 3 comentários, 17 compartilhamentos); tomada 1.749 (50 likes, 2 comentários, 4 compartilhamentos);
+    monitor 60 Hz 925 (41 likes, 0 comentários, 11 compartilhamentos); filme plástico 389; RAM abaixo do pago (original) 378; SSD x RAM 360;
+    pente no slot errado (original) 314; camadas da placa 286.
+- YouTube (6 Shorts, público): 8 inscritos. Ventoinha (item 43, Fórmula 2, o mais recente) 9 views, 1 like, 0 comentários (leitura inicial);
+  monitor 144 Hz 1,3 mil views exibidas, 23 likes, 2 comentários; ventilador 968 views, 20 likes; PC barato x PC caro 2,2 mil exibidas, 59 likes,
+  1 comentário; camadas 17 views, 1 like; RAM no slot 12 views.
+- TikTok (10 vídeos, público): 850 views, 45 curtidas no perfil, 4 seguidores, igual a ontem. Pentes 126, cabo 140, ventoinha 122, HDMI 128,
+  processador 50, monitor 58; demais 58/61/52/55. A versão longa da VRAM (item 41) NÃO aparece no perfil: o teste do TikTok longo ainda não aconteceu.
+  Likes e comentários por vídeo não vieram (bloqueio de login).
+Comparação com 18/12: Instagram seguidores 390 → 470, visitas ao perfil 279 → 345, conta em 30 dias 124.400 → 144.467 views, salvamentos 985 → 1.135,
+compartilhamentos 690 → 805, comentários 53 → 57; ventoinha 106.015 → 118.241 views, 844 → 959 salvamentos, 301 → 350 follows, 46 → 50 comentários;
+cabo 6.390 → 8.153; HDMI 6.212 → 6.748; pentes 2.426 → 4.571 (quase dobrou no 2º dia). YouTube inscritos 8 → 8. TikTok 850 → 850 views, 4 → 4 seguidores.
+Melhor vídeo do dia anterior (publicados em 18/12, views + salvamentos no Instagram): transistores (item 42), 1.467 views + 3 salvamentos = 1.470,
+contra VRAM (item 41), 1.285 + 8 = 1.293. Atenção: o 42 tinha cerca de 9 h a mais no ar, e a VRAM tem o melhor save rate (0,7% x 0,2%).
+Nenhum dos dois vai pro YouTube: o 42 é curiosidade (o título do YouTube é sempre de erro) e a frente YouTube tem roteiro próprio de 21 a 25/12.
+Leitura: os dois vídeos de 18/12 estrearam no mesmo patamar fraco (skip perto de 50%, watch 28–29%), bem abaixo de cabo e pentes na mesma idade
+(skip 28–39%, watch 41–50%). O que eles têm em comum: termo técnico (VRAM, transistores) antes da dor. Quem entendeu a VRAM salvou (0,7%):
+o problema é a porta de entrada, não o conteúdo. Hipótese: parte da queda é horário e competição com a ventoinha ainda distribuindo.
+Regras novas ou ajustadas:
+1. Termo técnico nunca no gancho nem no quadro 1. Ordem: dor que a pessoa reconhece + vilão com número, autodiagnóstico em 5 s, e o termo
+   entra depois, como nome do vilão ("FPS alto e travando? ... Essa memória se chama VRAM"). Aplicado no item 53.
+2. Não julgue vídeo só pela primeira manhã: compare na leitura de 48 a 72 h (pentes 2.426 → 4.571; cabo 6.390 → 8.153; ventoinha +12.226 em 24 h).
+3. Comentário continua 50 x 0 (só a ventoinha conversa). Pergunta final = sim/não + variação do caso, DIFERENTE em cada vídeo, na fala e na
+   primeira linha da legenda. Primeiro teste: seg 21/12; todos os itens novos (47 a 61) já vêm assim.
+4. YouTube: mantenha a Fórmula 2 até a leitura de 24 a 72 h da ventoinha (9 views iniciais não provam nada). Não repita no canal um tema que já tem
+   Short lá (monitor 144 Hz, HDMI/PC caro): canibaliza o próprio vídeo.
+5. Curiosidade: só 1 por semana, como controle. Controle da semana de 21 a 25/12: item 24 (sex 25/12, 17:30), comparado com o item 42.
+
 ## 2026-12-18 (coleta das 05h21 às 05h32; itens 39 e 45 com cerca de 21 h e 12 h no ar)
 Números como vieram do Orion. Taxas do Instagram agora são as OFICIAIS (base: views iniciais); "manual" = conta do Orion.
 - Instagram: 390 seguidores na coleta. Conta em 30 dias, até 17/12: 124.400 views (81.345 só em 17/12, contra 39.853 em 16/12), 87.332 viewers,

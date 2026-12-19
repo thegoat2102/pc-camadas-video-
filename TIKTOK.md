@@ -86,3 +86,7 @@ Se a versão longa não sair, poste a VRAM normal. O item 42 (curiosidade) e o i
 
 Fórmula do TikTok (desde 18/12): 3 a 5 hashtags, sem #fyp; baixe sempre pelo link desta fila, nunca do Instagram (marca d'água);
 responder comentário com vídeo, quando o Diogo quiser, é pelo app.
+
+Coleta do Orion em 19/12 (05:22): a VRAM versão longa (item 41) ainda NÃO aparece no perfil. O arquivo está pronto (link na fila acima).
+Na próxima janela, poste ela primeiro: é o primeiro teste do formato longo, e a régua é passar de 122 a 140 views.
+Próximos testes longos: itens 48 (ARGB, ter 22/12) e 56 (3 erros atrás do PC, ter 29/12).
