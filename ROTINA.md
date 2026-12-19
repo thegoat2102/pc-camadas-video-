@@ -179,3 +179,8 @@ o que ficou pendente.
 - Legenda: termine com "Vídeo completo no YouTube: PC em Camadas" antes das hashtags. No YouTube Shorts, ponha o link do longo na descrição;
   o "vídeo relacionado" do Short é ligado pelo Diogo no app (o conector não faz isso).
 - Instagram e TikTok não deixam link clicável na legenda: o link do canal fica na bio (o Diogo coloca pelo app).
+- Ajuste do Diogo (19/12 20:09), por plataforma:
+  Instagram: a chamada pode ser "link na bio" (a bio do Instagram tem o link do YouTube), ex.: "O vídeo completo tá no link da bio."
+  TikTok: NÃO tem link na bio. Sempre "procura PC em Camadas no YouTube". Nunca falar "link na bio" no TikTok.
+  YouTube Shorts: "vídeo completo aqui no canal" + link do longo na descrição.
+  Como a narração do Instagram e do TikTok pode diferir só nessa frase, quando o item tiver corte do TikTok, grave essa linha nas duas versões.
