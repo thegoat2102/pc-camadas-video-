@@ -169,3 +169,13 @@ o que ficou pendente.
 - Nenhum vídeo, legenda, descrição ou comentário promete vídeo futuro ("no próximo vídeo", "vem aí", "amanhã sai", "parte 2"),
   a não ser que o Diogo tenha planejado e aprovado esse vídeo antes. Promessa sem base dá falsa esperança para quem assiste.
 - O fecho dos Reels fica: recap, "Segue aí" (sem citar tema futuro) e a pergunta. Ao melhorar roteiro do Orion, tire qualquer promessa assim.
+
+## Chamada para o YouTube (desde 19/12, pedido direto do Diogo; vale para Instagram, TikTok e YouTube Shorts)
+- Todo vídeo curto chama a pessoa para o canal do YouTube, onde está o vídeo longo. A chamada só cita vídeo que JÁ ESTÁ no ar
+  (hoje: "Por que seu PC perde FPS? 7 erros...", https://www.youtube.com/watch?v=RNcUENTbrRg). Nada de prometer vídeo novo.
+- Fecho dos curtos: recap, chamada para o YouTube no lugar do "Segue aí" (ex.: "Os outros seis erros tão no vídeo completo lá no YouTube,
+  procura PC em Camadas."), e a pergunta final. Ao produzir itens pendentes que ainda têm "Segue aí.", troque por essa chamada.
+  Se o tema do curto estiver no vídeo longo, diga isso ("esse é o erro 1 de 7 do vídeo completo").
+- Legenda: termine com "Vídeo completo no YouTube: PC em Camadas" antes das hashtags. No YouTube Shorts, ponha o link do longo na descrição;
+  o "vídeo relacionado" do Short é ligado pelo Diogo no app (o conector não faz isso).
+- Instagram e TikTok não deixam link clicável na legenda: o link do canal fica na bio (o Diogo coloca pelo app).
