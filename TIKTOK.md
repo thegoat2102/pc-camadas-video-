@@ -73,7 +73,7 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Comentário para fixar: `Seu jogo trava com FPS alto? Sim ou não?`
   Se a versão longa der problema, use a curta: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/41-vram-fps-alto-travando.mp4
 
-- [ ] Sáb 19/12 · ⚡ TESTE · 1 parede contra seu PC, CORTE DO TIKTOK (item 62, 36,7 s, Fórmula TikTok v2) · pronto desde 19/12 · janela MANHÃ ou NOITE seg 21/12, logo DEPOIS da VRAM versão longa (item 41) · no Instagram só em qua 30/12 08:30, a não ser que o Diogo poste antes
+- [ ] Sáb 19/12 · ⚡ ⭐ POSTAR PRIMEIRO · 1 parede contra seu PC, VERSÃO DO TIKTOK (vídeo-teste do Orion, 35,9 s) · janela NOITE 19/12 (ou, se não der, seg 21/12 logo depois da VRAM versão longa) · item 62 · Fórmula TikTok v2 + gancho forte · erro prático · versão do Instagram no ar desde 19/12 por volta das 18:55 (media 18018337898761263)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/extra-1-parede-contra-seu-pc-tiktok.mp4
   Título: `Seu PC tá respirando contra a parede?`
   Legenda: `Seu PC tá respirando contra a parede? Mede e comenta quantos cm tem atrás dele 🧱 #airflow #pcgamer #dicasdepc #hardware #pcemcamadas`

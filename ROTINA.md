@@ -156,3 +156,11 @@ o que ficou pendente.
   Nos próximos roteiros com "falas_tiktok": veredito/opinião na abertura, prova visual, pergunta que pede um número, checklist só no fim, loop.
 - Vídeo longo do YouTube "7 erros que roubam FPS" (19/12): é UM vídeo só, substitui o longo do pacote de sexta. Não entra no calendário: o Diogo faz com o Ultron.
 - Carrossel "1 FAN CONTRA 3": NÃO entra na rotina automática. Continua sem aceite direto do Diogo sobre o slot, e a rotina não posta carrossel.
+- ATUALIZAÇÃO 19/12 18:55: o reel da parede (versão nova, tom engraçado) JÁ FOI PUBLICADO no Instagram (media 18018337898761263). O item 62 está
+  "publicado": não poste de novo. A vaga de qua 30/12 08:30 ficou livre para o pacote de sexta 25/12 do Orion.
+
+## Gancho do TikTok (desde 19/12, pedido direto do Diogo)
+- No TikTok, o vídeo tem que prender a atenção logo no começo: a frase mais forte e engraçada vem no primeiro segundo,
+  já com a imagem em ação (ex.: "Sua parede tá cozinhando seu PC. E ele nem percebeu!"). Nada de introdução antes do gancho.
+- O título da tela no quadro 1 é o mesmo gancho falado, em letras grandes; a primeira fala tem no máximo 4 s.
+- A versão do TikTok pode ter gancho diferente do Instagram; o resto das cenas é reaproveitado.
