@@ -432,7 +432,7 @@
   "youtube_titulo": "LED do PC queimou? Pode ser 5V no conector de 12V #shorts",
   "cenas": "0-3s plug ARGB vermelho (o vilão, rótulo 5V) entrando à força num conector 12V da placa-mãe, faísca e anel de LED piscando e apagando; texto 5V CONTRA 12V. Nada parado. 3-9s os dois plugs lado a lado em close: 3 furos com 5V e 4 pinos com 12V, etiquetas acendendo. 9-14s barra de tensão 5 → 12 crescendo, texto MAIS QUE O DOBRO. 14-20s câmera desce na placa-mãe até a serigrafia (ARGB 5V / RGB 12V), dedo conta os pinos, mão para antes de forçar com o texto NÃO FORCE. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) LEIA A ETIQUETA: 5V OU 12V. 2) CONTE OS PINOS: 3 OU 4. 3) NÃO ENCAIXOU FÁCIL? NÃO FORCE. 4) NA DÚVIDA, MANUAL. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
   "animacao_3d": "Placa-mãe em camadas com serigrafia legível, plugs em macro com contatos dourados, LED como anel de luz que acende e apaga.",
-  "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: teste da versão longa no TikTok (pedido do Orion); 'dano permanente, sem conserto' virou 'pode queimar' (depende do caso); 'mais que o dobro' é conta da cena (12/5 = 2,4).",
+  "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: teste da versão longa no TikTok (pedido do Orion); 'dano permanente, sem conserto' virou 'pode queimar' (depende do caso); 'mais que o dobro' é conta da cena (12/5 = 2,4). Em 19/12 à noite: pergunta final do TikTok pede um número (Fórmula TikTok v2 do Orion, em teste).",
   "status": "pendente",
   "instagram": null,
   "youtube": null,
@@ -444,11 +444,11 @@
    "Como conferir? Olha a placa-mãe: perto do conector vem escrito ARGB 5V ou RGB 12V. Depois conta os pinos do plug da fan.",
    "Pra mim, a regra é simples: não encaixou fácil, não força. Conector certo entra sem briga.",
    "Printa isso aqui.",
-   "Você confere a etiqueta antes de ligar? Sim ou não? E o seu é ARGB ou RGB?",
-   "Um plug errado, e o LED apaga de vez."
+   "Quantos pinos tem o plug da sua fan: três ou quatro? Comenta só o número.",
+   "Um plug errado, e o LED apaga de vez. E o seu, tem quantos pinos?"
   ],
   "cenas_tiktok": "Versão só do TikTok, 45 a 55 s, com as mesmas cenas e peças da versão principal. 0-5s igual à abertura principal (plug 5V entrando no 12V, faísca). 5-10s fan com LED apagado e ponto de interrogação. 10-18s os dois plugs lado a lado, 3 furos x 4 pinos, etiquetas 5V e 12V. 18-24s barra de tensão 5 → 12, texto MAIS QUE O DOBRO. 24-36s câmera percorre a placa-mãe até a serigrafia, dedo conta os pinos. 36-40s mão para antes de forçar, texto NÃO ENCAIXOU FÁCIL? NÃO FORCE. Depois, card final (as mesmas 4 linhas da versão principal) parado por pelo menos 3 s, durante 'Printa isso aqui' e a pergunta, sem selo SEGUE. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
-  "legenda_tiktok": "LED do PC queimou? Pode ser plug ARGB de 5V no conector RGB de 12V. Printa a lista e confere no seu. #argb #rgb #pcgamer #pcemcamadas"
+  "legenda_tiktok": "Quantos pinos tem o plug do LED da sua fan: 3 ou 4? 5V no conector de 12V pode queimar o LED. Printa a lista e comenta o número. #argb #rgb #pcgamer #pcemcamadas"
  },
  {
   "n": 49,
@@ -675,7 +675,7 @@
   "youtube_titulo": "3 erros atrás do PC que roubam o que você pagou #shorts",
   "cenas": "Checklist dos 3 vencedores já publicados (HDMI item 38, cabo item 39, ventoinha item 43). 0-3s traseira do gabinete com três círculos vermelhos piscando (porta do monitor em cima, cabo de outra fonte, fan virada), contador 3; texto 3 ERROS ATRÁS. Nada parado. 3-8s erro 1: cabo na porta da placa-mãe, placa de vídeo cinza DE ENFEITE. 8-13s erro 2: cabo vermelho OUTRA FONTE com pulso errado. 13-18s erro 3: fan virada com redemoinho. 18-24s os três se corrigem em sequência, cada círculo fica verde. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) MONITOR NA PLACA DE VÍDEO (EMBAIXO). 2) SÓ CABO DA PRÓPRIA FONTE. 3) FAN DE TRÁS JOGA AR PRA FORA. 4) ACHOU? CORRIJA COM O PC DESLIGADO. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
   "animacao_3d": "Reaproveitar a identidade dos itens 38, 39 e 43 para o público reconhecer cada erro.",
-  "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: teste da versão longa no TikTok (pedido do Orion); 'seta da fan pra fora atrás' virou 'ventoinha de trás jogando ar pra fora' (mais claro); números de views dos vídeos ficam fora da fala.",
+  "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: teste da versão longa no TikTok (pedido do Orion); 'seta da fan pra fora atrás' virou 'ventoinha de trás jogando ar pra fora' (mais claro); números de views dos vídeos ficam fora da fala. Em 19/12 à noite: pergunta final do TikTok pede um número (Fórmula TikTok v2 do Orion, em teste).",
   "status": "pendente",
   "instagram": null,
   "youtube": null,
@@ -688,11 +688,47 @@
    "Pra mim, o primeiro é o mais comum, e o segundo é o mais perigoso.",
    "Confere hoje: cabo do monitor embaixo, só cabo da própria fonte, ventoinha de trás jogando ar pra fora.",
    "Printa isso aqui.",
-   "Achou algum aí? Sim ou não? E qual foi o pior?",
-   "Três erros, e nenhum aparece na frente do PC."
+   "Quantos desses três você achou aí: zero, um, dois ou três? Comenta só o número.",
+   "Três erros, e nenhum aparece na frente do PC. E o seu, achou quantos?"
   ],
   "cenas_tiktok": "Versão só do TikTok, 45 a 55 s, com as mesmas cenas e peças da versão principal. 0-5s igual à abertura principal (três círculos vermelhos na traseira). 5-9s câmera gira o gabinete de frente para trás. 9-19s erro 1 com a placa de vídeo cinza DE ENFEITE e o cabo descendo para a porta certa. 19-29s erro 2: corte dos conectores iguais por fora com fios trocados por dentro ('exemplo ilustrativo'), cabo da própria fonte entrando. 29-37s erro 3: fan virada com redemoinho, gira 180 graus e o fluxo se acerta. 37-42s os três círculos verdes. Depois, card final (as mesmas 4 linhas da versão principal) parado por pelo menos 3 s, durante 'Printa isso aqui' e a pergunta, sem selo SEGUE. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
-  "legenda_tiktok": "3 erros atrás do PC que ninguém vê de frente. Printa o checklist e confere no seu hoje. #pcgamer #montagempc #hardware #pcemcamadas"
+  "legenda_tiktok": "Quantos desses 3 erros tem atrás do seu PC? Printa o checklist, confere hoje e comenta o número. #pcgamer #montagempc #hardware #pcemcamadas"
+ },
+ {
+  "n": 62,
+  "canal": "instagram_tiktok",
+  "data": "2026-12-30",
+  "dia": "Qua",
+  "hora": "08:30",
+  "tema": "Parede tampando a saída de ar (1 PAREDE CONTRA SEU PC)",
+  "titulo_tela": "1 PAREDE CONTRA SEU PC",
+  "falas": [
+   "Essa parede tá prendendo o calor dentro do seu PC.",
+   "A ventoinha de trás expulsa o ar quente, toda orgulhosa... e ele bate na parede e volta.",
+   "Aí as peças ficam respirando o próprio bafo quente.",
+   "Confere aí: atrás do seu gabinete tem uns dez centímetros livres?",
+   "Tá abraçado com a parede? Afasta um pouco e deixa as grades livres. Ar que sai precisa de caminho pra ir embora.",
+   "O seu tá colado na parede? Sim ou não? Quantos centímetros tem aí atrás?",
+   "Uma parede, e o calor fica preso no seu PC."
+  ],
+  "legenda": "O seu PC tá colado na parede? Sim ou não, e quantos cm tem atrás dele? 🧱 Salva pra conferir o espaço atrás do gabinete. #airflow #pcgamer #dicasdepc #hardware #pcemcamadas",
+  "youtube_titulo": "PC esquentando? Pode ser a parede atrás dele #shorts",
+  "cenas": "0-2s gabinete colado na parede, saída traseira em vermelho com o rótulo TAMPADA, ar quente já batendo e voltando; texto 1 PAREDE CONTRA SEU PC. Nada parado. 2-8s ar quente (setas vermelhas) bate na parede e volta para dentro, termômetro subindo com 'exemplo ilustrativo' em letra pequena. 8-15s câmera atrás do PC, régua medindo o espaço, texto UNS 10 CM LIVRES?. 15-23s antes x depois: PC afastado, grades livres, setas azuis entrando e vermelhas saindo e indo embora. Card final por 4 a 5 s, parado durante a pergunta: 1) SAÍDA LIVRE ATRÁS. 2) UNS 10 CM DA PAREDE. 3) NADA TAMPANDO AS GRADES. 4) AR SAI, NÃO VOLTA. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
+  "animacao_3d": "Modelo isométrico oficial: fundo bege, gabinete transparente camada por camada, parede como bloco 3D atrás, fluxo de ar com setas azuis (entra) e vermelhas (sai).",
+  "origem": "Orion 19/12 (urgente, vídeo-teste), ajustado pelo Ultron em 19/12 à noite: falas no tom engraçado da regra de 19/12; pergunta final sim/não + número (cm); sem promessa de próximo tema (pedido do Orion); termômetro sem número na fala. ATENÇÃO: o vídeo JÁ FOI FEITO em 19/12 com o Diogo: videos/extra-1-parede-contra-seu-pc.mp4 (Instagram, 34,2 s) e videos/extra-1-parede-contra-seu-pc-tiktok.mp4 (TikTok, 36,7 s). Não renderize de novo: publique o arquivo pronto. Se o reel da parede já estiver no Instagram, marque publicado e não poste de novo.",
+  "status": "pendente",
+  "instagram": null,
+  "youtube": null,
+  "falas_tiktok": [
+   "Muito PC quente não tem peça ruim. Tem parede.",
+   "O ar quente sai por trás, bate na parede e volta. As peças ficam respirando o próprio bafo.",
+   "Mede aí: quantos centímetros tem atrás do seu? Comenta o número.",
+   "Pra mim, uns dez centímetros livres e grades sem nada na frente já resolvem a briga.",
+   "Printa isso aqui.",
+   "E o seu, quantos centímetros tem atrás dele?"
+  ],
+  "cenas_tiktok": "Corte só do TikTok, 35 a 40 s, com a mesma animação 3D (sem produção extra). 0-2s veredito com o texto SEU PC TÁ RESPIRANDO CONTRA A PAREDE. 2-8s ar quente batendo e voltando, termômetro subindo ('exemplo ilustrativo'). 8-18s régua atrás do gabinete, texto QUANTOS CM TEM AÍ?. 18-28s PC afastado uns 10 cm, grades livres, ar fluindo. 28-38s checklist (as mesmas 4 linhas) parado por pelo menos 3 s e volta ao quadro da abertura (loop).",
+  "legenda_tiktok": "Seu PC tá respirando contra a parede? Mede e comenta quantos cm tem atrás dele 🧱 #airflow #pcgamer #dicasdepc #hardware #pcemcamadas"
  },
  {
   "n": 5,

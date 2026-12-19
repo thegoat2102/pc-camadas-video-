@@ -73,6 +73,18 @@ Só entra na rotina quando o Diogo confirmar direto qual slot vira carrossel (tr
 Primeiro candidato: "3 vilões que roubam o PC que você pagou" (porta errada, 144 Hz a 60, RAM 3200 a 2133), juntando temas já publicados.
 Não no mesmo dia nem no dia seguinte ao reel do item 44 (XMP).
 
+### Fórmula 5: TikTok v2 (Orion, 19/12/2026; EM TESTE, sem número nosso ainda; complementa a Fórmula 3)
+No TikTok o motor não é o mesmo do Instagram: checklist gera favorito, mas sem retenção inicial + comentário + compartilhamento não abre o For You.
+1. Formato principal de 45 a 65 s; variantes de 25 a 35 s (fato/opinião) e de 90 a 120 s (busca/tutorial).
+2. Gancho 0-2 s: veredito + vilão + número, igual na fala, no texto e na capa ("Muito PC quente não tem peça ruim. Tem parede.").
+3. Prova visual logo depois; personalidade por bordão ou peça-personagem, mesmo sem rosto.
+4. Pergunta que pede um DADO (número, medida, quantidade) para gerar comentário: "Quantos cm tem atrás do seu? Comenta o número."
+5. Checklist só no fim, parado por 3 s ou mais, e fechamento em loop que religa na abertura.
+6. Legenda = frase de busca + 3 a 5 hashtags específicas, sem #fyp. Nunca o mesmo corte idêntico das outras redes nem marca d'água.
+7. Medir: retenção inicial, comentários com número, compartilhamentos e follows, contra o teto atual (122 a 140 views por vídeo novo).
+Primeiro teste: corte do TikTok do item 62 (parede). Depois: itens 48 e 56.
+Critério de tema reforçado pelo Orion (19/12): "qualquer dono de PC pode ter esse erro agora, sem saber, e conferir olhando pro gabinete/mesa?"
+
 ### Funil para o vídeo longo (guardado; só vale quando existir um longo publicado)
 - Short como teaser, com lacuna honesta, comentário fixado e vídeo relacionado apontando para o longo. Mesma numeração nas 3 plataformas.
 - Longo: título de erro coletivo buscável; thumb com 1 objeto e até 3 palavras; promessa do Short entregue nos primeiros 30 s; 1 erro a cada 90 s;

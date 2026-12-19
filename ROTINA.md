@@ -145,3 +145,14 @@ o que ficou pendente.
 - Ao melhorar um roteiro do Orion, reescreva as falas nesse tom, mantendo o gancho, a ordem das cenas, o CTA único e o loop.
 - Direções de voz em inglês: use "[say playfully, like teasing a friend]", "[say excitedly, like telling a funny story]" e "[say enthusiastically]";
   evite "[say urgently]" e "[say confidently]" sozinhos. Velocidade 1.1. Depois do áudio, confira a duração (alvo de 30 a 37 s).
+
+## Ajustes de 19/12 à noite (e-mails do Orion: parede, Fórmula TikTok, vídeo longo, carrossel)
+- Item 62 (qua 30/12, 08:30): "1 PAREDE CONTRA SEU PC". O vídeo JÁ ESTÁ PRONTO (feito com o Diogo em 19/12): videos/extra-1-parede-contra-seu-pc.mp4
+  (Instagram) e videos/extra-1-parede-contra-seu-pc-tiktok.mp4 (TikTok). Não renderize de novo: publique o arquivo pronto no Instagram e use o corte do
+  TikTok na fila. Se o reel da parede já estiver no Instagram quando o item chegar, marque "publicado" e não poste de novo.
+  Ficou em 30/12 e não em ter 29/12 17:30 para não sair no mesmo dia do item 56 ("3 erros atrás do PC", também atrás do gabinete).
+  A vaga de ter 29/12 17:30 fica para o pacote de sexta 25/12 do Orion (se não vier roteiro até lá, use reserva, como sempre).
+- Fórmula TikTok v2 (EM TESTE, GANCHOS.md, Fórmula 5): os cortes do TikTok dos itens 48, 56 e 62 já fecham com pergunta que pede um número.
+  Nos próximos roteiros com "falas_tiktok": veredito/opinião na abertura, prova visual, pergunta que pede um número, checklist só no fim, loop.
+- Vídeo longo do YouTube "7 erros que roubam FPS" (19/12): é UM vídeo só, substitui o longo do pacote de sexta. Não entra no calendário: o Diogo faz com o Ultron.
+- Carrossel "1 FAN CONTRA 3": NÃO entra na rotina automática. Continua sem aceite direto do Diogo sobre o slot, e a rotina não posta carrossel.
