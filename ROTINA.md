@@ -164,3 +164,8 @@ o que ficou pendente.
   já com a imagem em ação (ex.: "Sua parede tá cozinhando seu PC. E ele nem percebeu!"). Nada de introdução antes do gancho.
 - O título da tela no quadro 1 é o mesmo gancho falado, em letras grandes; a primeira fala tem no máximo 4 s.
 - A versão do TikTok pode ter gancho diferente do Instagram; o resto das cenas é reaproveitado.
+
+## Sem promessa de vídeo futuro (desde 19/12, pedido direto do Diogo; vale sobre a regra do "Segue: vem aí..." de 16/12)
+- Nenhum vídeo, legenda, descrição ou comentário promete vídeo futuro ("no próximo vídeo", "vem aí", "amanhã sai", "parte 2"),
+  a não ser que o Diogo tenha planejado e aprovado esse vídeo antes. Promessa sem base dá falsa esperança para quem assiste.
+- O fecho dos Reels fica: recap, "Segue aí" (sem citar tema futuro) e a pergunta. Ao melhorar roteiro do Orion, tire qualquer promessa assim.
