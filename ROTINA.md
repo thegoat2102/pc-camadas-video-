@@ -188,3 +188,10 @@ o que ficou pendente.
   seguindo a Fórmula 5 do GANCHOS.md (veredito/opinião no 1º segundo, prova visual, pergunta que pede um número, checklist só no fim, loop).
   Situação contada pelo Diogo em 19/12: Instagram já teve viral (ventoinha, cerca de 121 mil views); TikTok ainda na média de ~120 views,
   nenhum viral; YouTube com média de ~21,2 mil views. Prioridade de teste: o gancho do TikTok.
+
+## Pesquisa diária do Orion (desde 19/12, pedido direto do Diogo)
+- O Orion passa a mandar todo dia de manhã a pesquisa de vídeos virais e os ganchos do dia.
+- A leitura das 06:47 aplica: usa esses ganchos nos itens pendentes do dia (Instagram e TikTok, cada um com gancho próprio), sempre no tom
+  engraçado e sem promessa de vídeo futuro; guarda os padrões novos em GANCHOS.md e os temas em PESQUISA-AAAA-MM-DD.md.
+- Os vídeos das 08:30 e 17:30 já saem com esses ganchos. Número sem fonte não entra na narração.
+- O agente de pesquisa do Ultron (AGENTE-PESQUISA.md) fica de apoio, quando o Diogo pedir.
