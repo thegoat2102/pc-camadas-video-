@@ -184,3 +184,7 @@ o que ficou pendente.
   TikTok: NÃO tem link na bio. Sempre "procura PC em Camadas no YouTube". Nunca falar "link na bio" no TikTok.
   YouTube Shorts: "vídeo completo aqui no canal" + link do longo na descrição.
   Como a narração do Instagram e do TikTok pode diferir só nessa frase, quando o item tiver corte do TikTok, grave essa linha nas duas versões.
+- TikTok com gancho PRÓPRIO (Diogo, 19/12 20:10): todo corte do TikTok tem gancho diferente do Instagram (não é só "pode ter"),
+  seguindo a Fórmula 5 do GANCHOS.md (veredito/opinião no 1º segundo, prova visual, pergunta que pede um número, checklist só no fim, loop).
+  Situação contada pelo Diogo em 19/12: Instagram já teve viral (ventoinha, cerca de 121 mil views); TikTok ainda na média de ~120 views,
+  nenhum viral; YouTube com média de ~21,2 mil views. Prioridade de teste: o gancho do TikTok.
