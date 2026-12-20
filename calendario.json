@@ -1406,8 +1406,8 @@
  {
   "n": 57,
   "canal": "youtube",
-  "data": "2026-12-21",
-  "dia": "Seg",
+  "data": "2026-12-22",
+  "dia": "Ter",
   "hora": "08:30",
   "tema": "Cabo de outra fonte (YouTube)",
   "titulo_tela": "1 CABO CONTRA SEU PC",
@@ -1427,13 +1427,14 @@
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: título junta o sintoma buscável 'Trocou a fonte?' com o gancho do Orion; passa na frente do item 39 na fila do YouTube.",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\"."
  },
  {
   "n": 58,
   "canal": "youtube",
-  "data": "2026-12-22",
-  "dia": "Ter",
+  "data": "2026-12-23",
+  "dia": "Qua",
   "hora": "08:30",
   "tema": "Tirar o PC da tomada estraga? (YouTube)",
   "titulo_tela": "MEIA VERDADE",
@@ -1453,13 +1454,14 @@
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: vilão (corte de energia) e consequência na 2ª fala; sem número; passa na frente do item 2 na fila do YouTube.",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\"."
  },
  {
   "n": 59,
   "canal": "youtube",
-  "data": "2026-12-23",
-  "dia": "Qua",
+  "data": "2026-12-24",
+  "dia": "Qui",
   "hora": "08:30",
   "tema": "RAM 3200 rodando a 2133 (YouTube)",
   "titulo_tela": "3200 → 2133",
@@ -1479,13 +1481,14 @@
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: fica 2 dias depois do item 44 no Instagram (plataformas diferentes); fonte do padrão JEDEC citada pelo Orion.",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\"."
  },
  {
   "n": 60,
   "canal": "youtube",
-  "data": "2026-12-24",
-  "dia": "Qui",
+  "data": "2026-12-25",
+  "dia": "Sex",
   "hora": "08:30",
   "tema": "LED queimado: ARGB 5V no RGB 12V (YouTube)",
   "titulo_tela": "5V CONTRA 12V",
@@ -1505,13 +1508,14 @@
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: substitui o YT4 do Orion (monitor 144 Hz a 60 Hz): esse tema já está no canal (1,3 mil views) e repetir canibaliza o próprio Short; o roteiro ARGB vem do próprio pacote (fonte NZXT) com título-sintoma buscável.",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\"."
  },
  {
   "n": 61,
   "canal": "youtube",
-  "data": "2026-12-25",
-  "dia": "Sex",
+  "data": "2026-12-28",
+  "dia": "Seg",
   "hora": "08:30",
   "tema": "CPU Fan Error ao ligar (YouTube)",
   "titulo_tela": "CPU FAN ERROR?",
@@ -1531,7 +1535,8 @@
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: substitui o YT5 do Orion (HDMI na placa-mãe): esse erro já está no canal no Short 'O PC barato tá ganhando do PC caro?' (2,2 mil views); CPU Fan Error é uma mensagem que a pessoa digita na busca.",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\"."
  },
  {
   "data": "2026-12-20",

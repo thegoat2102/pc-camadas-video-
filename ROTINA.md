@@ -211,3 +211,7 @@ o que ficou pendente.
   reaproveitando a mesma animação (cenas_tiktok dizem o que muda: abertura com veredito, fim em loop).
   Salve como videos/<n>-<slug>-tiktok.mp4 e ponha ESSE arquivo na fila do TIKTOK.md com a legenda_tiktok. No Instagram vai só o principal.
 - Item sem "falas_tiktok": escreva você mesmo um gancho próprio para o TikTok (Fórmula 5) e faça o segundo corte do mesmo jeito.
+
+## Segunda 21/12: YouTube reservado (pedido direto do Diogo)
+- Hoje NÃO suba nada no YouTube na execução da manhã: o envio do dia é do vídeo longo "Todas as peças do PC" (videos/longo-pecas-do-pc.mp4),
+  que uma tarefa agendada publica às 09:05. Os itens de YouTube pendentes foram empurrados 1 dia útil. Instagram segue normal.
