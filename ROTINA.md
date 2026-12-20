@@ -205,3 +205,9 @@ o que ficou pendente.
 - Antes do áudio, confira a pergunta final: pede um DADO do PC (número, medida, quantidade, modelo), na fala e na 1ª linha da legenda? Sim/não sozinho não vale.
 - Fila do TikTok: na próxima janela, a VRAM versão longa (item 41) sai primeiro (é o teste do formato longo que está devendo); depois os vídeos do dia.
   A série "e no meu caso?" ainda não tem roteiro: entra quando o roteiro chegar, nas próximas vagas livres (ter 29/12 17:30 e qua 30/12 08:30).
+
+## Corte do TikTok com gancho próprio na produção (20/12)
+- Item com "falas_tiktok": depois do vídeo principal, grave as falas_tiktok (voz e velocidade iguais) e renderize um segundo corte
+  reaproveitando a mesma animação (cenas_tiktok dizem o que muda: abertura com veredito, fim em loop).
+  Salve como videos/<n>-<slug>-tiktok.mp4 e ponha ESSE arquivo na fila do TIKTOK.md com a legenda_tiktok. No Instagram vai só o principal.
+- Item sem "falas_tiktok": escreva você mesmo um gancho próprio para o TikTok (Fórmula 5) e faça o segundo corte do mesmo jeito.
