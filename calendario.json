@@ -532,9 +532,9 @@
  {
   "n": 52,
   "canal": "instagram_tiktok",
-  "data": "2026-12-24",
-  "dia": "Qui",
-  "hora": "17:30",
+  "data": "2026-12-20",
+  "dia": "Dom",
+  "hora": "15:00",
   "tema": "Placa de vídeo entortando o slot (sag)",
   "titulo_tela": "PLACA ENTORTANDO?",
   "falas": [
@@ -551,7 +551,7 @@
   "cenas": "Tema novo no lugar do roteiro 6 do Orion (SSD cortando para x8), que repetia o item 40 de seg 21/12. 0-3s placa de vídeo grande (a vilã, rótulo ENTORTANDO) com a ponta descendo devagar, slot PCIe da placa-mãe curvando junto, linha guia reta em azul mostrando a diferença; texto PLACA ENTORTANDO?. Nada parado. 3-9s corte em círculo no slot: contatos dourados forçados de um lado. 9-14s vista lateral, régua/linha reta, ponta mais baixa que o lado dos parafusos. 14-20s suporte encaixa embaixo da ponta, placa sobe até a linha, slot volta reto, luz azul. Sem número. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) OLHE DE LADO. 2) PONTA MAIS BAIXA? ESTÁ CAINDO. 3) PONHA UM SUPORTE. 4) FAÇA COM O PC DESLIGADO. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
   "animacao_3d": "Gabinete translúcido em vista lateral, placa de vídeo grande com 3 ventoinhas, slot em corte mostrando os contatos.",
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: substitui o roteiro 6 do pacote (SSD x8), que é o mesmo tema do item 40 de seg 21/12; tema do banco de pautas do Orion (item 13, sag), erro visível de lado, sem número.; 20/12: versão TikTok do Orion (preço-conflito) reescrita pelo Ultron",
-  "status": "pendente",
+  "status": "agendado",
   "instagram": null,
   "youtube": null,
   "falas_tiktok": [
@@ -563,7 +563,10 @@
    "Comenta o modelo da sua placa de vídeo, que eu te digo se ela é das pesadas."
   ],
   "cenas_tiktok": "Versão só do TikTok, 40 a 50 s, mesmas cenas. 0-3s veredito DINHEIRO ENTORTANDO, ponta da placa descendo. Fim pede o modelo da placa e volta à ponta caindo (loop).",
-  "legenda_tiktok": "Sua placa de vídeo tá caindo na ponta? Comenta o modelo dela 👇 #placadevideo #gpu #pcgamer #pcemcamadas"
+  "legenda_tiktok": "Sua placa de vídeo tá caindo na ponta? Comenta o modelo dela 👇 #placadevideo #gpu #pcgamer #pcemcamadas",
+  "arquivo": "videos/52-placa-entortando.mp4",
+  "arquivo_tiktok": "videos/52-placa-entortando-tiktok.mp4",
+  "nota": "Domingo 20/12: produzido pelo Ultron a pedido do Diogo, publicação de 2 em 2 horas."
  },
  {
   "n": 53,
@@ -1531,9 +1534,9 @@
   "youtube": null
  },
  {
-  "data": "2026-12-29",
-  "dia": "Ter",
-  "hora": "17:30",
+  "data": "2026-12-20",
+  "dia": "Dom",
+  "hora": "10:58",
   "tema": "Teste da folha: descobrir a direção de cada fan",
   "titulo_tela": "FAN MENTIROSA?",
   "falas": [
@@ -1563,14 +1566,17 @@
   "canal": "instagram_tiktok",
   "youtube_titulo": "Fan mentirosa? #shorts",
   "origem": "Orion 20/12 (5 Instagram + 5 TikTok, com pesquisa), reescrito pelo Ultron no tom engraçado com gancho próprio no TikTok",
-  "status": "pendente",
-  "instagram": null,
-  "youtube": null
+  "status": "publicado",
+  "instagram": "18136777004511523",
+  "youtube": null,
+  "arquivo": "videos/63-teste-da-folha.mp4",
+  "arquivo_tiktok": "videos/63-teste-da-folha-tiktok.mp4",
+  "nota": "Domingo 20/12: produzido pelo Ultron a pedido do Diogo, publicação de 2 em 2 horas."
  },
  {
-  "data": "2026-12-30",
-  "dia": "Qua",
-  "hora": "08:30",
+  "data": "2026-12-20",
+  "dia": "Dom",
+  "hora": "13:00",
   "tema": "Fan do topo puxando ar quente pra dentro",
   "titulo_tela": "TOPO BEBENDO AR QUENTE",
   "falas": [
@@ -1599,14 +1605,17 @@
   "canal": "instagram_tiktok",
   "youtube_titulo": "Topo bebendo ar quente #shorts",
   "origem": "Orion 20/12 (5 Instagram + 5 TikTok, com pesquisa), reescrito pelo Ultron no tom engraçado com gancho próprio no TikTok",
-  "status": "pendente",
+  "status": "agendado",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "arquivo": "videos/64-fan-do-topo.mp4",
+  "arquivo_tiktok": "videos/64-fan-do-topo-tiktok.mp4",
+  "nota": "Domingo 20/12: produzido pelo Ultron a pedido do Diogo, publicação de 2 em 2 horas."
  },
  {
-  "data": "2026-12-31",
-  "dia": "Qui",
-  "hora": "08:30",
+  "data": "2026-12-20",
+  "dia": "Dom",
+  "hora": "17:00",
   "tema": "PC sem fan na frente: por onde ele respira?",
   "titulo_tela": "SEU PC RESPIRA POR ONDE?",
   "falas": [
@@ -1635,14 +1644,17 @@
   "canal": "instagram_tiktok",
   "youtube_titulo": "Seu pc respira por onde? #shorts",
   "origem": "Orion 20/12 (5 Instagram + 5 TikTok, com pesquisa), reescrito pelo Ultron no tom engraçado com gancho próprio no TikTok",
-  "status": "pendente",
+  "status": "agendado",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "arquivo": "videos/65-sem-fan-na-frente.mp4",
+  "arquivo_tiktok": "videos/65-sem-fan-na-frente-tiktok.mp4",
+  "nota": "Domingo 20/12: produzido pelo Ultron a pedido do Diogo, publicação de 2 em 2 horas."
  },
  {
-  "data": "2027-01-04",
-  "dia": "Seg",
-  "hora": "08:30",
+  "data": "2026-12-20",
+  "dia": "Dom",
+  "hora": "19:00",
   "tema": "Gabinete dentro do armário (PC na sauna)",
   "titulo_tela": "SEU PC MORA NUMA SAUNA",
   "falas": [
@@ -1671,8 +1683,11 @@
   "canal": "instagram_tiktok",
   "youtube_titulo": "Seu pc mora numa sauna #shorts",
   "origem": "Orion 20/12 (5 Instagram + 5 TikTok, com pesquisa), reescrito pelo Ultron no tom engraçado com gancho próprio no TikTok",
-  "status": "pendente",
+  "status": "agendado",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "arquivo": "videos/66-pc-no-armario.mp4",
+  "arquivo_tiktok": "videos/66-pc-no-armario-tiktok.mp4",
+  "nota": "Domingo 20/12: produzido pelo Ultron a pedido do Diogo, publicação de 2 em 2 horas."
  }
 ]

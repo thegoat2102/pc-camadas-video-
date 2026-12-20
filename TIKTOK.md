@@ -79,6 +79,23 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Legenda: `Seu PC tá respirando contra a parede? Mede e comenta quantos cm tem atrás dele 🧱 #airflow #pcgamer #dicasdepc #hardware #pcemcamadas`
   Comentário para fixar: `Quantos cm tem atrás do seu gabinete? Comenta só o número 👇`
 
+## Domingo 20/12 (produzidos pelo Ultron, gancho próprio do TikTok)
+- [ ] Dom 20/12 · janela NOITE ou seg 21/12 · item 63 · Teste da folha: descobrir a direção de cada fan
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/63-teste-da-folha-tiktok.mp4
+  Legenda: `Teste da folha: sua fan puxa ou sopra? Comenta quantas fans o seu PC tem e quantas passaram 📄 #airflow #pcgamer #dicasdepc #pcemcamadas`
+- [ ] Dom 20/12 · janela NOITE ou seg 21/12 · item 64 · Fan do topo puxando ar quente pra dentro
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/64-fan-do-topo-tiktok.mp4
+  Legenda: `Sua fan do topo puxa ou sopra? Comenta quantas fans entram e quantas saem no seu PC 🔥 #airflow #pcgamer #dicasdepc #pcemcamadas`
+- [ ] Dom 20/12 · janela NOITE ou seg 21/12 · item 52 · Placa de vídeo entortando o slot (sag)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/52-placa-entortando-tiktok.mp4
+  Legenda: `Sua placa de vídeo tá caindo na ponta? Comenta o modelo dela 👇 #placadevideo #gpu #pcgamer #pcemcamadas`
+- [ ] Dom 20/12 · janela NOITE ou seg 21/12 · item 65 · PC sem fan na frente: por onde ele respira?
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/65-sem-fan-na-frente-tiktok.mp4
+  Legenda: `Seu PC tem fan na frente? Comenta a temperatura da sua placa de vídeo no jogo 🌡️ #airflow #pcgamer #dicasdepc #pcemcamadas`
+- [ ] Dom 20/12 · janela NOITE ou seg 21/12 · item 66 · Gabinete dentro do armário (PC na sauna)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/66-pc-no-armario-tiktok.mp4
+  Legenda: `Seu PC mora num armário? Comenta quantos cm livres tem atrás dele 📏 #airflow #pcgamer #dicasdepc #pcemcamadas`
+
 Já no ar no TikTok (coleta de 17/12): itens 2 (tomada), 4 (XMP/EXPO), 36 (cooler), 37 (monitor), 38 (porta errada) e 43 (ventoinha), além dos dois antigos.
 Quatro posts antigos ainda aparecem com o nome do arquivo: se o app deixar, troque pela primeira frase da legenda.
 
