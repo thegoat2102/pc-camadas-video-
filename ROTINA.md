@@ -221,3 +221,11 @@ o que ficou pendente.
 - Sábado e domingo: 1 vídeo longo por dia (8 min ou mais, deitado, 3D detalhado), feito pelo Ultron na conversa com o Diogo,
   a partir do roteiro que o Orion pesquisa e manda. Nenhuma tarefa automática faz vídeo longo.
 - Quando um longo cair num dia útil (como 21/12), a rotina da manhã não sobe Short no YouTube nesse dia.
+
+## YouTube tem que chamar mais atenção (desde 20/12, pedido direto do Diogo)
+- Título: curto (até ~60 caracteres), com emoção ou conflito, um termo que a pessoa busca (RAM, FPS, cabo, fonte...) e no máximo 1 emoji.
+  Ex.: "Esse cabo encaixa PERFEITO... e frita seu PC 🔥". Uma palavra em MAIÚSCULAS no máximo. Nada de prometer o que o vídeo não mostra.
+- Shorts: a primeira frase é o gancho mais forte e engraçado, já com o vilão em ação no quadro 1 e texto grande na tela.
+- Vídeos longos: nos primeiros 15 s, mostrar o resultado ou a cena mais forte do vídeo e dizer o que a pessoa vai ganhar assistindo.
+  Capa: o objeto 3D grande, com o vilão em vermelho, 2 a 4 palavras enormes, contraste forte e fundo limpo; sempre subir a capa personalizada.
+- Descrição: primeira linha com o gancho e a palavra de busca; capítulos nos longos; link de um vídeo longo do canal.

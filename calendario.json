@@ -1412,7 +1412,7 @@
   "tema": "Cabo de outra fonte (YouTube)",
   "titulo_tela": "1 CABO CONTRA SEU PC",
   "falas": [
-   "Esse cabo encaixa perfeito, e pode queimar seu PC.",
+   "Esse cabo encaixa perfeitinho. E é exatamente por isso que ele frita seu PC.",
    "O lado da peça é padrão. O lado da fonte, não: cada marca decide a ordem dos fios.",
    "Cabo de outra fonte pode mandar 12 volts onde deveria ir 5, ou terra.",
    "Regra: trocou a fonte, troca todos os cabos modulares. Só vale o cabo que veio com ela.",
@@ -1421,14 +1421,14 @@
    "Porque esse cabo encaixa perfeito, e pode queimar seu PC."
   ],
   "legenda": "Trocou a fonte e reaproveitou os cabos? O lado da fonte não tem padrão: cada marca decide qual pino leva 12V, 5V ou terra. Só use os cabos que vieram com a fonte. Já reaproveitou cabo de fonte antiga? Sim ou não? Vídeo completo, 7 erros que roubam FPS: https://www.youtube.com/watch?v=RNcUENTbrRg #fonte #pcgamer #hardware #shorts",
-  "youtube_titulo": "Trocou a fonte? Esse cabo encaixa perfeito e pode queimar seu PC #shorts",
+  "youtube_titulo": "Esse cabo encaixa PERFEITO... e frita seu PC 🔥 #shorts",
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s fonte com UM cabo vilão em vermelho (rótulo OUTRA FONTE) encaixado e pulso de 12V batendo num SSD, faísca; texto 1 CABO CONTRA SEU PC. 3-10s corte dos dois conectores: lado da peça igual, lado da fonte com fios em ordem diferente ('exemplo ilustrativo' em letra pequena). 10-16s pulso 12V chegando onde era 5V, peça apaga. 16-24s cabo vermelho sai, cabo da própria fonte entra, PC liga em azul; texto TROCOU A FONTE = CABOS NOVOS. Fecho em loop no quadro da abertura. Sem pedido de salvamento. Comentário para o Diogo fixar: 'Já reaproveitou cabo de fonte antiga? Sim ou não?'.",
   "animacao_3d": "Mesma identidade do item 39 (fonte translúcida, pulsos de energia como luz).",
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: título junta o sintoma buscável 'Trocou a fonte?' com o gancho do Orion; passa na frente do item 39 na fila do YouTube.",
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\"."
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção)."
  },
  {
   "n": 58,
@@ -1439,7 +1439,7 @@
   "tema": "Tirar o PC da tomada estraga? (YouTube)",
   "titulo_tela": "MEIA VERDADE",
   "falas": [
-   "Tirar o PC da tomada estraga? É meia verdade.",
+   "Tirar o PC da tomada estraga? Depende de uma coisinha que quase ninguém olha.",
    "Com o PC ligado, cortar a energia pode corromper arquivo e até o Windows, porque ele pode estar gravando.",
    "Desligou pelo sistema e as luzes apagaram? Aí tirar da tomada é seguro.",
    "O erro não é a tomada: é cortar a energia no meio do trabalho.",
@@ -1448,14 +1448,14 @@
    "Então, tirar da tomada estraga? Meia verdade."
   ],
   "legenda": "Tirar o PC da tomada com ele ligado pode corromper arquivos e o Windows. Desligou pelo sistema e as luzes apagaram? Aí é seguro. Você já desligou direto na tomada? Sim ou não? Vídeo completo, 7 erros que roubam FPS: https://www.youtube.com/watch?v=RNcUENTbrRg #pcgamer #windows #dicasdepc #shorts",
-  "youtube_titulo": "Desligar o PC da tomada estraga? A verdade em 30 segundos #shorts",
+  "youtube_titulo": "Tirar o PC da tomada estraga? Depende de UMA coisa 🤔 #shorts",
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s plugue sendo puxado da tomada com o PC ligado, arquivo na tela rachando em vermelho; texto MEIA VERDADE. 3-10s dentro do SSD, dados sendo gravados e cortados no meio, ícone do Windows trincando. 10-17s cena 2: Iniciar, Desligar, luzes do gabinete apagam, só então o plugue sai, tudo em azul. 17-23s placa ERRO = CORTAR NO MEIO DO TRABALHO. Fecho em loop no quadro da abertura. Sem número. Comentário para o Diogo fixar: 'Você desliga pelo botão ou direto na tomada?'.",
   "animacao_3d": "Mesma identidade do item 2 (tomada, gabinete translúcido), com SSD em corte mostrando a gravação.",
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: vilão (corte de energia) e consequência na 2ª fala; sem número; passa na frente do item 2 na fila do YouTube.",
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\"."
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção)."
  },
  {
   "n": 59,
@@ -1466,7 +1466,7 @@
   "tema": "RAM 3200 rodando a 2133 (YouTube)",
   "titulo_tela": "3200 → 2133",
   "falas": [
-   "Você pagou por RAM de 3200, e ela pode estar rodando a 2133.",
+   "Sua memória RAM pode estar andando de freio de mão puxado, e você pagou caro por ela.",
    "Sem o perfil XMP ou EXPO ligado na BIOS, a placa usa a velocidade segura de fábrica.",
    "Abre o Gerenciador de Tarefas, Desempenho, Memória, e olha a velocidade.",
    "2133 numa memória de 3200? Liga o perfil na BIOS, salva e confere de novo.",
@@ -1475,14 +1475,14 @@
    "Pagou 3200, e ela roda a 2133."
   ],
   "legenda": "Pagou por RAM de 3200 e ela roda a 2133? Sem o XMP ou EXPO ligado, a placa usa a velocidade padrão (DDR4 2133, DDR5 4800). Confere no Gerenciador de Tarefas, Desempenho, Memória. A sua tá no número da caixa? Sim ou não? Vídeo completo, 7 erros que roubam FPS: https://www.youtube.com/watch?v=RNcUENTbrRg #memoriaram #xmp #pcgamer #shorts",
-  "youtube_titulo": "Pagou por RAM 3200 e ela roda a 2133? Confere agora #shorts",
+  "youtube_titulo": "Sua RAM tá no freio de mão? Confere em 10 segundos 🚗 #shorts",
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s pente com etiqueta 3200 e velocímetro preso em 2133, chave vermelha PERFIL DESLIGADO segurando; texto 3200 → 2133 ('DDR4; na DDR5 o padrão é 4800' em letra pequena). 3-10s BIOS em 3D, chave do perfil desligada por padrão. 10-17s Gerenciador de Tarefas, Desempenho, Memória, velocidade circulada. 17-24s chave liga, velocímetro sobe 2133 → 3200, tudo azul. Fecho em loop no quadro da abertura. Comentário para o Diogo fixar: 'A sua tá no número da caixa? Sim ou não? É DDR4 ou DDR5?'.",
   "animacao_3d": "Mesma identidade do item 44 (pentes, velocímetro digital).",
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: fica 2 dias depois do item 44 no Instagram (plataformas diferentes); fonte do padrão JEDEC citada pelo Orion.",
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\"."
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção)."
  },
  {
   "n": 60,
@@ -1493,7 +1493,7 @@
   "tema": "LED queimado: ARGB 5V no RGB 12V (YouTube)",
   "titulo_tela": "5V CONTRA 12V",
   "falas": [
-   "Esse plug de LED pode queimar suas fans na hora.",
+   "Esse plug de LED transforma suas fans em churrasco na hora.",
    "ARGB é 5 volts, três furos. RGB é 12 volts, quatro pinos.",
    "Ligar o de 5 no conector de 12 manda mais que o dobro da tensão pros LEDs.",
    "Antes de ligar: lê a etiqueta na placa-mãe e conta os pinos. Não encaixou fácil? Não força.",
@@ -1502,14 +1502,14 @@
    "Porque esse plug de LED pode queimar suas fans na hora."
   ],
   "legenda": "LED da fan queimou ou nem acendeu? ARGB é 5V (3 furos) e RGB é 12V (4 pinos). Ligar o de 5V no de 12V pode queimar os LEDs. Leia a etiqueta na placa-mãe antes de ligar. Você confere a etiqueta antes de ligar? Sim ou não? Vídeo completo, 7 erros que roubam FPS: https://www.youtube.com/watch?v=RNcUENTbrRg #argb #rgb #pcgamer #shorts",
-  "youtube_titulo": "LED RGB do PC queimou? Pode ser esse plug no lugar errado #shorts",
+  "youtube_titulo": "Esse plug de LED vira CHURRASCO na hora 🔥 #shorts",
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s plug ARGB vermelho entrando no conector 12V, faísca, anel de LED apagando; texto 5V CONTRA 12V. 3-10s plugs lado a lado, 3 furos x 4 pinos, etiquetas. 10-16s barra de tensão 5 → 12, MAIS QUE O DOBRO. 16-24s serigrafia da placa-mãe, dedo conta os pinos, mão para antes de forçar. Fecho em loop no quadro da abertura. Comentário para o Diogo fixar: 'O seu é ARGB ou RGB? Já conferiu a etiqueta?'.",
   "animacao_3d": "Mesma identidade do item 48 (plugs em macro, LED como anel de luz).",
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: substitui o YT4 do Orion (monitor 144 Hz a 60 Hz): esse tema já está no canal (1,3 mil views) e repetir canibaliza o próprio Short; o roteiro ARGB vem do próprio pacote (fonte NZXT) com título-sintoma buscável.",
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\"."
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção)."
  },
  {
   "n": 61,
@@ -1520,7 +1520,7 @@
   "tema": "CPU Fan Error ao ligar (YouTube)",
   "titulo_tela": "CPU FAN ERROR?",
   "falas": [
-   "Esse aviso de CPU Fan Error pode ser só o cooler no conector errado.",
+   "CPU Fan Error toda vez que liga? Calma, seu PC não tá morrendo.",
    "A placa vigia o conector escrito CPU_FAN. Vazio, muitas placas param nesse aviso ao ligar.",
    "Segue o fio do cooler até a placa: tem que estar no CPU_FAN.",
    "Já está? Confere se a ventoinha gira. No water cooler, vale o conector que o manual indica.",
@@ -1529,14 +1529,14 @@
    "Porque o CPU Fan Error pode ser só um conector errado."
   ],
   "legenda": "Apareceu CPU Fan Error ao ligar o PC? Muitas vezes o cooler está no conector errado: ele tem que ir no CPU_FAN da placa-mãe. Já está lá? Confira se a ventoinha gira. Já apareceu esse aviso aí? Sim ou não? Vídeo completo, 7 erros que roubam FPS: https://www.youtube.com/watch?v=RNcUENTbrRg #cooler #cpufan #pcgamer #shorts",
-  "youtube_titulo": "CPU Fan Error ao ligar o PC? Confere esse conector #shorts",
+  "youtube_titulo": "CPU Fan Error? Seu PC não tá morrendo 😅 #shorts",
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s tela de BIOS com CPU FAN ERROR em vermelho e o fio do cooler ligado num SYS_FAN (vilão, rótulo LUGAR ERRADO); texto CPU FAN ERROR?. 3-10s serigrafia CPU_FAN vazia acendendo, radar da placa vigiando. 10-17s mão segue o fio e troca para o CPU_FAN, aviso some. 17-24s ventoinha girando em close; selo pequeno 'water cooler: veja o manual'. Fecho em loop no quadro da abertura. Comentário para o Diogo fixar: 'Já apareceu esse aviso aí? Sim ou não?'.",
   "animacao_3d": "Mesma identidade do item 49 (placa-mãe com serigrafia, fio como trilha de luz).",
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: substitui o YT5 do Orion (HDMI na placa-mãe): esse erro já está no canal no Short 'O PC barato tá ganhando do PC caro?' (2,2 mil views); CPU Fan Error é uma mensagem que a pessoa digita na busca.",
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\"."
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção)."
  },
  {
   "data": "2026-12-20",
