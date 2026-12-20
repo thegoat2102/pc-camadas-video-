@@ -215,3 +215,9 @@ o que ficou pendente.
 ## Segunda 21/12: YouTube reservado (pedido direto do Diogo)
 - Hoje NÃO suba nada no YouTube na execução da manhã: o envio do dia é do vídeo longo "Todas as peças do PC" (videos/longo-pecas-do-pc.mp4),
   que uma tarefa agendada publica às 09:05. Os itens de YouTube pendentes foram empurrados 1 dia útil. Instagram segue normal.
+
+## Ritmo do YouTube (desde 20/12, decidido pelo Diogo)
+- Segunda a sexta: 1 Short por dia no YouTube (rotina automática, como já é), chamando para os vídeos longos do canal.
+- Sábado e domingo: 1 vídeo longo por dia (8 min ou mais, deitado, 3D detalhado), feito pelo Ultron na conversa com o Diogo,
+  a partir do roteiro que o Orion pesquisa e manda. Nenhuma tarefa automática faz vídeo longo.
+- Quando um longo cair num dia útil (como 21/12), a rotina da manhã não sobe Short no YouTube nesse dia.
