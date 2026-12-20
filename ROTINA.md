@@ -229,3 +229,8 @@ o que ficou pendente.
 - Vídeos longos: nos primeiros 15 s, mostrar o resultado ou a cena mais forte do vídeo e dizer o que a pessoa vai ganhar assistindo.
   Capa: o objeto 3D grande, com o vilão em vermelho, 2 a 4 palavras enormes, contraste forte e fundo limpo; sempre subir a capa personalizada.
 - Descrição: primeira linha com o gancho e a palavra de busca; capítulos nos longos; link de um vídeo longo do canal.
+- Formatos de vídeo longo (Diogo, 20/12): além de explicação, usar dicas práticas e QUIZ, que prendem a atenção.
+  Quiz: pergunta na tela com 3 opções em 3D, contagem de 5 s ("pausa e responde nos comentários"), revela a resposta com animação,
+  explica em 20 a 40 s, placar "quantas você acertou?" no fim. Ex.: "Qual dessas fans tá virada?", "Qual peça segura seu FPS?",
+  "Esse cabo encaixa ou queima?". Também vale "Mito ou verdade" e "Ache o erro no PC".
+  Pedir ao Orion roteiros nesses formatos para os fins de semana.
