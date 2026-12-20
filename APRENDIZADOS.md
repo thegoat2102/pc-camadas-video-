@@ -2,6 +2,50 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-20 (domingo; coleta Instagram 05:23–05:24, YouTube público 05:25–05:27, TikTok público 05:52)
+Números como vieram do Orion. Taxas do Instagram são as oficiais (base: views iniciais).
+- Instagram: 498 seguidores na coleta. Conta em 30 dias, até 19/12: 154.024 views (9.541 em 19/12; 20.042 em 18/12; 81.386 em 17/12),
+  104.144 viewers, 2.789 likes, 59 comentários, 865 compartilhamentos, 1.195 salvamentos, 83 reposts, 373 visitas ao perfil,
+  4 toques no link da bio, 97,9% das views de não seguidores. 14 reels no período.
+  - Ventoinha virada (item 43, 29 s): 123.646 views, 96.837 viewers, 2.038 likes, 52 comentários, 665 compartilhamentos, 1.000 salvamentos,
+    60 reposts, 368 follows, watch médio 15 s (52%), skip 36,2%, save rate 1%, like rate 2,1%, share rate 0,7%, comment rate 0,1%.
+    Origem: 71,6% aba Reels, 20,6% Feed, 6,5% Explore, 99,6% não seguidores.
+  - Parede (item 62, 19/12 18:55, 34 s, cerca de 10 h 30): 1.894 views, 1.684 viewers, 29 likes, 0 comentários, 2 compartilhamentos,
+    5 salvamentos, 1 repost, 0 follows, watch médio 12 s (35%), skip 38,6%, save rate 0,3%, like rate 1,7%, share rate 0,1%.
+    Origem: 85,3% aba Reels, 9,3% Feed, 4,3% Explore, 95,8% não seguidores. 33,3% das views na primeira hora, caindo depois.
+  - Cabo de outra fonte (item 39): 8.808 views, 197 likes, 0 comentários, 50 compartilhamentos, 3 reposts.
+  - HDMI em cima/embaixo (item 38): 7.028 views, 158 likes, 0 comentários, 59 compartilhamentos, 9 reposts.
+  - Pentes de RAM (item 45): 5.090 views, 112 likes, 0 comentários, 44 compartilhamentos, 1 repost.
+  - Transistores, CONTROLE (item 42): 1.494 views, 24 likes, 0 comentários, 0 compartilhamentos, 1 repost.
+  - VRAM (item 41): 1.455 views, 26 likes, 0 comentários, 1 compartilhamento, 0 reposts.
+  - Demais: ventilador 2.170 views (59 likes, 3 comentários, 18 compartilhamentos); tomada 2.038 (51 likes, 2 comentários, 5 compartilhamentos);
+    monitor 60 Hz 986 (41 likes, 0 comentários, 12 compartilhamentos, 1 repost).
+- YouTube (público): 13 inscritos, 7 vídeos (1 longo + 6 Shorts). Longo "7 erros" (19/12 cerca de 20:05, 7:34): 3 views, 0 likes, 1 comentário
+  (o fixado da conta), sem capa personalizada. Ventoinha (item 43, Fórmula 2): 1,2 mil views exibidas, 20 likes, 1 comentário.
+  Monitor 144 Hz 1,3 mil exibidas, 23 likes, 2 comentários; ventilador 973 views, 20 likes, 0 comentários; PC barato x PC caro 2,2 mil exibidas,
+  59 likes, 1 comentário; camadas 20 views, 1 like; RAM no slot 15 views, 0 likes.
+- TikTok (público): 11 vídeos, 994 views, 57 curtidas no perfil, 4 seguidores. Parede (corte do TikTok, Fórmula 5): 144 views, o mais visto da grade.
+  Pentes 126, cabo 140, ventoinha 122, HDMI 128, processador 50, monitor 58, tomada 58, XMP 61, camadas 52, RAM slot 55.
+  A VRAM versão longa (item 41) continua sem aparecer na grade pública. Likes e comentários por vídeo não vieram (bloqueio de login).
+Comparação com 19/12: Instagram seguidores 470 → 498, visitas ao perfil 345 → 373, toques no link da bio 2 → 4, conta em 30 dias 144.467 → 154.024 views,
+salvamentos 1.135 → 1.195, compartilhamentos 805 → 865, comentários 57 → 59; ventoinha 118.241 → 123.646 views, 959 → 1.000 salvamentos,
+350 → 368 follows, 50 → 52 comentários; cabo 8.153 → 8.808; HDMI 6.748 → 7.028; pentes 4.571 → 5.090; transistores 1.467 → 1.494; VRAM 1.285 → 1.455.
+YouTube inscritos 8 → 13; ventoinha no YouTube 9 → 1,2 mil views. TikTok 850 → 994 views (10 → 11 vídeos), curtidas no perfil 45 → 57, seguidores 4 → 4.
+Melhor vídeo do dia anterior (publicados em 19/12, views + salvamentos): parede (item 62), 1.894 views + 5 salvamentos = 1.899 no Instagram,
+e 144 views no TikTok. Não vai pro YouTube: a frente YouTube tem roteiro próprio de 21 a 25/12 (itens 57 a 61), e o tema é de ventoinha/airflow,
+que já tem Short lá. O longo "7 erros" (3 views) é leitura inicial de cerca de 9 h.
+Leitura: a parede segurou a entrada (skip 38,6%, melhor estreia que VRAM e transistores) mas não converteu (save rate 0,3%, 0 comentários, 0 follows,
+watch 35%). A correção cabia numa frase ("afasta uns 10 cm"): ninguém precisa salvar. No Instagram a pergunta foi sim/não puro; no TikTok, que pediu
+os cm, a parede estreou acima do teto de 122 a 140. No YouTube, a ventoinha acelerou com atraso, igual ao Instagram.
+Regras novas ou ajustadas:
+1. Card final salvável precisa de substância: 3 itens conferíveis, ou uma regra/medida que não se decora de primeira (frente/baixo entra, trás/topo sai).
+   Se a correção cabe numa frase, o card vira "confere os 3 pontos" do mesmo erro (ex.: parede: atrás, em cima e nas grades).
+2. Pergunta final pede um DADO do PC da pessoa (cm, quantas fans, quantos giga, qual placa) também no Instagram, na fala e na 1ª linha da legenda.
+   Sim/não puro não gera comentário (52 na ventoinha x 0 nos outros reels novos).
+3. YouTube: também não julgue Short pela primeira manhã (ventoinha 9 → 1,2 mil em cerca de 24 h). Fórmula 2 mantida, agora com sinal positivo.
+4. Longo novo não se descobre sozinho: todo Short, Reel e TikTok fecha chamando para o vídeo completo dos 7 erros (aplicado nos itens 40, 44, 47 a 61).
+5. TikTok: a régua da Fórmula 5 é repetir acima de 140 views nos próximos cortes (itens 48 e 56). Um vídeo só não prova a fórmula.
+
 ## 2026-12-19 (sábado; coleta Instagram 05:20–05:21, TikTok e YouTube públicos 05:22–05:25; itens 42 e 41 com cerca de 21 h e 12 h no ar)
 Números como vieram do Orion. Taxas do Instagram são as oficiais (base: views iniciais).
 - Instagram: 470 seguidores na coleta (390 ontem de manhã, 442 ontem à tarde). Conta em 30 dias, até 18/12: 144.467 views (20.027 só em 18/12;

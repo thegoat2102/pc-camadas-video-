@@ -195,3 +195,13 @@ o que ficou pendente.
   engraçado e sem promessa de vídeo futuro; guarda os padrões novos em GANCHOS.md e os temas em PESQUISA-AAAA-MM-DD.md.
 - Os vídeos das 08:30 e 17:30 já saem com esses ganchos. Número sem fonte não entra na narração.
 - O agente de pesquisa do Ultron (AGENTE-PESQUISA.md) fica de apoio, quando o Diogo pedir.
+
+## Ajustes de 20/12 (métricas do Orion)
+- Chamada para o longo JÁ ESTÁ nas falas dos itens pendentes 40, 44, 47 a 61 (o "Segue aí." foi trocado). Item 24 (controle) não mudou.
+  Frase neutra para Instagram e TikTok: "procura PC em Camadas no YouTube" (vale nas duas). Nos Shorts do YouTube (57 a 61): "vídeo completo aqui no canal"
+  e o link do longo na descrição. Como a fala ficou uns 2 s mais longa, meça o áudio: passou de 37 s, corte respiros ou uma frase do meio, nunca a chamada.
+- Antes do render, confira o card final: tem 3 itens conferíveis ou uma regra que não se decora de primeira? Se a correção cabe numa frase,
+  troque por "confere os 3 pontos" do mesmo erro.
+- Antes do áudio, confira a pergunta final: pede um DADO do PC (número, medida, quantidade, modelo), na fala e na 1ª linha da legenda? Sim/não sozinho não vale.
+- Fila do TikTok: na próxima janela, a VRAM versão longa (item 41) sai primeiro (é o teste do formato longo que está devendo); depois os vídeos do dia.
+  A série "e no meu caso?" ainda não tem roteiro: entra quando o roteiro chegar, nas próximas vagas livres (ter 29/12 17:30 e qua 30/12 08:30).

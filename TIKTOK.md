@@ -73,7 +73,7 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Comentário para fixar: `Seu jogo trava com FPS alto? Sim ou não?`
   Se a versão longa der problema, use a curta: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/41-vram-fps-alto-travando.mp4
 
-- [ ] Sáb 19/12 · ⚡ ⭐ POSTAR PRIMEIRO · 1 parede contra seu PC, VERSÃO DO TIKTOK (vídeo-teste do Orion, 35,9 s) · janela NOITE 19/12 (ou, se não der, seg 21/12 logo depois da VRAM versão longa) · item 62 · Fórmula TikTok v2 + gancho forte · erro prático · versão do Instagram no ar desde 19/12 por volta das 18:55 (media 18018337898761263)
+- [x] Sáb 19/12 · 1 parede contra seu PC, VERSÃO DO TIKTOK (vídeo-teste do Orion, 35,9 s) · janela NOITE 19/12 (ou, se não der, seg 21/12 logo depois da VRAM versão longa) · item 62 · Fórmula TikTok v2 + gancho forte · erro prático · versão do Instagram no ar desde 19/12 por volta das 18:55 (media 18018337898761263) · NO TIKTOK desde 19/12 (coleta de 20/12: 144 views, o mais visto da grade)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/extra-1-parede-contra-seu-pc-tiktok.mp4
   Título: `Seu PC tá respirando contra a parede?`
   Legenda: `Seu PC tá respirando contra a parede? Mede e comenta quantos cm tem atrás dele 🧱 #airflow #pcgamer #dicasdepc #hardware #pcemcamadas`
@@ -96,3 +96,8 @@ responder comentário com vídeo, quando o Diogo quiser, é pelo app.
 Coleta do Orion em 19/12 (05:22): a VRAM versão longa (item 41) ainda NÃO aparece no perfil. O arquivo está pronto (link na fila acima).
 Na próxima janela, poste ela primeiro: é o primeiro teste do formato longo, e a régua é passar de 122 a 140 views.
 Próximos testes longos: itens 48 (ARGB, ter 22/12) e 56 (3 erros atrás do PC, ter 29/12).
+
+Coleta do Orion em 20/12 (05:52): a parede já saiu no TikTok (144 views, acima do teto de 122 a 140). A VRAM versão longa (item 41) continua sem sair.
+Ordem da próxima janela (seg 21/12, NOITE): 1. ⭐ VRAM versão longa (item 41); 2. e 3. os vídeos do dia (itens 44 e 40), pela ordem de força.
+Se só der para postar 2, a VRAM longa e o item 44; o 40 passa para a noite seguinte.
+A série "e no meu caso?" ainda não tem roteiro: entra na fila quando for produzida.

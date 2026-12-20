@@ -58,6 +58,16 @@ Sinal que importa: % que escolhe assistir em vez de deslizar e % assistida. Salv
   8 pinos PCIe x CPU/EPS (50), 1 pente x 2 pentes (51), placa de vídeo caindo na ponta (52), gabinete com vidro na frente (54).
 - Abertura nova reutilizável: "[sintoma]? [vilão] pode ter [enchido/caído/travado]" para tema com sigla (item 53).
 
+### Entradas de 20/12/2026 (métricas do Orion)
+- Parede no Instagram (item 62): skip 38,6% e 1.894 views em cerca de 10 h 30 (a porta de entrada do "problema evidente" funciona), mas save rate 0,3%,
+  0 comentários e 0 follows (conversão fraca). Problema evidente segura; checklist de uma frase só não salva. Card final precisa de 3 itens
+  conferíveis ou de uma regra que não se decora de primeira.
+- Parede no TikTok com Fórmula 5: 144 views na estreia, primeiro vídeo acima do teto de 122 a 140. Sinal inicial; a régua é repetir acima de 140 nos próximos.
+- Ventoinha no YouTube (Fórmula 2): 9 → 1,2 mil views em cerca de 24 h, canal 8 → 13 inscritos. Distribuição em onda também no YouTube.
+- Longo "7 erros": 3 views em cerca de 9 h, sem capa personalizada. Gargalo de descoberta: longo novo precisa de capa e do empurrão dos Shorts.
+- Comentário: 52 na ventoinha x 0 nos outros reels novos. Sim/não puro não gera conversa; o teste é a pergunta que pede um dado
+  e a série "e no meu caso?" (dúvidas reais dos comentários da ventoinha, gancho "respondendo um comentário" no TikTok).
+
 ### Fórmula 4: carrossel do Instagram (proposta do Orion, 18/12/2026; GUARDADA, ainda não está na rotina)
 Só entra na rotina quando o Diogo confirmar direto qual slot vira carrossel (trocar um reel por carrossel muda a quantidade de vídeos por dia).
 1. 6 a 8 slides, 4:5, identidade 3D camada por camada, texto grande e curto.
