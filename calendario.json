@@ -710,6 +710,47 @@
   "legenda_tiktok": "Quantos desses 3 erros tem atrás do seu PC? Printa o checklist, confere hoje e comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #pcgamer #montagempc #hardware #pcemcamadas"
  },
  {
+  "n": 67,
+  "canal": "instagram_tiktok",
+  "data": "2026-12-29",
+  "dia": "Ter",
+  "hora": "17:30",
+  "tema": "i7 antigo perdendo pra i3 novo (ler o nome completo do processador)",
+  "titulo_tela": "ESSE I7 PERDE PRA UM I3",
+  "falas": [
+   "Esse i7 tá apanhando de um i3. E o anúncio nem te contou.",
+   "O segredo é o número depois do i7. No 2600, o 2 é a geração: 2011.",
+   "No i3 12100, o 12 é a geração: 2022. O novinho passa o vovô com folga.",
+   "Ordem certa: geração, letra do fim, núcleos. O nome i7 fica por último.",
+   "Vê o seu no Gerenciador de Tarefas, em CPU. Vídeo completo das peças do PC: link na bio.",
+   "Comenta o nome completo do seu processador, que eu digo se ele é vovô.",
+   "Porque às vezes um i7 perde pra um i3."
+  ],
+  "legenda": "Qual o nome completo do seu processador? Comenta com número e letra que a gente descobre a geração 👇 Um i7 antigo pode perder pra um i3 novo: salva o checklist pra hora de comprar usado. Vídeo completo no YouTube: link na bio. #processador #intel #pcgamer #dicasdepc #pcemcamadas",
+  "youtube_titulo": "Esse i7 PERDE pra um i3 🤯 #shorts",
+  "cenas": "0-3s ringue dentro do gabinete isométrico: processador i7 vovô (rótulo vermelho 'i7 · 2011', bigode e bengala) levando empurrão de um i3 novinho ('i3 · 2022'); atrás, anúncio vilão em vermelho 'CORE i7!!' com o número do modelo tapado por uma tarja. Texto ESSE I7 PERDE PRA UM I3. Nada parado. 3-8s lupa no nome 'i7-2600': o '2' acende e vira o selo 2011. 8-13s lupa no 'i3-12100': o '12' acende, selo 2022; o i3 passa o vovô numa pista (sem números de desempenho na tela). 13-18s checklist montando peça por peça, com as letras K, F, U, H aparecendo em chips pequenos. Card final por 4 a 5 s, parado durante a chamada e a pergunta, com miniatura do Gerenciador de Tarefas > CPU no canto (nome genérico, não de um PC real): 1) GERAÇÃO PRIMEIRO (2600 = 2ª · 12100 = 12ª). 2) LETRA DO FIM (K, F, U, H). 3) NÚCLEOS E THREADS. 4) i3/i5/i7 POR ÚLTIMO. Final no quadro da abertura (loop). Nada importante na faixa de baixo nem colado na borda direita.",
+  "animacao_3d": "Dois processadores 3D com contatos dourados e serigrafia legível, viram personagens (vovô x novinho) dentro do gabinete isométrico; lupa 3D sobre a serigrafia; anúncio vilão como placa vermelha com tarja.",
+  "origem": "Orion 20/12 (referência do Diogo: reel 'Esse Core i7 perde pra um Core i3', @fabiojaniolima, estrutura adaptada sem copiar texto), adaptado pelo Ultron em 20/12: Orion pediu para amanhã (21/12), mas entrou na próxima vaga livre (ter 29/12 17:30) para não empurrar os itens 44 e 40 nem a fila do TikTok já montada para 21/12. Exemplo real e verificável no lugar de genérico: i7-2600 (2ª geração, 2011) x i3-12100 (12ª geração, 2022); nenhum número de FPS ou benchmark na fala nem na tela. Pergunta final pede um dado (nome completo), regra de 20/12. Chamada aponta para o longo 'Todas as peças do PC' (capítulo do processador); se ele não estiver no ar no YouTube na hora da produção, troque por 'o vídeo completo dos sete erros tá no link da bio'.",
+  "status": "pendente",
+  "instagram": null,
+  "youtube": null,
+  "falas_tiktok": [
+   "Você pagou preço de i7 num processador mais fraco que um i3.",
+   "Pra mim, anúncio que escreve só 'Core i7' tá escondendo justamente o que importa.",
+   "A prova: i7 2600, de 2011, contra i3 12100, de 2022. O número depois do nome entrega a geração.",
+   "Onze anos de diferença. O i3 novinho passa o vovô com folga.",
+   "Depois, a letra do fim: K deixa fazer overclock, F não tem vídeo integrado, U é de notebook econômico.",
+   "Aí núcleos e threads. E o i3, i5 ou i7 só por último.",
+   "Printa isso aqui antes de comprar processador usado.",
+   "Pra ver o seu: Gerenciador de Tarefas, aba Desempenho, CPU.",
+   "O capítulo do processador tá no vídeo completo das peças do PC. Procura PC em Camadas no YouTube.",
+   "Comenta o nome completo do seu processador, com número e letra, que eu te digo de que ano ele é.",
+   "Porque às vezes você pagou preço de i7 num processador mais fraco que um i3."
+  ],
+  "cenas_tiktok": "Versão só do TikTok, 45 a 65 s, mesmas peças. 0-3s veredito na tela: PREÇO DE i7, FORÇA DE... MENOS QUE i3, com o anúncio vilão de etiqueta de preço vermelha e o i7 vovô. Depois as mesmas cenas da lupa (2600 = 2011, 12100 = 2022) e a pista. Cena extra das letras K, F, U em chips grandes. Card final (as mesmas 4 linhas) parado por pelo menos 3 s durante 'Printa isso aqui'. Gerenciador de Tarefas, chamada e pergunta. Última fala volta ao quadro da etiqueta de preço (loop). Nada importante na faixa de baixo nem colado na borda direita.",
+  "legenda_tiktok": "Pagou preço de i7 num processador mais fraco que um i3? Comenta o nome completo do seu processador, com número e letra 👇 Vídeo completo: procura PC em Camadas no YouTube. #processador #intel #pcgamer #pcemcamadas"
+ },
+ {
   "n": 62,
   "canal": "instagram_tiktok",
   "data": "2026-12-30",
@@ -1021,8 +1062,8 @@
  },
  {
   "n": 18,
-  "data": "2026-12-21",
-  "dia": "Seg",
+  "data": "2026-12-31",
+  "dia": "Qui",
   "hora": "17:30",
   "tema": "Como a CPU executa uma instrução",
   "titulo_tela": "DENTRO DA CPU",
@@ -1035,10 +1076,11 @@
   ],
   "legenda": "Seu processador faz isso bilhões de vezes por segundo. #pcgamer #dicasdepc #hardware #pcemcamadas",
   "youtube_titulo": "Como a CPU executa uma instrução #shorts",
-  "status": "reserva",
+  "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "canal": "instagram_tiktok"
+  "canal": "instagram_tiktok",
+  "origem": "Reserva (curiosidade). 20/12: vira o CONTROLE da semana de 28/12 a 01/01 (1 curiosidade por semana). Não aplique a fórmula; compare com os itens 42 e 24."
  },
  {
   "n": 19,

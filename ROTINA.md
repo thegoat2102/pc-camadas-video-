@@ -234,3 +234,11 @@ o que ficou pendente.
   explica em 20 a 40 s, placar "quantas você acertou?" no fim. Ex.: "Qual dessas fans tá virada?", "Qual peça segura seu FPS?",
   "Esse cabo encaixa ou queima?". Também vale "Mito ou verdade" e "Ache o erro no PC".
   Pedir ao Orion roteiros nesses formatos para os fins de semana.
+
+## Ajustes de 20/12 à noite (e-mails do Orion)
+- Item 67 (ter 29/12 17:30): "ESSE I7 PERDE PRA UM I3", com corte próprio do TikTok (falas_tiktok). Padrão guardado em GANCHOS.md (contradição +
+  autodiagnóstico pelo nome). A chamada cita o longo "Todas as peças do PC": se ele não estiver no ar no YouTube na hora da produção, troque pela do "7 erros".
+- Item 18 (qui 31/12 17:30) virou o CONTROLE da semana de 28/12 (curiosidade, sem fórmula). Não aplique nada nele.
+- Vagas livres na frente Instagram + TikTok: qua 30/12 08:30 e 17:30, qui 31/12 08:30, sex 01/01 08:30 e 17:30 (pacote de sexta 25/12 do Orion).
+- Os 5 roteiros Instagram + 5 TikTok de 20/12 já saíram no domingo (itens 52, 63 a 66) e os longos "Gargalo" e "Todas as peças do PC" já foram feitos
+  na conversa com o Diogo: nada disso entra de novo no calendário.

@@ -68,6 +68,24 @@ Sinal que importa: % que escolhe assistir em vez de deslizar e % assistida. Salv
 - Comentário: 52 na ventoinha x 0 nos outros reels novos. Sim/não puro não gera conversa; o teste é a pergunta que pede um dado
   e a série "e no meu caso?" (dúvidas reais dos comentários da ventoinha, gancho "respondendo um comentário" no TikTok).
 
+### Entradas de 20/12/2026 à tarde (referências e roteiros do Orion)
+- Padrão "contradição + autodiagnóstico pelo nome" (referência do Diogo analisada pelo Orion: reel "Esse Core i7 perde pra um Core i3",
+  @fabiojaniolima, 1,45 milhão de plays, 39 mil curtidas, 700 comentários, números como vieram do Orion):
+  1. Contradição no quadro 1 ("ESSE I7 PERDE PRA UM I3"): o que a pessoa acha superior perdendo.
+  2. Autodiagnóstico pelo nome completo da peça (o número e a letra que a pessoa lê no próprio PC).
+  3. Checklist de leitura salvável, na ordem que não se decora de primeira (geração, letra do fim, núcleos, família por último).
+  4. Motivo de salvar/compartilhar = hora da compra (usado, anúncio).
+  5. Pergunta que pede o dado: "Comenta o nome completo do seu processador."
+  Adaptar a estrutura, nunca copiar texto. Primeiro uso: item 67. Vale para outras peças com nome que engana (placa de vídeo "mesmo nome, menos VRAM",
+  SSD "NVMe" sem DRAM, fonte "600 W" genérica), só com fato checável.
+- Aberturas de 20/12 (Orion, já usadas nos itens 52, 63 a 66; medir antes de repetir):
+  Instagram: "Sua fan do topo tá bebendo ar quente?", "Seu PC respira por onde?", "Uma folha revela sua fan mentirosa",
+  "Sua placa tá entortando agora", "Seu PC mora numa sauna".
+  TikTok (veredito/opinião): "Muito PC quente não tem peça ruim. Tem fan do topo trabalhando contra.", "PC sem fan na frente é igual correr de máscara.",
+  "Eu não confio em setinha. Eu confio numa folha de papel.", "Placa de vídeo cara sem suporte é dinheiro entortando.",
+  "Seu gabinete no armário tá pagando aluguel em FPS.", "Você pagou preço de i7 num processador mais fraco que um i3."
+- Cuidado: 5 vídeos de airflow no mesmo dia (20/12). Na grade de dias úteis, não repetir airflow em dias seguidos por um tempo.
+
 ### Fórmula 4: carrossel do Instagram (proposta do Orion, 18/12/2026; GUARDADA, ainda não está na rotina)
 Só entra na rotina quando o Diogo confirmar direto qual slot vira carrossel (trocar um reel por carrossel muda a quantidade de vídeos por dia).
 1. 6 a 8 slides, 4:5, identidade 3D camada por camada, texto grande e curto.
