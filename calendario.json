@@ -398,8 +398,8 @@
   "cenas": "0-3s SSD vilão em vermelho (rótulo PEDÁGIO) encaixa e baixa uma cancela na estrada da placa de vídeo: 8 das 16 pistas de luz apagam na hora, contador 16 para 8; texto SSD COBRANDO PEDÁGIO. Nada parado. 3-9s rodovia PCIe entre CPU, placa de vídeo e slots M.2 ('depende da placa-mãe' em letra pequena). 9-14s página de manual em 3D com o slot compartilhado marcado, SSD muda de slot, fica azul e as pistas voltam. 14-19s barras de FPS quase iguais ('exemplo ilustrativo'). Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) TEM 2 SSDs M.2? CONFIRA. 2) MANUAL: QUAL SLOT DIVIDE LINHAS. 3) USE O SLOT LIVRE. 4) SEM OUTRO? A PERDA COSTUMA SER PEQUENA. Final no quadro da abertura.",
   "animacao_3d": "Rodovias de luz com placas x16/x8, placa-mãe translúcida, SSD encaixando em câmera lenta.",
   "origem": "Orion 14/12, ajustado em 15/12, 16/12 e 17/12 (fórmula da ventoinha); 18/12: pergunta de variação do caso (quantos slots M.2); 21/12: gancho do pedágio (Orion), com 'pode' porque depende da placa-mãe; pergunta que pede o slot; corte próprio do TikTok escrito pelo Ultron",
-  "status": "pendente",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "17964666915270710",
   "youtube": null,
   "canal": "instagram_tiktok",
   "falas_tiktok": [
@@ -415,7 +415,10 @@
    "Porque o segundo pode levar metade da estrada de presente."
   ],
   "cenas_tiktok": "Versão só do TikTok, 45 a 60 s, mesmas peças. 0-3s veredito na tela: METADE DA ESTRADA DE PRESENTE, SSD vermelho com laço de presente e 8 pistas apagando. Depois as mesmas cenas: cancela, tabela do manual em 3D com o slot compartilhado marcado ('depende da placa-mãe' em letra pequena), SSD muda de slot e as pistas voltam, barras quase iguais ('exemplo ilustrativo'). Card final (as mesmas 4 linhas) parado por pelo menos 3 s. Final volta ao laço de presente (loop). Nada importante na faixa de baixo nem colado na borda direita.",
-  "legenda_tiktok": "Quantos SSDs M.2 tem no seu PC? O segundo pode dividir as pistas da placa de vídeo. Printa e confere no manual. Vídeo completo: procura PC em Camadas no YouTube. #ssd #placadevideo #pcgamer #pcemcamadas"
+  "legenda_tiktok": "Quantos SSDs M.2 tem no seu PC? O segundo pode dividir as pistas da placa de vídeo. Printa e confere no manual. Vídeo completo: procura PC em Camadas no YouTube. #ssd #placadevideo #pcgamer #pcemcamadas",
+  "arquivo": "videos/40-ssd-cobrando-pedagio.mp4",
+  "arquivo_tiktok": "videos/40-ssd-cobrando-pedagio-tiktok.mp4",
+  "nota": "Falas 2, 3 e 4 do Instagram encurtadas na gravação (36,7 s); \"PCIe 4.0 ou 5.0\" ficou escrito na tela. TikTok: 1ª fala encurtada para \"Tem SSD dando metade da estrada da placa de vídeo de presente!\" (58,5 s). Só Instagram: YouTube do dia reservado para o longo das 09:05."
  },
  {
   "n": 47,

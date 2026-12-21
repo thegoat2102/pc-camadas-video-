@@ -101,6 +101,12 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Legenda: `Memória cara rodando devagar é dinheiro dormindo 😴 Comenta a velocidade que a sua tá rodando agora. Vídeo completo: procura PC em Camadas no YouTube. #memoriaram #xmp #pcgamer #pcemcamadas`
   Comentário para fixar (TikTok): `Comenta a velocidade que a sua memória tá rodando agora.`
   Comentário para fixar (Instagram): `A sua tá rodando em quanto? Comenta o número.`
+- [ ] Seg 21/12 17:30 · Segundo SSD divide as pistas da placa de vídeo, VERSÃO DO TIKTOK (item 40, 58,5 s) · janela NOITE 21/12 (17:40–22:00), depois da VRAM versão longa e do item 44; se só der para postar 2, fica para ter 22/12 · erro prático · versão do Instagram no ar desde 21/12 por volta das 17:22 (media 17964666915270710)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/40-ssd-cobrando-pedagio-tiktok.mp4
+  Título: `Quantos SSDs M.2 tem no seu PC?`
+  Legenda: `Quantos SSDs M.2 tem no seu PC? O segundo pode dividir as pistas da placa de vídeo. Printa e confere no manual. Vídeo completo: procura PC em Camadas no YouTube. #ssd #placadevideo #pcgamer #pcemcamadas`
+  Comentário para fixar (TikTok): `Quantos SSDs M.2 tem no seu PC? Comenta o número.`
+  Comentário para fixar (Instagram): `O seu segundo SSD tá em qual slot? E qual é a placa-mãe?`
 
 Já no ar no TikTok (coleta de 17/12): itens 2 (tomada), 4 (XMP/EXPO), 36 (cooler), 37 (monitor), 38 (porta errada) e 43 (ventoinha), além dos dois antigos.
 Quatro posts antigos ainda aparecem com o nome do arquivo: se o app deixar, troque pela primeira frase da legenda.
