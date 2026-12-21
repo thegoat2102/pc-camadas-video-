@@ -355,8 +355,8 @@
   "cenas": "Abre pelo PREJUÍZO, não pela tecnologia. 0-3s chave vermelha DESLIGADA (a vilã, rótulo SEGURANDO) puxando para trás um pente de RAM com 3200 na etiqueta, velocímetro preso em 2133 tremendo; texto PAGOU 3200, USA 2133? ('DDR4, exemplo' em letra pequena). Nada parado. 3-9s cursor abre Desempenho, Memória, e circula o número, com o texto 1/3 A MENOS. 9-14s mergulho na BIOS, chave do perfil liga e fica azul. 14-20s pulsos de dados acelerando, velocímetro 2133 para 3200. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) GERENCIADOR, DESEMPENHO, MEMÓRIA. 2) COMPARE COM A CAIXA. 3) MENOR? LIGUE XMP, DOCP OU EXPO. 4) TRAVOU? DESLIGUE O PERFIL. Final no quadro da abertura.",
   "animacao_3d": "Vista explodida dos pentes, vias de dados como estradas de luz, velocímetro digital grande.",
   "origem": "Orion 14/12, ajustado em 15/12, 16/12 e 17/12 (fórmula da ventoinha); 18/12: pergunta de variação do caso (DDR4 ou DDR5); 21/12: personalizado com o e-mail do Orion: teste de 5 s com resultado binário (bate ou não bate com a caixa), pergunta que pede o número e corte próprio do TikTok (veredito do Orion)",
-  "status": "pendente",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "18099597047165334",
   "youtube": null,
   "canal": "instagram_tiktok",
   "falas_tiktok": [
@@ -372,7 +372,10 @@
    "Porque memória cara rodando devagar é dinheiro dormindo."
   ],
   "cenas_tiktok": "Versão só do TikTok, 45 a 55 s, mesmas peças. 0-3s veredito na tela: DINHEIRO DORMINDO, pente 3200 de touca, roncando, com o velocímetro preso em 2133 ('DDR4, exemplo' em letra pequena). Depois as mesmas cenas: 1/3 A MENOS, Gerenciador de Tarefas em destaque (o número grande na tela), BIOS com a chave ligando, pente acorda e o velocímetro sobe. Card final (as mesmas 4 linhas) parado por pelo menos 3 s durante 'Printa isso aqui'. Final volta ao pente dormindo (loop). Nada importante na faixa de baixo nem colado na borda direita.",
-  "legenda_tiktok": "Memória cara rodando devagar é dinheiro dormindo 😴 Comenta a velocidade que a sua tá rodando agora. Vídeo completo: procura PC em Camadas no YouTube. #memoriaram #xmp #pcgamer #pcemcamadas"
+  "legenda_tiktok": "Memória cara rodando devagar é dinheiro dormindo 😴 Comenta a velocidade que a sua tá rodando agora. Vídeo completo: procura PC em Camadas no YouTube. #memoriaram #xmp #pcgamer #pcemcamadas",
+  "arquivo": "videos/44-ram-3200-presa-em-2133.mp4",
+  "arquivo_tiktok": "videos/44-ram-3200-presa-em-2133-tiktok.mp4",
+  "nota": "Falas 3 e 4 encurtadas na gravação (sem \"O número\" e sem \"salva\") para ficar em 35,8 s. Só Instagram: YouTube do dia reservado para o longo das 09:05."
  },
  {
   "n": 40,

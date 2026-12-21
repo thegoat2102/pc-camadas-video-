@@ -95,6 +95,12 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
 - [x] Dom 20/12 · janela NOITE ou seg 21/12 · item 66 · Gabinete dentro do armário (PC na sauna) · NO TIKTOK (coleta de 21/12)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/66-pc-no-armario-tiktok.mp4
   Legenda: `Seu PC mora num armário? Comenta quantos cm livres tem atrás dele 📏 #airflow #pcgamer #dicasdepc #pcemcamadas`
+- [ ] Seg 21/12 08:30 · RAM 3200 presa em 2133, VERSÃO DO TIKTOK (item 44, 54,3 s) · janela NOITE 21/12 (17:40–22:00), logo depois da VRAM versão longa · erro prático · versão do Instagram no ar desde 21/12 por volta das 08:25 (media 18099597047165334)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/44-ram-3200-presa-em-2133-tiktok.mp4
+  Título: `Memória cara rodando devagar é dinheiro dormindo`
+  Legenda: `Memória cara rodando devagar é dinheiro dormindo 😴 Comenta a velocidade que a sua tá rodando agora. Vídeo completo: procura PC em Camadas no YouTube. #memoriaram #xmp #pcgamer #pcemcamadas`
+  Comentário para fixar (TikTok): `Comenta a velocidade que a sua memória tá rodando agora.`
+  Comentário para fixar (Instagram): `A sua tá rodando em quanto? Comenta o número.`
 
 Já no ar no TikTok (coleta de 17/12): itens 2 (tomada), 4 (XMP/EXPO), 36 (cooler), 37 (monitor), 38 (porta errada) e 43 (ventoinha), além dos dois antigos.
 Quatro posts antigos ainda aparecem com o nome do arquivo: se o app deixar, troque pela primeira frase da legenda.
