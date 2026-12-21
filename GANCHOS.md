@@ -86,6 +86,23 @@ Sinal que importa: % que escolhe assistir em vez de deslizar e % assistida. Salv
   "Seu gabinete no armário tá pagando aluguel em FPS.", "Você pagou preço de i7 num processador mais fraco que um i3."
 - Cuidado: 5 vídeos de airflow no mesmo dia (20/12). Na grade de dias úteis, não repetir airflow em dias seguidos por um tempo.
 
+### Fórmula 6: teste caseiro binário em 5 s (item 63, teste da folha, 20/12/2026; EM TESTE, amostra de um)
+Prova: Instagram 15.510 views em cerca de 19 h (os outros quatro do dia: 1.404 a 1.653), skip 34,7%, watch 15 s de 37 s, save rate 0,9%, 126 salvamentos,
+15 follows, 5 comentários. TikTok 171 views, novo teto da conta.
+Ao lado da Fórmula 1 (ventoinha: skip 36,2%, save rate 1%): mesmo erro universal, e o autodiagnóstico deixa de ser "olha" e vira "faz".
+1. Objeto que todo mundo tem ali: folha, régua, punho, flash do celular, moeda.
+2. Resultado binário que se vê: grudou/voou, passou/travou, igual/menor. Aparece no quadro 1, já em ação.
+3. Dá para fazer em 5 s, sem ferramenta e, se possível, sem abrir o PC.
+4. Depois do teste, a regra salvável (card de 3 ou 4 linhas) e a pergunta que pede o dado do teste.
+5. Só teste seguro e verdadeiro: PC desligado para tocar em peça ou cabo; o resultado não promete graus nem FPS.
+Onde cabe: folha (entrada de ar, topo, fan de trás), régua (placa caindo, vão da parede), punho (vão da parede), flash (etiqueta, conector, pentes),
+gaveta de cabos (sabe de qual fonte veio?). Onde não cabe (VRAM, PCIe, ajuste do Windows): vilão + número + checklist, ou teste na tela do PC.
+Aplicada em: 48, 49, 51, 54, 56, 68, 69, 71 e 72. Réplicas que decidem: 54 (28/12) e 69 (31/12).
+
+### Formatos de vídeo longo em teste (Orion, 21/12/2026; o Diogo produz com o Ultron)
+- Quiz "Ache o erro no PC": pergunta com 3 opções em 3D, pausa de 5 s, revelação, explicação de 20 a 40 s, placar. Comentário ANTES da revelação.
+- "Mito ou verdade": a afirmação tem que ter uma resposta só. Se a resposta for "depende", reescreva a afirmação.
+
 ### Fórmula 4: carrossel do Instagram (proposta do Orion, 18/12/2026; GUARDADA, ainda não está na rotina)
 Só entra na rotina quando o Diogo confirmar direto qual slot vira carrossel (trocar um reel por carrossel muda a quantidade de vídeos por dia).
 1. 6 a 8 slides, 4:5, identidade 3D camada por camada, texto grande e curto.

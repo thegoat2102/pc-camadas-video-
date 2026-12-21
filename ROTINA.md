@@ -242,3 +242,17 @@ o que ficou pendente.
 - Vagas livres na frente Instagram + TikTok: qua 30/12 08:30 e 17:30, qui 31/12 08:30, sex 01/01 08:30 e 17:30 (pacote de sexta 25/12 do Orion).
 - Os 5 roteiros Instagram + 5 TikTok de 20/12 já saíram no domingo (itens 52, 63 a 66) e os longos "Gargalo" e "Todas as peças do PC" já foram feitos
   na conversa com o Diogo: nada disso entra de novo no calendário.
+
+## Ajustes de 21/12 (métricas e pacote do Orion)
+- HOJE (seg 21/12): item 44 às 08:30 e item 40 às 17:30, só no Instagram, com falas novas. Os dois ganharam "falas_tiktok" (corte próprio do TikTok).
+  O item 40 mudou de título: SSD COBRANDO PEDÁGIO. YouTube de hoje continua reservado para o longo das 09:05.
+- Mecanismo novo: teste caseiro binário em 5 s (GANCHOS.md, Fórmula 6). Os itens 48, 49, 51, 54 e 56 já foram ajustados.
+  Antes do render, confira: o objeto do teste e os dois resultados aparecem na tela, grandes? O teste é seguro (sem dedo em ventoinha girando)?
+- Itens novos, Instagram + TikTok: 68 (qua 30/12 08:30, cabo da mesma marca) e 69 (qui 31/12 08:30, teste do punho).
+- Itens novos, YouTube 08:30: 70 (ter 29/12, i7 x i3, no mesmo dia do item 67), 71 (qua 30/12, fan do topo) e 72 (qui 31/12, placa caindo).
+- Vagas livres: Instagram + TikTok qua 30/12 17:30, sex 01/01 08:30 e 17:30; YouTube sex 01/01 08:30 (pacote de sexta 25/12 do Orion).
+- Se não vier roteiro de YouTube para sex 01/01, sobe o teste da folha (item 63), o melhor de 20/12 que não está no YouTube. ATENÇÃO: a narração pronta
+  fala "link da bio" (Instagram) ou "procura no YouTube" (TikTok). Regrave só essa frase para "vídeo completo aqui no canal" e monte o corte
+  antes de subir. Título: "Sua fan puxa ou sopra? Teste da folha 📄 #shorts".
+- Os longos de sáb 26/12 (quiz "Ache o erro no PC") e dom 27/12 ("Mito ou verdade") são feitos pelo Diogo com o Ultron na conversa. Não entram aqui.
+- Continuam SEM aceite direto do Diogo: 5+5 no fim de semana e slot do carrossel.

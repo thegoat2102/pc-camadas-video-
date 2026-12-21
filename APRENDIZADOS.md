@@ -2,6 +2,39 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-21 (segunda; coleta Instagram 05:21, YouTube público 05:22–05:23, TikTok público 05:36)
+Números como vieram do Orion.
+- Instagram: 545 seguidores. Conta em 30 dias, até 20/12: 181.355 views (27.321 só em 20/12), 115.854 viewers, 3.271 likes, 64 comentários,
+  966 compartilhamentos, 1.384 salvamentos, 439 visitas ao perfil, 8 toques no link da bio, 97,8% das views de não seguidores.
+  - Teste da folha (item 63, 20/12, cerca de 19 h): 15.510 views, 126 salvamentos, 5 comentários, 15 follows, skip 34,7%, watch médio 15 s de 37 s,
+    save rate 0,9%. Origem: 83,6% aba Reels, 98,5% não seguidores. Curva subiu o dia todo, com pico cerca de 13 h depois de postar.
+  - Armário/sauna (item 66): 1.653 views. Fan do topo (item 64): 1.528. Placa caindo na ponta (item 52): 1.517. Sem fan na frente (item 65): 1.404.
+    Skip, watch, salvamentos, comentários, compartilhamentos e follows desses quatro não vieram.
+  - Ventoinha virada (item 43): 127.505 views, 1.029 salvamentos, 710 compartilhamentos, 387 follows, skip 36,2%, watch médio 15 s de 29 s.
+  - Parede (item 62): 2.669 views, 0 comentários, 2 follows, skip 39%, watch médio 12 s de 34 s, save rate 0,4%.
+  - Cabo de outra fonte (item 39): 9.171 views.
+- TikTok (público): 4 seguidores, 75 curtidas no perfil, 16 vídeos na grade. Folha 171 views (novo teto), armário 152, parede 146, placa caindo 144,
+  sem fan na frente 142, fan do topo 139. Os 10 primeiros entre 122 e 171; os 6 antigos, 50 a 61. Likes e comentários por vídeo não vieram (login).
+- YouTube (público): 13 inscritos, 8 vídeos (2 longos + 6 Shorts). Longo "7 erros" 72 views (65 na listagem), 2 likes; longo "Gargalo" 7 views, 1 like.
+  Shorts: PC barato 2,2 mil views/59 likes; monitor 144 Hz 1.330/23; ventoinha 1.279/20; ventilador 976/20; camadas 21/1; RAM no slot 21.
+Comparação com 20/12: Instagram seguidores 498 → 545, conta em 30 dias 154.024 → 181.355 views, salvamentos 1.195 → 1.384, compartilhamentos 865 → 966,
+comentários 59 → 64, visitas ao perfil 373 → 439, toques no link da bio 4 → 8; ventoinha 123.646 → 127.505 views, 1.000 → 1.029 salvamentos,
+665 → 710 compartilhamentos, 368 → 387 follows; parede 1.894 → 2.669 views, save rate 0,3% → 0,4%; cabo 8.808 → 9.171. TikTok 11 → 16 vídeos,
+curtidas no perfil 57 → 75, seguidores 4 → 4, teto 144 → 171. YouTube inscritos 13 → 13, longo "7 erros" 3 → 72 views.
+Melhor vídeo do dia anterior (publicados em 20/12, views + salvamentos): teste da folha (item 63), 15.510 + 126 = 15.636 no Instagram e 171 views no TikTok.
+Ainda não está no YouTube: é o candidato da primeira vaga sem roteiro próprio (sex 01/01; ver ROTINA.md).
+Leitura: a folha fez cerca de 10 vezes os outros quatro do mesmo dia. O que só ela tem: um TESTE FÍSICO de 5 s, com objeto comum e resultado binário
+(grudou ou voou). Os outros pedem só olhar ou pensar. Ressalvas: é um vídeo só, saiu primeiro no dia (10:58, com mais horas no ar), e a conta estava
+aquecida pela ventoinha. É hipótese forte, não prova.
+Regras novas ou ajustadas:
+1. Quando o tema permitir, o autodiagnóstico é um TESTE CASEIRO de 5 s com objeto comum (folha, régua, punho, flash do celular) e dois resultados
+   visíveis. Aplicado nos itens 48, 49, 51, 54, 56, 68, 69, 71 e 72. Onde não couber, continua vilão + número + checklist: teste forçado não vale.
+2. O teste precisa ser seguro e verdadeiro: nada de tocar em ventoinha girando, em fonte aberta ou em contato com o PC ligado. O resultado diz o que o teste
+   realmente mostra ("tá passando pouco ar"), não uma temperatura ou um FPS.
+3. Para isolar a variável: compare o item 54 (folha em outro tema, 28/12) e o 69 (punho, 31/12) com os vídeos sem teste, na leitura de 48 a 72 h.
+4. TikTok: régua sobe. Acima de 140 é sinal inicial (folha, armário, parede, placa e sem fan já passaram); o teto a bater agora é 171.
+5. YouTube: o gargalo é conversão (view sem inscrito: 13 → 13). Todo Short chama para o longo que já está no ar, e os longos de quiz testam comentário.
+
 ## 2026-12-20 (domingo; coleta Instagram 05:23–05:24, YouTube público 05:25–05:27, TikTok público 05:52)
 Números como vieram do Orion. Taxas do Instagram são as oficiais (base: views iniciais).
 - Instagram: 498 seguidores na coleta. Conta em 30 dias, até 19/12: 154.024 views (9.541 em 19/12; 20.042 em 18/12; 81.386 em 17/12),

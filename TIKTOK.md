@@ -51,12 +51,12 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Título: `Uma ventoinha virada pode sabotar todas as outras`
   Legenda: `Uma ventoinha virada pode sabotar todas as outras 🌬️ Salva pra conferir a seta. #airflow #pcgamer #dicasdepc #hardware #pcemcamadas`
   Comentário para fixar: `Tem alguma virada aí? Sim ou não?`
-- [ ] Qui 17/12 08:30 · ⭐ POSTAR PRIMEIRO · Cabo de outra fonte (item 39) · janela NOITE 17/12 (17:40–22:00) · erro prático · já no Instagram
+- [x] Qui 17/12 08:30 · ⭐ POSTAR PRIMEIRO · Cabo de outra fonte (item 39) · janela NOITE 17/12 (17:40–22:00) · erro prático · já no Instagram · NO TIKTOK (coleta de 18/12)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/39-cabo-de-outra-fonte.mp4
   Título: `Esse cabo encaixa perfeito e pode queimar seu PC`
   Legenda: `Esse cabo encaixa perfeito e pode queimar seu PC ⚠️ Salva pra conferir antes de trocar a fonte. #fonte #pcgamer #dicasdepc #hardware #pcemcamadas`
   Comentário para fixar: `Tem cabo de outra fonte aí? Sim ou não?`
-- [ ] Qui 17/12 17:30 · Dois pentes colados (item 45) · janela NOITE 17/12 (17:40–22:00) · erro prático · já no Instagram
+- [x] Qui 17/12 17:30 · Dois pentes colados (item 45) · janela NOITE 17/12 (17:40–22:00) · erro prático · já no Instagram · NO TIKTOK (coleta de 18/12)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/45-dois-pentes-colados.mp4
   Título: `Seus pentes de RAM estão colados ou separados?`
   Legenda: `Seus pentes de RAM estão colados ou separados? 👀 Salva pra conferir os slots. Placa com só 2 slots? Aí lado a lado está certo. #memoriaram #dualchannel #pcgamer #dicasdepc #pcemcamadas`
@@ -80,19 +80,19 @@ Regra da rotina: cada vídeo publicado entra no fim desta fila com link, legenda
   Comentário para fixar: `Quantos cm tem atrás do seu gabinete? Comenta só o número 👇`
 
 ## Domingo 20/12 (produzidos pelo Ultron, gancho próprio do TikTok)
-- [ ] Dom 20/12 · janela NOITE ou seg 21/12 · item 63 · Teste da folha: descobrir a direção de cada fan
+- [x] Dom 20/12 · janela NOITE ou seg 21/12 · item 63 · Teste da folha: descobrir a direção de cada fan · NO TIKTOK (coleta de 21/12)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/63-teste-da-folha-tiktok.mp4
   Legenda: `Teste da folha: sua fan puxa ou sopra? Comenta quantas fans o seu PC tem e quantas passaram 📄 #airflow #pcgamer #dicasdepc #pcemcamadas`
-- [ ] Dom 20/12 · janela NOITE ou seg 21/12 · item 64 · Fan do topo puxando ar quente pra dentro
+- [x] Dom 20/12 · janela NOITE ou seg 21/12 · item 64 · Fan do topo puxando ar quente pra dentro · NO TIKTOK (coleta de 21/12)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/64-fan-do-topo-tiktok.mp4
   Legenda: `Sua fan do topo puxa ou sopra? Comenta quantas fans entram e quantas saem no seu PC 🔥 #airflow #pcgamer #dicasdepc #pcemcamadas`
-- [ ] Dom 20/12 · janela NOITE ou seg 21/12 · item 52 · Placa de vídeo entortando o slot (sag)
+- [x] Dom 20/12 · janela NOITE ou seg 21/12 · item 52 · Placa de vídeo entortando o slot (sag) · NO TIKTOK (coleta de 21/12)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/52-placa-entortando-tiktok.mp4
   Legenda: `Sua placa de vídeo tá caindo na ponta? Comenta o modelo dela 👇 #placadevideo #gpu #pcgamer #pcemcamadas`
-- [ ] Dom 20/12 · janela NOITE ou seg 21/12 · item 65 · PC sem fan na frente: por onde ele respira?
+- [x] Dom 20/12 · janela NOITE ou seg 21/12 · item 65 · PC sem fan na frente: por onde ele respira? · NO TIKTOK (coleta de 21/12)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/65-sem-fan-na-frente-tiktok.mp4
   Legenda: `Seu PC tem fan na frente? Comenta a temperatura da sua placa de vídeo no jogo 🌡️ #airflow #pcgamer #dicasdepc #pcemcamadas`
-- [ ] Dom 20/12 · janela NOITE ou seg 21/12 · item 66 · Gabinete dentro do armário (PC na sauna)
+- [x] Dom 20/12 · janela NOITE ou seg 21/12 · item 66 · Gabinete dentro do armário (PC na sauna) · NO TIKTOK (coleta de 21/12)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/66-pc-no-armario-tiktok.mp4
   Legenda: `Seu PC mora num armário? Comenta quantos cm livres tem atrás dele 📏 #airflow #pcgamer #dicasdepc #pcemcamadas`
 
@@ -118,3 +118,8 @@ Coleta do Orion em 20/12 (05:52): a parede já saiu no TikTok (144 views, acima 
 Ordem da próxima janela (seg 21/12, NOITE): 1. ⭐ VRAM versão longa (item 41); 2. e 3. os vídeos do dia (itens 44 e 40), pela ordem de força.
 Se só der para postar 2, a VRAM longa e o item 44; o 40 passa para a noite seguinte.
 A série "e no meu caso?" ainda não tem roteiro: entra na fila quando for produzida.
+
+Coleta do Orion em 21/12 (05:36): os 5 vídeos de domingo já estão no TikTok. Folha 171 views (novo teto), armário 152, parede 146, placa 144,
+sem fan na frente 142, fan do topo 139. A VRAM versão longa (item 41) continua fora da lista do Orion.
+Ordem de hoje (seg 21/12, NOITE): 1. ⭐ VRAM versão longa (item 41); 2. RAM 3200 a 2133 (item 44, corte do TikTok); 3. segundo SSD (item 40, corte do TikTok).
+Se só der para postar 2, o 40 passa para a noite seguinte. Régua: acima de 140 é sinal inicial; o teto a bater é 171.
