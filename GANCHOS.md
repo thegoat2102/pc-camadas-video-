@@ -235,3 +235,9 @@ Entram no calendário só quando o Orion mandar o roteiro, ou quando os pendente
 16. A placa de vídeo que não cabe por 5 mm (medida do gabinete).
 17. Mouse de 8000 Hz: 1000 Hz = 1 ms entre leituras, 8000 Hz = 0,125 ms; ganho máximo de 0,875 ms.
 18. Curiosidade: IBM 350 (RAMAC, 1956), 50 discos, cerca de 5 milhões de caracteres (~3,75 MB), perto de 1 tonelada*.
+
+## Skill Watch (21/12)
+Ferramenta: /root/ext/claude-video/skills/watch (modo local). Uso:
+`python3 /root/ext/claude-video/skills/watch/scripts/watch.py "<link>" --detail efficient --max-frames 8 --end 20`
+Teste no reel @ryalvelar (DgSgk5EKAMQ): no quadro 1, título de 3 linhas com a palavra-chave em amarelo-limão; legenda de 2 a 3 palavras com destaque em cor a partir do segundo 4.
+Ideia para testar: palavra-chave colorida no titulo_tela e na legenda.
