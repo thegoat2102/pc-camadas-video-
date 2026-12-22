@@ -271,3 +271,12 @@ O Orion manda os comentários dos vídeos no e-mail da manhã, numa parte "Comen
 3. Abertura: print do comentário na tela no 1º segundo (arroba abreviado, ex.: "@jo***"), e o 3D responde logo depois.
 4. Entra no calendario.json como item normal (Instagram + corte TikTok com gancho próprio), origem "comentario", com o vídeo de origem na nota.
 5. Nunca expor nome completo nem foto de quem comentou.
+
+## Legenda pelo Remotion (Diogo aprovou em 21/12, vale para TODOS os vídeos)
+O 3D continua no nosso motor; a legenda palavra por palavra agora sai do Remotion (`legendas-remotion/`).
+1. No projeto do vídeo, crie `nosub.txt` (vazio) antes de renderizar: o `modelo/film.js` deixa de desenhar a legenda própria.
+2. Renderize o vídeo 3D normalmente (`out/video.mp4`).
+3. `cd legendas-remotion && npm i` (só na 1ª vez da sessão), `cp <proj>/out/video.mp4 public/video.mp4`, `python3 props.py <proj> [palavras-chave extras]`.
+4. `npx remotion render Legenda out/leg.mp4`, depois mux com o áudio (`<proj>/out/mix.wav`) como sempre (loudnorm -14, AAC 192k).
+Estilo: 2–3 palavras por vez, branco com contorno escuro, palavra falada e palavras-chave (números, PC, fan, RAM, FPS, GPU...) em amarelo, com "pop" na entrada.
+Se o Remotion falhar, apague `nosub.txt` e renderize do jeito antigo, para não atrasar a publicação.

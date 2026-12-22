@@ -5,11 +5,13 @@ const W = 1080, H = 1920;
 // voice line starts (s) and durations come from voices/dur.json
 export const L = { l01: .3, l02: 6.6, l03: 13.4, l04: 19.9, l05: 28.2, l06: 37.2, l07: 45.4, l08: 49.5, l09: 56.8 };
 export const DUR = 63.6;
-let DURS = {}, LEG = {}, LOGO = null;
+let DURS = {}, LEG = {}, LOGO = null, NOSUB = false;
 
 export async function load() {
   DURS = await (await fetch('voices/dur.json')).json();
   LEG = await (await fetch('voices/legenda.json')).json();
+  try { NOSUB = (await fetch('nosub.txt')).ok; } catch (e) { NOSUB = false; } // legenda feita no Remotion
+
   LOGO = new Image(); LOGO.src = 'logo.png'; await LOGO.decode();
 }
 
@@ -185,6 +187,7 @@ function groups() {
 }
 let GROUPS = null;
 function subtitle(g, t) {
+  if (NOSUB) return null;
   GROUPS ??= groups();
   const gp = GROUPS.find(x => t >= x.t0 && t < x.t1); if (!gp) return null;
   const fs = 58, y = 1350; g.save(); g.font = `600 ${fs}px ${FONT}`;
