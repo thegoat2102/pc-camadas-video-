@@ -442,9 +442,22 @@
   "cenas": "Continuação direta do item 44 (seg 21/12, 08:30). 0-3s monitor com tela PRETA e chave vermelha XMP LIGADO (a vilã, rótulo TELA PRETA) acesa ao lado de um pente de RAM com velocímetro passando do limite e tremendo; texto LIGOU O XMP, TELA PRETA?. Nada parado. 3-9s placa-mãe em camadas: pente pulsando rápido demais, controlador de memória piscando vermelho, texto NEM TODA PLACA SEGURA. 9-15s tomada sai, zoom no jumper CLR_CMOS e na bateria redonda saindo da placa, contador 'alguns minutos'. 15-21s BIOS, perfil liga de novo e a velocidade desce um degrau ('ex.: 6000 → 5600, exemplo ilustrativo' em letra pequena), monitor acende em azul. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) TELA PRETA? NÃO QUEIMOU. 2) TOMADA FORA, LIMPE A BIOS. 3) PERFIL DE NOVO, 1 DEGRAU ABAIXO. 4) ESTÁVEL PRIMEIRO. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
   "animacao_3d": "Mesma identidade do item 44: pentes em vista explodida, velocímetro digital, jumper e bateria da placa-mãe em close.",
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: abertura com o vilão (perfil ligado) e a dor (sem imagem) na mesma frase; número 6000/5600 saiu da fala e ficou só na tela como exemplo; tranquilização 'não queimou' no quadro 1. 22/12: pergunta final trocada por resposta de 1 palavra/número que a pessoa sabe sem abrir o PC (e-mail do Orion: XMP e SSD pediram dado técnico e tiveram 0 comentários).",
-  "status": "pendente",
-  "instagram": null,
-  "youtube": null
+  "status": "publicado",
+  "instagram": "17918633142579171",
+  "youtube": null,
+  "arquivo": "videos/47-ligou-xmp-tela-preta.mp4",
+  "arquivo_tiktok": "videos/47-ligou-xmp-tela-preta-tiktok.mp4",
+  "falas_tiktok": [
+   "Tela preta depois do XMP? Seu PC não morreu: ele tá só de birra.",
+   "O XMP é um overclock: nem toda placa segura o pente na velocidade da caixa.",
+   "Tira da tomada e limpa a BIOS: jumper, ou bateria da placa fora por alguns minutos.",
+   "Liga o perfil de novo, um degrau abaixo. Estável primeiro, rápido depois.",
+   "Printa esse checklist. O XMP é um dos sete erros do vídeo completo: procura PC em Camadas no YouTube.",
+   "Desses quatro passos, quantos você já fez? Comenta o número.",
+   "Tela preta depois do XMP? Ele tá só de birra."
+  ],
+  "legenda_tiktok": "Tela preta depois do XMP? Seu PC não morreu, tá só de birra 😤 Printa o checklist e comenta quantos desses 4 passos você já fez. Vídeo completo: procura PC em Camadas no YouTube. #xmp #memoriaram #pcgamer #pcemcamadas",
+  "nota": "22/12: publicado no Instagram por volta das 08:40 (rotina da manhã). Narração com piada leve (\"tá só de birra\") e chamada encurtada para caber em 37,4 s. Corte do TikTok com gancho próprio escrito pela rotina (Fórmula 5), 39,7 s. Revisão Gemini pulada: chave do Gemini não existe neste ambiente (~/.config/watch/.env ausente)."
  },
  {
   "n": 48,
@@ -1502,10 +1515,11 @@
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s fonte com UM cabo vilão em vermelho (rótulo OUTRA FONTE) encaixado e pulso de 12V batendo num SSD, faísca; texto 1 CABO CONTRA SEU PC. 3-10s corte dos dois conectores: lado da peça igual, lado da fonte com fios em ordem diferente ('exemplo ilustrativo' em letra pequena). 10-16s pulso 12V chegando onde era 5V, peça apaga. 16-24s cabo vermelho sai, cabo da própria fonte entra, PC liga em azul; texto TROCOU A FONTE = CABOS NOVOS. Fecho em loop no quadro da abertura. Sem pedido de salvamento. Comentário para o Diogo fixar: 'Já reaproveitou cabo de fonte antiga? Sim ou não?'.",
   "animacao_3d": "Mesma identidade do item 39 (fonte translúcida, pulsos de energia como luz).",
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: título junta o sintoma buscável 'Trocou a fonte?' com o gancho do Orion; passa na frente do item 39 na fila do YouTube.",
-  "status": "pendente",
+  "status": "publicado",
   "instagram": null,
-  "youtube": null,
-  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção)."
+  "youtube": "ny5wl-0H4ck",
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção). 22/12: publicado no YouTube (https://www.youtube.com/watch?v=ny5wl-0H4ck), 35 s. Fala 2 ganhou piada leve (\"cada marca inventa a ordem dos fios\"). Revisão Gemini pulada: chave ausente neste ambiente. title.py não rodou (bloqueado nesta execução automática).",
+  "arquivo": "videos/57-cabo-de-outra-fonte-youtube.mp4"
  },
  {
   "n": 58,

@@ -135,3 +135,12 @@ Coleta do Orion em 21/12 (05:36): os 5 vídeos de domingo já estão no TikTok. 
 sem fan na frente 142, fan do topo 139. A VRAM versão longa (item 41) continua fora da lista do Orion.
 Ordem de hoje (seg 21/12, NOITE): 1. ⭐ VRAM versão longa (item 41); 2. RAM 3200 a 2133 (item 44, corte do TikTok); 3. segundo SSD (item 40, corte do TikTok).
 Se só der para postar 2, o 40 passa para a noite seguinte. Régua: acima de 140 é sinal inicial; o teto a bater é 171.
+
+## Terça 22/12
+- [ ] Ter 22/12 08:30 · ⭐ POSTAR PRIMEIRO · Tela preta depois do XMP, VERSÃO DO TIKTOK com gancho próprio (item 47, 39,7 s) · janela NOITE 22/12 (17:40–22:00) · erro prático · versão do Instagram no ar desde 22/12 por volta das 08:40 (media 17918633142579171)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/47-ligou-xmp-tela-preta-tiktok.mp4
+  Título: `Tela preta depois do XMP? Seu PC não morreu, tá só de birra 😤`
+  Legenda: `Tela preta depois do XMP? Seu PC não morreu, tá só de birra 😤 Printa o checklist e comenta quantos desses 4 passos você já fez. Vídeo completo: procura PC em Camadas no YouTube. #xmp #memoriaram #pcgamer #pcemcamadas`
+  Comentário para fixar (TikTok): `Desses 4 passos, quantos você já fez? Comenta o número.`
+  Comentário para fixar (Instagram): `Já aconteceu aí? Comenta só sim ou não.`
+  Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/47-ligou-xmp-tela-preta.mp4
