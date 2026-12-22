@@ -29,3 +29,10 @@ Nunca recomendar empréstimo, gastar dinheiro que o Diogo não tem, nem prometer
 | 2026-12-22 | Loja Shopify sem estoque (AliExpress) | ESPERAR | Mensalidade antes da 1ª venda, entrega longa e garantia/devolução de peça de PC caem no vendedor. Rever quando afiliado e diagnóstico mostrarem demanda; começar só com acessórios. |
 | 2026-12-22 | Diagnóstico de PC (R$ 29–49) | TESTAR AGORA | Custo zero, uma venda já paga mais que dezenas de comissões. |
 | 2026-12-22 | Afiliados Shopee/Amazon/Mercado Livre | TESTAR AGORA | Custo zero; comissão baixa em eletrônicos, mas sem risco. |
+| 2026-12-22 | Vídeo 3D isométrico para lojas de informática e assistências (B2B) | TESTAR AGORA | Custo zero (modelo pronto); mercado cobra R$ 300–1.500 por Reel de 15 s. Combinar 2 revisões no preço. |
+| 2026-12-22 | Afiliados Terabyte e KaBuM! | TESTAR AGORA | Custo zero; KaBuM! com clique válido só 1 dia. |
+| 2026-12-22 | Formatação, limpeza e montagem a domicílio | TESTAR PEQUENO | R$ 100–200 por serviço; risco de estragar peça: começar com conhecidos, só mão de obra. |
+| 2026-12-22 | Revenda de peças usadas | NÃO FAZER | Exige dinheiro parado; risco de defeito e golpe. |
+| 2026-12-22 | Curso completo | ESPERAR | Só depois do checklist vender. |
+| 2026-12-22 | TikTok Shop afiliado | ESPERAR | Exige 1.000 seguidores no TikTok. |
+| 2026-12-22 | Publi com marcas | ESPERAR | Precisa de alcance constante. |
