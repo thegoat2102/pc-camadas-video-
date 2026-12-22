@@ -481,8 +481,8 @@
   "cenas": "0-3s plug ARGB vermelho (o vilão, rótulo 5V) entrando à força num conector 12V da placa-mãe, faísca e anel de LED piscando e apagando; texto 5V CONTRA 12V. Nada parado. 3-9s os dois plugs lado a lado em close: 3 furos com 5V e 4 pinos com 12V, etiquetas acendendo. 9-14s barra de tensão 5 → 12 crescendo, texto MAIS QUE O DOBRO. 14-20s câmera desce na placa-mãe até a serigrafia (ARGB 5V / RGB 12V), flash de um celular 3D ilumina a etiqueta, dedo conta os pinos (3 = 5V, 4 = 12V), mão para antes de forçar com o texto NÃO FORCE. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) LEIA A ETIQUETA: 5V OU 12V. 2) CONTE OS PINOS: 3 OU 4. 3) NÃO ENCAIXOU FÁCIL? NÃO FORCE. 4) NA DÚVIDA, MANUAL. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
   "animacao_3d": "Placa-mãe em camadas com serigrafia legível, plugs em macro com contatos dourados, LED como anel de luz que acende e apaga.",
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: teste da versão longa no TikTok (pedido do Orion); 'dano permanente, sem conserto' virou 'pode queimar' (depende do caso); 'mais que o dobro' é conta da cena (12/5 = 2,4). Em 19/12 à noite: pergunta final do TikTok pede um número (Fórmula TikTok v2 do Orion, em teste).; 21/12: teste caseiro binário (flash do celular + contar pinos: 3 ou 4) e pergunta que pede o número, a partir do mecanismo da folha",
-  "status": "pendente",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "18094388219267310",
   "youtube": null,
   "falas_tiktok": [
    "Esse plug de LED pode entrar no conector errado e queimar suas fans na hora.",
@@ -497,7 +497,10 @@
    "Um plug errado, e o LED apaga de vez. E o seu, tem quantos pinos?"
   ],
   "cenas_tiktok": "Versão só do TikTok, 45 a 55 s, com as mesmas cenas e peças da versão principal. 0-5s igual à abertura principal (plug 5V entrando no 12V, faísca). 5-10s fan com LED apagado e ponto de interrogação. 10-18s os dois plugs lado a lado, 3 furos x 4 pinos, etiquetas 5V e 12V. 18-24s barra de tensão 5 → 12, texto MAIS QUE O DOBRO. 24-36s câmera percorre a placa-mãe até a serigrafia, dedo conta os pinos. 36-40s mão para antes de forçar, texto NÃO ENCAIXOU FÁCIL? NÃO FORCE. Depois, card final (as mesmas 4 linhas da versão principal) parado por pelo menos 3 s, durante 'Printa isso aqui' e a pergunta, sem selo SEGUE. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
-  "legenda_tiktok": "Quantos pinos tem o plug do LED da sua fan: 3 ou 4? 5V no conector de 12V pode queimar o LED. Printa a lista e comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #argb #rgb #pcgamer #pcemcamadas"
+  "legenda_tiktok": "Quantos pinos tem o plug do LED da sua fan: 3 ou 4? 5V no conector de 12V pode queimar o LED. Printa a lista e comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #argb #rgb #pcgamer #pcemcamadas",
+  "arquivo": "videos/48-argb-5v-contra-12v.mp4",
+  "arquivo_tiktok": "videos/48-argb-5v-contra-12v-tiktok.mp4",
+  "nota": "22/12: publicado no Instagram por volta das 17:50 (rotina da tarde; atraso de ~20 min pelo render). Falas ajustadas pela rotina: piada leve (\"churrasquinho de LED\"), \"com o PC desligado\" no teste (Fórmula 6, regra 5) e chamada trocada de \"um dos sete erros do vídeo completo\" para \"tem mais erro desses no vídeo completo\" (não dá para confirmar que o ARGB está no longo \"7 erros\"). Corte do TikTok com gancho próprio (\"o plug mais traiçoeiro do PC\"), 58,6 s. Instagram 37,0 s; correção (teste) começa aos 16,7 s, a explicação 5V/12V aos 4,9 s. Revisão Gemini pulada: chave do Gemini não existe neste ambiente (~/.config/watch/.env ausente)."
  },
  {
   "n": 49,

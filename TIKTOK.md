@@ -144,3 +144,11 @@ Se só der para postar 2, o 40 passa para a noite seguinte. Régua: acima de 140
   Comentário para fixar (TikTok): `Desses 4 passos, quantos você já fez? Comenta o número.`
   Comentário para fixar (Instagram): `Já aconteceu aí? Comenta só sim ou não.`
   Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/47-ligou-xmp-tela-preta.mp4
+- [ ] Ter 22/12 17:30 · ⭐ 5V contra 12V, VERSÃO LONGA DO TIKTOK com gancho próprio (item 48, 58,6 s) · janela NOITE 22/12 (17:40–22:00) · erro prático + teste caseiro · versão do Instagram no ar desde 22/12 por volta das 17:50 (media 18094388219267310)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/48-argb-5v-contra-12v-tiktok.mp4
+  Título: `Quantos pinos tem o plug do LED da sua fan: 3 ou 4?`
+  Legenda: `Quantos pinos tem o plug do LED da sua fan: 3 ou 4? 5V no conector de 12V pode queimar o LED. Printa a lista e comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #argb #rgb #pcgamer #pcemcamadas`
+  Comentário para fixar (TikTok): `Quantos pinos tem o plug da sua fan: 3 ou 4? Comenta só o número.`
+  Comentário para fixar (Instagram): `O plug da sua fan tem quantos pinos: três ou quatro?`
+  Ordem da noite: se só der para postar 1, este (teste do formato longo); o corte do XMP (item 47) passa para a noite seguinte.
+  Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/48-argb-5v-contra-12v.mp4
