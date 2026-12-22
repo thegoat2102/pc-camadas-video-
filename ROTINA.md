@@ -263,3 +263,11 @@ o que ficou pendente.
 - LEDs: usar `iso.led([[x,y,z],[x2,y2,z2]], '#cor', .08)` em barras de RGB (RAM, placa de vídeo, fita no gabinete).
 - Placa-mãe: trilhas finas e componentes pequenos; interior do gabinete mais escuro embaixo (sombra de ambiente).
 - Objetivo: peça com cara de hardware de verdade, não de massinha.
+
+## Série "Respondendo comentário" (Diogo, 21/12)
+O Orion manda os comentários dos vídeos no e-mail da manhã, numa parte "Comentários". Para cada lote:
+1. Escolher as dúvidas que viram vídeo: pergunta concreta, que muita gente tem ("e no meu caso?"), com resposta que dá para mostrar em 3D. Pular elogio, spam e dúvida já respondida.
+2. Montar o vídeo novo reaproveitando o gancho do vídeo de origem (o que já provou que funciona) + o comentário.
+3. Abertura: print do comentário na tela no 1º segundo (arroba abreviado, ex.: "@jo***"), e o 3D responde logo depois.
+4. Entra no calendario.json como item normal (Instagram + corte TikTok com gancho próprio), origem "comentario", com o vídeo de origem na nota.
+5. Nunca expor nome completo nem foto de quem comentou.
