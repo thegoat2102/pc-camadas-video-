@@ -304,7 +304,9 @@ Instalado em /root/ext/youtube-agent-skill (se faltar: `git clone -q --depth 1 h
   A rotina não prepara, não vende, não divulga e não promete nada disso. Só o Diogo retoma, na conversa direta.
 - Remotion: a legenda pelo Remotion foi aprovada pelo Diogo em 21/12 (seção "Legenda pelo Remotion"). Qualquer outro uso (texto, montagem) espera o ok dele.
 
-## YouTube Shorts = QUIZ (Diogo, 22/12)
+## YouTube Shorts = QUIZ (Diogo, 22/12) — EM TESTE
+- TESTE: só o item 74 sai em 23/12. O Diogo avalia o resultado na noite de 23/12. Os itens 75 e 76 ficam "aguardando_diogo" e NÃO sobem sem o ok dele. Se ele aprovar, o quiz vira o formato fixo; se não, ele define o próximo passo.
+- Os Shorts "normais" do YouTube não voltam: os itens 58, 59, 60, 61, 70 e 72 seguem "substituido".
 - Os Shorts do YouTube de segunda a sexta passam a ser QUIZ (Instagram e TikTok continuam como estão). Fim de semana: vídeo longo.
 - Item com "formato": "quiz" e "arquivo" já em videos/ = vídeo PRONTO: só subir no YouTube (título = youtube_titulo, descrição = legenda). Não produzir de novo.
 - Item de YouTube sem vídeo pronto: produzir como quiz com `modelo-quiz/`:

@@ -2011,11 +2011,11 @@
   "titulo_tela": "QUIZ DE PC 2",
   "youtube_titulo": "Quiz de PC nível 2: acerta as 3? 🔥 #shorts",
   "legenda": "Quiz de PC em 3 perguntas: XMP da RAM, LED 5V x 12V e CPU Fan Error. Comenta quantas você acertou! 🧠\n\nVídeo completo no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#shorts #pcgamer #quiz #hardware",
-  "status": "pendente",
+  "status": "aguardando_diogo",
   "youtube": null,
   "arquivo": "videos/75-quiz-de-pc-2.mp4",
   "formato": "quiz",
-  "nota": "Quiz pronto: só subir. Usa os temas dos itens 59, 60 e 61."
+  "nota": "Quiz pronto, mas EM ESPERA: só publicar depois que o Diogo aprovar o teste do quiz 74 (ele decide na noite de 23/12). Sem o ok dele, NÃO subir."
  },
  {
   "n": "76",
@@ -2025,10 +2025,10 @@
   "titulo_tela": "QUIZ DE PC 3",
   "youtube_titulo": "Quiz de PC nível 3: acerta as 3? 🔥 #shorts",
   "legenda": "Quiz de PC em 3 perguntas: tomada, i3 x i7 antigo e placa entortando. Comenta quantas você acertou! 🧠\n\nVídeo completo no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#shorts #pcgamer #quiz #hardware",
-  "status": "pendente",
+  "status": "aguardando_diogo",
   "youtube": null,
   "arquivo": "videos/76-quiz-de-pc-3.mp4",
   "formato": "quiz",
-  "nota": "Quiz pronto: só subir. Usa os temas dos itens 58, 70 e 72."
+  "nota": "Quiz pronto, mas EM ESPERA: só publicar depois que o Diogo aprovar o teste do quiz 74 (ele decide na noite de 23/12). Sem o ok dele, NÃO subir."
  }
 ]
