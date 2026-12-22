@@ -98,6 +98,20 @@ Ao lado da Fórmula 1 (ventoinha: skip 36,2%, save rate 1%): mesmo erro universa
 Onde cabe: folha (entrada de ar, topo, fan de trás), régua (placa caindo, vão da parede), punho (vão da parede), flash (etiqueta, conector, pentes),
 gaveta de cabos (sabe de qual fonte veio?). Onde não cabe (VRAM, PCIe, ajuste do Windows): vilão + número + checklist, ou teste na tela do PC.
 Aplicada em: 48, 49, 51, 54, 56, 68, 69, 71 e 72. Réplicas que decidem: 54 (28/12) e 69 (31/12).
+Sinal de 21/12: folha 25.110 views (+9.600 num dia), skip caiu para 33,6%. Segue como a fórmula mais forte junto com a Fórmula 1.
+
+### Entradas de 22/12/2026 (métricas e virais do Orion)
+- (a) Motor de comentário: autoteste contável. "Quantos desses erros o seu PC tem? Comenta o número." Viral @mecefps ("Windows tem 10 armadilhas
+  gamer, quantas você tem?"): 182.893 views e 601 comentários.
+- (b) Pergunta de baixa fricção vence pedido de dado técnico. XMP e SSD (21/12) pediram número/modelo e tiveram 0 comentários. A resposta tem que caber
+  em 1 palavra ou 1 número que a pessoa já sabe (sim/não, air/water, passou/travou, quantas fans).
+- (c) Título longo do YouTube: vilão + perda > descritivo. "7 erros" 197 views x "Todas as peças do PC explicadas" 4 views (HIPÓTESE, amostra pequena).
+- (d) Padrão dos virais de 22/12: vilão nomeado do Windows ou de programa em segundo plano (overlay, economia de energia, agendamento de GPU) +
+  número antes/depois grande na tela (ex.: 70-80 → 140+ FPS) + lista numerada. Breakouts em perfis pequenos (2.497 seguidores, 261.505 views):
+  o formato carrega, não o tamanho do perfil. Para nós: só número que o vídeo prova; senão "exemplo ilustrativo" na tela e fora da fala.
+- Quiz (formato para os longos de fim de semana; referência de FORMATO, views baixas em todos): placar no título ("quantas você acerta de 5?"),
+  "PERGUNTA 3/5" na tela, contagem de 3 a 5 s com círculo, alternativas A a D em texto grande, resposta em verde, comentário = placar
+  ("comenta quantas acertou"). Visual adulto, no nosso 3D, com vilão/erro de PC em cada pergunta.
 
 ### Formatos de vídeo longo em teste (Orion, 21/12/2026; o Diogo produz com o Ultron)
 - Quiz "Ache o erro no PC": pergunta com 3 opções em 3D, pausa de 5 s, revelação, explicação de 20 a 40 s, placar. Comentário ANTES da revelação.

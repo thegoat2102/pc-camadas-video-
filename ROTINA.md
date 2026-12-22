@@ -294,3 +294,12 @@ Instalado em /root/ext/youtube-agent-skill (se faltar: `git clone -q --depth 1 h
 - USAR: `python3 /root/ext/youtube-agent-skill/skills/yt-package/title.py --title "<título>" --thumb "<texto da capa>"` em todo título do YouTube. Meta: nota 90+, com número no título, texto da capa diferente do título e no máximo 3 palavras.
 - NÃO usar a nota do hookscore (yt-script): ela foi feita para inglês e dá "WEAK" para qualquer gancho em português.
 - yt-retention e yt-chapters: só quando houver export de retenção do YouTube Studio.
+
+## Ajustes de 22/12 (métricas do Orion)
+- Pergunta final: 1 palavra ou 1 número que a pessoa sabe sem abrir o PC (APRENDIZADOS 22/12, regra 1). Substitui o "pede um DADO do PC" de 20/12.
+  Já trocada nos itens 47, 49, 50, 53, 55, 68, 69 e 72 (fala e 1ª linha da legenda). Antes do áudio, confira os itens que chegarem depois.
+- Item 73 (qua 30/12 17:30), série "Respondendo comentário": "TODAS TIRANDO AR?", resposta ao comentário da ventoinha virada, com corte próprio do TikTok.
+- Vagas livres: Instagram + TikTok sex 01/01 08:30 e 17:30; YouTube sex 01/01 08:30 (pacote de sexta 25/12 do Orion).
+- Monetização (e-mail do Orion de 21/12, 21:58): serviço de vídeo para lojas, guia low ticket, curso, loja/cupom e afiliado estão GUARDADOS.
+  A rotina não prepara, não vende, não divulga e não promete nada disso. Só o Diogo retoma, na conversa direta.
+- Remotion: a legenda pelo Remotion foi aprovada pelo Diogo em 21/12 (seção "Legenda pelo Remotion"). Qualquer outro uso (texto, montagem) espera o ok dele.

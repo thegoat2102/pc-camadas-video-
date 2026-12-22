@@ -2,6 +2,40 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-22 (terça; coleta 05:21–05:25, America/Sao_Paulo)
+Números como vieram do Orion.
+- Instagram: 577 seguidores. Conta em 30 dias, até 21/12: 201.471 views (20.105 só em 21/12), 125.992 viewers, 3.562 likes, 65 comentários,
+  1.041 compartilhamentos, 1.543 salvamentos, 97 reposts, 500 visitas ao perfil, 16 toques no link da bio, 97,7% das views de Reels de não seguidores.
+  - Ventoinha virada (item 43, 16/12): 130.584 views, 2.154 likes, 52 comentários, 728 compartilhamentos, 1.051 salvamentos, save rate 1,0%,
+    skip 36,3%, watch médio 15 s, 405 follows.
+  - Teste da folha (item 63, 20/12): 25.110 views, 361 likes, 6 comentários, 61 compartilhamentos, 190 salvamentos, save rate 0,9%, skip 33,6%,
+    watch médio 16 s, 19 follows. 2º maior da conta.
+  - XMP/RAM 2133 (item 44, 21/12 ~08:24): 2.920 views, 58 likes, 0 comentários, 18 compartilhamentos, 44 salvamentos, save rate 1,8%,
+    share rate 0,7%, skip 36,4%, watch médio 11 s, 3 follows.
+  - Segundo SSD/slot (item 40, 21/12 ~17:21): 3.329 views, 53 likes, 0 comentários, 4 compartilhamentos, 23 salvamentos, save rate 0,8%,
+    skip 35,6%, watch médio 11 s, 3 follows.
+- YouTube (público): 13 inscritos, 9 vídeos (3 longos + 6 Shorts). Longo "Todas as peças do PC" (21/12): 4 views. Longo "7 erros": 197 views, 3 likes.
+  Longo "Gargalo": 9 views, 1 like. Shorts como exibidos: PC barato 2,2 mil/59 likes; monitor 144 Hz 1,3 mil/23; ventoinha 1,2 mil/20; ventilador 983;
+  RAM metade 29; placa dormindo 27. Nenhum Short novo em 21/12.
+- TikTok (público): 4 seguidores, 75 curtidas no perfil, 16 vídeos. Folha 171, armário 155, parede 147, GPU caindo 144, sem fan 142, cabo/fonte 140,
+  fan do topo 139, monitor porta errada 128, RAM colados 126, ventoinha 122; antigos 50 a 61. Nenhum vídeo novo de 21/12 na grade (VRAM longa, 44 e 40).
+Comparação com 21/12: Instagram seguidores 545 → 577, conta em 30 dias 181.355 → 201.471 views, salvamentos 1.384 → 1.543, compartilhamentos 966 → 1.041,
+comentários 64 → 65, visitas ao perfil 439 → 500, toques no link da bio 8 → 16; ventoinha 127.505 → 130.584 views, 1.029 → 1.051 salvamentos,
+387 → 405 follows; folha 15.510 → 25.110 views, 126 → 190 salvamentos, 15 → 19 follows, skip 34,7% → 33,6%. YouTube inscritos 13 → 13,
+"7 erros" 72 → 197 views, "Gargalo" 7 → 9. TikTok sem mudança (teto 171).
+Melhor vídeo do dia anterior (publicados em 21/12, views + salvamentos): segundo SSD (item 40), 3.329 + 23 = 3.352 no Instagram (XMP: 2.920 + 44 = 2.964).
+Não vai pro YouTube agora: a frente YouTube tem roteiro próprio até qui 31/12 (itens 57 a 61 e 70 a 72).
+Leitura: os dois de airflow com teste carregaram o dia (folha +9.600 e ventoinha +3.079, cerca de 63% das views). XMP e SSD ficaram na faixa normal;
+o XMP salvou em taxa alta (tema salvável), mas os dois tiveram 0 comentários pedindo número/modelo, um dado que a pessoa não sabe de cabeça.
+Regras novas ou ajustadas:
+1. Pergunta final = resposta de 1 palavra ou 1 número que a pessoa sabe SEM abrir o PC nem procurar (sim/não, air/water, passou/travou, quantas fans,
+   quantos desses erros). Substitui a regra 2 de 20/12 (pedir dado do PC). Exceção: quando a resposta tem recompensa clara no vídeo (item 67, "eu digo
+   de que ano ele é"). Aplicado em 22/12 nos itens 47, 49, 50, 53, 55, 68, 69 e 72.
+2. Vídeo de lista ou checklist fecha com autoteste contável: "quantos desses você tem? Comenta o número" (modelo do viral de 601 comentários).
+3. Quadro 1: vilão nomeado + número antes/depois na tela nos 3 primeiros segundos, só com número verdadeiro (senão "exemplo ilustrativo" e fora da fala).
+4. Card de checklist salvável continua obrigatório em vídeo de ajuste (o XMP fez 1,8% de save rate com ele).
+5. YouTube: título vilão + perda, testado no title.py (meta 90+). Hipótese, não prova: "7 erros" 197 views x "Todas as peças" 4 no mesmo período.
+
 ## 2026-12-21 (segunda; coleta Instagram 05:21, YouTube público 05:22–05:23, TikTok público 05:36)
 Números como vieram do Orion.
 - Instagram: 545 seguidores. Conta em 30 dias, até 20/12: 181.355 views (27.321 só em 20/12), 115.854 viewers, 3.271 likes, 64 comentários,
