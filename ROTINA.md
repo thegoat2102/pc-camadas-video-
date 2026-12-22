@@ -281,8 +281,10 @@ O 3D continua no nosso motor; a legenda palavra por palavra agora sai do Remotio
 Estilo: 2–3 palavras por vez, branco com contorno escuro, palavra falada e palavras-chave (números, PC, fan, RAM, FPS, GPU...) em amarelo, com "pop" na entrada.
 Se o Remotion falhar, apague `nosub.txt` e renderize do jeito antigo, para não atrasar a publicação.
 
-## Revisão com Gemini antes de postar (21/12)
-Quando a sessão tiver a chave do Gemini em `~/.config/watch/.env` (nunca no repositório), rodar antes de publicar:
-`python3 /root/ext/claude-video/skills/watch/scripts/watch.py "<final.mp4>" --engine gemini --question "<revisão: sincronia da legenda, palavras diferentes da fala, áudio, texto cortado ou sobreposto, visual estranho, com tempos>"`
-Modelo: gemini-3.5-flash-lite (o 3.7 e o 3.5-flash dão 503 em horário de pico). O lite às vezes erra: conferir cada apontamento olhando o quadro antes de mudar algo.
-Sem a chave (tarefas automáticas na nuvem), seguir sem essa etapa.
+## Revisão com Gemini antes de postar (21/12, vale também para as tarefas automáticas)
+Etapa obrigatória antes de publicar qualquer vídeo, inclusive na produção automática:
+1. Se faltar a ferramenta: `[ -d /root/ext/claude-video ] || git clone -q --depth 1 https://github.com/bradautomates/claude-video /root/ext/claude-video` e `pip install -q --break-system-packages "yt-dlp[default,curl-cffi]"`.
+2. A chave fica só em `~/.config/watch/.env` (GEMINI_API_KEY, WATCH_ENGINE="gemini", WATCH_GEMINI_MODEL="gemini-3.5-flash-lite"). Nunca copiar a chave para o repositório, e-mail ou mensagem.
+3. Rodar: `python3 /root/ext/claude-video/skills/watch/scripts/watch.py "<final.mp4>" --engine gemini --question "Revise este vídeo curto em português antes da publicação. Liste com tempos: 1) legenda fora de sincronia, 2) palavras da legenda diferentes da fala, 3) fala cortada ou áudio com problema, 4) texto cortado, sobreposto ou com erro de português, 5) visual estranho. Diga OK no item que estiver certo."`
+4. O modelo lite às vezes erra: conferir cada apontamento olhando o quadro (ffmpeg -ss) antes de corrigir. Corrigir só o que for real e renderizar de novo só a parte necessária.
+5. Se der 503, esperar 1 min e tentar de novo (até 3 vezes). Se a chave não existir ou o Gemini continuar fora, publicar mesmo assim e anotar "revisão Gemini pulada: <motivo>" na nota do item no calendario.json.
