@@ -256,3 +256,10 @@ o que ficou pendente.
   antes de subir. Título: "Sua fan puxa ou sopra? Teste da folha 📄 #shorts".
 - Os longos de sáb 26/12 (quiz "Ache o erro no PC") e dom 27/12 ("Mito ou verdade") são feitos pelo Diogo com o Ultron na conversa. Não entram aqui.
 - Continuam SEM aceite direto do Diogo: 5+5 no fim de semana e slot do carrossel.
+
+## Acabamento 3D novo (Diogo aprovou em 21/12, vale para TODOS os vídeos)
+- `modelo/engine.js` já liga sozinho: contorno (edge 1.3), brilho de metal com degradê (sheen), reflexo diagonal (gloss) e quina iluminada (bevel). Não desligar.
+- Fans: anel de LED aceso com brilho e 4 parafusos nos cantos.
+- LEDs: usar `iso.led([[x,y,z],[x2,y2,z2]], '#cor', .08)` em barras de RGB (RAM, placa de vídeo, fita no gabinete).
+- Placa-mãe: trilhas finas e componentes pequenos; interior do gabinete mais escuro embaixo (sombra de ambiente).
+- Objetivo: peça com cara de hardware de verdade, não de massinha.
