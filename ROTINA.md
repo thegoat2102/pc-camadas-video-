@@ -336,3 +336,8 @@ Papel novo da equipe, com o controle em `FINANCAS.md`. Toda ideia de ganhar dinh
 Todo custo novo (créditos, plano, ferramenta) e toda receita entram nas tabelas no mesmo dia. Uma vez por semana (sexta), mandar ao Orion o resumo: custos do mês, receitas do mês e ideias avaliadas.
 Não é consultoria financeira profissional; imposto e MEI ficam com contador.
 - (22/12) O Juiz também revisa o trabalho do analista financeiro: confere cada número contra a fonte, se a conta do ponto de equilíbrio foi feita e se o veredito segue as 5 regras do FINANCAS.md. Resultado: APROVADO ou REPROVADO, com as correções anotadas junto da avaliação.
+
+## Teste do visual novo (Diogo, 22/12)
+- 23/12 17:30: item 77, primeiro vídeo no visual novo (bancada com parede de ferramentas, tapete de corte, perspectiva, fundo desfocado, placa escura com textos impressos, etiquetas em pílula, tela da BIOS). Vídeo pronto em videos/: só publicar.
+- O item 50 foi para 24/12 17:30.
+- O Diogo avalia o resultado. Se aprovar, o visual novo (projeto de referência: cena da bancada) vira o padrão e entra no modelo.

@@ -2034,5 +2034,23 @@
   "arquivo": "videos/76-quiz-de-pc-3.mp4",
   "formato": "quiz",
   "nota": "Quiz pronto, mas EM ESPERA: só publicar depois que o Diogo aprovar o teste do quiz 74 (ele decide na noite de 23/12). Sem o ok dele, NÃO subir."
+ },
+ {
+  "n": 77,
+  "canal": "instagram_tiktok",
+  "data": "2026-12-23",
+  "hora": "17:30",
+  "titulo_tela": "SLOT ERRADO = RAM PELA METADE",
+  "youtube_titulo": "Slot errado deixa sua RAM pela METADE 😳 #shorts",
+  "legenda": "Dois pentes de RAM no slot errado = metade da velocidade 😳\nNa maioria das placas, o dual channel liga nos slots 2 e 4. Depois, liga o XMP na BIOS (DDR5: 4800 → 6000).\nConfere no manual da sua placa, que algumas fogem da regra.\n\nE você, colocou em quais slots? Comenta o número! 👇\n\nVídeo completo no YouTube: PC em Camadas\n\n#pcgamer #memoriaram #dualchannel #montagempc #hardware",
+  "legenda_tiktok": "Seus 2 pentes de RAM podem estar pela METADE 😳 Slots 2 e 4 + XMP ligado. Colocou em quais? Comenta! Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #ram #dualchannel #setup",
+  "status": "pendente",
+  "instagram": null,
+  "youtube": null,
+  "arquivo": "videos/77-slot-errado-visual-novo.mp4",
+  "arquivo_tiktok": "videos/77-slot-errado-visual-novo-tiktok.mp4",
+  "formato": "teste_visual_novo",
+  "origem": "Reel do @linkipite (8,2 mi) adaptado; pedido do Diogo 22/12",
+  "nota": "TESTE do visual novo (bancada, perspectiva, desfoque, textos impressos). Vídeo PRONTO: só publicar no Instagram às 17:30 e pôr o corte do TikTok na fila. Não produzir de novo."
  }
 ]
