@@ -507,7 +507,7 @@
   "canal": "instagram_tiktok",
   "data": "2026-12-23",
   "dia": "Qua",
-  "hora": "08:30",
+  "hora": "17:30",
   "tema": "Cooler no conector errado (CPU_FAN)",
   "titulo_tela": "CPU_FAN OU NADA",
   "falas": [
@@ -526,7 +526,8 @@
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: abertura com vilão + dor (tela de erro); 'ventoinha do processador' virou o objeto que a pessoa segue com o dedo (o fio); variação air/water.; 21/12: teste caseiro binário com o flash do celular, a partir do mecanismo da folha 22/12: pergunta final trocada por resposta de 1 palavra/número que a pessoa sabe sem abrir o PC (e-mail do Orion: XMP e SSD pediram dado técnico e tiveram 0 comentários).",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": " | 22/12: trocado para 17:30; 08:30 é o teste do visual novo (item 77)."
  },
  {
   "n": 50,
@@ -2039,7 +2040,7 @@
   "n": 77,
   "canal": "instagram_tiktok",
   "data": "2026-12-23",
-  "hora": "17:30",
+  "hora": "08:30",
   "titulo_tela": "SLOT ERRADO = RAM PELA METADE",
   "youtube_titulo": "Slot errado deixa sua RAM pela METADE 😳 #shorts",
   "legenda": "Dois pentes de RAM no slot errado = metade da velocidade 😳\nNa maioria das placas, o dual channel liga nos slots 2 e 4. Depois, liga o XMP na BIOS (DDR5: 4800 → 6000).\nConfere no manual da sua placa, que algumas fogem da regra.\n\nE você, colocou em quais slots? Comenta o número! 👇\n\nVídeo completo no YouTube: PC em Camadas\n\n#pcgamer #memoriaram #dualchannel #montagempc #hardware",
@@ -2051,6 +2052,6 @@
   "arquivo_tiktok": "videos/77-slot-errado-visual-novo-tiktok.mp4",
   "formato": "teste_visual_novo",
   "origem": "Reel do @linkipite (8,2 mi) adaptado; pedido do Diogo 22/12",
-  "nota": "TESTE do visual novo (bancada, perspectiva, desfoque, textos impressos). Vídeo PRONTO: só publicar no Instagram às 17:30 e pôr o corte do TikTok na fila. Não produzir de novo."
+  "nota": "TESTE do visual novo (bancada, perspectiva, desfoque, textos impressos). Vídeo PRONTO: só publicar no Instagram às 08:30 e pôr o corte do TikTok na fila. Não produzir de novo."
  }
 ]
