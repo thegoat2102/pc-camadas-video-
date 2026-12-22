@@ -31,6 +31,9 @@ for i, g in enumerate(groups):
     nx = groups[i + 1] if i + 1 < len(groups) else None
     end = L[g['id']] + DURS.get(g['id'], 0)
     g['t1'] = nx['words'][0]['a'] - .05 if nx and nx['id'] == g['id'] else max(g['words'][-1]['b'] + .3, end + .2)
+last = max(L, key=lambda k: L[k])
+for g in groups:
+    if g['id'] == last and len(L) > 3: g['y'] = 1600  # cartão final: legenda mais baixa
 out = {'dur': DUR, 'width': 1080, 'height': 1920, 'y': 1350, 'groups': groups}
 os.makedirs(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'public'), exist_ok=True)
 json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'public/props.json'), 'w'), ensure_ascii=False)

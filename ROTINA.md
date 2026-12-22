@@ -280,3 +280,9 @@ O 3D continua no nosso motor; a legenda palavra por palavra agora sai do Remotio
 4. `npx remotion render Legenda out/leg.mp4`, depois mux com o áudio (`<proj>/out/mix.wav`) como sempre (loudnorm -14, AAC 192k).
 Estilo: 2–3 palavras por vez, branco com contorno escuro, palavra falada e palavras-chave (números, PC, fan, RAM, FPS, GPU...) em amarelo, com "pop" na entrada.
 Se o Remotion falhar, apague `nosub.txt` e renderize do jeito antigo, para não atrasar a publicação.
+
+## Revisão com Gemini antes de postar (21/12)
+Quando a sessão tiver a chave do Gemini em `~/.config/watch/.env` (nunca no repositório), rodar antes de publicar:
+`python3 /root/ext/claude-video/skills/watch/scripts/watch.py "<final.mp4>" --engine gemini --question "<revisão: sincronia da legenda, palavras diferentes da fala, áudio, texto cortado ou sobreposto, visual estranho, com tempos>"`
+Modelo: gemini-3.5-flash-lite (o 3.7 e o 3.5-flash dão 503 em horário de pico). O lite às vezes erra: conferir cada apontamento olhando o quadro antes de mudar algo.
+Sem a chave (tarefas automáticas na nuvem), seguir sem essa etapa.

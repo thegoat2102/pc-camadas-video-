@@ -4,7 +4,7 @@ import { AbsoluteFill, OffthreadVideo, staticFile, useCurrentFrame, useVideoConf
 import { useEffect, useState } from "react";
 
 type W = { s: string; a: number; b: number; kw: boolean };
-type G = { t0: number; t1: number; words: W[] };
+type G = { t0: number; t1: number; y?: number; words: W[] };
 type Data = { dur: number; width: number; height: number; y: number; groups: G[] };
 type Props = { video: string; props: string };
 
@@ -33,7 +33,7 @@ export const Legenda: React.FC<Props> = ({ video, props }) => {
     <AbsoluteFill>
       <OffthreadVideo src={staticFile(video)} muted />
       {gp && data && (
-        <div style={{ position: "absolute", top: data.y, left: 60, right: 60, display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: 30, rowGap: 0,
+        <div style={{ position: "absolute", top: gp.y ?? data.y, left: 60, right: 60, display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: 30, rowGap: 0,
           transform: `translateY(-50%) scale(${0.85 + 0.15 * pop})`, opacity: Math.min(1, pop * 1.5) }}>
           {gp.words.map((w, i) => {
             const on = t >= w.a - 0.03 && t < w.b + 0.05;
