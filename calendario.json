@@ -531,7 +531,7 @@
  {
   "n": 50,
   "canal": "instagram_tiktok",
-  "data": "2026-12-23",
+  "data": "2026-12-24",
   "dia": "Qua",
   "hora": "17:30",
   "tema": "Cabo 8 pinos da placa de vídeo x do processador",
@@ -552,7 +552,8 @@
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: 'travar a montagem ou pior' virou 'pode dar curto' com a condição de forçar; vilão em ação no quadro 1. 22/12: pergunta final trocada por resposta de 1 palavra/número que a pessoa sabe sem abrir o PC (e-mail do Orion: XMP e SSD pediram dado técnico e tiveram 0 comentários).",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": " | 22/12: movido para 24/12 17:30; 23/12 17:30 é o teste do visual novo (item 77)."
  },
  {
   "n": 51,
@@ -1546,10 +1547,10 @@
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s plugue sendo puxado da tomada com o PC ligado, arquivo na tela rachando em vermelho; texto MEIA VERDADE. 3-10s dentro do SSD, dados sendo gravados e cortados no meio, ícone do Windows trincando. 10-17s cena 2: Iniciar, Desligar, luzes do gabinete apagam, só então o plugue sai, tudo em azul. 17-23s placa ERRO = CORTAR NO MEIO DO TRABALHO. Fecho em loop no quadro da abertura. Sem número. Comentário para o Diogo fixar: 'Você desliga pelo botão ou direto na tomada?'.",
   "animacao_3d": "Mesma identidade do item 2 (tomada, gabinete translúcido), com SSD em corte mostrando a gravação.",
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: vilão (corte de energia) e consequência na 2ª fala; sem número; passa na frente do item 2 na fila do YouTube.",
-  "status": "pendente",
+  "status": "substituido",
   "instagram": null,
   "youtube": null,
-  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção)."
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção). | 22/12: tema virou pergunta de quiz (itens 75/76), a pedido do Diogo. Não produzir."
  },
  {
   "n": 59,
@@ -1573,10 +1574,10 @@
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s pente com etiqueta 3200 e velocímetro preso em 2133, chave vermelha PERFIL DESLIGADO segurando; texto 3200 → 2133 ('DDR4; na DDR5 o padrão é 4800' em letra pequena). 3-10s BIOS em 3D, chave do perfil desligada por padrão. 10-17s Gerenciador de Tarefas, Desempenho, Memória, velocidade circulada. 17-24s chave liga, velocímetro sobe 2133 → 3200, tudo azul. Fecho em loop no quadro da abertura. Comentário para o Diogo fixar: 'A sua tá no número da caixa? Sim ou não? É DDR4 ou DDR5?'.",
   "animacao_3d": "Mesma identidade do item 44 (pentes, velocímetro digital).",
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: fica 2 dias depois do item 44 no Instagram (plataformas diferentes); fonte do padrão JEDEC citada pelo Orion.",
-  "status": "pendente",
+  "status": "substituido",
   "instagram": null,
   "youtube": null,
-  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção)."
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção). | 22/12: tema virou pergunta de quiz (itens 75/76), a pedido do Diogo. Não produzir."
  },
  {
   "n": 60,
@@ -1600,10 +1601,10 @@
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s plug ARGB vermelho entrando no conector 12V, faísca, anel de LED apagando; texto 5V CONTRA 12V. 3-10s plugs lado a lado, 3 furos x 4 pinos, etiquetas. 10-16s barra de tensão 5 → 12, MAIS QUE O DOBRO. 16-24s serigrafia da placa-mãe, dedo conta os pinos, mão para antes de forçar. Fecho em loop no quadro da abertura. Comentário para o Diogo fixar: 'O seu é ARGB ou RGB? Já conferiu a etiqueta?'.",
   "animacao_3d": "Mesma identidade do item 48 (plugs em macro, LED como anel de luz).",
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: substitui o YT4 do Orion (monitor 144 Hz a 60 Hz): esse tema já está no canal (1,3 mil views) e repetir canibaliza o próprio Short; o roteiro ARGB vem do próprio pacote (fonte NZXT) com título-sintoma buscável.",
-  "status": "pendente",
+  "status": "substituido",
   "instagram": null,
   "youtube": null,
-  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção)."
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção). | 22/12: tema virou pergunta de quiz (itens 75/76), a pedido do Diogo. Não produzir."
  },
  {
   "n": 61,
@@ -1627,10 +1628,10 @@
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s tela de BIOS com CPU FAN ERROR em vermelho e o fio do cooler ligado num SYS_FAN (vilão, rótulo LUGAR ERRADO); texto CPU FAN ERROR?. 3-10s serigrafia CPU_FAN vazia acendendo, radar da placa vigiando. 10-17s mão segue o fio e troca para o CPU_FAN, aviso some. 17-24s ventoinha girando em close; selo pequeno 'water cooler: veja o manual'. Fecho em loop no quadro da abertura. Comentário para o Diogo fixar: 'Já apareceu esse aviso aí? Sim ou não?'.",
   "animacao_3d": "Mesma identidade do item 49 (placa-mãe com serigrafia, fio como trilha de luz).",
   "origem": "Orion 19/12 (pacote de sexta 18/12, frente YouTube, Fórmula 2), ajustado pelo Ultron em 19/12: substitui o YT5 do Orion (HDMI na placa-mãe): esse erro já está no canal no Short 'O PC barato tá ganhando do PC caro?' (2,2 mil views); CPU Fan Error é uma mensagem que a pessoa digita na busca.",
-  "status": "pendente",
+  "status": "substituido",
   "instagram": null,
   "youtube": null,
-  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção)."
+  "nota": "Empurrado 1 dia útil: 21/12 o YouTube é do vídeo longo \"Peça por peça\". 20/12: título e gancho do YouTube reforçados (pedido do Diogo: chamar mais atenção). | 22/12: tema virou pergunta de quiz (itens 75/76), a pedido do Diogo. Não produzir."
  },
  {
   "data": "2026-12-20",
@@ -1891,14 +1892,15 @@
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s ringue: i7 vovô (rótulo vermelho 'i7 · 2011', bengala) levando empurrão do i3 novinho ('i3 · 2022'); texto i7 PERDE PRA i3?. 3-11s lupa nos dois nomes: o '2' de 2600 vira 2011, o '12' de 12100 vira 2022. 11-16s os dois numa pista, sem número de desempenho na tela. 16-23s ordem de leitura montando: 1) GERAÇÃO, 2) LETRA DO FIM, 3) i3/i5/i7 POR ÚLTIMO. Fecho em loop no quadro da abertura. Comentário para o Diogo fixar: 'Qual é o nome completo do seu processador?'. Nada importante na faixa de baixo nem colado na borda direita.",
   "animacao_3d": "Reaproveitar as peças do item 67 (mesmo dia, 17:30, no Instagram).",
   "origem": "Orion 21/12 (YouTube Shorts, 'Core i7 antigo perde pra Core i3?', veio só o título; pedido para sair junto do item 67), roteiro escrito pelo Ultron em 21/12 com os mesmos fatos do item 67. Se o longo 'Todas as peças do PC' estiver no ar, use o link dele na descrição no lugar do '7 erros'.",
-  "status": "pendente",
+  "status": "substituido",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": " | 22/12: tema virou pergunta de quiz (itens 75/76), a pedido do Diogo. Não produzir."
  },
  {
   "n": 71,
   "canal": "youtube",
-  "data": "2026-12-30",
+  "data": "2026-12-28",
   "dia": "Qua",
   "hora": "08:30",
   "tema": "Fan do topo virada esquenta o PC? (YouTube)",
@@ -1919,7 +1921,8 @@
   "origem": "Orion 21/12 (YouTube Shorts, 'Fan do topo virada esquenta o PC?', veio só o título), roteiro escrito pelo Ultron em 21/12 juntando o item 64 com o teste da folha do 63, o vídeo mais forte de 20/12. Tema vizinho do Short da ventoinha (item 43): o ângulo aqui é o topo e o teste caseiro.",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": " | 22/12: movido para 28/12."
  },
  {
   "n": 72,
@@ -1943,9 +1946,10 @@
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s placa de vídeo grande (a vilã, rótulo CAINDO) com a ponta descendo e o slot curvando; texto SUA PLACA TÁ CAINDO?. 3-8s corte no slot, contatos forçados de um lado. 8-17s duas réguas 3D do fundo do gabinete até a placa, uma perto dos parafusos e outra na ponta solta: selos IGUAL = RETA e MENOR NA PONTA = CAINDO ('PC desligado' em letra pequena). 17-23s suporte entra e as duas medidas ficam iguais, luz azul. Fecho em loop no quadro da abertura. Comentário para o Diogo fixar: 'A sua placa tem suporte? Sim ou não?'. Nada importante na faixa de baixo nem colado na borda direita.",
   "animacao_3d": "Reaproveitar as peças do item 52 (gabinete em vista lateral, placa com 3 ventoinhas), com as duas réguas como objeto novo.",
   "origem": "Orion 21/12 (YouTube Shorts, 'Placa de vídeo entortando sem suporte', veio só o título), roteiro escrito pelo Ultron em 21/12: o 'olha de lado' do item 52 virou o teste da régua com resultado binário (mecanismo da folha). 22/12: pergunta final trocada por resposta de 1 palavra/número que a pessoa sabe sem abrir o PC (e-mail do Orion: XMP e SSD pediram dado técnico e tiveram 0 comentários).",
-  "status": "pendente",
+  "status": "substituido",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": " | 22/12: tema virou pergunta de quiz (itens 75/76), a pedido do Diogo. Não produzir."
  },
  {
   "n": 73,
@@ -1990,7 +1994,7 @@
   "youtube": null
  },
  {
-  "n": "74",
+  "n": 74,
   "canal": "youtube",
   "data": "2026-12-23",
   "hora": "08:30",
@@ -2004,7 +2008,7 @@
   "nota": "Quiz pronto (pedido do Diogo 22/12): NÃO produzir de novo, só subir o arquivo no YouTube."
  },
  {
-  "n": "75",
+  "n": 75,
   "canal": "youtube",
   "data": "2026-12-24",
   "hora": "08:30",
@@ -2018,7 +2022,7 @@
   "nota": "Quiz pronto, mas EM ESPERA: só publicar depois que o Diogo aprovar o teste do quiz 74 (ele decide na noite de 23/12). Sem o ok dele, NÃO subir."
  },
  {
-  "n": "76",
+  "n": 76,
   "canal": "youtube",
   "data": "2026-12-25",
   "hora": "08:30",
