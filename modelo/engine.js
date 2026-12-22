@@ -43,7 +43,11 @@ export class Iso {
     this.items = []; this.T = null; this.stack = [];
     this.desat = 0; this.keep = false; this.alpha = 1; this.seq = 0;
     this.light = [0, 0, 1];
+    // acabamento padrão PC em Camadas (21/12): contorno, brilho de metal, reflexo e quina iluminada
+    this.edge = 1.3; this.sheen = 1; this.gloss = 1; this.bevel = 1;
   }
+  // LED aceso com brilho (pts em coordenadas locais 3D)
+  led(pts, col, w = .08, depth) { const W0 = this.w(...pts[0]); this.add(depth ?? (W0[0] + W0[1] + W0[2] + 1), () => { const g = this.g; g.save(); g.beginPath(); pts.map(p => this.L(...p)).forEach((q, i) => i ? g.lineTo(...q) : g.moveTo(...q)); g.lineCap = 'round'; g.lineJoin = 'round'; g.lineWidth = Math.max(1.5, this.cam.k * w); g.strokeStyle = col; g.shadowColor = col; g.shadowBlur = this.cam.k * .6; g.stroke(); g.stroke(); g.restore(); }); }
   // local transform: translate + rotate about z (+ uniform scale). Applies to every primitive.
   push(ox = 0, oy = 0, oz = 0, rot = 0, s = 1) {
     this.stack.push(this.T);
@@ -87,7 +91,7 @@ export class Iso {
   // run fn with its own sorted sub-queue (for interiors drawn between back and front walls)
   sub(fn) { const saved = this.items; this.items = []; fn(); const mine = this.items; this.items = saved; const T0 = this.T; mine.sort((a, b) => a.l - b.l || a.d - b.d || a.s - b.s); for (const i of mine) { this.T = i.st.T; this.keep = i.st.keep; this.alpha = i.st.alpha; i.fn(); } this.T = T0; }
   // ---- raw drawing ----
-  poly(pts, fill, a = 1) { const g = this.g; g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath(); g.fillStyle = typeof fill === 'string' && fill.startsWith('rgb') ? fill : this.col(fill, a); g.fill(); }
+  poly(pts, fill, a = 1) { const g = this.g; g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath(); g.fillStyle = typeof fill === 'string' && fill.startsWith('rgb') ? fill : this.col(fill, a); g.fill(); if (this.sheen && pts.length > 2) { let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; for (const q of pts) { if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; } if (x1 - x0 > 3 || y1 - y0 > 3) { const k = this.sheen * a * this.alpha; g.save(); g.clip(); const gr = g.createLinearGradient(x0, y0, x1, y1); gr.addColorStop(0, `rgba(255,255,255,${.26 * k})`); gr.addColorStop(.42, 'rgba(255,255,255,0)'); gr.addColorStop(1, `rgba(0,0,0,${.28 * k})`); g.fillStyle = gr; g.fillRect(x0, y0, x1 - x0, y1 - y0); if (this.gloss && x1 - x0 > 14) { const sp = g.createLinearGradient(x0, y1, x1, y0); sp.addColorStop(.52, 'rgba(255,255,255,0)'); sp.addColorStop(.58, `rgba(255,255,255,${.22 * k * this.gloss})`); sp.addColorStop(.64, 'rgba(255,255,255,0)'); g.fillStyle = sp; g.fillRect(x0, y0, x1 - x0, y1 - y0); } g.restore(); g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath(); } if (this.bevel && pts.length > 2) { let bi = 0, by = 1e9; for (let i = 0; i < pts.length; i++) { const q = pts[i], r = pts[(i + 1) % pts.length], m = (q[1] + r[1]) / 2; if (m < by && Math.abs(r[0] - q[0]) > 2) { by = m; bi = i; } } const q = pts[bi], r = pts[(bi + 1) % pts.length]; g.save(); g.beginPath(); g.moveTo(q[0], q[1] + .8); g.lineTo(r[0], r[1] + .8); g.lineWidth = 1.1; g.strokeStyle = `rgba(255,255,255,${.38 * this.bevel * a * this.alpha})`; g.stroke(); g.restore(); g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath(); } } if (this.edge) { g.lineWidth = this.edge; g.lineJoin = 'round'; g.strokeStyle = `rgba(30,24,22,${.32 * a * this.alpha})`; g.stroke(); } }
   face3(pts3, t3, opt = {}) { // local 3D polygon, shaded by its normal; skips back faces unless opt.both
     const W = pts3.map(p => this.w(p[0], p[1], p[2]));
     let n = normal(W);
