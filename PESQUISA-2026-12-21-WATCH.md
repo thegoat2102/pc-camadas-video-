@@ -28,3 +28,13 @@ Fonte: yt-dlp + quadros dos primeiros segundos. Números = views na data da cole
 - Instagram: sem busca sem login. Só abre reel com link (o Orion manda os links).
 - YouTube bloqueou depois de alguns vídeos ("confirm you're not a bot"). Dá para analisar poucos por vez.
 - Vídeo sem legenda: só imagem, sem fala.
+
+## Referência de 3D: @linkipite "Monter un PC gamer en 8 pièces" (8,2 mi views, 1m54s) — visto em 22/12
+O que ele tem e o nosso ainda não:
+1. Cenário de bancada: parede de painel perfurado com ferramentas, tapete de corte azul com grade e régua numerada, mesa de madeira.
+2. Câmera em perspectiva que chega muito perto (macro): a peça enche a tela; cada passo é um close.
+3. Hardware escuro e realista: placa-mãe preta com textos impressos (F_PANEL, SYS_FAN, USB 2, M.2 2280), logo na placa, "AMD RYZEN" no processador, parafusos com fenda em cruz, cabos trançados, slots numerados 1–4 com bolinhas.
+4. Etiquetas em pílula colorida com linha (verde, roxa, vermelha), uma cor por tipo de informação.
+5. Tela de BIOS recriada em 2D com número grande (4800 → 6000 MT/s) para mostrar o resultado.
+6. Legenda em 1 linha, palavra-chave em amarelo (igual à nossa nova).
+O motor deles é 3D em perspectiva (provavelmente Blender); o nosso é isométrico em código. Dá para trazer 1, 3, 4, 5 e parte do 2 (zoom alto e closes) sem trocar de motor.
