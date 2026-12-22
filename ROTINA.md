@@ -335,3 +335,4 @@ Continua valendo: não apagar publicações nem contas, não gastar dinheiro, n�
 Papel novo da equipe, com o controle em `FINANCAS.md`. Toda ideia de ganhar dinheiro (loja, curso, serviço, anúncio, ferramenta paga) passa pelas 5 regras de lá antes de virar ação, e o veredito fica registrado na tabela "Avaliações".
 Todo custo novo (créditos, plano, ferramenta) e toda receita entram nas tabelas no mesmo dia. Uma vez por semana (sexta), mandar ao Orion o resumo: custos do mês, receitas do mês e ideias avaliadas.
 Não é consultoria financeira profissional; imposto e MEI ficam com contador.
+- (22/12) O Juiz também revisa o trabalho do analista financeiro: confere cada número contra a fonte, se a conta do ponto de equilíbrio foi feita e se o veredito segue as 5 regras do FINANCAS.md. Resultado: APROVADO ou REPROVADO, com as correções anotadas junto da avaliação.
