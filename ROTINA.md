@@ -288,3 +288,9 @@ Etapa obrigatória antes de publicar qualquer vídeo, inclusive na produção au
 3. Rodar: `python3 /root/ext/claude-video/skills/watch/scripts/watch.py "<final.mp4>" --engine gemini --question "Revise este vídeo curto em português antes da publicação. Liste com tempos: 1) legenda fora de sincronia, 2) palavras da legenda diferentes da fala, 3) fala cortada ou áudio com problema, 4) texto cortado, sobreposto ou com erro de português, 5) visual estranho. Diga OK no item que estiver certo."`
 4. O modelo lite às vezes erra: conferir cada apontamento olhando o quadro (ffmpeg -ss) antes de corrigir. Corrigir só o que for real e renderizar de novo só a parte necessária.
 5. Se der 503, esperar 1 min e tentar de novo (até 3 vezes). Se a chave não existir ou o Gemini continuar fora, publicar mesmo assim e anotar "revisão Gemini pulada: <motivo>" na nota do item no calendario.json.
+
+## youtube-agent-skill (grátis, testado em 21/12)
+Instalado em /root/ext/youtube-agent-skill (se faltar: `git clone -q --depth 1 https://github.com/Jakeschincariol/youtube-agent-skill /root/ext/youtube-agent-skill`).
+- USAR: `python3 /root/ext/youtube-agent-skill/skills/yt-package/title.py --title "<título>" --thumb "<texto da capa>"` em todo título do YouTube. Meta: nota 90+, com número no título, texto da capa diferente do título e no máximo 3 palavras.
+- NÃO usar a nota do hookscore (yt-script): ela foi feita para inglês e dá "WEAK" para qualquer gancho em português.
+- yt-retention e yt-chapters: só quando houver export de retenção do YouTube Studio.
