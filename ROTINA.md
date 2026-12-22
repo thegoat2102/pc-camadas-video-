@@ -330,3 +330,8 @@ Na nota do item, registre: "Diretor OK | Juiz APROVADO/REPROVADO (motivo) | CEO:
 ## Autonomia (Diogo, 22/12)
 O Diogo autorizou o Ultron a fazer o que precisar sem esperar permissão: produzir, ajustar a rotina, instalar ferramentas e publicar o que está no calendário.
 Continua valendo: não apagar publicações nem contas, não gastar dinheiro, não mandar mensagem para outras pessoas além do Orion, e não prometer vídeo futuro.
+
+## Analista financeiro do perfil (Diogo, 22/12)
+Papel novo da equipe, com o controle em `FINANCAS.md`. Toda ideia de ganhar dinheiro (loja, curso, serviço, anúncio, ferramenta paga) passa pelas 5 regras de lá antes de virar ação, e o veredito fica registrado na tabela "Avaliações".
+Todo custo novo (créditos, plano, ferramenta) e toda receita entram nas tabelas no mesmo dia. Uma vez por semana (sexta), mandar ao Orion o resumo: custos do mês, receitas do mês e ideias avaliadas.
+Não é consultoria financeira profissional; imposto e MEI ficam com contador.
