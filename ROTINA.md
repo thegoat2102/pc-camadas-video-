@@ -303,3 +303,28 @@ Instalado em /root/ext/youtube-agent-skill (se faltar: `git clone -q --depth 1 h
 - Monetização (e-mail do Orion de 21/12, 21:58): serviço de vídeo para lojas, guia low ticket, curso, loja/cupom e afiliado estão GUARDADOS.
   A rotina não prepara, não vende, não divulga e não promete nada disso. Só o Diogo retoma, na conversa direta.
 - Remotion: a legenda pelo Remotion foi aprovada pelo Diogo em 21/12 (seção "Legenda pelo Remotion"). Qualquer outro uso (texto, montagem) espera o ok dele.
+
+## YouTube Shorts = QUIZ (Diogo, 22/12)
+- Os Shorts do YouTube de segunda a sexta passam a ser QUIZ (Instagram e TikTok continuam como estão). Fim de semana: vídeo longo.
+- Item com "formato": "quiz" e "arquivo" já em videos/ = vídeo PRONTO: só subir no YouTube (título = youtube_titulo, descrição = legenda). Não produzir de novo.
+- Item de YouTube sem vídeo pronto: produzir como quiz com `modelo-quiz/`:
+  1. Copiar `modelo-quiz/` para uma pasta de trabalho e escrever `quiz.json` com 3 perguntas (formato no topo de `quiz_build.py`). Use o tema e o roteiro do item; toda resposta tem que ser verdade e conferível.
+  2. Variar a letra certa entre A, B e C. Visual: "ar" (fluxo de ar), "peca" (ram, cpu, gpu, ssd, fonte, fanTopo, fanFrente, placa) com "rotulo", "slots" (pentes de RAM) ou "sag" (placa de vídeo entortando).
+  3. `bash modelo-quiz/render_quiz.sh <pasta> videos/<n>-quiz-<slug>.mp4` (voz, 3D, legenda Remotion, mix).
+  4. Revisão Gemini + conferência dos quadros, como sempre.
+- Título: "Quiz de PC ...: acerta as 3?" passando no title.py com 90+. Tom de desafio para quem curte PC, nunca com cara de vídeo infantil (made_for_kids false).
+- Fila: 23/12 item 74, 24/12 item 75, 25/12 item 76 (prontos). Itens 58, 59, 60, 61, 70 e 72 viraram perguntas desses quizzes (status "substituido"). Item 71 foi para 28/12.
+
+## Equipe (Diogo, 22/12): papéis dentro de cada produção
+Não são programas separados: são etapas obrigatórias, cada uma com dono, registradas na nota do item.
+1. **Roteirista:** adapta o roteiro do Orion (tom, gancho, verdade dos números).
+2. **Produtor de vídeo:** 3D com o acabamento novo, voz e mix.
+3. **Legendista:** legenda pelo Remotion (`legendas-remotion/`), conferida contra a fala.
+4. **Diretor:** antes de publicar, confere a checklist: roteiro aprovado pelas regras da rotina, 3D sem bug (quadros olhados), legenda certa, título com nota 90+, chamada certa da plataforma, nada prometido.
+5. **Juiz:** revisão do Gemini + conferência dos apontamentos nos quadros. Dá o veredito: APROVADO ou REPROVADO (com o motivo). Reprovado volta para a etapa culpada; só publica aprovado.
+6. **CEO:** se a mesma etapa reprovar 2 vezes seguidas ou falhar (erro, cota, ferramenta fora), "demite" o método: troca pelo plano B (ex.: legenda antiga no lugar do Remotion, sem Gemini, outro visual) e anota em `EQUIPE.md` o que caiu e por quê, para o Diogo ver.
+Na nota do item, registre: "Diretor OK | Juiz APROVADO/REPROVADO (motivo) | CEO: sem trocas / trocou X por Y".
+
+## Autonomia (Diogo, 22/12)
+O Diogo autorizou o Ultron a fazer o que precisar sem esperar permissão: produzir, ajustar a rotina, instalar ferramentas e publicar o que está no calendário.
+Continua valendo: não apagar publicações nem contas, não gastar dinheiro, não mandar mensagem para outras pessoas além do Orion, e não prometer vídeo futuro.

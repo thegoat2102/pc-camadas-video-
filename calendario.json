@@ -1988,5 +1988,47 @@
   "status": "pendente",
   "instagram": null,
   "youtube": null
+ },
+ {
+  "n": "74",
+  "canal": "youtube",
+  "data": "2026-12-23",
+  "hora": "08:30",
+  "titulo_tela": "QUIZ DE PC",
+  "youtube_titulo": "Quiz de PC: você acerta as 3? 🧠 #shorts",
+  "legenda": "Quiz de PC em 3 perguntas: ar quente, SSD e slots de RAM. Comenta quantas você acertou! 🧠\n\nVídeo completo no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#shorts #pcgamer #quiz #hardware",
+  "status": "pendente",
+  "youtube": null,
+  "arquivo": "videos/74-quiz-de-pc-1.mp4",
+  "formato": "quiz",
+  "nota": "Quiz pronto (pedido do Diogo 22/12): NÃO produzir de novo, só subir o arquivo no YouTube."
+ },
+ {
+  "n": "75",
+  "canal": "youtube",
+  "data": "2026-12-24",
+  "hora": "08:30",
+  "titulo_tela": "QUIZ DE PC 2",
+  "youtube_titulo": "Quiz de PC nível 2: acerta as 3? 🔥 #shorts",
+  "legenda": "Quiz de PC em 3 perguntas: XMP da RAM, LED 5V x 12V e CPU Fan Error. Comenta quantas você acertou! 🧠\n\nVídeo completo no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#shorts #pcgamer #quiz #hardware",
+  "status": "pendente",
+  "youtube": null,
+  "arquivo": "videos/75-quiz-de-pc-2.mp4",
+  "formato": "quiz",
+  "nota": "Quiz pronto: só subir. Usa os temas dos itens 59, 60 e 61."
+ },
+ {
+  "n": "76",
+  "canal": "youtube",
+  "data": "2026-12-25",
+  "hora": "08:30",
+  "titulo_tela": "QUIZ DE PC 3",
+  "youtube_titulo": "Quiz de PC nível 3: acerta as 3? 🔥 #shorts",
+  "legenda": "Quiz de PC em 3 perguntas: tomada, i3 x i7 antigo e placa entortando. Comenta quantas você acertou! 🧠\n\nVídeo completo no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#shorts #pcgamer #quiz #hardware",
+  "status": "pendente",
+  "youtube": null,
+  "arquivo": "videos/76-quiz-de-pc-3.mp4",
+  "formato": "quiz",
+  "nota": "Quiz pronto: só subir. Usa os temas dos itens 58, 70 e 72."
  }
 ]

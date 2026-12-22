@@ -1,0 +1,14 @@
+{"perguntas": [
+ {"tela": ["RAM DE 3200 MOSTRA", "2133. POR QUÊ?"], "opcoes": ["XMP DESLIGADO", "RAM COM DEFEITO", "WINDOWS VELHO"], "certa": 0,
+  "pergunta_falada": "você comprou memória de 3200, mas o PC mostra 2133. Por quê?", "opcoes_faladas": ["XMP desligado na BIOS", "RAM com defeito", "Windows desatualizado"],
+  "resposta_falada": "Letra A! Sem o XMP ligado na BIOS, a RAM roda na velocidade padrão. Liga lá que ela acorda.",
+  "visual": {"tipo": "peca", "peca": "ram", "rotulo": "LIGA O XMP"}},
+ {"tela": ["LED DE 3 PINOS (5V)", "NO CONECTOR DE 12V?"], "opcoes": ["PODE, ENCAIXA", "SÓ DESLIGADO", "NÃO, QUEIMA"], "certa": 2,
+  "pergunta_falada": "fita de LED de três pinos, cinco volts. Pode ligar no conector de quatro pinos, doze volts?", "opcoes_faladas": ["pode, encaixa igual", "só com o PC desligado", "não, queima o LED"],
+  "resposta_falada": "Letra C! Doze volts num LED de cinco é churrasco na hora. Três pinos vai no conector de três pinos.",
+  "visual": {"tipo": "peca", "peca": "fanFrente", "rotulo": "3 PINOS = 5V"}},
+ {"tela": ["CPU FAN ERROR.", "CAUSA MAIS COMUM?"], "opcoes": ["CPU QUEIMADA", "FAN NO LUGAR ERRADO", "VÍRUS"], "certa": 1,
+  "pergunta_falada": "apareceu CPU Fan Error no boot. Qual a causa mais comum?", "opcoes_faladas": ["processador queimado", "fan no conector errado", "vírus"],
+  "resposta_falada": "Letra B! Quase sempre a fan do processador tá ligada no conector errado. Passa pro CPU FAN da placa.",
+  "visual": {"tipo": "peca", "peca": "cpu", "rotulo": "CONECTOR CPU_FAN"}}
+]}
