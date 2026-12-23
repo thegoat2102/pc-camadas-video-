@@ -2,6 +2,44 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-23 (quarta; coleta 05:24–05:31, America/Sao_Paulo)
+Números como vieram do Orion.
+- Instagram: 597 seguidores. Conta em 30 dias, até 22/12: 211.422 views (9.924 só em 22/12), 130.803 viewers, 3.763 likes, 73 comentários
+  (os 8 novos todos na ventoinha), 1.084 compartilhamentos, 1.634 salvamentos, 103 reposts, 521 visitas ao perfil, 16 toques no link da bio,
+  97,7% das views de Reels de não seguidores.
+  - Ventoinha virada (item 43, 16/12): 133.864 views, 2.221 likes, 60 comentários, 751 compartilhamentos, 1.086 salvamentos, save rate 1,0%,
+    skip 36,3%, watch médio 15 s, 417 follows.
+  - Teste da folha (item 63, 20/12): 25.852 views, 374 likes, 6 comentários, 62 compartilhamentos, 201 salvamentos, save rate 0,9%, skip 33,6%,
+    watch médio 16 s, 20 follows.
+  - Segundo SSD/pedágio (item 40, 21/12): 5.318 views, 94 likes, 0 comentários, 13 compartilhamentos, 45 salvamentos, save rate 1,0%,
+    skip 35,1%, watch médio 11 s, 5 follows.
+  - XMP/RAM 2133 (item 44, 21/12): 3.150 views, 62 likes, 0 comentários, 20 compartilhamentos, 44 salvamentos, save rate 1,8%, skip 36,4%, 3 follows.
+  - XMP sem imagem (item 47, 22/12 ~08:35): 1.675 views, 34 likes, 0 comentários, 3 compartilhamentos, 10 salvamentos, save rate 0,7%,
+    skip 44,1%, watch médio 11 s, 1 follow.
+  - ARGB 5V x 12V (item 48, 22/12 ~17:46): 1.475 views, 23 likes, 0 comentários, 5 compartilhamentos, 9 salvamentos, save rate 0,7%,
+    skip 31,1%, watch médio 12 s, 0 follows.
+- YouTube (público): 13 inscritos, 10 vídeos (3 longos + 7 Shorts). Short novo "Esse cabo encaixa PERFEITO... e frita seu PC" (item 57): 1.108 views em ~20 h.
+  Longo "7 erros" 330 views; "Gargalo" 12; "Todas as peças" 5. Shorts como exibidos: PC barato 2,2 mil; monitor 1,3 mil; ventoinha 1,2 mil;
+  cabo 1.108; ventilador 985; placa dormindo 27; RAM metade 25.
+- TikTok (público): 4 seguidores, 92 curtidas no perfil, 18 vídeos. Novos: plug do LED/ARGB 164 views, tela preta pós-XMP 134. Folha 171 (teto),
+  armário 156, parede 147, GPU caindo 144, sem fan 142, fan do topo 139.
+Comparação com 22/12: seguidores 577 → 597, conta em 30 dias 201.471 → 211.422 views, salvamentos 1.543 → 1.634, compartilhamentos 1.041 → 1.084,
+comentários 65 → 73, visitas ao perfil 500 → 521, link da bio 16 → 16; ventoinha 130.584 → 133.864 views, 405 → 417 follows; folha 25.110 → 25.852;
+SSD 3.329 → 5.318 views, 23 → 45 salvamentos, skip 35,6% → 35,1%; XMP 2.920 → 3.150. YouTube "7 erros" 197 → 330. TikTok curtidas 75 → 92, vídeos 16 → 18.
+Melhor vídeo do dia anterior (publicados em 22/12, views + salvamentos no Instagram): XMP sem imagem (item 47), 1.675 + 10 = 1.685
+(ARGB, item 48: 1.475 + 9 = 1.484). No TikTok o ARGB foi melhor (164 x 134). Não vai pro YouTube agora: a frente YouTube está no teste do quiz.
+Leitura: os dois de 22/12 ficaram abaixo da faixa (1,4–1,7 mil x 2,9–3,3 mil). ARGB teve o melhor skip dos recentes (31,1%), XMP sem imagem o pior (44,1%).
+São 4 reels seguidos com 0 comentários, mesmo com pergunta de 1 palavra/número na legenda. O SSD cresceu no 2º dia (+1.989).
+Regras novas ou ajustadas:
+1. Pergunta final ESCRITA GRANDE no último quadro (2 a 3 palavras, ex.: "AIR OU WATER?") além de falada, parada 1 s antes do loop.
+   Teste de variável única nos itens 49 (23/12 17:30) e 53 (24/12 08:30); medir comentários por reel. Também aplicado no 51 e no 78.
+2. Quadro 1 com prejuízo físico visível (peça queimando, número caindo, peça "suando"), nunca a tela ou o conceito abstrato sozinho
+   (tela preta segurou pouco: skip 44,1%). Tema abstrato vira peça + número no quadro 1.
+3. Vilão que cobra "pedágio" invisível de outra peça (SSD) é salvável e cresce no 2º dia: guardado em GANCHOS.md.
+4. Paradoxo de dois números brigando no quadro 1 (pesquisa: "trava a 300 FPS", "24 x 144 FPS"), só com número verdadeiro do próprio vídeo.
+   Aplicado no item 55 ("144 PAGOU / 60 USA").
+5. Medir por taxa (skip, save rate, follows por view), não só views: perfis pequenos estouram com a fórmula certa.
+
 ## 2026-12-22 (terça; coleta 05:21–05:25, America/Sao_Paulo)
 Números como vieram do Orion.
 - Instagram: 577 seguidores. Conta em 30 dias, até 21/12: 201.471 views (20.105 só em 21/12), 125.992 viewers, 3.562 likes, 65 comentários,

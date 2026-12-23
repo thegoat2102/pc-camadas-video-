@@ -345,3 +345,15 @@ Não é consultoria financeira profissional; imposto e MEI ficam com contador.
 ## Negociador (Diogo, 22/12)
 Papel novo da equipe, guia em `NEGOCIADOR.md`: escreve as mensagens para as lojas e as respostas para objeções, e revisa os ganchos com as técnicas de persuasão. Persuasão honesta, nunca manipulação. Quem envia e fecha com o cliente é o Diogo. O Juiz também revisa as mensagens dele.
 - (22/12) Tudo o que o Negociador aprender vai por e-mail ao Orion, escrito de forma direta, para ele guardar no banco de dados na categoria "Negociação com lojas".
+
+## Ajustes de 23/12 (métricas do Orion)
+- Pergunta final ESCRITA GRANDE no último quadro (2 a 3 palavras) além de falada, parada 1 s antes do loop. Teste de variável única nos itens
+  49 (hoje 17:30, "AIR OU WATER?") e 53 (qui 24/12 08:30, "TRAVA? SIM OU NÃO"); a instrução está nas "cenas". Também no 51 e no 78.
+- Itens 51 e 53 trocaram de vaga: 53 (VRAM) sai qui 24/12 08:30 e 51 (1 ou 2 pentes) sai sex 25/12 08:30, para não ter RAM/slots em dias seguidos
+  depois do item 77 (23/12). A pergunta do 51 virou 1 número ("um pente ou dois?").
+- Antes do render, confira: o quadro 1 mostra um prejuízo físico (peça queimando, número caindo), não só uma tela ou um conceito?
+- Item 78 (sex 01/01 17:30), série "Respondendo comentário": "CIDADE DE 40°?" (temperatura ambiente), com corte próprio do TikTok.
+- Vagas livres: Instagram + TikTok sex 01/01 08:30; YouTube sex 01/01 08:30 (pacote de sexta 25/12 do Orion).
+- Reel do @linkipite: o item 77 (Diogo, 22/12) já usa só um erro da lista (slots 2 e 4). Não fazer roteiro com a lista inteira de novo
+  (está no longo "7 erros" e nos Shorts) sem a palavra do Diogo.
+- Freefall (IA que controla o PC): NÃO instalar nem testar na rotina automática. Fica para o Diogo, na conversa, só pelo repositório oficial conferido.

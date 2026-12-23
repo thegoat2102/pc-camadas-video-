@@ -137,14 +137,14 @@ Ordem de hoje (seg 21/12, NOITE): 1. ⭐ VRAM versão longa (item 41); 2. RAM 32
 Se só der para postar 2, o 40 passa para a noite seguinte. Régua: acima de 140 é sinal inicial; o teto a bater é 171.
 
 ## Terça 22/12
-- [ ] Ter 22/12 08:30 · ⭐ POSTAR PRIMEIRO · Tela preta depois do XMP, VERSÃO DO TIKTOK com gancho próprio (item 47, 39,7 s) · janela NOITE 22/12 (17:40–22:00) · erro prático · versão do Instagram no ar desde 22/12 por volta das 08:40 (media 17918633142579171)
+- [x] Ter 22/12 08:30 · ⭐ POSTAR PRIMEIRO · Tela preta depois do XMP, VERSÃO DO TIKTOK com gancho próprio (item 47, 39,7 s) · janela NOITE 22/12 (17:40–22:00) · erro prático · versão do Instagram no ar desde 22/12 por volta das 08:40 (media 17918633142579171) · NO TIKTOK (coleta de 23/12: 134 views)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/47-ligou-xmp-tela-preta-tiktok.mp4
   Título: `Tela preta depois do XMP? Seu PC não morreu, tá só de birra 😤`
   Legenda: `Tela preta depois do XMP? Seu PC não morreu, tá só de birra 😤 Printa o checklist e comenta quantos desses 4 passos você já fez. Vídeo completo: procura PC em Camadas no YouTube. #xmp #memoriaram #pcgamer #pcemcamadas`
   Comentário para fixar (TikTok): `Desses 4 passos, quantos você já fez? Comenta o número.`
   Comentário para fixar (Instagram): `Já aconteceu aí? Comenta só sim ou não.`
   Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/47-ligou-xmp-tela-preta.mp4
-- [ ] Ter 22/12 17:30 · ⭐ 5V contra 12V, VERSÃO LONGA DO TIKTOK com gancho próprio (item 48, 58,6 s) · janela NOITE 22/12 (17:40–22:00) · erro prático + teste caseiro · versão do Instagram no ar desde 22/12 por volta das 17:50 (media 18094388219267310)
+- [x] Ter 22/12 17:30 · ⭐ 5V contra 12V, VERSÃO LONGA DO TIKTOK com gancho próprio (item 48, 58,6 s) · janela NOITE 22/12 (17:40–22:00) · erro prático + teste caseiro · versão do Instagram no ar desde 22/12 por volta das 17:50 (media 18094388219267310) · NO TIKTOK (coleta de 23/12: 164 views)
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/48-argb-5v-contra-12v-tiktok.mp4
   Título: `Quantos pinos tem o plug do LED da sua fan: 3 ou 4?`
   Legenda: `Quantos pinos tem o plug do LED da sua fan: 3 ou 4? 5V no conector de 12V pode queimar o LED. Printa a lista e comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #argb #rgb #pcgamer #pcemcamadas`
@@ -160,3 +160,7 @@ Se só der para postar 2, o 40 passa para a noite seguinte. Régua: acima de 140
   Legenda: `Seus 2 pentes de RAM podem estar pela METADE 😳 Slots 2 e 4 + XMP ligado. Colocou em quais? Comenta! Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #ram #dualchannel #setup`
   Comentário para fixar (TikTok): `Seus pentes estão em quais slots? Comenta os números.`
   Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/77-slot-errado-visual-novo.mp4
+
+Coleta do Orion em 23/12 (05:30): ARGB (164) e tela preta pós-XMP (134) já estão no TikTok. VRAM longa (item 41), 44 e 40 continuam sem sair:
+seguem na fila, como atrasados. Ordem de hoje (qua 23/12, NOITE): 1. ⭐ item 77 (teste do visual novo, se ainda não saiu); 2. corte do item 49 (17:30).
+Se sobrar janela, um atrasado por noite, nesta ordem: 40 (SSD, o que mais cresceu no Instagram), 44, VRAM longa (41).

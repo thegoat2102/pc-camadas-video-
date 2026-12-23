@@ -113,6 +113,19 @@ Sinal de 21/12: folha 25.110 views (+9.600 num dia), skip caiu para 33,6%. Segue
   "PERGUNTA 3/5" na tela, contagem de 3 a 5 s com círculo, alternativas A a D em texto grande, resposta em verde, comentário = placar
   ("comenta quantas acertou"). Visual adulto, no nosso 3D, com vilão/erro de PC em cada pergunta.
 
+### Entradas de 23/12/2026 (métricas e virais do Orion)
+- (a) Vilão-pedágio: peça que cobra pedágio invisível de outra (segundo SSD dividindo as pistas da placa de vídeo). Item 40: +1.989 views no 2º dia,
+  save rate 1,0%, sem nenhum comentário. Bom para salvamento.
+- (b) Prejuízo físico no quadro 1 > conceito abstrato. ARGB (peça que pode queimar) teve skip 31,1%; tela preta pós-XMP, 44,1%.
+- (c) Pergunta final na TELA, não só na legenda: 2 a 3 palavras grandes no último quadro + fala, 1 s parada. EM TESTE nos itens 49 e 53
+  (4 reels seguidos com 0 comentários só com a pergunta na legenda).
+- (d) Windows de fábrica segurando o PC, com número (cadeado no chip, "80%", economia de energia): apareceu nas 3 plataformas na pesquisa de 23/12.
+  Para nós: só número que o vídeo prova, senão "exemplo ilustrativo".
+- (e) Paradoxo de dois números brigando no quadro 1 ("trava a 300 FPS", "seu 24 x amigo 144"). Aplicado no item 55 (144 pagou x 60 usa).
+- (f) Pergunta contável ("quantas tavam desligadas aí?"): número que a pessoa responde sem pensar. Reforça a regra (a) de 22/12.
+- (g) YouTube: perigo + encaixe perfeito (Short do cabo, 1.108 views em 20 h) e checklist de erros (longo "7 erros", +133/dia) são os motores.
+  Short que é um dos 7 erros pode dizer "esse é o erro nº X dos 7", só se for mesmo.
+
 ### Formatos de vídeo longo em teste (Orion, 21/12/2026; o Diogo produz com o Ultron)
 - Quiz "Ache o erro no PC": pergunta com 3 opções em 3D, pausa de 5 s, revelação, explicação de 20 a 40 s, placar. Comentário ANTES da revelação.
 - "Mito ou verdade": a afirmação tem que ter uma resposta só. Se a resposta for "depende", reescreva a afirmação.

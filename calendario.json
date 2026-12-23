@@ -521,19 +521,19 @@
   ],
   "legenda": "O seu cooler é air ou water? Comenta uma palavra 👇 Salva pra conferir o conector quando abrir o PC. Vídeo completo no YouTube: link na bio. #cooler #cpufan #pcgamer #dicasdepc #pcemcamadas",
   "youtube_titulo": "CPU Fan Error ao ligar? Confere esse conector #shorts",
-  "cenas": "0-3s fio do cooler (o vilão, rótulo LUGAR ERRADO) ligado num conector SYS_FAN, tela de BIOS ao lado com CPU FAN ERROR em vermelho piscando; texto CPU_FAN OU NADA. Nada parado. 3-9s zoom na placa-mãe, serigrafia CPU_FAN acendendo vazia, olho/radar da placa vigiando esse conector. 9-14s processador esquentando (termômetro sem número) e ventoinha sem acelerar. 14-20s flash de um celular 3D percorre o fio do cooler até o conector (selo PASSOU ou ACHOU O FUJÃO), mão troca para o CPU_FAN, ventoinha acelera, erro some, tela azul de boot. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) SIGA O FIO DO COOLER. 2) TEM QUE ESTAR NO CPU_FAN. 3) WATER COOLER? VEJA O MANUAL. 4) JÁ ESTÁ? CONFIRA SE A FAN GIRA. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
+  "cenas": "0-3s fio do cooler (o vilão, rótulo LUGAR ERRADO) ligado num conector SYS_FAN, tela de BIOS ao lado com CPU FAN ERROR em vermelho piscando; texto CPU_FAN OU NADA. Nada parado. 3-9s zoom na placa-mãe, serigrafia CPU_FAN acendendo vazia, olho/radar da placa vigiando esse conector. 9-14s processador esquentando (termômetro sem número) e ventoinha sem acelerar. 14-20s flash de um celular 3D percorre o fio do cooler até o conector (selo PASSOU ou ACHOU O FUJÃO), mão troca para o CPU_FAN, ventoinha acelera, erro some, tela azul de boot. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) SIGA O FIO DO COOLER. 2) TEM QUE ESTAR NO CPU_FAN. 3) WATER COOLER? VEJA O MANUAL. 4) JÁ ESTÁ? CONFIRA SE A FAN GIRA. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita. AJUSTE 23/12 (teste de variável única, e-mail do Orion): a pergunta final aparece ESCRITA GRANDE no último quadro (2 a 3 palavras: 'AIR OU WATER?'), junto com a fala, e fica 1 s parada antes da frase de loop. Nada mais muda.",
   "animacao_3d": "Placa-mãe com serigrafia legível (CPU_FAN, SYS_FAN), fio como trilha de luz, tela de BIOS estilizada.",
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: abertura com vilão + dor (tela de erro); 'ventoinha do processador' virou o objeto que a pessoa segue com o dedo (o fio); variação air/water.; 21/12: teste caseiro binário com o flash do celular, a partir do mecanismo da folha 22/12: pergunta final trocada por resposta de 1 palavra/número que a pessoa sabe sem abrir o PC (e-mail do Orion: XMP e SSD pediram dado técnico e tiveram 0 comentários).",
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "nota": " | 22/12: trocado para 17:30; 08:30 é o teste do visual novo (item 77)."
+  "nota": " | 22/12: trocado para 17:30; 08:30 é o teste do visual novo (item 77). | 23/12: 1º dos 2 testes da pergunta escrita na tela (Orion: 4 reels seguidos com 0 comentários)."
  },
  {
   "n": 50,
   "canal": "instagram_tiktok",
   "data": "2026-12-24",
-  "dia": "Qua",
+  "dia": "Qui",
   "hora": "17:30",
   "tema": "Cabo 8 pinos da placa de vídeo x do processador",
   "titulo_tela": "8 PINOS CONTRA 8 PINOS",
@@ -559,8 +559,8 @@
  {
   "n": 51,
   "canal": "instagram_tiktok",
-  "data": "2026-12-24",
-  "dia": "Qui",
+  "data": "2026-12-25",
+  "dia": "Sex",
   "hora": "08:30",
   "tema": "1 pente de 16 ou 2 de 8 (dual channel)",
   "titulo_tela": "16 = 8+8? NÃO",
@@ -570,17 +570,18 @@
    "Na DDR4 3200, a banda teórica vai de 25,6 pra 51,2 giga por segundo.",
    "Flash do celular no gabinete: quantos pentes você conta? Dois? O manual mostra o par, geralmente slots 2 e 4.",
    "O vídeo completo dos sete erros tem mais um de pente de RAM. O vídeo completo tá no link da bio.",
-   "Quantos pentes tem aí, e de quantos giga cada um?",
+   "E no seu, um pente ou dois? Comenta só o número.",
    "Um pente só, e metade da estrada fica vazia."
   ],
-  "legenda": "Quantos pentes de RAM tem no seu PC, e de quantos giga cada um? 👀 Salva pra conferir antes de comprar memória. Vídeo completo no YouTube: link na bio. #memoriaram #dualchannel #pcgamer #dicasdepc #pcemcamadas",
+  "legenda": "Um pente de RAM ou dois no seu PC? Comenta só o número 👀 Salva pra conferir antes de comprar memória. Vídeo completo no YouTube: link na bio. #memoriaram #dualchannel #pcgamer #dicasdepc #pcemcamadas",
   "youtube_titulo": "1 pente de 16 ou 2 de 8? A diferença é o dobro #shorts",
-  "cenas": "0-3s estrada de dados com 2 pistas, só uma iluminada levando dados de um pente único de 16 GB (o vilão, rótulo METADE VAZIA), a outra pista escura; texto 16 = 8+8? NÃO. Nada parado. 3-9s segundo cenário: dois pentes de 8 GB nos slots 2 e 4, as duas pistas acendem. 9-15s contador 25,6 → 51,2 GB/s ('banda teórica, DDR4-3200' em letra pequena). 15-21s flash de um celular 3D ilumina os slots, contador conta os pentes (1 ou 2), página do manual em 3D com A2/B2 marcados. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) CONTE OS PENTES. 2) 1 SÓ? É 1 CANAL. 3) 2 PENTES: SLOTS DO MANUAL (GERALMENTE 2 E 4). 4) COMPRANDO? PREFIRA O PAR. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
+  "cenas": "0-3s estrada de dados com 2 pistas, só uma iluminada levando dados de um pente único de 16 GB (o vilão, rótulo METADE VAZIA), a outra pista escura; texto 16 = 8+8? NÃO. Nada parado. 3-9s segundo cenário: dois pentes de 8 GB nos slots 2 e 4, as duas pistas acendem. 9-15s contador 25,6 → 51,2 GB/s ('banda teórica, DDR4-3200' em letra pequena). 15-21s flash de um celular 3D ilumina os slots, contador conta os pentes (1 ou 2), página do manual em 3D com A2/B2 marcados. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) CONTE OS PENTES. 2) 1 SÓ? É 1 CANAL. 3) 2 PENTES: SLOTS DO MANUAL (GERALMENTE 2 E 4). 4) COMPRANDO? PREFIRA O PAR. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita. AJUSTE 23/12: pergunta final escrita grande no último quadro ('1 OU 2?'), 1 s parada antes do loop.",
   "animacao_3d": "Mesma identidade do item 45 (pentes): vias de dados como estradas de luz, contador grande de GB/s.",
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: número da banda mantido porque a conta fecha (3200 × 8 bytes = 25,6 GB/s por canal) e vai como 'teórica'; não promete FPS; não repete o item 45 (slots colados) porque o erro aqui é ter um pente só.; 21/12: teste caseiro binário (flash + contar pentes) e pergunta que pede o dado",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": " | 23/12: foi para sex 25/12 08:30 (troca com o 53), a 2 dias do item 77 (slots de RAM). Pergunta final virou 1 número que a pessoa sabe sem abrir o PC (regra de 22/12)."
  },
  {
   "n": 52,
@@ -624,8 +625,8 @@
  {
   "n": 53,
   "canal": "instagram_tiktok",
-  "data": "2026-12-25",
-  "dia": "Sex",
+  "data": "2026-12-24",
+  "dia": "Qui",
   "hora": "08:30",
   "tema": "VRAM cheia: FPS alto travando (dor antes da sigla)",
   "titulo_tela": "FPS ALTO, TRAVANDO",
@@ -640,12 +641,13 @@
   ],
   "legenda": "Seu jogo trava com FPS alto? Comenta só sim ou não 👇 Salva pra testar a textura no próximo jogo. Vídeo completo no YouTube: link na bio. #placadevideo #fps #pcgamer #dicasdepc #pcemcamadas",
   "youtube_titulo": "FPS alto e o jogo trava? Testa isso #shorts",
-  "cenas": "Volta do tema VRAM com a lição de 19/12: dor e sintoma primeiro, sigla só no fim. 0-3s jogo engasgando com contador de FPS alto em verde ('exemplo ilustrativo' em letra pequena) e tanque de memória da placa transbordando em vermelho (o vilão, rótulo CHEIA); texto FPS ALTO, TRAVANDO. A palavra VRAM NÃO aparece no quadro 1. Nada parado. 3-10s placa explodida, texturas saindo do tanque cheio e indo para a RAM por um caminho fino e longo, engasgo a cada ida. 10-15s controle de textura desce um degrau, tanque esvazia, jogo fluido. 15-19s rótulo VRAM aparece no tanque só agora. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) TRAVA COM FPS ALTO? 2) TEXTURA 1 DEGRAU ABAIXO. 3) JOGUE DE NOVO. 4) SUMIU? ERA A VRAM. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
+  "cenas": "Volta do tema VRAM com a lição de 19/12: dor e sintoma primeiro, sigla só no fim. 0-3s jogo engasgando com contador de FPS alto em verde ('exemplo ilustrativo' em letra pequena) e tanque de memória da placa transbordando em vermelho (o vilão, rótulo CHEIA); texto FPS ALTO, TRAVANDO. A palavra VRAM NÃO aparece no quadro 1. Nada parado. 3-10s placa explodida, texturas saindo do tanque cheio e indo para a RAM por um caminho fino e longo, engasgo a cada ida. 10-15s controle de textura desce um degrau, tanque esvazia, jogo fluido. 15-19s rótulo VRAM aparece no tanque só agora. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) TRAVA COM FPS ALTO? 2) TEXTURA 1 DEGRAU ABAIXO. 3) JOGUE DE NOVO. 4) SUMIU? ERA A VRAM. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita. AJUSTE 23/12 (teste de variável única, e-mail do Orion): a pergunta final aparece ESCRITA GRANDE no último quadro (2 a 3 palavras: 'TRAVA? SIM OU NÃO'), junto com a fala, e fica 1 s parada antes da frase de loop. Nada mais muda.",
   "animacao_3d": "Mesma identidade do item 41 (tanques de VRAM, texturas como blocos), para o público reconhecer.",
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: 'nos 8GB da placa' saiu da fala (afirmava a memória de quem assiste); sigla VRAM só depois do teste, como nome do vilão (lição de 19/12). 22/12: pergunta final trocada por resposta de 1 palavra/número que a pessoa sabe sem abrir o PC (e-mail do Orion: XMP e SSD pediram dado técnico e tiveram 0 comentários).",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": " | 23/12: trocou de vaga com o item 51 (sai qui 24/12 08:30) para não ter RAM/slots em dias seguidos (item 77 em 23/12). 2º teste da pergunta escrita na tela."
  },
  {
   "n": 24,
@@ -714,12 +716,13 @@
   ],
   "legenda": "O seu monitor tá na taxa máxima? Comenta só sim ou não 👇 Salva pra conferir: Configurações, Sistema, Tela, Tela avançada. Vídeo completo no YouTube: link na bio. #monitor #144hz #pcgamer #dicasdepc #pcemcamadas",
   "youtube_titulo": "Monitor 144Hz preso em 60Hz? Muda aqui no Windows #shorts",
-  "cenas": "Mesmo tema do item 37 (15/12), com a embalagem nova. 0-3s engrenagem do Windows (a vilã, rótulo PRENDENDO) segurando o ponteiro de um monitor 144 Hz em 60, ponteiro forçando; texto WINDOWS ESCOLHEU 60. Nada parado. 3-8s barra 144 com 84 Hz apagados em vermelho ('84 Hz = 58% a menos', conta da cena). 8-15s cursor percorre Configurações, Sistema, Tela, Tela avançada e escolhe a maior taxa. 15-20s se só houver 60: cabo troca para DisplayPort, lista ganha 144. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) TELA AVANÇADA. 2) MAIOR TAXA DA LISTA. 3) SÓ 60? TROQUE O CABO. 4) DP OU HDMI COMPATÍVEL. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
+  "cenas": "Mesmo tema do item 37 (15/12), com a embalagem nova. 0-3s engrenagem do Windows (a vilã, rótulo PRENDENDO) segurando o ponteiro de um monitor 144 Hz em 60, ponteiro forçando; texto WINDOWS ESCOLHEU 60. Nada parado. 3-8s barra 144 com 84 Hz apagados em vermelho ('84 Hz = 58% a menos', conta da cena). 8-15s cursor percorre Configurações, Sistema, Tela, Tela avançada e escolhe a maior taxa. 15-20s se só houver 60: cabo troca para DisplayPort, lista ganha 144. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) TELA AVANÇADA. 2) MAIOR TAXA DA LISTA. 3) SÓ 60? TROQUE O CABO. 4) DP OU HDMI COMPATÍVEL. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita. AJUSTE 23/12 (pesquisa do Orion: paradoxo de dois números no quadro 1): no quadro 1, dois números brigando grandes na tela, '144 PAGOU' em verde e '60 USA' em vermelho, com a engrenagem do Windows (vilã) travando o ponteiro. Números do próprio exemplo do vídeo.",
   "animacao_3d": "Mesma identidade do item 37 (monitor, ponteiro de Hz), com a engrenagem do Windows como vilã.",
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: 84 Hz perdidos é a conta 144 − 60 (já usada no item 37); título do YouTube usa o sintoma buscável; não vai pro YouTube (o item 37 já está lá). 22/12: pergunta final trocada por resposta de 1 palavra/número que a pessoa sabe sem abrir o PC (e-mail do Orion: XMP e SSD pediram dado técnico e tiveram 0 comentários).",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "nota": " | 23/12: quadro 1 com dois números brigando (Windows de fábrica segurando o PC, padrão das 3 plataformas na pesquisa do Orion)."
  },
  {
   "n": 56,
@@ -1902,7 +1905,7 @@
   "n": 71,
   "canal": "youtube",
   "data": "2026-12-28",
-  "dia": "Qua",
+  "dia": "Seg",
   "hora": "08:30",
   "tema": "Fan do topo virada esquenta o PC? (YouTube)",
   "titulo_tela": "FAN DO TOPO VIRADA?",
@@ -2006,7 +2009,8 @@
   "youtube": null,
   "arquivo": "videos/74-quiz-de-pc-1.mp4",
   "formato": "quiz",
-  "nota": "Quiz pronto, refeito no VISUAL NOVO (bancada) em 22/12 a pedido do Diogo: NÃO produzir de novo, só subir o arquivo no YouTube."
+  "nota": "Quiz pronto, refeito no VISUAL NOVO (bancada) em 22/12 a pedido do Diogo: NÃO produzir de novo, só subir o arquivo no YouTube.",
+  "dia": "Qua"
  },
  {
   "n": 75,
@@ -2020,7 +2024,8 @@
   "youtube": null,
   "arquivo": "videos/75-quiz-de-pc-2.mp4",
   "formato": "quiz",
-  "nota": "Quiz pronto, mas EM ESPERA: só publicar depois que o Diogo aprovar o teste do quiz 74 (ele decide na noite de 23/12). Sem o ok dele, NÃO subir."
+  "nota": "Quiz pronto, mas EM ESPERA: só publicar depois que o Diogo aprovar o teste do quiz 74 (ele decide na noite de 23/12). Sem o ok dele, NÃO subir.",
+  "dia": "Qui"
  },
  {
   "n": 76,
@@ -2034,7 +2039,8 @@
   "youtube": null,
   "arquivo": "videos/76-quiz-de-pc-3.mp4",
   "formato": "quiz",
-  "nota": "Quiz pronto, mas EM ESPERA: só publicar depois que o Diogo aprovar o teste do quiz 74 (ele decide na noite de 23/12). Sem o ok dele, NÃO subir."
+  "nota": "Quiz pronto, mas EM ESPERA: só publicar depois que o Diogo aprovar o teste do quiz 74 (ele decide na noite de 23/12). Sem o ok dele, NÃO subir.",
+  "dia": "Sex"
  },
  {
   "n": 77,
@@ -2052,6 +2058,47 @@
   "arquivo_tiktok": "videos/77-slot-errado-visual-novo-tiktok.mp4",
   "formato": "teste_visual_novo",
   "origem": "Reel do @linkipite (8,2 mi) adaptado; pedido do Diogo 22/12",
-  "nota": "TESTE do visual novo (bancada, perspectiva, desfoque, textos impressos). Vídeo PRONTO: só publicar no Instagram às 08:30 e pôr o corte do TikTok na fila. Não produzir de novo."
+  "nota": "TESTE do visual novo (bancada, perspectiva, desfoque, textos impressos). Vídeo PRONTO: só publicar no Instagram às 08:30 e pôr o corte do TikTok na fila. Não produzir de novo.",
+  "dia": "Qua"
+ },
+ {
+  "n": 78,
+  "canal": "instagram_tiktok",
+  "data": "2027-01-01",
+  "dia": "Sex",
+  "hora": "17:30",
+  "tema": "Respondendo comentário: cidade de 40 graus esquenta o PC? (temperatura ambiente)",
+  "titulo_tela": "CIDADE DE 40°?",
+  "falas": [
+   "Mora numa cidade de 40 graus? Seu PC já acorda suado, antes do primeiro jogo.",
+   "Um seguidor perguntou isso no vídeo da ventoinha virada. E a resposta é: influencia, sim.",
+   "O cooler só esfria até perto da temperatura do ar que entra. Quarto mais quente, peça mais quente, quase grau por grau.",
+   "Então o jeito é dar margem pro ar. Teste da folha na grade da frente: grudou, tá puxando. Voou, tem fan virada.",
+   "Frente e baixo puxam, trás e topo sopram, e nada de gabinete abraçado na parede.",
+   "O vídeo completo dos sete erros tá no link da bio.",
+   "Quantos graus faz aí hoje? Comenta só o número.",
+   "Porque cidade de 40 graus já deixa seu PC suado antes do jogo."
+  ],
+  "legenda": "Quantos graus faz aí na sua cidade hoje? Comenta só o número 👇 Calor no quarto vira calor nas peças, quase grau por grau. Salva o checklist: teste da folha, frente puxa, trás e topo sopram, longe da parede. Vídeo completo no YouTube: link na bio. #airflow #calor #pcgamer #dicasdepc #pcemcamadas",
+  "youtube_titulo": "Cidade de 40°? Seu PC já nasce quente 🔥 #shorts",
+  "cenas": "0-2s print do comentário na tela, grande, sem nome (arroba '@***'): 'Aqui na minha cidade faz 40° todos os dias. Isso influencia?'; ao fundo gabinete transparente sob um sol 3D, peças com brilho vermelho e gotinhas de suor estilizadas (prejuízo físico visível, sem número de temperatura das peças). Texto CIDADE DE 40°?. Nada parado. 2-8s ar quente (setas laranja) entrando pela frente e passando pelas peças. 8-14s dois termômetros sem número lado a lado, QUARTO e PEÇAS, subindo juntos. 14-21s teste da folha: folha de papel 3D na grade da frente gruda (selo GRUDOU = PUXA) ou voa (selo VOOU = FAN VIRADA). Sem dedo perto de fan girando. 21-26s gabinete se afasta da parede, setas azuis entrando na frente e embaixo, vermelhas saindo atrás e no topo. Card final por 4 a 5 s, parado durante a chamada e a pergunta: 1) TESTE DA FOLHA NA FRENTE. 2) FRENTE E BAIXO PUXAM. 3) TRÁS E TOPO SOPRAM. 4) LONGE DA PAREDE. Último quadro: pergunta escrita grande 'QUANTOS GRAUS AÍ?', 1 s parada antes do loop. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
+  "animacao_3d": "Mesma identidade do item 43 (ventoinha virada) e do 63 (folha): gabinete transparente, fans com anel de LED, setas azuis e vermelhas, sol 3D low-poly no fundo.",
+  "falas_tiktok": [
+   "Pra mim, quem mora em cidade de 40 graus tem que caprichar no airflow.",
+   "Um seguidor perguntou: lá faz 40 todo dia, influencia? Influencia, sim.",
+   "O cooler só esfria até perto do ar que entra. Quarto quente, peça quente.",
+   "Teste da folha na grade da frente: grudou, tá puxando. Voou, tem fan virada.",
+   "Frente e baixo puxam, trás e topo sopram, e longe da parede.",
+   "Printa isso aqui.",
+   "Os outros erros tão no vídeo completo. Procura PC em Camadas no YouTube.",
+   "Quantos graus faz aí hoje? Comenta só o número.",
+   "Porque quem mora em cidade de 40 graus tem que caprichar no airflow."
+  ],
+  "cenas_tiktok": "Versão só do TikTok: abertura com o veredito em letras grandes (CIDADE DE 40°? CAPRICHA NO AR) sobre o mesmo gabinete suado; depois as mesmas cenas do principal; card do checklist no fim, durante o 'printa'; última fala religa na abertura.",
+  "legenda_tiktok": "Quantos graus faz aí hoje? Comenta só o número 🔥 Calor no quarto vira calor nas peças. Procura PC em Camadas no YouTube pro vídeo completo. #airflow #calor #pcgamer #pcemcamadas",
+  "origem": "comentario. Vídeo de origem: ventoinha virada (item 43, 16/12). Comentário enviado pelo Orion em 23/12 (0 curtidas): seguidor de cidade com 40° todo dia, PC de menos de 2 meses a 82° no alto sem ar-condicionado. Roteiro escrito pelo Ultron em 23/12 (série 'Respondendo comentário'), com o gancho da ventoinha e o teste da folha. Fatos: o cooler esfria em relação ao ar que entra, então a temperatura ambiente soma quase grau por grau; nenhum número de temperatura das peças na fala (o 82° do seguidor não diz qual peça). Pergunta de 1 número que a pessoa sabe sem abrir o PC. Fica em sex 01/01 17:30, a vaga livre mais distante do item 69 (31/12 08:30, punho atrás do gabinete, outro ângulo de airflow), com o controle (item 18) entre os dois; sex 01/01 08:30 continua livre para o pacote de sexta 25/12 do Orion.",
+  "status": "pendente",
+  "instagram": null,
+  "youtube": null
  }
 ]
