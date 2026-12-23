@@ -4,11 +4,11 @@ import { C, camK, setCam, CASE, drawCase, caseShadow, along3, dot, glow, panel, 
 
 const W = 1080, H = 1920;
 export let DUR = 70;
-let L = {}, D = {}, Q = [], END = 'l08';
+let L = {}, D = {}, Q = [], END = 'l08', VB = false;
 export async function load() {
   L = await (await fetch('voices/L.json')).json(); DUR = L.DUR; delete L.DUR;
   D = await (await fetch('voices/dur.json')).json();
-  const QZ = await (await fetch('quiz.json')).json();
+  const QZ = await (await fetch('quiz.json')).json(); VB = QZ.visual === 'bancada';
   Q = QZ.perguntas.map((p, k) => ({ ask: 'l' + String(2 + 2 * k).padStart(2, '0'), ans: 'l' + String(3 + 2 * k).padStart(2, '0'), q: p.tela, op: p.opcoes, ok: p.certa, vis: p.visual || { tipo: 'peca', peca: 'gpu' } }));
   END = 'l' + String(2 + 2 * Q.length).padStart(2, '0');
 }
@@ -93,7 +93,7 @@ function countdown(g, q, t) {
   g.restore();
 }
 function scoreCard(g, t, a) {
-  if (a <= 0) return; g.save(); g.globalAlpha = a; g.fillStyle = PAL.bg; g.fillRect(0, 200, W, H); g.restore();
+  if (a <= 0) return; g.save(); g.globalAlpha = a * (VB ? .75 : 1); g.fillStyle = VB ? '#1E2127' : PAL.bg; g.fillRect(0, 200, W, H); g.restore();
   panel(g, 110, 420, 860, 640, a); g.save(); g.globalAlpha = a;
   haloText(g, 'QUANTAS VOCÊ', W / 2, 560, { font: `700 72px ${FONT}`, align: 'center', halo: false });
   haloText(g, 'ACERTOU?', W / 2, 650, { font: `700 84px ${FONT}`, align: 'center', color: C.hot, halo: false });
@@ -117,16 +117,29 @@ export function events() {
   ev.push({ t: L[END] + .1, type: 'whoosh' }); for (let k = 0; k < 4; k++) ev.push({ t: L[END] + .45 + k * .18, type: 'tick' });
   return ev.sort((a, b) => a.t - b.t);
 }
+// visual novo (bancada): parede de painel perfurado, mesa de madeira, tapete de corte; desenhado e desfocado antes das peças
+function bench(iso, g) {
+  const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#3A3F4A'); bg.addColorStop(1, '#22252C'); g.fillStyle = bg; g.fillRect(0, 0, W, H);
+  iso.box(-10, -1.4, -.4, 30, .4, 18, tri('#C9A774', .12, .2), { cull: false, bias: -500 });
+  iso.add(-480, () => { for (let i = 0; i < 30; i++) for (let j = 0; j < 17; j++) { const p = iso.P(-9.5 + i, -1.0, .6 + j * .95); g.beginPath(); g.ellipse(p[0], p[1], 5, 4, 0, 0, TAU); g.fillStyle = 'rgba(70,50,30,.55)'; g.fill(); } });
+  iso.box(-1.6, -1.05, 9.0, .4, .1, 3.4, tri('#D9483B')); iso.box(-.8, -1.05, 9.0, .4, .1, 3.4, tri('#D9483B')); iso.box(1.4, -1.05, 10.4, .22, .1, 2.8, tri('#9AA0AA')); iso.box(1.24, -1.05, 12.8, .54, .1, .9, tri('#E2B23C'));
+  iso.box(-10, -1, -1.0, 30, 26, .6, tri('#B07A4A', .1, .18), { cull: false, bias: -600 });
+  iso.add(-590, () => { g.save(); for (let i = 0; i < 100; i++) { const y0 = -1 + i * .26 + hash(i) * .1; g.beginPath(); for (let k = 0; k <= 46; k++) { const p = iso.P(-10 + k * .65, y0 + Math.sin(k * .7 + i) * .05, -.4); k ? g.lineTo(...p) : g.moveTo(...p); } g.strokeStyle = `rgba(90,50,25,${.08 + hash(i + 7) * .12})`; g.lineWidth = 1 + hash(i + 3) * 2; g.stroke(); } g.restore(); });
+  iso.box(-2.5, .5, -.4, 15, 14, .06, tri('#2F6FB3', .1, .15), { cull: false, bias: -300 });
+  iso.add(-290, () => { g.save(); g.strokeStyle = 'rgba(200,225,255,.35)'; g.lineWidth = 1.2; for (let i = 0; i <= 30; i++) { const a = iso.P(-2.5 + i * .5, .5, -.33), b = iso.P(-2.5 + i * .5, 14.5, -.33); g.beginPath(); g.moveTo(...a); g.lineTo(...b); g.stroke(); } for (let j = 0; j <= 28; j++) { const a = iso.P(-2.5, .5 + j * .5, -.33), b = iso.P(12.5, .5 + j * .5, -.33); g.beginPath(); g.moveTo(...a); g.lineTo(...b); g.stroke(); } g.restore(); });
+  iso.flush();
+  const c = document.createElement('canvas'); c.width = W; c.height = H; const cg = c.getContext('2d'); cg.filter = 'blur(6px)'; cg.drawImage(g.canvas, 0, 0); g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(c, 0, 0); g.restore();
+}
 export function render(g, t) {
   _texts = [];
   g.fillStyle = PAL.bg; g.fillRect(0, 0, W, H);
-  const iso = new Iso(g, W, H); setCam(iso, cam(t), 1180);
+  const iso = new Iso(g, W, H); const cc = cam(t); if (VB) cc.k *= .85; setCam(iso, cc, 1180); if (VB) { iso.persp = 16; iso.round = 10; bench(iso, g); }
   const end = inEnd(t), i = end ? Q.length : qi(t), q = Q[Math.max(0, Math.min(Q.length - 1, i))], vis = q.vis, r = reveal(q, t);
   const lit = seg(t, .5, 1.3); // PC começa apagado e acende (gancho)
   if (!end && i >= 0 && vis.tipo === 'slots') { board(iso, t, r); iso.flush(); [5.4, 6.8, 8.2, 9.6].forEach((x, k) => { const p = iso.P(x + .2, 10.6, .3); haloText(g, String(k + 1), p[0], p[1] + 44, { font: `700 44px ${FONT}`, align: 'center' }); }); }
   else {
-    iso.box(-4, -4, -.5, 22, 22, .5, C.floor, { bias: -900, cull: false });
-    for (let j = 1; j < 12; j++) { const xx = -4 + j * 1.75; iso.flat([[xx, -4], [xx + .04, -4], [xx + .04, 18], [xx, 18]], 0, '#D6C5A6', { depth: -880, layer: 1 }); }
+    if (!VB) { iso.box(-4, -4, -.5, 22, 22, .5, C.floor, { bias: -900, cull: false });
+    for (let j = 1; j < 12; j++) { const xx = -4 + j * 1.75; iso.flat([[xx, -4], [xx + .04, -4], [xx + .04, 18], [xx, 18]], 0, '#D6C5A6', { depth: -880, layer: 1 }); } }
     iso.flush(); caseShadow(iso, 0);
     const sagQ = i >= 0 && !end && vis.tipo === 'sag';
     iso.desat = 1 - lit; drawCase(iso, t * lit, { three: true, topFan: 1, heat: vis.tipo === 'ar' && i >= 0 ? .6 : .2, ...(sagQ ? { sag: lerp(.7, 0, r), support: r } : {}) }); iso.flush(); iso.desat = 0;
