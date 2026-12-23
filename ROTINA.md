@@ -357,3 +357,9 @@ Papel novo da equipe, guia em `NEGOCIADOR.md`: escreve as mensagens para as loja
 - Reel do @linkipite: o item 77 (Diogo, 22/12) já usa só um erro da lista (slots 2 e 4). Não fazer roteiro com a lista inteira de novo
   (está no longo "7 erros" e nos Shorts) sem a palavra do Diogo.
 - Freefall (IA que controla o PC): NÃO instalar nem testar na rotina automática. Fica para o Diogo, na conversa, só pelo repositório oficial conferido.
+
+## Veredito do Diogo (23/12 à noite): QUIZ e VISUAL NOVO aprovados
+- Quiz é o formato FIXO dos Shorts do YouTube (segunda a sexta). Itens 75 e 76 liberados (refeitos no visual novo).
+- Visual novo (bancada: parede de painel perfurado desfocada, mesa de madeira, tapete de corte, perspectiva, quinas suaves, sombras) é o PADRÃO de todos os vídeos novos: YouTube, Instagram e TikTok.
+  - Quiz: `quiz.json` com `"visual": "bancada"` (padrão a partir de agora).
+  - Instagram/TikTok: usar o visual bancada no `modelo/` (iso.persp = 16, iso.round = 10, fundo da bancada desfocado antes das peças).
