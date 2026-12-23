@@ -152,3 +152,11 @@ Se só der para postar 2, o 40 passa para a noite seguinte. Régua: acima de 140
   Comentário para fixar (Instagram): `O plug da sua fan tem quantos pinos: três ou quatro?`
   Ordem da noite: se só der para postar 1, este (teste do formato longo); o corte do XMP (item 47) passa para a noite seguinte.
   Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/48-argb-5v-contra-12v.mp4
+
+## Quarta 23/12 — TESTE DO VISUAL NOVO (pronto antes das 6h, a pedido do Diogo)
+- [ ] Qua 23/12 · ⭐ TESTE VISUAL NOVO · Slot errado = RAM pela metade, VERSÃO DO TIKTOK com gancho próprio (item 77, 44,6 s) · pode postar a qualquer hora a partir das 6h · a versão do Instagram sai às 08:30
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/77-slot-errado-visual-novo-tiktok.mp4
+  Título: `Seus 2 pentes de RAM podem estar pela METADE 😳`
+  Legenda: `Seus 2 pentes de RAM podem estar pela METADE 😳 Slots 2 e 4 + XMP ligado. Colocou em quais? Comenta! Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #ram #dualchannel #setup`
+  Comentário para fixar (TikTok): `Seus pentes estão em quais slots? Comenta os números.`
+  Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/77-slot-errado-visual-novo.mp4
