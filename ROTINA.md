@@ -344,3 +344,4 @@ Não é consultoria financeira profissional; imposto e MEI ficam com contador.
 
 ## Negociador (Diogo, 22/12)
 Papel novo da equipe, guia em `NEGOCIADOR.md`: escreve as mensagens para as lojas e as respostas para objeções, e revisa os ganchos com as técnicas de persuasão. Persuasão honesta, nunca manipulação. Quem envia e fecha com o cliente é o Diogo. O Juiz também revisa as mensagens dele.
+- (22/12) Tudo o que o Negociador aprender vai por e-mail ao Orion, escrito de forma direta, para ele guardar no banco de dados na categoria "Negociação com lojas".
