@@ -341,3 +341,6 @@ Não é consultoria financeira profissional; imposto e MEI ficam com contador.
 - 23/12 08:30: item 77 (o item 49 foi para 17:30), primeiro vídeo no visual novo (bancada com parede de ferramentas, tapete de corte, perspectiva, fundo desfocado, placa escura com textos impressos, etiquetas em pílula, tela da BIOS). Vídeo pronto em videos/: só publicar.
 - O item 50 foi para 24/12 17:30.
 - O Diogo avalia o resultado. Se aprovar, o visual novo (projeto de referência: cena da bancada) vira o padrão e entra no modelo.
+
+## Negociador (Diogo, 22/12)
+Papel novo da equipe, guia em `NEGOCIADOR.md`: escreve as mensagens para as lojas e as respostas para objeções, e revisa os ganchos com as técnicas de persuasão. Persuasão honesta, nunca manipulação. Quem envia e fecha com o cliente é o Diogo. O Juiz também revisa as mensagens dele.
