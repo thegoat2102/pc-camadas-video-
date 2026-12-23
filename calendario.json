@@ -524,10 +524,13 @@
   "cenas": "0-3s fio do cooler (o vilão, rótulo LUGAR ERRADO) ligado num conector SYS_FAN, tela de BIOS ao lado com CPU FAN ERROR em vermelho piscando; texto CPU_FAN OU NADA. Nada parado. 3-9s zoom na placa-mãe, serigrafia CPU_FAN acendendo vazia, olho/radar da placa vigiando esse conector. 9-14s processador esquentando (termômetro sem número) e ventoinha sem acelerar. 14-20s flash de um celular 3D percorre o fio do cooler até o conector (selo PASSOU ou ACHOU O FUJÃO), mão troca para o CPU_FAN, ventoinha acelera, erro some, tela azul de boot. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) SIGA O FIO DO COOLER. 2) TEM QUE ESTAR NO CPU_FAN. 3) WATER COOLER? VEJA O MANUAL. 4) JÁ ESTÁ? CONFIRA SE A FAN GIRA. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita. AJUSTE 23/12 (teste de variável única, e-mail do Orion): a pergunta final aparece ESCRITA GRANDE no último quadro (2 a 3 palavras: 'AIR OU WATER?'), junto com a fala, e fica 1 s parada antes da frase de loop. Nada mais muda.",
   "animacao_3d": "Placa-mãe com serigrafia legível (CPU_FAN, SYS_FAN), fio como trilha de luz, tela de BIOS estilizada.",
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: abertura com vilão + dor (tela de erro); 'ventoinha do processador' virou o objeto que a pessoa segue com o dedo (o fio); variação air/water.; 21/12: teste caseiro binário com o flash do celular, a partir do mecanismo da folha 22/12: pergunta final trocada por resposta de 1 palavra/número que a pessoa sabe sem abrir o PC (e-mail do Orion: XMP e SSD pediram dado técnico e tiveram 0 comentários).",
-  "status": "pendente",
-  "instagram": null,
-  "youtube": null,
-  "nota": " | 22/12: trocado para 17:30; 08:30 é o teste do visual novo (item 77). | 23/12: 1º dos 2 testes da pergunta escrita na tela (Orion: 4 reels seguidos com 0 comentários)."
+  "status": "publicado",
+  "instagram": "18228419017343268",
+  "youtube": "nao: frente instagram_tiktok",
+  "nota": " | 22/12: trocado para 17:30; 08:30 é o teste do visual novo (item 77). | 23/12: 1º dos 2 testes da pergunta escrita na tela (Orion: 4 reels seguidos com 0 comentários). | 23/12 17:30: publicado no Instagram (media 18228419017343268), 37,8 s. Falas no tom engraçado; 'que nem fiscal de prova' saiu para caber em 37 s. Pergunta 'AIR OU WATER?' escrita grande no card, parada ~1 s antes do loop. Corte do TikTok com gancho próprio ('Seu PC não tá quebrado. Tá de birra!', pergunta 'Quantas ventoinhas...?', chamada 'procura PC em Camadas no YouTube'). Diretor OK (quadros conferidos) | Juiz: revisão Gemini pulada: chave do Gemini ausente nesta execução; quadros conferidos à mão: APROVADO | CEO: sem trocas.",
+  "arquivo": "videos/49-cooler-cpu-fan.mp4",
+  "arquivo_tiktok": "videos/49-cooler-cpu-fan-tiktok.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/49-cooler-cpu-fan.mp4"
  },
  {
   "n": 50,

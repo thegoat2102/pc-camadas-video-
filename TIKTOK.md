@@ -162,6 +162,14 @@ Se só der para postar 2, o 40 passa para a noite seguinte. Régua: acima de 140
   Comentário para fixar (Instagram): `E você, colocou em quais slots? Comenta o número!`
   Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/77-slot-errado-visual-novo.mp4
 
+- [ ] Qua 23/12 17:30 · ⭐ Cooler no conector errado, VERSÃO DO TIKTOK com gancho próprio (item 49, 38,3 s) · janela NOITE 23/12 (17:40–22:00) · erro prático + teste caseiro · versão do Instagram no ar desde 23/12 por volta das 17:50 (media 18228419017343268)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/49-cooler-cpu-fan-tiktok.mp4
+  Título: `Seu PC não tá quebrado. Tá de birra! 😤`
+  Legenda: `Seu PC não tá quebrado. Tá de birra! 😤 Cooler no conector errado dá erro ao ligar. Quantas ventoinhas tem no seu gabinete? Comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #cooler #cpufan #pcgamer #pcemcamadas`
+  Comentário para fixar (TikTok): `Quantas ventoinhas tem no seu gabinete? Comenta só o número.`
+  Comentário para fixar (Instagram): `O seu cooler é air ou water? Comenta uma palavra.`
+  Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/49-cooler-cpu-fan.mp4
+
 Coleta do Orion em 23/12 (05:30): ARGB (164) e tela preta pós-XMP (134) já estão no TikTok. VRAM longa (item 41), 44 e 40 continuam sem sair:
 seguem na fila, como atrasados. Ordem de hoje (qua 23/12, NOITE): 1. ⭐ item 77 (teste do visual novo, se ainda não saiu); 2. corte do item 49 (17:30).
 Se sobrar janela, um atrasado por noite, nesta ordem: 40 (SSD, o que mais cresceu no Instagram), 44, VRAM longa (41).
