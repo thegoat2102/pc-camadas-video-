@@ -1,4 +1,5 @@
 // RAM no slot certo — Isometric Infographic, vertical 1080x1920.
+import { bancada } from './bancada.js';
 import { Iso, PAL, tri, pin, inset, ring, haloText, iconGrid, ICON, clamp, lerp, seg, ss, eo, eio, back, TAU, FONT, hash } from './engine.js';
 
 const W = 1080, H = 1920;
@@ -260,15 +261,11 @@ export function texts() { return _texts; }
 // ---------- frame ----------
 export function render(g, t) {
   _texts = [];
-  g.fillStyle = PAL.bg; g.fillRect(0, 0, W, H);
-  // faint iso dot lattice
-  g.fillStyle = 'rgba(46,37,34,.07)';
-  for (let y = 0; y < H; y += 34) for (let x = (y / 34 % 2) * 29; x < W; x += 58) { g.beginPath(); g.arc(x, y, 2, 0, TAU); g.fill(); }
-
   const iso = new Iso(g, W, H), c = cam(t);
-  iso.cam = { x: c.x, y: c.y, z: c.z, k: c.k };
+  iso.cam = { x: c.x, y: c.y, z: c.z, k: c.k * .85 };
   // vertical framing: board centre at screen y ≈ 760
-  iso.cam.z = c.z - (900 - H / 2) / c.k;
+  iso.cam.z = c.z - (900 - H / 2) / iso.cam.k;
+  bancada(iso, g); // visual novo: bancada desfocada, perspectiva e quinas suaves
 
   // focus + context during the single-channel explanation and on the end card
   iso.desat = Math.max(ss(seg(t, L.l04 + .3, L.l04 + 1.2)) * (1 - ss(seg(t, L.l05, L.l05 + .8))), ss(seg(t, L.l09, L.l09 + 1)) * .9);
