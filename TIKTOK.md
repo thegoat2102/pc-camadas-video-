@@ -173,3 +173,13 @@ Se só der para postar 2, o 40 passa para a noite seguinte. Régua: acima de 140
 Coleta do Orion em 23/12 (05:30): ARGB (164) e tela preta pós-XMP (134) já estão no TikTok. VRAM longa (item 41), 44 e 40 continuam sem sair:
 seguem na fila, como atrasados. Ordem de hoje (qua 23/12, NOITE): 1. ⭐ item 77 (teste do visual novo, se ainda não saiu); 2. corte do item 49 (17:30).
 Se sobrar janela, um atrasado por noite, nesta ordem: 40 (SSD, o que mais cresceu no Instagram), 44, VRAM longa (41).
+
+## Quinta 24/12
+- [ ] Qui 24/12 08:30 · ⭐ POSTAR PRIMEIRO · FPS alto travando (VRAM cheia), VERSÃO DO TIKTOK com gancho próprio (item 53, 32,8 s) · janela NOITE 24/12 (17:40–22:00) · erro prático · versão do Instagram no ar desde 24/12 por volta das 08:55 (media 17958761709341318)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/53-fps-alto-travando-tiktok.mp4
+  Título: `Seu PC não tá fraco. A memória da placa tá lotada! 😤`
+  Legenda: `Seu PC não tá fraco. A memória da placa tá lotada! 😤 FPS alto e o jogo travando? Baixa a textura um degrau e testa. Em quantos FPS seu jogo trava? Comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #vram #placadevideo #fps #pcgamer`
+  Comentário para fixar (TikTok): `Em quantos FPS seu jogo trava? Comenta só o número.`
+  Comentário para fixar (Instagram): `Trava aí com FPS alto? Comenta só sim ou não.`
+  Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/53-fps-alto-travando.mp4
+  Ordem da noite (ROTINA 24/12): 1. este corte do 53; 2. o corte do item 50 (17:30); se sobrar janela, o atrasado 40.
