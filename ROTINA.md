@@ -363,3 +363,14 @@ Papel novo da equipe, guia em `NEGOCIADOR.md`: escreve as mensagens para as loja
 - Visual novo (bancada: parede de painel perfurado desfocada, mesa de madeira, tapete de corte, perspectiva, quinas suaves, sombras) é o PADRÃO de todos os vídeos novos: YouTube, Instagram e TikTok.
   - Quiz: `quiz.json` com `"visual": "bancada"` (padrão a partir de agora).
   - Instagram/TikTok: usar o visual bancada no `modelo/` (iso.persp = 16, iso.round = 10, fundo da bancada desfocado antes das peças).
+
+## Ajustes de 24/12 (métricas do Orion)
+- Item 53 (hoje 08:30) é o teste LIMPO da pergunta escrita na tela: o quadro 1 tem que mostrar o prejuízo no 1º segundo (jogo congelando, medidor de memória
+  estourando com "exemplo ilustrativo"). O teste do item 49 ficou inconclusivo (skip 52,3%).
+- Item 51 (sex 25/12 08:30): conferência sem abrir o PC (Gerenciador de Tarefas, Desempenho, Memória, "Slots usados") e card de checklist pausável. Não repetir o visual do 77 sem o card.
+- Item 55 (seg 28/12 17:30): vilão com rótulo LADRÃO DE 84 Hz, caminho do menu copiável na tela e pergunta escrita no fim.
+- Antes do render, confira: se o vídeo é de "escolha A ou B", existe um vilão causando prejuízo no quadro 1? Sem vilão, reescreva a abertura como erro que custa.
+- TikTok hoje à noite: corte do 53 e, se sobrar janela, o atrasado 40 (depois 44 e 41, um por noite).
+- Quiz 75/76: o Diogo aprovou na noite de 23/12 (seção "Veredito do Diogo"); seguem 24/12 e 25/12.
+- Comentário "e quando não tem haste?" (ventoinha): candidato à série "Respondendo comentário" (teste da folha como resposta). Não entra antes de 04/01,
+  para não juntar com os itens 73 (fan, 30/12) e 78 (temperatura, 01/01).

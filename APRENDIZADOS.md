@@ -2,6 +2,45 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-24 (quinta; coleta 05:21–05:42, America/Sao_Paulo)
+Números como vieram do Orion.
+- Instagram: 620 seguidores. Conta em 30 dias, até 23/12: 221.647 views (10.216 só em 23/12), 136.358 viewers, 4.004 likes, 79 comentários,
+  1.116 compartilhamentos, 1.753 salvamentos, 106 reposts, 560 visitas ao perfil, 16 toques no link da bio, 97,6% das views de Reels de não seguidores.
+  - Ventoinha virada (item 43, 16/12): 140.425 views, 2.393 likes, 63 comentários, 778 compartilhamentos, 1.185 salvamentos, save rate 1,1%,
+    skip 35,8%, watch médio 15 s, 437 follows (20 dos 23 seguidores novos do dia).
+  - Teste da folha (item 63, 20/12): 26.215 views, 381 likes, 7 comentários, 62 compartilhamentos, 202 salvamentos, save rate 0,9%, skip 33,7%,
+    watch médio 16 s, 20 follows.
+  - Segundo SSD/pedágio (item 40, 21/12): 5.497 views, 98 likes, 0 comentários, 13 compartilhamentos, 46 salvamentos, save rate 1,0%, skip 35,1%, 5 follows.
+  - XMP/RAM 2133 (item 44, 21/12): 3.241 views, 64 likes, 0 comentários, 20 compartilhamentos.
+  - ARGB 5V x 12V (item 48, 22/12): 1.779 views, 0 comentários. XMP sem imagem (item 47, 22/12): 1.740 views, 0 comentários.
+  - Slot errado = RAM pela metade (item 77, 23/12 ~08:14, visual novo): 1.506 views em ~21 h, 22 likes, 2 comentários, 2 compartilhamentos,
+    3 salvamentos, save rate 0,2%, skip 39,3%, watch médio 11 s de 42 s, 0 follows.
+  - Cooler air ou water (item 49, 23/12 ~17:37): 610 views em ~12 h, 10 likes, 0 comentários, 0 compartilhamentos, 3 salvamentos,
+    skip 52,3% (o pior da conta), watch médio 8 s de 37 s, 0 follows.
+- YouTube (público): 14 inscritos, 11 vídeos (3 longos + 8 Shorts). Quiz (item 74, 23/12): 1.137 views e 25 curtidas em ~21 h.
+  Longo "7 erros" 331; "Gargalo" 13; "Todas as peças" 7. Shorts como exibidos: PC barato 2,2 mil; monitor 1,3 mil; cabo 1.203; ventoinha 1,2 mil;
+  quiz 1.137; ventilador 986; monitor na placa-mãe 32; desligar na tomada 27.
+- TikTok (público): 4 seguidores, 106 curtidas no perfil, 20 vídeos. Novos: RAM slots (77) 150 views, cooler no conector errado (49) 126.
+  ARGB 187 (novo teto), folha 171, armário 156, parede 147, GPU caindo 144, sem fan 142, fan do topo 139, tela preta pós-XMP 136.
+Comparação com 23/12: seguidores 597 → 620, conta em 30 dias 211.422 → 221.647 views, salvamentos 1.634 → 1.753, compartilhamentos 1.084 → 1.116,
+comentários 73 → 79, visitas ao perfil 521 → 560, link da bio 16 → 16; ventoinha 133.864 → 140.425 views, 1.086 → 1.185 salvamentos, 417 → 437 follows;
+folha 25.852 → 26.215; SSD 5.318 → 5.497; XMP 3.150 → 3.241; ARGB 1.475 → 1.779; XMP sem imagem 1.675 → 1.740. YouTube inscritos 13 → 14, "7 erros" 330 → 331.
+TikTok curtidas 92 → 106, vídeos 18 → 20, teto 171 → 187 (ARGB).
+Melhor vídeo do dia anterior (publicados em 23/12, views + salvamentos no Instagram): slot errado da RAM (item 77), 1.506 + 3 = 1.509
+(item 49: 610 + 3 = 613). No TikTok também o 77 (150 x 126). Não vai pro YouTube: a frente YouTube é o quiz (formato fixo).
+Leitura: airflow (ventoinha + folha) fez 6.924 das ~10,2 mil views do dia. Os dois novos ficaram abaixo da faixa, com save rate despencando
+(0,2% e cerca de 0,5% x 0,9–1,1% dos bons). O teste da pergunta escrita na tela (item 49) ficou INCONCLUSIVO: com skip de 52%, quase ninguém chegou ao último quadro.
+Regras novas ou ajustadas:
+1. Teste da pergunta na tela só vale com gancho forte: skip acima de 50% = teste inconclusivo, não conta contra nem a favor. O item 53 (24/12) é o teste limpo:
+   quadro 1 com o jogo congelando e o medidor de memória estourando.
+2. Save rate é o termômetro do quadro 1: abaixo de 0,5% = quadro 1 sem prejuízo físico visível. Abertura de "escolha A ou B" sem vilão (item 49) não volta:
+   vira "erro que custa" com a peça sofrendo no 1º segundo.
+3. Vídeo de RAM/ajuste sem checklist pausável não salva (item 77: 0,2%). Card de checklist parado 4 a 5 s continua obrigatório; conferência sem abrir o PC
+   (ex.: Gerenciador de Tarefas, Desempenho, Memória, "Slots usados") vale mais que teste que exige abrir o gabinete. Aplicado no item 51.
+4. Vilão "Windows de fábrica" com rótulo de ladrão/pedágio no quadro 1 + ajuste escondido copiável na tela + pergunta contável: padrão dos maiores da pesquisa
+   de 24/12 nas 3 plataformas. Só número que o vídeo prova. Aplicado no item 55 (LADRÃO DE 84 Hz).
+5. YouTube: quiz estreou forte (1.137 em ~21 h, perto do cabo da fonte). Manter formato e dificuldade adulta nos próximos.
+
 ## 2026-12-23 (quarta; coleta 05:24–05:31, America/Sao_Paulo)
 Números como vieram do Orion.
 - Instagram: 597 seguidores. Conta em 30 dias, até 22/12: 211.422 views (9.924 só em 22/12), 130.803 viewers, 3.763 likes, 73 comentários

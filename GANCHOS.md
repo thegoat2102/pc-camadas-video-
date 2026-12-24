@@ -126,6 +126,15 @@ Sinal de 21/12: folha 25.110 views (+9.600 num dia), skip caiu para 33,6%. Segue
 - (g) YouTube: perigo + encaixe perfeito (Short do cabo, 1.108 views em 20 h) e checklist de erros (longo "7 erros", +133/dia) são os motores.
   Short que é um dos 7 erros pode dizer "esse é o erro nº X dos 7", só se for mesmo.
 
+### Entradas de 24/12/2026 (métricas e virais do Orion)
+- (a) Quiz no YouTube estreia forte: item 74, 1.137 views e 25 curtidas em ~21 h (perto do Short do cabo, 1.203). Formato fixo dos Shorts, dificuldade adulta.
+- (b) Pergunta escrita na tela fica INCONCLUSIVA quando o skip passa de 50% (item 49: skip 52,3%, watch 8 s de 37 s). Teste válido exige gancho forte antes.
+- (c) Save rate como termômetro do quadro 1: 0,2% (item 77) e cerca de 0,5% (item 49) sem prejuízo físico visível x 0,9–1,1% (ventoinha, folha, SSD) com.
+- (d) Vilão "Windows de fábrica" com rótulo de ladrão/pedágio + ajuste escondido copiável: padrão dos maiores de 24/12 nas 3 plataformas
+  (Instagram 2,3 mi e 1,17 mi de views em "Windows cheio de coisa pra desativar", plano de energia escondido; TikTok "LADRÃO DE PLACA DE VÍDEO" 108 mil,
+  "Windows reserva 20% do processador" 90,6 mil). Para nós: só número que o vídeo prova; senão "exemplo ilustrativo" e fora da fala.
+- (e) Culpa transferida ("sua mira ruim pode ser o Windows") e lista salvável com "SALVA ESSE VÍDEO" no próprio quadro: formatos do TikTok de 24/12 para o corte próprio.
+
 ### Formatos de vídeo longo em teste (Orion, 21/12/2026; o Diogo produz com o Ultron)
 - Quiz "Ache o erro no PC": pergunta com 3 opções em 3D, pausa de 5 s, revelação, explicação de 20 a 40 s, placar. Comentário ANTES da revelação.
 - "Mito ou verdade": a afirmação tem que ter uma resposta só. Se a resposta for "depende", reescreva a afirmação.
