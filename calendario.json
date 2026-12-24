@@ -554,10 +554,14 @@
   "cenas": "0-3s dois conectores de 8 pinos lado a lado, um deles (o vilão, rótulo TROCADO) sendo empurrado na placa de vídeo com faísca; texto 8 PINOS CONTRA 8 PINOS. Nada parado. 3-9s close nos dois plugs: formatos dos pinos diferentes destacados (quadrado x chanfrado), etiquetas PCIe e CPU. 9-14s câmera vai ao canto de cima da placa-mãe (conector CPU/EPS) e depois à placa de vídeo. 14-20s cabos certos encaixam sem força, luz azul. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) LEIA A ETIQUETA DO CABO. 2) PCIe NA PLACA DE VÍDEO. 3) CPU/EPS NA PLACA-MÃE. 4) FORÇOU? ESTÁ ERRADO. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
   "animacao_3d": "Conectores em macro com pinos de formatos distintos, fonte e placa-mãe translúcidas, faísca curta só no quadro 1.",
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: 'travar a montagem ou pior' virou 'pode dar curto' com a condição de forçar; vilão em ação no quadro 1. 22/12: pergunta final trocada por resposta de 1 palavra/número que a pessoa sabe sem abrir o PC (e-mail do Orion: XMP e SSD pediram dado técnico e tiveram 0 comentários).",
-  "status": "pendente",
-  "instagram": null,
-  "youtube": null,
-  "nota": " | 22/12: movido para 24/12 17:30; 23/12 17:30 é o teste do visual novo (item 77)."
+  "status": "publicado",
+  "instagram": "18116447630631564",
+  "youtube": "nao: frente instagram_tiktok",
+  "nota": " | 22/12: movido para 24/12 17:30; 23/12 17:30 é o teste do visual novo (item 77). | 24/12 ~17:50: publicado no Instagram (media 18116447630631564), 33,9 s, visual bancada. Quadro 1: cabo do processador (vermelho, TROCADO) sendo forçado na placa de vídeo com faísca e CURTO!, título 8 PINOS CONTRA 8 PINOS, os dois plugues lado a lado. Falas no tom engraçado ('gêmeo do mal'); siglas PCIe/CPU só na tela (fala diz placa de vídeo/processador); detalhe em círculo com os encaixes quadrado x chanfrado; EPS no alto da placa-mãe; correção (etiqueta) a partir de ~13 s; card de 4 linhas parado ~8 s com selo SEGUE. Voz Inworld 1.05 (pedido da tarefa). Legenda Remotion. Mix -14,6 LUFS. Diretor OK (18 quadros conferidos) | Juiz: revisão Gemini pulada: chave do Gemini ausente nesta execução; quadros conferidos à mão: APROVADO | CEO: sem trocas. | Corte do TikTok com gancho próprio (Fórmula 5: 'Encaixar na força não é montar PC. É fritar PC!', pergunta 'quantos PCs você já montou?', chamada 'procura PC em Camadas no YouTube'), 38,3 s, na fila do TIKTOK.md.",
+  "arquivo": "videos/50-8-pinos-contra-8-pinos.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/50-8-pinos-contra-8-pinos.mp4",
+  "arquivo_tiktok": "videos/50-8-pinos-contra-8-pinos-tiktok.mp4",
+  "legenda_tiktok": "Encaixar na força não é montar PC. É fritar PC! 🔥 O cabo de 8 pinos do processador e o da placa de vídeo parecem gêmeos, mas têm encaixes diferentes. Quantos PCs você já montou? Comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #fonte #montagempc #pcgamer #hardware"
  },
  {
   "n": 51,

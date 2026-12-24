@@ -183,3 +183,12 @@ Se sobrar janela, um atrasado por noite, nesta ordem: 40 (SSD, o que mais cresce
   Comentário para fixar (Instagram): `Trava aí com FPS alto? Comenta só sim ou não.`
   Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/53-fps-alto-travando.mp4
   Ordem da noite (ROTINA 24/12): 1. este corte do 53; 2. o corte do item 50 (17:30); se sobrar janela, o atrasado 40.
+
+- [ ] Qui 24/12 17:30 · ⭐ 8 pinos contra 8 pinos, VERSÃO DO TIKTOK com gancho próprio (item 50, 38,3 s) · janela NOITE 24/12 (17:40–22:00) · erro prático · versão do Instagram no ar desde 24/12 por volta das 17:50 (media 18116447630631564)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/50-8-pinos-contra-8-pinos-tiktok.mp4
+  Título: `Encaixar na força não é montar PC. É fritar PC! 🔥`
+  Legenda: `Encaixar na força não é montar PC. É fritar PC! 🔥 O cabo de 8 pinos do processador e o da placa de vídeo parecem gêmeos, mas têm encaixes diferentes. Quantos PCs você já montou? Comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #fonte #montagempc #pcgamer #hardware`
+  Comentário para fixar (TikTok): `Quantos PCs você já montou? Comenta só o número.`
+  Comentário para fixar (Instagram): `Montou o PC sozinho ou mandou montar? Comenta uma palavra.`
+  Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/50-8-pinos-contra-8-pinos.mp4
+  Ordem da noite: 1. corte do 53 (08:30); 2. este; se sobrar janela, o atrasado 40.
