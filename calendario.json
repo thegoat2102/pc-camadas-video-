@@ -647,10 +647,12 @@
   "cenas": "Volta do tema VRAM com a lição de 19/12: dor e sintoma primeiro, sigla só no fim. 0-3s jogo engasgando com contador de FPS alto em verde ('exemplo ilustrativo' em letra pequena) e tanque de memória da placa transbordando em vermelho (o vilão, rótulo CHEIA); texto FPS ALTO, TRAVANDO. A palavra VRAM NÃO aparece no quadro 1. Nada parado. 3-10s placa explodida, texturas saindo do tanque cheio e indo para a RAM por um caminho fino e longo, engasgo a cada ida. 10-15s controle de textura desce um degrau, tanque esvazia, jogo fluido. 15-19s rótulo VRAM aparece no tanque só agora. Card final por 4 a 5 s, parado durante o 'segue' e a pergunta, com selo SEGUE pequeno no canto: 1) TRAVA COM FPS ALTO? 2) TEXTURA 1 DEGRAU ABAIXO. 3) JOGUE DE NOVO. 4) SUMIU? ERA A VRAM. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita. AJUSTE 23/12 (teste de variável única, e-mail do Orion): a pergunta final aparece ESCRITA GRANDE no último quadro (2 a 3 palavras: 'TRAVA? SIM OU NÃO'), junto com a fala, e fica 1 s parada antes da frase de loop. Nada mais muda. AJUSTE 24/12 (Orion: o 49 teve skip 52,3% e o teste da pergunta morreu antes do fim): o quadro 1 PRECISA mostrar o prejuízo já no 1º segundo: imagem do jogo congelando com tremida, gráfico de tempo de quadro com picos vermelhos subindo e medidor de memória da placa estourando ('8,3 / 8 GB', 'exemplo ilustrativo' em letra pequena, fora da narração). O tanque CHEIA em vermelho transbordando junto. Só depois disso vale a pergunta escrita no fim.",
   "animacao_3d": "Mesma identidade do item 41 (tanques de VRAM, texturas como blocos), para o público reconhecer.",
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: 'nos 8GB da placa' saiu da fala (afirmava a memória de quem assiste); sigla VRAM só depois do teste, como nome do vilão (lição de 19/12). 22/12: pergunta final trocada por resposta de 1 palavra/número que a pessoa sabe sem abrir o PC (e-mail do Orion: XMP e SSD pediram dado técnico e tiveram 0 comentários).",
-  "status": "pendente",
-  "instagram": null,
-  "youtube": null,
-  "nota": " | 23/12: trocou de vaga com o item 51 (sai qui 24/12 08:30) para não ter RAM/slots em dias seguidos (item 77 em 23/12). 2º teste da pergunta escrita na tela. | 24/12: quadro 1 reforçado com prejuízo visível (jogo congelando + medidor estourando), para ser o teste limpo da pergunta na tela."
+  "status": "publicado",
+  "instagram": "17958761709341318",
+  "youtube": "nao: frente instagram_tiktok",
+  "nota": " | 23/12: trocou de vaga com o item 51 (sai qui 24/12 08:30) para não ter RAM/slots em dias seguidos (item 77 em 23/12). 2º teste da pergunta escrita na tela. | 24/12: quadro 1 reforçado com prejuízo visível (jogo congelando + medidor estourando), para ser o teste limpo da pergunta na tela. | 24/12 ~08:55: publicado no Instagram (media 17958761709341318), 35,2 s, visual bancada. Quadro 1: jogo com TRAVOU!, gráfico de tempo de quadro com picos vermelhos, '8,3 / 8 GB' (exemplo ilustrativo) e tanque CHEIA transbordando. Falas no tom engraçado ('tipo sofá na porta do banheiro'), 'Era isso' e 'que sobrou' saíram para caber; teste aos 14 s; VRAM só aos ~20 s. Pergunta 'TRAVA? SIM OU NÃO' escrita grande, parada ~1 s antes do loop. Voz Inworld 1.05 (pedido da tarefa). Legenda Remotion. Diretor OK (18 quadros conferidos; 'RAM DO PC' fica meio coberto pela legenda por ~2 s, aceito) | Juiz: revisão Gemini pulada: chave do Gemini ausente nesta execução; quadros conferidos à mão: APROVADO | CEO: sem trocas.",
+  "arquivo": "videos/53-fps-alto-travando.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/53-fps-alto-travando.mp4"
  },
  {
   "n": 24,
@@ -2024,11 +2026,11 @@
   "titulo_tela": "QUIZ DE PC 2",
   "youtube_titulo": "Quiz de PC nível 2: acerta as 3? 🔥 #shorts",
   "legenda": "Quiz de PC em 3 perguntas: XMP da RAM, LED 5V x 12V e CPU Fan Error. Comenta quantas você acertou! 🧠\n\nVídeo completo no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#shorts #pcgamer #quiz #hardware",
-  "status": "pendente",
-  "youtube": null,
+  "status": "publicado",
+  "youtube": "eBzuTTDidEQ",
   "arquivo": "videos/75-quiz-de-pc-2.mp4",
   "formato": "quiz",
-  "nota": "Quiz pronto no VISUAL NOVO, liberado pelo Diogo em 23/12: só subir no YouTube. Não produzir de novo.",
+  "nota": "Quiz pronto no VISUAL NOVO, liberado pelo Diogo em 23/12: só subir no YouTube. Não produzir de novo. | 24/12 ~08:55: publicado no YouTube (eBzuTTDidEQ, público, categoria 28) pela rotina; vídeo pronto, não refeito.",
   "dia": "Qui"
  },
  {
