@@ -151,7 +151,7 @@ export function render(g, t) {
     }
     if (i >= 0 && !end && (vis.tipo === 'peca' || vis.tipo === 'sag')) { const P3 = PART[vis.peca] || PART.gpu, pulse = .5 + .5 * Math.sin(t * 6);
       const a0 = seg(t, L[q.ask] + .6, L[q.ask] + 1.2); glow(g, ...iso.P(...P3), iso.cam.k * 1.4, r > 0 ? 'rgba(94,154,74,A)' : 'rgba(255,210,31,A)', a0 * (r > 0 ? .75 : .35 + .25 * pulse));
-      if (r > 0 && vis.rotulo) pin(iso, ...P3, { title: vis.rotulo, ts: 46, dir: P3[0] > 3.5 ? 1 : -1, up: 120, len: 40, dot: C.ok, a: 1, fade: r });
+      if (r > 0 && vis.rotulo) pin(iso, ...P3, { title: vis.rotulo, ts: 46, dir: P3[0] > 3.5 ? 1 : -1, up: P3[2] > ZB + 5 ? 10 : 60, len: 90, dot: C.ok, a: 1, fade: r });
     }
   }
   const ia = seg(t, .2, .6) * (1 - seg(t, L[Q[0].ask] - .4, L[Q[0].ask] - .1));
