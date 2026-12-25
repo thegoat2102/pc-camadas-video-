@@ -33,10 +33,11 @@ export const Legenda: React.FC<Props> = ({ video, props }) => {
     <AbsoluteFill>
       <OffthreadVideo src={staticFile(video)} muted />
       {gp && data && (
-        <div style={{ position: "absolute", top: gp.y ?? data.y, left: 60, right: 60, display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: 30, rowGap: 0,
+        <div style={{ position: "absolute", top: gp.y ?? data.y, left: 60, right: 60, display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: 36, rowGap: 0,
           transform: `translateY(-50%) scale(${0.85 + 0.15 * pop})`, opacity: Math.min(1, pop * 1.5) }}>
           {gp.words.map((w, i) => {
-            const on = t >= w.a - 0.03 && t < w.b + 0.05;
+            const nx = gp.words[i + 1];
+            const on = t >= w.a - 0.03 && t < Math.min(w.b + 0.05, nx ? nx.a - 0.03 : 1e9);
             return <span key={i} style={{ fontFamily: "InterB", fontSize: 84, lineHeight: 1.1, textTransform: "uppercase",
               color: w.kw || on ? YEL : "#FFFFFF", WebkitTextStroke: `10px ${INK}`, paintOrder: "stroke fill",
               textShadow: "0 6px 0 rgba(0,0,0,.35)", display: "inline-block", padding: "0 4px", transform: on ? "scale(1.1)" : "none" }}>{w.s}</span>;
