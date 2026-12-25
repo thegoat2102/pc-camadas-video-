@@ -4,11 +4,11 @@ import { C, camK, setCam, CASE, drawCase, caseShadow, along3, dot, glow, panel, 
 
 const W = 1080, H = 1920;
 export let DUR = 70;
-let L = {}, D = {}, Q = [], END = 'l08', VB = false;
+let L = {}, D = {}, Q = [], END = 'l08', VB = false, QX = {};
 export async function load() {
   L = await (await fetch('voices/L.json')).json(); DUR = L.DUR; delete L.DUR;
   D = await (await fetch('voices/dur.json')).json();
-  const QZ = await (await fetch('quiz.json')).json(); VB = QZ.visual === 'bancada';
+  const QZ = await (await fetch('quiz.json')).json(); VB = QZ.visual === 'bancada'; QX = QZ;
   Q = QZ.perguntas.map((p, k) => ({ ask: 'l' + String(2 + 2 * k).padStart(2, '0'), ans: 'l' + String(3 + 2 * k).padStart(2, '0'), q: p.tela, op: p.opcoes, ok: p.certa, vis: p.visual || { tipo: 'peca', peca: 'gpu' } }));
   END = 'l' + String(2 + 2 * Q.length).padStart(2, '0');
 }
@@ -58,8 +58,8 @@ function board(iso, t, r) { // motherboard with 4 DIMM slots; sticks drop into 2
 function topBar(g, i, a) {
   if (a <= 0) return; g.save(); g.globalAlpha = a;
   g.beginPath(); g.roundRect(70, 90, 940, 92, 46); g.fillStyle = PAL.ink; g.fill();
-  haloText(g, 'QUIZ PC EM CAMADAS', 120, 150, { font: `700 38px ${FONT}`, color: '#FFD21F', halo: false, track: 3 });
-  if (i >= 0) haloText(g, `${i + 1}/${Q.length}`, 960, 150, { font: `700 42px ${FONT}`, color: '#FFFFFF', halo: false, align: 'right' });
+  haloText(g, QX.selo || 'QUIZ PC EM CAMADAS', 120, 150, { font: `700 38px ${FONT}`, color: '#FFD21F', halo: false, track: 3 });
+  if (i >= 0 && Q.length > 1) haloText(g, `${i + 1}/${Q.length}`, 960, 150, { font: `700 42px ${FONT}`, color: '#FFFFFF', halo: false, align: 'right' });
   g.restore();
 }
 function question(g, q, a) {
@@ -95,6 +95,11 @@ function countdown(g, q, t) {
 function scoreCard(g, t, a) {
   if (a <= 0) return; g.save(); g.globalAlpha = a * (VB ? .75 : 1); g.fillStyle = VB ? '#1E2127' : PAL.bg; g.fillRect(0, 200, W, H); g.restore();
   panel(g, 110, 420, 860, 640, a); g.save(); g.globalAlpha = a;
+  if (QX.fim_tela) { const [l1, l2, l3] = QX.fim_tela;
+    haloText(g, l1, W / 2, 580, { font: `700 ${Math.min(80, Math.floor(1500 / l1.length))}px ${FONT}`, align: 'center', halo: false });
+    haloText(g, l2, W / 2, 690, { font: `700 ${Math.min(96, Math.floor(1500 / l2.length))}px ${FONT}`, align: 'center', color: C.hot, halo: false });
+    if (l3) haloText(g, l3, W / 2, 830, { font: `700 ${Math.min(120, Math.floor(1400 / l3.length))}px ${FONT}`, align: 'center', color: C.cool, halo: false });
+    haloText(g, 'COMENTA O NÚMERO', W / 2, 990, { font: `700 48px ${FONT}`, align: 'center', color: C.cool, halo: false, track: 2 }); g.restore(); return; }
   haloText(g, 'QUANTAS VOCÊ', W / 2, 560, { font: `700 72px ${FONT}`, align: 'center', halo: false });
   haloText(g, 'ACERTOU?', W / 2, 650, { font: `700 84px ${FONT}`, align: 'center', color: C.hot, halo: false });
   Array.from({ length: Q.length + 1 }, (_, k) => String(k)).forEach((s, k) => { const r = eo(seg(t, L[END] + .4 + k * .18, L[END] + .75 + k * .18)), x = W / 2 + (k - Q.length / 2) * 197; if (r <= 0) return;
@@ -155,8 +160,8 @@ export function render(g, t) {
     }
   }
   const ia = seg(t, .2, .6) * (1 - seg(t, L[Q[0].ask] - .4, L[Q[0].ask] - .1));
-  if (ia > 0) { g.save(); g.globalAlpha = ia; haloText(g, 'QUIZ DE PC', W / 2, 300, { font: `700 120px ${FONT}`, align: 'center', color: C.hot, hw: 14 });
-    haloText(g, `${Q.length} PERGUNTAS. ACERTA TODAS?`, W / 2, 375, { font: `700 54px ${FONT}`, align: 'center', hw: 10 }); g.restore(); }
+  if (ia > 0) { g.save(); g.globalAlpha = ia; const T1 = QX.titulo || 'QUIZ DE PC'; haloText(g, T1, W / 2, 300, { font: `700 ${Math.min(120, Math.floor(1450 / T1.length))}px ${FONT}`, align: 'center', color: C.hot, hw: 14 });
+    const T2 = QX.subtitulo || `${Q.length} PERGUNTAS. ACERTA TODAS?`; haloText(g, T2, W / 2, 375, { font: `700 ${Math.min(54, Math.floor(1300 / T2.length))}px ${FONT}`, align: 'center', hw: 10 }); g.restore(); }
   topBar(g, end ? -1 : i, seg(t, .1, .5));
   if (i >= 0 && !end) {
     const nxt = Q[i + 1] ? L[Q[i + 1].ask] : L[END], qa = seg(t, L[q.ask] - .1, L[q.ask] + .3) * (1 - seg(t, nxt - .4, nxt - .1));
