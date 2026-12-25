@@ -204,3 +204,8 @@ Ordem da noite de sex 25/12 (Orion 25/12): 1. ⭐ corte do 53 (VRAM, não saiu e
   Comentário para fixar (Instagram): `Quantos slots usados aparecem aí: 1 ou 2? Comenta só o número.`
   Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/51-um-pente-ou-dois.mp4
   Ordem da noite (ROTINA 25/12): 1. corte do 53; 2. corte do 50; 3. este corte do 51; depois o corte do 24 (17:30).
+
+- [ ] Sex 25/12 13:00 · 95°C e não derrete? (item 79) · versão do Instagram no ar desde 25/12 13:00 (media 18105717053675567)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/79-cpu-95-graus-tiktok.mp4
+  Título: `95°C e não derrete? 🔥`
+  Legenda: `Seu processador a 95°C e não derrete 🔥 Por quê? Camada por camada. E o seu, chega a quantos graus? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #cpu #curiosidades`
