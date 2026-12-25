@@ -20,5 +20,5 @@ python3 -c "import json;p='public/props.json';d=json.load(open(p));d['y']=1720;[
 rm -f out/leg.mp4
 npx remotion render Legenda out/leg.mp4 --log=error --concurrency=1 --offthreadvideo-cache-size-in-bytes=400000000
 python3 -c "import json,subprocess,sys;d=json.load(open('public/props.json'))['dur'];v=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','out/leg.mp4']));sys.exit(0 if abs(v-d)<.5 else 'legenda incompleta: %.1f de %.1f s'%(v,d))"
-ffmpeg -loglevel error -y -i out/leg.mp4 -i "$P/out/mix.wav" -map 0:v -map 1:a -c:v libx264 -crf 23 -preset veryfast -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k -shortest -movflags +faststart "$OUT"
+ffmpeg -nostdin -loglevel error -y -i out/leg.mp4 -i "$P/out/mix.wav" -map 0:v -map 1:a -c:v libx264 -crf 23 -preset veryfast -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k -shortest -movflags +faststart "$OUT"
 echo "ok $OUT"
