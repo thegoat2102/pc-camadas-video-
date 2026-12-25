@@ -398,3 +398,9 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 - Item 79 (13:00): "95°C e não derrete?", Instagram + corte TikTok, visual novo. Publicado por tarefa de execução única às 13:00.
 - Item 80 (17:00): "Por que a RAM esquece tudo quando desliga?", mesmo formato. Publicado por tarefa de execução única às 17:00.
 - Item 24 foi para 01/01 08:30.
+
+## Fim de semana 26-27/12 (Diogo fora de sexta à noite até domingo)
+- YouTube: 1 quiz DIFÍCIL por dia às 09:30 (itens 88 e 89), no lugar do vídeo longo. Um comentário pediu quiz mais difícil.
+- Instagram: item 81 (PS2) sábado 08:30, mais 3 Reels por dia (sáb e dom 12:00, 15:00 e 18:30; itens 82 a 87), em "mito ou verdade" de 1 pergunta no modelo-quiz com visual bancada. Os cortes do TikTok entram na fila do TIKTOK.md.
+- Status "agendado" = vídeo pronto que só a tarefa "Fim de semana 26-27/12" publica. A rotina de produção não pega esses itens.
+- Questionador: o IG ganha um formato novo (quiz de 1 pergunta) sem teste. Comparar no relatório do Orion de segunda contra os Reels normais antes de repetir.
