@@ -2165,15 +2165,15 @@
  },
  {
   "n": 81,
-  "data": null,
-  "dia": null,
-  "hora": null,
+  "data": "2026-12-26",
+  "dia": "Sáb",
+  "hora": "08:30",
   "tema": null,
   "titulo_tela": "TRAVANDO NUM JOGO DE PS2?",
   "falas": null,
   "legenda": "Meu PC roda jogo novo, mas travava num jogo de PS2 🎮\nNo PCSX2 a velocidade caía pra menos de 40%. A placa de vídeo quase parada: emulador de PS2 é trabalho de processador, e o meu é um i3 de 4ª geração, com 2 núcleos.\n\nO que eu fiz:\n1. Liguei o MTVU (divide o trabalho entre os núcleos)\n2. Renderizador em Vulkan\n3. Windows no plano Alto desempenho\n\nResultado: 100% da velocidade, sem gastar nada. Cada jogo reage diferente, então testa um ajuste por vez.\n\nQual jogo de PS2 trava no seu PC? Comenta o nome 👇\n\n#pcgamer #ps2 #pcsx2 #emulador #pcfraco",
   "youtube_titulo": "Meu PC travava num jogo de PS2. 2 ajustes e foi pra 100% #shorts",
-  "status": "aguardando aprovação",
+  "status": "pendente",
   "instagram": null,
   "youtube": null,
   "arquivo": "videos/81-ps2-travando.mp4",
@@ -2183,6 +2183,6 @@
   "arquivo_tiktok": "videos/81-ps2-travando-tiktok.mp4",
   "formato": "caso_real",
   "origem": "Teste real do Diogo em 25/12 (gravação de tela do PCSX2)",
-  "nota": "Gameplay real sem áudio. Números da barra do PCSX2: velocidade 62-79% com quedas a 28%, GPU 8-23%; depois 100% (VPS 50). Questionador: os 100% apareceram antes da troca pra Vulkan, então o vídeo não diz que o Vulkan resolveu sozinho; o ajuste de ciclos 300% ficou fora porque muda de jogo pra jogo. Falta o Diogo confirmar que ligou o MTVU e o Alto desempenho, e dar o sim e o horário."
+  "nota": "Gameplay real sem áudio. Números da barra do PCSX2: velocidade 62-79% com quedas a 28%, GPU 8-23%; depois 100% (VPS 50). Questionador: os 100% apareceram antes da troca pra Vulkan, então o vídeo não diz que o Vulkan resolveu sozinho; o ajuste de ciclos 300% ficou fora porque muda de jogo pra jogo. Diogo confirmou em 25/12 que ligou o MTVU e o Alto desempenho, e aprovou a publicação para 26/12 08:30 (tarefa de execução única)."
  }
 ]
