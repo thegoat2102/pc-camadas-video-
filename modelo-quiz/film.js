@@ -96,9 +96,9 @@ function scoreCard(g, t, a) {
   if (a <= 0) return; g.save(); g.globalAlpha = a * (VB ? .75 : 1); g.fillStyle = VB ? '#1E2127' : PAL.bg; g.fillRect(0, 200, W, H); g.restore();
   panel(g, 110, 420, 860, 640, a); g.save(); g.globalAlpha = a;
   if (QX.fim_tela) { const [l1, l2, l3] = QX.fim_tela;
-    haloText(g, l1, W / 2, 580, { font: `700 ${Math.min(80, Math.floor(1500 / l1.length))}px ${FONT}`, align: 'center', halo: false });
-    haloText(g, l2, W / 2, 690, { font: `700 ${Math.min(96, Math.floor(1500 / l2.length))}px ${FONT}`, align: 'center', color: C.hot, halo: false });
-    if (l3) haloText(g, l3, W / 2, 830, { font: `700 ${Math.min(120, Math.floor(1400 / l3.length))}px ${FONT}`, align: 'center', color: C.cool, halo: false });
+    haloText(g, l1, W / 2, 580, { font: `700 ${Math.min(76, Math.floor(1250 / l1.length))}px ${FONT}`, align: 'center', halo: false });
+    haloText(g, l2, W / 2, 690, { font: `700 ${Math.min(90, Math.floor(1250 / l2.length))}px ${FONT}`, align: 'center', color: C.hot, halo: false });
+    if (l3) haloText(g, l3, W / 2, 830, { font: `700 ${Math.min(100, Math.floor(1150 / l3.length))}px ${FONT}`, align: 'center', color: C.cool, halo: false });
     haloText(g, 'COMENTA O NÚMERO', W / 2, 990, { font: `700 48px ${FONT}`, align: 'center', color: C.cool, halo: false, track: 2 }); g.restore(); return; }
   haloText(g, 'QUANTAS VOCÊ', W / 2, 560, { font: `700 72px ${FONT}`, align: 'center', halo: false });
   haloText(g, 'ACERTOU?', W / 2, 650, { font: `700 84px ${FONT}`, align: 'center', color: C.hot, halo: false });
