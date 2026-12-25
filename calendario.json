@@ -2047,12 +2047,13 @@
   "titulo_tela": "QUIZ DE PC 3",
   "youtube_titulo": "Quiz de PC nível 3: acerta as 3? 🔥 #shorts",
   "legenda": "Quiz de PC em 3 perguntas: tomada, i3 x i7 antigo e placa entortando. Comenta quantas você acertou! 🧠\n\nVídeo completo no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#shorts #pcgamer #quiz #hardware",
-  "status": "pendente",
-  "youtube": null,
+  "status": "publicado",
+  "youtube": "cqIuiqbqjOg",
   "arquivo": "videos/76-quiz-de-pc-3.mp4",
   "formato": "quiz",
-  "nota": "Quiz pronto no VISUAL NOVO, liberado pelo Diogo em 23/12: só subir no YouTube. Não produzir de novo.",
-  "dia": "Sex"
+  "nota": "Quiz pronto no VISUAL NOVO, liberado pelo Diogo em 23/12: só subir no YouTube. Não produzir de novo. | 25/12 08:1x: publicado no YouTube (cqIuiqbqjOg, público), vídeo pronto, sem re-render.",
+  "dia": "Sex",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/76-quiz-de-pc-3.mp4"
  },
  {
   "n": 77,
