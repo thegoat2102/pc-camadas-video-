@@ -194,3 +194,13 @@ Se sobrar janela, um atrasado por noite, nesta ordem: 40 (SSD, o que mais cresce
   Ordem da noite: 1. corte do 53 (08:30); 2. este; se sobrar janela, o atrasado 40.
 
 Ordem da noite de sex 25/12 (Orion 25/12): 1. ⭐ corte do 53 (VRAM, não saiu em 24/12); 2. corte do 50 (cabo PCIe x EPS, o menor skip da conta no Instagram); depois os cortes do dia (51 e 24), na ordem em que entrarem na fila. Atrasados 40, 44 e 41: um por noite, se sobrar janela.
+
+## Sexta 25/12
+- [ ] Sex 25/12 08:30 · ⭐ 1 pente ou 2 (dual channel), VERSÃO DO TIKTOK com gancho próprio (item 51, 47,0 s) · janela NOITE 25/12 (17:40–22:00) · erro prático, confere sem abrir o PC · versão do Instagram no ar desde 25/12 por volta das 08:33 (media 17959125240339593)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/51-um-pente-ou-dois-tiktok.mp4
+  Título: `Um pente de 16 GB não é igual a dois de 8 😳`
+  Legenda: `Um pente de 16 GB não é igual a dois de 8 😳 Com um pente só, metade da estrada da memória fica interditada. Confere no Gerenciador de Tarefas: Desempenho, Memória, Slots usados. Quantos pentes tem no seu PC? Comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #memoriaram #dualchannel #pcgamer #pcemcamadas`
+  Comentário para fixar (TikTok): `Quantos pentes de memória tem no seu PC? Comenta só o número.`
+  Comentário para fixar (Instagram): `Quantos slots usados aparecem aí: 1 ou 2? Comenta só o número.`
+  Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/51-um-pente-ou-dois.mp4
+  Ordem da noite (ROTINA 25/12): 1. corte do 53; 2. corte do 50; 3. este corte do 51; depois o corte do 24 (17:30).
