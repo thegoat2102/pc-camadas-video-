@@ -666,9 +666,9 @@
  },
  {
   "n": 24,
-  "data": "2026-12-25",
+  "data": "2027-01-01",
   "dia": "Sex",
-  "hora": "17:30",
+  "hora": "08:30",
   "tema": "Núcleos da placa de vídeo",
   "titulo_tela": "POR QUE A GPU TEM MIL NÚCLEOS",
   "falas": [
@@ -684,7 +684,8 @@
   "instagram": null,
   "youtube": null,
   "canal": "instagram_tiktok",
-  "origem": "Reserva (curiosidade). 19/12: vira o CONTROLE da semana de 21 a 25/12 (1 curiosidade por semana). Não aplique a fórmula nem promessa de próximo tema; compare com o item 42 (controle anterior)."
+  "origem": "Reserva (curiosidade). 19/12: vira o CONTROLE da semana de 21 a 25/12 (1 curiosidade por semana). Não aplique a fórmula nem promessa de próximo tema; compare com o item 42 (controle anterior).",
+  "nota": " | 25/12: movido para 01/01 08:30; 25/12 tem as curiosidades às 13:00 e 17:00 (pedido do Diogo)."
  },
  {
   "n": 54,
@@ -2117,5 +2118,49 @@
   "status": "pendente",
   "instagram": null,
   "youtube": null
+ },
+ {
+  "n": 79,
+  "data": "2026-12-25",
+  "dia": "Sex",
+  "hora": "13:00",
+  "tema": null,
+  "titulo_tela": "95°C E NÃO DERRETE?",
+  "falas": null,
+  "legenda": "Seu processador chega a 95°C e não derrete 🔥\nO silício só derrete acima de 1.400°C, e a AMD projetou os Ryzen 7000 pra trabalhar a 95°C. Camada por camada: chip, tampa de metal, pasta térmica e cooler. E se chegar no limite, ele baixa o clock sozinho (o freio de emergência). O limite muda de modelo pra modelo: confere o do seu.\n\nE o seu, chega a quantos graus jogando? Comenta só o número 👇\n\nVídeo completo no link da bio.\n\n#pcgamer #processador #temperatura #hardware #curiosidades",
+  "youtube_titulo": "Por que seu processador não derrete a 95°C? 🔥 #shorts",
+  "status": "pendente",
+  "instagram": null,
+  "youtube": "não sobe (frente Instagram + TikTok)",
+  "arquivo": "videos/79-cpu-95-graus.mp4",
+  "link": null,
+  "canal": "instagram_tiktok",
+  "legenda_tiktok": "Seu processador a 95°C e não derrete 🔥 Por quê? Camada por camada. E o seu, chega a quantos graus? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #cpu #curiosidades",
+  "arquivo_tiktok": "videos/79-cpu-95-graus-tiktok.mp4",
+  "formato": "curiosidade_impossivel",
+  "origem": "Reel @cienciacomrtr (3,2 mi) via Orion 25/12; pedido do Diogo",
+  "nota": "Vídeo PRONTO (visual novo, formato curiosidade impossível): só publicar no Instagram às 13:00 (tarefa de execução única) e pôr o corte do TikTok na fila."
+ },
+ {
+  "n": 80,
+  "data": "2026-12-25",
+  "dia": "Sex",
+  "hora": "17:00",
+  "tema": null,
+  "titulo_tela": "RAM ESQUECE TUDO?",
+  "falas": null,
+  "legenda": "(a definir)",
+  "youtube_titulo": "Por que a RAM esquece tudo quando desliga? 🧠 #shorts",
+  "status": "pendente",
+  "instagram": null,
+  "youtube": "não sobe (frente Instagram + TikTok)",
+  "arquivo": "videos/80-ram-esquece.mp4",
+  "link": null,
+  "canal": "instagram_tiktok",
+  "legenda_tiktok": "(a definir)",
+  "arquivo_tiktok": "videos/80-ram-esquece-tiktok.mp4",
+  "formato": "curiosidade_impossivel",
+  "origem": "Reel @cienciacomrtr (3,2 mi) via Orion 25/12; pedido do Diogo",
+  "nota": "Vídeo em produção (curiosidade impossível). Publicar às 17:00 pela tarefa de execução única."
  }
 ]

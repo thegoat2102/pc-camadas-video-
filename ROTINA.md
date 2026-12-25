@@ -385,3 +385,16 @@ Papel novo da equipe, guia em `NEGOCIADOR.md`: escreve as mensagens para as loja
 - Formato "curiosidade impossível" guardado em GANCHOS.md (entradas de 25/12), EM TESTE. Não troca a fila nem o controle (item 18) sem roteiro do Orion ou ok do Diogo.
 - TikTok hoje à noite (sex 25/12): 1. corte do 53 (não saiu em 24/12); 2. corte do 50; depois os cortes do dia (51 e 24); atrasados 40, 44, 41, um por noite.
 - Quiz 76 (hoje, YouTube): o Diogo liberou 75 e 76 na noite de 23/12 (seção "Veredito do Diogo"); o Orion ainda não tem esse registro e foi avisado.
+
+## Questionador (Diogo, 25/12)
+Papel novo da equipe: questiona o próprio Ultron. Antes de fechar qualquer ideia, opinião, roteiro, vídeo ou decisão, ele responde 3 perguntas, por escrito, curtas:
+1. O que está errado ou fraco aqui? (fato sem fonte, gancho morno, visual confuso, decisão por costume)
+2. O que dá para mudar para ficar melhor? (uma troca concreta)
+3. Qual seria o jeito oposto de fazer? (a alternativa que o Ultron não escolheria por hábito)
+Se alguma resposta mostrar um erro real, corrige antes de publicar. Registre na nota do item: "Questionador: <1 linha>".
+Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Diretor → Juiz → CEO.
+
+## 25/12: curiosidade impossível (pedido do Diogo)
+- Item 79 (13:00): "95°C e não derrete?", Instagram + corte TikTok, visual novo. Publicado por tarefa de execução única às 13:00.
+- Item 80 (17:00): "Por que a RAM esquece tudo quando desliga?", mesmo formato. Publicado por tarefa de execução única às 17:00.
+- Item 24 foi para 01/01 08:30.
