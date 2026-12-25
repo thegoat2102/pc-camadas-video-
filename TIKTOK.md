@@ -209,3 +209,8 @@ Ordem da noite de sex 25/12 (Orion 25/12): 1. ⭐ corte do 53 (VRAM, não saiu e
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/79-cpu-95-graus-tiktok.mp4
   Título: `95°C e não derrete? 🔥`
   Legenda: `Seu processador a 95°C e não derrete 🔥 Por quê? Camada por camada. E o seu, chega a quantos graus? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #cpu #curiosidades`
+
+- [ ] Sex 25/12 17:00 · RAM esquece tudo? (item 80) · versão do Instagram no ar desde 25/12 17:00 (media 18208584391379727)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/80-ram-esquece-tiktok.mp4
+  Título: `RAM ESQUECE TUDO?`
+  Legenda: `Sua RAM esquece tudo se ninguém lembrar ela 🧠 Refresh a cada 64 ms! Já perdeu trabalho numa queda de luz? Comenta! Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #ram #curiosidades`
