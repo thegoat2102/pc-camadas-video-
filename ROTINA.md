@@ -374,3 +374,14 @@ Papel novo da equipe, guia em `NEGOCIADOR.md`: escreve as mensagens para as loja
 - Quiz 75/76: o Diogo aprovou na noite de 23/12 (seção "Veredito do Diogo"); seguem 24/12 e 25/12.
 - Comentário "e quando não tem haste?" (ventoinha): candidato à série "Respondendo comentário" (teste da folha como resposta). Não entra antes de 04/01,
   para não juntar com os itens 73 (fan, 30/12) e 78 (temperatura, 01/01).
+
+## Ajustes de 25/12 (métricas do Orion)
+- Pergunta final = CONTAGEM ou número do próprio PC (1 número de resposta), na fala, escrita grande no último quadro e na 1ª linha da legenda.
+  Sim/não sozinho não volta (APRENDIZADOS 25/12, regra 3). Já aplicado nos itens 51 ("SLOTS USADOS: 1 OU 2?") e 55 ("O SEU: 60 OU 144?").
+  Itens 54, 56, 68, 73 e 78 já pedem número. O item 69 ("passou ou travou?") fica como está: é teste binário físico.
+- Antes do render, confira: tema com "dois iguais, um errado" mostra os dois lado a lado e o dano acontecendo no 1º segundo? Item de ajuste nomeia a objeção
+  ("sem abrir o PC", "sem trocar de monitor") antes da técnica?
+- Item 24 (hoje 17:30) segue CONTROLE limpo, sem mudança: mexer na pergunta tiraria o valor de comparação.
+- Formato "curiosidade impossível" guardado em GANCHOS.md (entradas de 25/12), EM TESTE. Não troca a fila nem o controle (item 18) sem roteiro do Orion ou ok do Diogo.
+- TikTok hoje à noite (sex 25/12): 1. corte do 53 (não saiu em 24/12); 2. corte do 50; depois os cortes do dia (51 e 24); atrasados 40, 44, 41, um por noite.
+- Quiz 76 (hoje, YouTube): o Diogo liberou 75 e 76 na noite de 23/12 (seção "Veredito do Diogo"); o Orion ainda não tem esse registro e foi avisado.

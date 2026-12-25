@@ -192,3 +192,5 @@ Se sobrar janela, um atrasado por noite, nesta ordem: 40 (SSD, o que mais cresce
   Comentário para fixar (Instagram): `Montou o PC sozinho ou mandou montar? Comenta uma palavra.`
   Se o corte do TikTok der problema, use a versão do Instagram: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/50-8-pinos-contra-8-pinos.mp4
   Ordem da noite: 1. corte do 53 (08:30); 2. este; se sobrar janela, o atrasado 40.
+
+Ordem da noite de sex 25/12 (Orion 25/12): 1. ⭐ corte do 53 (VRAM, não saiu em 24/12); 2. corte do 50 (cabo PCIe x EPS, o menor skip da conta no Instagram); depois os cortes do dia (51 e 24), na ordem em que entrarem na fila. Atrasados 40, 44 e 41: um por noite, se sobrar janela.

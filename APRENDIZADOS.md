@@ -2,6 +2,40 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-25 (sexta; coleta 05:21–05:27, America/Sao_Paulo)
+Números como vieram do Orion.
+- Instagram: 640 seguidores. Conta em 30 dias, até 24/12: 232.775 views (11.118 só em 24/12, 95% de não seguidores), 144.896 viewers, 4.249 likes,
+  79 comentários (nenhum novo), 1.146 compartilhamentos, 1.844 salvamentos, 109 reposts, 602 visitas ao perfil, 16 toques no link da bio.
+  - Ventoinha virada (item 43, 16/12): 146.198 views, 2.557 likes, 63 comentários, 804 compartilhamentos, 1.241 salvamentos, save rate 1,1%,
+    skip 35,4%, watch médio 15 s, 454 follows (17 dos 20 novos).
+  - Teste da folha (item 63, 20/12): 26.408 views, 385 likes, 7 comentários, 62 compartilhamentos, 203 salvamentos, save rate 0,9%, skip 33,7%, 21 follows.
+  - Segundo SSD (item 40, 21/12): 5.566 views, 100 likes, 13 compartilhamentos. Esfriando.
+  - Slot errado da RAM (item 77, 23/12): 1.542 views, 23 likes, 2 comentários, 3 salvamentos, save rate 0,2%, skip 39,3%, 1 follow.
+  - Cooler air ou water (item 49, 23/12): 911 views, 14 likes, 0 comentários, 4 salvamentos, save rate 0,5%, skip 53,4%.
+  - VRAM cheia (item 53, 24/12 08:29): 1.389 views em ~21 h, 17 likes, 0 comentários, 0 compartilhamentos, 13 salvamentos, save rate 1,0%,
+    skip 46,8%, watch médio 9 s, 0 follows.
+  - Cabo PCIe x EPS (item 50, 24/12 17:38): 2.636 views em ~12 h, 41 likes, 0 comentários, 3 compartilhamentos, 18 salvamentos, save rate 0,8%,
+    skip 27,3% (o MENOR da conta), watch médio 10 s, 1 follow.
+- YouTube (público): 16 inscritos, 12 vídeos (3 longos + 9 Shorts). Quiz item 75 (24/12): 1.361 views, 38 curtidas e 5 comentários em ~20 h
+  (Short mais visto do canal). Quiz 74: 1.194 views, 26 curtidas. Longo "7 erros" 332; "Gargalo" 13; "Todas as peças" 7. Short cabo da fonte 1.209.
+- TikTok (público): 4 seguidores, 107 curtidas no perfil, 20 vídeos. Corte do 53 não foi postado em 24/12; atrasados 40/44/41 também não.
+  Grade presa em 126–187 views (ARGB 187 teto).
+Comparação com 24/12: seguidores 620 → 640, conta em 30 dias 221.647 → 232.775 views, salvamentos 1.753 → 1.844, compartilhamentos 1.116 → 1.146,
+comentários 79 → 79, visitas ao perfil 560 → 602, link da bio 16 → 16; ventoinha 140.425 → 146.198 views, 1.185 → 1.241 salvamentos, 437 → 454 follows;
+folha 26.215 → 26.408; SSD 5.497 → 5.566; item 77 1.506 → 1.542; item 49 610 → 911 (skip 52,3% → 53,4%). YouTube inscritos 14 → 16. TikTok curtidas 106 → 107.
+Melhor vídeo do dia anterior (publicados em 24/12, views + salvamentos no Instagram): cabo PCIe x EPS (item 50), 2.636 + 18 = 2.654
+(item 53: 1.389 + 13 = 1.402), mesmo com 9 h a menos no ar. Não vai pro YouTube: a frente YouTube é o quiz (formato fixo).
+Leitura: erro físico com dano (ventoinha, folha, item 50) segura e salva; conceito sem vilão físico no quadro 1 pula mais (53: 46,8%; 49: 53,4%).
+5 reels seguidos sem comentário novo; no YouTube o quiz gera comentário (5 no item 75).
+Regras novas ou ajustadas:
+1. "Dois iguais, um queima": erro binário físico com os dois objetos lado a lado e o dano ACONTECENDO no quadro 1 (não explicado) = menor skip da conta
+   (item 50: 27,3%). Todo item da fila com esse par ganha esse quadro 1.
+2. Save rate alto com skip alto (item 53: 1,0% e 46,8%) = conteúdo bom, gancho fraco: corrigir só o quadro 1 (prejuízo visível no 1º segundo).
+3. Pergunta final de CONTAGEM ou de número do próprio PC ("quantos slots usados?", "em quanto tá o seu?"), resposta de 1 número, na fala, na tela
+   e na 1ª linha da legenda. Sim/não sozinho sai (0 comentários em 5 reels seguidos). Aplicado nos itens 51 e 55.
+4. Objeção nomeada no gancho nos itens de ajuste ("sem abrir o PC", "sem entrar na BIOS", "sem trocar de monitor"), antes da técnica. Aplicado no item 55.
+5. YouTube: quiz confirmado (74: 1.194; 75: 1.361 e 5 comentários). Manter dificuldade crescente e placar.
+
 ## 2026-12-24 (quinta; coleta 05:21–05:42, America/Sao_Paulo)
 Números como vieram do Orion.
 - Instagram: 620 seguidores. Conta em 30 dias, até 23/12: 221.647 views (10.216 só em 23/12), 136.358 viewers, 4.004 likes, 79 comentários,

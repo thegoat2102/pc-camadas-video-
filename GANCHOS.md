@@ -2,6 +2,26 @@
 
 Base: análise de concorrentes (CarterPCs, Branch Education, META PCs, Hall Of Tech, perfis brasileiros) em dez/2026.
 
+## Entradas de 25/12/2026 (métricas e referência do Orion)
+1. Erro binário físico "dois iguais, um queima": os dois objetos lado a lado e o dano acontecendo no quadro 1 = menor skip da conta
+   (item 50, cabo PCIe x EPS: skip 27,3%, save rate 0,8%, 2.636 views em ~12 h). Mesma família da ventoinha.
+2. Save alto + skip alto = corrigir o quadro 1, não o conteúdo (item 53: save rate 1,0%, skip 46,8%).
+3. Pergunta de CONTAGEM gera comentário; sim/não não gera (itens 49 e 53: 0 comentários; quiz 75 no YouTube: 5 comentários;
+   pesquisa: @mecefps "quantas armadilhas estavam ligadas no seu PC?", 661 comentários, números como vieram do Orion).
+4. Objeção nomeada no gancho ("sem BIOS", "sem abrir o PC", "sem trocar de monitor") antes da técnica (pesquisa: @vegasotimizacoes, 174.361 views).
+5. Série numerada com contagem total prometida no quadro 1 ("10 armadilhas — parte 5"). Só quando todas as partes já tiverem roteiro aprovado
+   (regra "Sem promessa de vídeo futuro" da ROTINA continua valendo).
+6. Formato CURIOSIDADE IMPOSSÍVEL (EM TESTE; referência mandada pelo Diogo via Orion: reel @cienciacomrtr sobre a Ponte Rio-Niterói,
+   3,2 milhões de plays numa conta de 36 mil seguidores, números como vieram do Orion):
+   1. Pergunta impossível no gancho, sobre uma peça ("como o processador não derrete a 95 graus?", "como o SSD guarda tudo sem parte móvel?",
+      "por que a RAM esquece tudo ao desligar?", "como a fonte segura o PC quando a luz pisca?").
+   2. Números concretos e verdadeiros no quadro 1 (com fonte; número não confirmado vira "exemplo ilustrativo" e sai da fala).
+   3. A camada invisível explicada em 3D, camada por camada.
+   4. Pergunta final de 1 palavra ou 1 número, escrita grande.
+   5. Sem promessa de "próxima peça impossível" falada enquanto não houver o próximo roteiro aprovado pelo Diogo.
+   Uso: candidato natural para a curiosidade semanal. O controle de cada semana continua sem fórmula; o primeiro teste deste formato entra
+   quando o Orion mandar o roteiro ou o Diogo escolher a vaga.
+
 ## O que os concorrentes que mais performam fazem
 - Pergunta sobre uma coisa concreta e nomeada ("What happened to the Steam machine??", "How Apple prevents burn in") — CarterPCs, 400 mil a 1,3 milhão de views por vídeo.
 - "Como funciona por dentro" + um número que surpreende ("The $200M Machine that Prints Microchips", "2 TB in such a TINY space") — Branch Education, milhões de views.
