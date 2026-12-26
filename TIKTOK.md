@@ -233,3 +233,8 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 
 - Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/83-ram-livre-tiktok.mp4
 - Legenda: RAM sobrando é sinal de PC rápido? 🧠 Mito! O Windows usa a memória livre como cache pra abrir os programas mais rápido. Fechar tudo não acelera nada. Quantos gigas de RAM o seu PC usa parado? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
+
+## 2026-12-26 18:30 — DOIS PENTES DE 8 GB RENDEM MAIS QUE UM DE 16?
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/84-dois-pentes-tiktok.mp4
+- Legenda: Dois pentes de 8 GB rendem mais que um de 16? 🔥 Verdade! Com dois pentes a placa liga o dual channel e a memória ganha o dobro de caminho. Na maioria das placas, vai no 2º e no 4º slot (confere no manual da sua). Quantos pentes de RAM tem no seu PC? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
