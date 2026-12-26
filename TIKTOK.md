@@ -218,3 +218,8 @@ Ordem da noite de sex 25/12 (Orion 25/12): 1. ⭐ corte do 53 (VRAM, não saiu e
 Coleta do Orion em 26/12 (05:24): grade do TikTok indisponível (CAPTCHA), não deu para confirmar o que saiu em 25/12. Marque [x] nos itens postados.
 Ordem sugerida das próximas noites: os cortes que ainda não saíram de 53, 50, 51, 79 e 80 (nesta ordem), depois os do fim de semana;
 atrasados 40, 44 e 41, um por noite, se sobrar janela.
+
+- [ ] Sáb 26/12 08:30 · Travando num jogo de PS2? (item 81) · versão do Instagram no ar desde 26/12 08:30 (media 18141334063662340)
+  Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/81-ps2-travando-tiktok.mp4
+  Título: `Travando num jogo de PS2? 🎮`
+  Legenda: `Meu PC travava num jogo de PS2 🎮 2 ajustes no PCSX2 e foi de menos de 40% pra 100% da velocidade. Qual jogo trava no seu? Comenta! Procura PC em Camadas no YouTube pro vídeo completo. #pcsx2 #ps2 #pcfraco`
