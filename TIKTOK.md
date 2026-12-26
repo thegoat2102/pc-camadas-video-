@@ -223,3 +223,8 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/81-ps2-travando-tiktok.mp4
   Título: `Travando num jogo de PS2? 🎮`
   Legenda: `Meu PC travava num jogo de PS2 🎮 2 ajustes no PCSX2 e foi de menos de 40% pra 100% da velocidade. Qual jogo trava no seu? Comenta! Procura PC em Camadas no YouTube pro vídeo completo. #pcsx2 #ps2 #pcfraco`
+
+## 2026-12-26 12:00 — PLACA DE VÍDEO NOVA SEMPRE DÁ MAIS FPS?
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/82-gpu-nova-fps-tiktok.mp4
+- Legenda: Placa de vídeo nova sempre dá mais FPS? 🎮 Depende! Se o processador for fraco, ele vira gargalo e a placa fica esperando. Quantos núcleos tem o seu processador? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
