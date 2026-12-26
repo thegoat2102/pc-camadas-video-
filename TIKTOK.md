@@ -228,3 +228,8 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 
 - Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/82-gpu-nova-fps-tiktok.mp4
 - Legenda: Placa de vídeo nova sempre dá mais FPS? 🎮 Depende! Se o processador for fraco, ele vira gargalo e a placa fica esperando. Quantos núcleos tem o seu processador? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
+
+## 2026-12-26 15:00 — RAM SOBRANDO É SINAL DE PC RÁPIDO?
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/83-ram-livre-tiktok.mp4
+- Legenda: RAM sobrando é sinal de PC rápido? 🧠 Mito! O Windows usa a memória livre como cache pra abrir os programas mais rápido. Fechar tudo não acelera nada. Quantos gigas de RAM o seu PC usa parado? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
