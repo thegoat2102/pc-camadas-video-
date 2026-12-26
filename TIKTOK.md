@@ -214,3 +214,7 @@ Ordem da noite de sex 25/12 (Orion 25/12): 1. ⭐ corte do 53 (VRAM, não saiu e
   Link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/80-ram-esquece-tiktok.mp4
   Título: `RAM ESQUECE TUDO?`
   Legenda: `Sua RAM esquece tudo se ninguém lembrar ela 🧠 Refresh a cada 64 ms! Já perdeu trabalho numa queda de luz? Comenta! Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #ram #curiosidades`
+
+Coleta do Orion em 26/12 (05:24): grade do TikTok indisponível (CAPTCHA), não deu para confirmar o que saiu em 25/12. Marque [x] nos itens postados.
+Ordem sugerida das próximas noites: os cortes que ainda não saíram de 53, 50, 51, 79 e 80 (nesta ordem), depois os do fim de semana;
+atrasados 40, 44 e 41, um por noite, se sobrar janela.

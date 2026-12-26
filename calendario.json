@@ -666,8 +666,8 @@
  },
  {
   "n": 24,
-  "data": "2027-01-01",
-  "dia": "Sex",
+  "data": "2027-01-04",
+  "dia": "Seg",
   "hora": "08:30",
   "tema": "Núcleos da placa de vídeo",
   "titulo_tela": "POR QUE A GPU TEM MIL NÚCLEOS",
@@ -685,7 +685,7 @@
   "youtube": null,
   "canal": "instagram_tiktok",
   "origem": "Reserva (curiosidade). 19/12: vira o CONTROLE da semana de 21 a 25/12 (1 curiosidade por semana). Não aplique a fórmula nem promessa de próximo tema; compare com o item 42 (controle anterior).",
-  "nota": " | 25/12: movido para 01/01 08:30; 25/12 tem as curiosidades às 13:00 e 17:00 (pedido do Diogo)."
+  "nota": " | 25/12: movido para 01/01 08:30; 25/12 tem as curiosidades às 13:00 e 17:00 (pedido do Diogo). | 26/12 (Orion): CONTROLE da semana de 04/01, sem mudança no roteiro. Saiu de sex 01/01 08:30 porque ficaria colado no item 18 (qui 31/12 17:30, controle da semana de 28/12, CPU por dentro): duas curiosidades de peça por dentro em dias seguidos e dois controles na mesma semana."
  },
  {
   "n": 54,
@@ -1152,7 +1152,8 @@
   "instagram": null,
   "youtube": null,
   "canal": "instagram_tiktok",
-  "origem": "Reserva (curiosidade). 20/12: vira o CONTROLE da semana de 28/12 a 01/01 (1 curiosidade por semana). Não aplique a fórmula; compare com os itens 42 e 24."
+  "origem": "Reserva (curiosidade). 20/12: vira o CONTROLE da semana de 28/12 a 01/01 (1 curiosidade por semana). Não aplique a fórmula; compare com os itens 42 e 24.",
+  "nota": " | 26/12: segue CONTROLE da semana de 28/12 (único da semana)."
  },
  {
   "n": 19,

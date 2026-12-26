@@ -155,6 +155,19 @@ Sinal de 21/12: folha 25.110 views (+9.600 num dia), skip caiu para 33,6%. Segue
   "Windows reserva 20% do processador" 90,6 mil). Para nós: só número que o vídeo prova; senão "exemplo ilustrativo" e fora da fala.
 - (e) Culpa transferida ("sua mira ruim pode ser o Windows") e lista salvável com "SALVA ESSE VÍDEO" no próprio quadro: formatos do TikTok de 24/12 para o corte próprio.
 
+### Entradas de 26/12/2026 (métricas e virais do Orion)
+- (a) Erro físico binário + dano imediato + autodiagnóstico em 5 s = menor skip, maior save e follow (ventoinha: skip 35,1%, 466 follows;
+  item 50: skip 26,7%, o menor da conta, 31 salvamentos).
+- (b) Curiosidade impossível SÓ com autodiagnóstico/número do próprio caso: item 79 (CPU 95°C) watch 16 s e 2 comentários; item 80 (RAM esquece,
+  curiosidade pura) watch 10 s, 0 comentários, 0 follows. Complementa a entrada 6 de 25/12.
+- (c) Pergunta de contagem não salva tema repetido sem vilão novo: item 51 (RAM/slot pela 3ª vez) save rate 0,2%, igual ao item 77.
+- (d) Quiz no YouTube é o formato que gera comentário: 5 + 5 + 5 nos níveis 1 a 3.
+- (e) Pesquisa de 26/12 (números como vieram do Orion): vilão Windows/processo com nome comendo RAM/FPS (@mero.sys "o Windows está segurando
+  o desempenho", 1.552.499 views e 394 comentários; @metapcsonline widget de clima comendo RAM, 436.111; @vegasotimizacoes "quem é o Sherex do teu PC?",
+  118.206); comparação em camadas dos mesmos 32 GB em 1x32, 2x16 e 4x8 (@huture_technologies, 831 seguidores, 281.577 views);
+  checkbox escondido com autoteste (@mero.sys, Windows desligando o mouse, 101.352). Molde para os próximos itens de Windows:
+  vilão oculto + "no seu PC pode estar ligado" + autoteste. Só número que o vídeo prova; afirmação técnica conferida antes de entrar na fala.
+
 ### Formatos de vídeo longo em teste (Orion, 21/12/2026; o Diogo produz com o Ultron)
 - Quiz "Ache o erro no PC": pergunta com 3 opções em 3D, pausa de 5 s, revelação, explicação de 20 a 40 s, placar. Comentário ANTES da revelação.
 - "Mito ou verdade": a afirmação tem que ter uma resposta só. Se a resposta for "depende", reescreva a afirmação.

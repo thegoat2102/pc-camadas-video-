@@ -2,6 +2,43 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-26 (sábado; coleta 05:21–05:27, America/Sao_Paulo)
+Números como vieram do Orion.
+- Instagram: 659 seguidores. Conta em 30 dias, até 25/12: 245.068 views (12.287 views e 9.318 viewers só em 25/12, 97,3% de não seguidores no período),
+  7.865 interações (380 em 25/12), 4.479 likes, 83 comentários, 1.168 compartilhamentos, 1.941 salvamentos, 114 reposts, 632 visitas ao perfil,
+  18 toques no link da bio. Publicados em 25/12: itens 51 (08:33), 79 (13:01) e 80 (17:01). O item 24 não saiu (foi movido em 25/12; ver ROTINA 26/12).
+  - Ventoinha virada (item 43, 16/12): 151.572 views, 2.687 likes, 64 comentários, 822 compartilhamentos, 1.308 salvamentos, save rate 1,1%,
+    skip 35,1%, watch médio 15 s, 466 follows (12 dos 19 novos).
+  - Teste da folha (item 63, 20/12): 26.598 views, 387 likes, 7 comentários, 62 compartilhamentos.
+  - Cabo PCIe x EPS (item 50, 24/12): 4.183 views, 67 likes, 0 comentários, 4 compartilhamentos, 31 salvamentos, save rate 0,8%, skip 26,7%
+    (o menor da conta), watch médio 12 s, 3 follows.
+  - 1 pente ou 2 (item 51, 25/12 08:33): 1.394 views, 12 likes, 0 comentários, 1 compartilhamento, 3 salvamentos, save rate 0,2%, skip 46,2%,
+    watch médio 9 s, 1 follow.
+  - CPU a 95°C (item 79, 25/12 13:01): 1.623 views, 30 likes (like rate 2,1%), 2 comentários, 1 compartilhamento, 2 salvamentos, save rate 0,1%,
+    skip 38,3%, watch médio 16 s, 0 follows.
+  - RAM esquece (item 80, 25/12 17:01): 1.368 views, 26 likes (2,1%), 0 comentários, 0 compartilhamentos, 4 salvamentos, save rate 0,3%,
+    skip 42,4%, watch médio 10 s, 0 follows.
+- YouTube (público): 17 inscritos, 13 vídeos (3 longos + 10 Shorts). Quiz nível 3 (item 76, 25/12): 1,1 mil views, 25 curtidas, 5 comentários.
+  Quiz nível 2 (item 75, 24/12): 1,3 mil views, 39 curtidas, 5 comentários. Longos: "7 erros" 335 views, 5 curtidas, 1 comentário; "Gargalo" 14; "Todas as peças" 8.
+- TikTok (público): 4 seguidores, 107 curtidas no perfil. Grade indisponível na coleta (CAPTCHA): não dá para confirmar quais cortes saíram em 25/12.
+Comparação com 25/12: seguidores 640 → 659, conta em 30 dias 232.775 → 245.068 views, likes 4.249 → 4.479, comentários 79 → 83,
+compartilhamentos 1.146 → 1.168, salvamentos 1.844 → 1.941, reposts 109 → 114, visitas ao perfil 602 → 632, link da bio 16 → 18;
+ventoinha 146.198 → 151.572 views, 1.241 → 1.308 salvamentos, 454 → 466 follows; folha 26.408 → 26.598; item 50 2.636 → 4.183 views,
+18 → 31 salvamentos, skip 27,3% → 26,7%. YouTube inscritos 16 → 17. TikTok curtidas 107 → 107.
+Melhor vídeo do dia anterior (publicados em 25/12, views + salvamentos no Instagram): CPU a 95°C (item 79), 1.623 + 2 = 1.625
+(item 51: 1.394 + 3 = 1.397; item 80: 1.368 + 4 = 1.372). Não vai pro YouTube: a frente YouTube é o quiz (formato fixo).
+Leitura: erro físico com dano e autodiagnóstico (ventoinha, item 50) segue vencendo em skip, save e follow. Curiosidade com número do próprio PC (79)
+segurou watch (16 s) e comentou; curiosidade pura (80) e tema repetido sem vilão novo (51) não salvaram nem trouxeram follow.
+Regras novas ou ajustadas:
+1. Curiosidade só entra COM autodiagnóstico: um número que a pessoa confere no próprio PC no quadro 1 (79: watch 16 s e 2 comentários; 80, sem isso: 0).
+   Curiosidade pura fica só no controle da semana.
+2. Fadiga de tema: RAM/slot já saiu 3 vezes (77, XMP, 51) e o 51 repetiu o save de 0,2% do 77. RAM/slot só volta com vilão NOVO no quadro 1.
+3. A pergunta final sozinha não resolve: é o quadro 1 (vilão, dano ou número do próprio caso) que decide comentário, save e follow. Pergunta de contagem
+   continua, mas não salva quadro 1 fraco.
+4. Molde para itens de Windows (pesquisa de 26/12): vilão oculto com nome comendo RAM/FPS + "no seu PC pode estar ligado" + autoteste.
+   Só número que o vídeo prova.
+5. YouTube: quiz segue sendo o formato que comenta (5 comentários em cada nível). Manter dificuldade crescente.
+
 ## 2026-12-25 (sexta; coleta 05:21–05:27, America/Sao_Paulo)
 Números como vieram do Orion.
 - Instagram: 640 seguidores. Conta em 30 dias, até 24/12: 232.775 views (11.118 só em 24/12, 95% de não seguidores), 144.896 viewers, 4.249 likes,

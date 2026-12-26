@@ -404,3 +404,11 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 - Instagram: item 81 (PS2) sábado 08:30, mais 3 Reels por dia (sáb e dom 12:00, 15:00 e 18:30; itens 82 a 87), em "mito ou verdade" de 1 pergunta no modelo-quiz com visual bancada. Os cortes do TikTok entram na fila do TIKTOK.md.
 - Status "agendado" = vídeo pronto que só a tarefa "Fim de semana 26-27/12" publica. A rotina de produção não pega esses itens.
 - Questionador: o IG ganha um formato novo (quiz de 1 pergunta) sem teste. Comparar no relatório do Orion de segunda contra os Reels normais antes de repetir.
+
+## Ajustes de 26/12 (métricas do Orion)
+- Item 24 (controle, curiosidade da GPU) foi para SEG 04/01 08:30 e vira o CONTROLE da semana de 04/01, sem mudança no roteiro. Em sex 01/01 08:30 ele
+  ficaria colado no item 18 (qui 31/12 17:30, CPU por dentro, controle da semana de 28/12): duas curiosidades de peça por dentro em dias seguidos.
+- Vaga livre: Instagram + TikTok sex 01/01 08:30 (candidata: curiosidade do SSD do Orion, só com ok do Diogo; senão, reserva).
+- Antes do render, confira: curiosidade fora do controle tem um número que a pessoa confere no próprio PC no quadro 1? Tema de RAM/slot tem vilão novo?
+  (APRENDIZADOS 26/12, regras 1 e 2.)
+- Itens 81 a 89 do fim de semana não mudam: o 81 é vídeo pronto aprovado pelo Diogo e os outros estão "agendado".
