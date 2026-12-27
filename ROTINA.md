@@ -412,3 +412,22 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 - Antes do render, confira: curiosidade fora do controle tem um número que a pessoa confere no próprio PC no quadro 1? Tema de RAM/slot tem vilão novo?
   (APRENDIZADOS 26/12, regras 1 e 2.)
 - Itens 81 a 89 do fim de semana não mudam: o 81 é vídeo pronto aprovado pelo Diogo e os outros estão "agendado".
+
+## Ajustes de 27/12 (e-mails do Orion: métricas, vídeo de 7 s e motion design)
+- Mito ou verdade: só afirmação com resposta binária e conferível (nada de "depende"). Checklist em card na tela, não só na legenda.
+  Mito sem dano nem autodiagnóstico não entra (APRENDIZADOS 27/12, regras 1 a 4).
+- Item 90 (sex 01/01 08:30): TESTE do formato de 7 s pedido pelo Diogo (referência de formato do @afonsomolina, sem copiar o vídeo).
+  Tema: espaçador a mais embaixo da placa-mãe (banco de pautas, nº 12). É exceção combinada às regras de 30 a 40 s de fala, card final na tela e
+  pergunta escrita no último quadro: o vídeo provoca e a legenda carrega explicação, checklist e pergunta de contagem. Siga as "cenas" do item.
+  Não entrou no domingo 27/12: a rotina automática não publica fora do calendário nem no fim de semana; ficou na primeira vaga livre.
+  Se o Diogo quiser antes, ele publica pela conversa com o Ultron.
+- Motion design (Diogo, via Orion, 27/12; referência @lucas_ddesign): acabamento para todos os vídeos novos, dentro do 3D de sempre.
+  Prioridade (se pesar na cota ou no render, só estes três):
+  1. Pullback na abertura: câmera colada no erro de perto, recua revelando o PC inteiro.
+  2. Parallax: fundo da bancada, gabinete e peças/rótulos em velocidades diferentes (combina com o "em camadas").
+  3. Split text: já existe (legenda palavra por palavra do Remotion, com destaque amarelo na palavra-chave). Manter.
+  Quando couber: match cut (a forma de uma peça continua na próxima cena, sem corte seco), easing de entrada e saída em todo movimento
+  com rastro leve de velocidade (motion blur) nos objetos rápidos, glitch curto ou mask reveal só na virada do vídeo (revelar a palavra-chave
+  de trás de uma linha), grain e glow leves e efeito sonoro curto acompanhando os movimentos principais (continua sem música).
+  Com moderação: nada que suje o fundo da bancada ou deixe o texto menos legível. Na nota do item, registre quais efeitos entraram de verdade.
+- Os itens 85, 86, 87 e 89 (domingo, "agendado") não mudam: são vídeos prontos da tarefa do fim de semana.

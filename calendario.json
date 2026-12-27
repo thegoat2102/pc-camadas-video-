@@ -2357,5 +2357,28 @@
   "formato": "quiz",
   "origem": "Comentário pedindo quiz mais difícil; pedido do Diogo em 25/12",
   "nota": "Quiz difícil (3 perguntas, visual bancada). Status 'agendado': sobe pela tarefa 'Fim de semana 26-27/12' às 09:30."
+ },
+ {
+  "n": 90,
+  "canal": "instagram_tiktok",
+  "data": "2027-01-01",
+  "dia": "Sex",
+  "hora": "08:30",
+  "tema": "Espaçador a mais embaixo da placa-mãe pode dar curto (formato de 7 s)",
+  "titulo_tela": "1 PARAFUSO A MAIS PODE QUEIMAR SUA PLACA-MÃE",
+  "falas": [
+   "Esse parafusinho intrometido embaixo da placa-mãe pode dar curto.",
+   "A explicação tá na legenda. Lê antes de montar."
+  ],
+  "legenda": "Quantos PCs você já montou? Comenta o número 👇\n\nO vilão é o espaçador: aquele parafusinho dourado que segura a placa-mãe longe da chapa do gabinete. Se sobrar um num lugar onde a placa não tem furo, ele encosta nas trilhas de baixo da placa e pode dar curto.\n\nSalva o checklist antes de montar:\n1. Conta os furos da sua placa-mãe.\n2. Um espaçador embaixo de cada furo, nenhum a mais.\n3. Sobrou espaçador onde não tem furo? Tira antes de colocar a placa.\n4. A placa assenta sem forçar.\n\nVídeo completo no YouTube: link na bio.\n\n#montagempc #placamae #pcgamer #dicasdepc #pcemcamadas",
+  "youtube_titulo": "1 parafuso a MAIS pode queimar sua placa-mãe 🔥 #shorts",
+  "cenas": "FORMATO DE 7 s (teste pedido pelo Diogo em 27/12; exceção às regras de 30 a 40 s, card final e pergunta escrita no último quadro). Visual bancada. Texto grande '1 PARAFUSO A MAIS PODE QUEIMAR SUA PLACA-MÃE' desde o 1º quadro, em 2 a 3 linhas no terço de cima, com o 'PODE QUEIMAR' em vermelho. 0-1 s câmera colada num espaçador dourado (o vilão, contorno vermelho pulsante, rótulo pílula INTROMETIDO) encostando numa trilha de baixo da placa, faísca pequena; nada parado. 1-4 s PULLBACK com easing revelando a placa-mãe dentro do gabinete transparente, em PARALLAX (chapa do gabinete, espaçadores e placa em camadas, rótulos na frente): os espaçadores certos em azul, cada um embaixo de um furo; o intrometido em vermelho, sem furo em cima. 4-6 s MASK REVEAL da palavra 'CURTO' saindo de trás de uma linha, com glitch curto na placa (sem número). 6-7 s selo pequeno 'EXPLICAÇÃO NA LEGENDA ⬇' (acima da faixa de baixo) e a câmera volta a encostar no espaçador vermelho, igual ao 1º quadro (loop limpo). Sem número na tela. Nada importante na faixa de baixo nem colado na borda direita. Duração final entre 6,5 e 8 s; se a fala passar, corte o respiro, não o texto da tela.",
+  "animacao_3d": "Placa-mãe com o nível de detalhe do modelo (trilhas finas, componentes pequenos, furos de fixação com anel metálico), espaçadores dourados hexagonais com rosca, chapa do gabinete escura. Motion design de 27/12: pullback, parallax, split text do Remotion, mask reveal e glitch só na virada, efeito sonoro curto no recuo e na faísca.",
+  "origem": "Orion 27/12 06:27 (pedido direto do Diogo: vídeo de 7 s com gancho de curiosidade, conteúdo na legenda, formato da referência @afonsomolina sem copiar). Roteiro escrito pelo Ultron em 27/12: tema do banco de pautas (nº 12, espaçador a mais = curto), erro físico com dano, ainda não publicado; não repete tema dos vizinhos (31/12 17:30 CPU por dentro, 01/01 17:30 temperatura ambiente). Fato: espaçador sem furo correspondente pode encostar no verso da placa e causar curto; 'pode' porque nem sempre encosta numa trilha. Sem número na fala nem na tela. Pergunta de contagem que a pessoa sabe sem abrir o PC, só na legenda. Não saiu no domingo 27/12 como o e-mail pedia: a rotina não publica fora do calendário nem no fim de semana; ficou na primeira vaga livre da frente.",
+  "legenda_tiktok": "Um parafuso a mais pode queimar sua placa-mãe 🔥 O espaçador que sobra onde a placa não tem furo encosta nas trilhas de baixo e pode dar curto. Checklist: conta os furos da placa, um espaçador por furo, tira o que sobrar, placa assenta sem forçar. Quantos PCs você já montou? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #montagempc #placamae #pcgamer #pcemcamadas",
+  "nota": "TikTok: mesmo vídeo de 7 s (o formato não comporta gancho falado diferente); se sobrar cota, troque só o texto da tela do corte do TikTok pelo veredito 'O PARAFUSO MAIS PERIGOSO DO SEU PC'.",
+  "status": "pendente",
+  "instagram": null,
+  "youtube": null
  }
 ]

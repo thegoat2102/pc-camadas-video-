@@ -2,6 +2,49 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-27 (domingo; coleta 05:21–05:27, America/Sao_Paulo)
+Números como vieram do Orion.
+- Instagram: 676 seguidores. Conta em 30 dias, até 26/12: 255.696 views, 156.973 viewers, 97,3% das views de reels de não seguidores,
+  8.186 interações, 4.702 likes, 95 comentários, 1.188 compartilhamentos, 1.999 salvamentos, 667 visitas ao perfil, 18 toques no link da bio.
+  Publicados em 26/12: item 81 PCSX2 (08:31), 82 mito GPU/gargalo (12:33), 83 mito RAM sobrando (15:32), 84 mito dual channel 2x8 x 1x16 (18:33).
+  - Ventoinha virada (item 43, 16/12): 155.213 views, 2.779 likes, 64 comentários, 837 compartilhamentos, 1.348 salvamentos, save rate 1,1%,
+    skip 34,9%, watch médio 15 s, 479 follows (13 dos 17 novos).
+  - Cabo PCIe x EPS (item 50, 24/12): 4.396 views, 68 likes, 0 comentários, 4 compartilhamentos, 32 salvamentos, save rate 0,8%, skip 27,1%
+    (segue o menor da conta), 4 follows.
+  - PCSX2 caso real (item 81, 26/12 08:31): 1.319 views, 11 likes (0,9%), 1 comentário, 1 compartilhamento, 3 salvamentos (0,3%), skip 49,7%,
+    watch médio 11 s, 2 follows.
+  - Mito GPU nova/gargalo (item 82, 26/12 12:33): 1.599 views, 30 likes (2,1%), 2 comentários, 1 compartilhamento, 3 salvamentos (0,2%),
+    skip 46,7%, watch médio 11 s, 1 follow.
+  - Mito RAM sobrando/cache (item 83, 26/12 15:32): 1.507 views, 22 likes (1,7%), 2 comentários, 0 compartilhamentos, 0 salvamentos (0%),
+    skip 42,9%, watch médio 12 s, 1 follow.
+  - Mito dual channel 2x8 x 1x16 (item 84, 26/12 18:33): 1.568 views, 44 likes (3,3%, o maior dos novos), 7 comentários (0,5%), 0 compartilhamentos,
+    3 salvamentos (0,2%), skip 44,2%, watch médio 13 s, 1 follow.
+  - CPU a 95°C (item 79, 25/12): 1.707 views, 35 likes, 2 comentários, skip 38,2%, watch médio 16 s, 0 follows.
+- YouTube (público): 21 inscritos, 14 vídeos. Quiz difícil (item 88, 26/12): 1.125 views em ~19 h, 27 curtidas, 2 comentários.
+  Quiz nível 3 (item 76, 25/12): 1.215 views, 27 curtidas, 5 comentários. Longo "7 erros": 336 views, 5 curtidas.
+- TikTok (público): 4 seguidores, 107 curtidas no perfil. Grade: mais recente 127 views ("TESTE DE 5s / SIGA O FIO DO CELULAR"), slots/XMP 152,
+  pinos do LED da fan 187, tela preta pós-XMP 139, teste da folha 175. Datas não exibidas: não dá para confirmar quais cortes saíram.
+Comparação com 26/12: seguidores 659 → 676, conta em 30 dias 245.068 → 255.696 views, likes 4.479 → 4.702, comentários 83 → 95,
+compartilhamentos 1.168 → 1.188, salvamentos 1.941 → 1.999, visitas ao perfil 632 → 667, link da bio 18 → 18; ventoinha 151.572 → 155.213 views,
+1.308 → 1.348 salvamentos, 466 → 479 follows, skip 35,1% → 34,9%; item 50 4.183 → 4.396 views, 31 → 32 salvamentos, skip 26,7% → 27,1%;
+item 79 1.623 → 1.707. YouTube inscritos 17 → 21. TikTok curtidas 107 → 107.
+Melhor vídeo do dia anterior (publicados em 26/12, views + salvamentos no Instagram): mito GPU nova/gargalo (item 82), 1.599 + 3 = 1.602
+(item 84: 1.568 + 3 = 1.571; item 83: 1.507 + 0 = 1.507; item 81: 1.319 + 3 = 1.322). Views muito próximas; em interação o item 84 venceu
+(44 likes, 7 comentários). Não vai pro YouTube: a frente YouTube é o quiz (formato fixo).
+Leitura: os 4 novos ficaram entre 1.319 e 1.599 views; o que separou foi interação. Comparação binária concreta com conferência no próprio PC (84)
+comentou; "depende" (82), caso real sem vilão universal (81) e mito sem dano nem checklist (83) ficaram pra trás.
+Regras novas ou ajustadas:
+1. Mito ou verdade só com resposta BINÁRIA e conferível no próprio PC. Se a verdade for "depende", reescreva a afirmação até ter uma resposta só
+   (item 82: comentário atacou o "depende").
+2. Ajusta a regra 2 de 26/12 (fadiga de RAM/slot): tema repetido volta se tiver vilão novo OU comparação concreta de dois lados com número
+   + autodiagnóstico (item 84: like rate 3,3% e 7 comentários). Pergunta de contagem ligada ao autodiagnóstico ("quantos pentes?").
+3. Checklist NA TELA (card pausável antes da pergunta), não só na legenda. Caso real/história pessoal só entra com vilão universal + dano ou número
+   no quadro 1 (item 81: skip 49,7%, save 0,3%). Exceção: o formato de 7 s pedido pelo Diogo (item 90), que manda pra legenda de propósito.
+4. Mito sem dano nem autodiagnóstico salvável não entra (item 83: save 0%). Troque o ângulo pelo vilão oculto do Windows com nome + autoteste em 5 s,
+   ou pelo contra-conselho ("esse ajuste famoso piora"), só com número que o vídeo prova.
+5. Quiz do YouTube (hipótese): o difícil (88) manteve views e caiu de 5 para 2 comentários. Se o quiz de 27/12 (89) repetir comentário baixo,
+   o próximo volta um nível de dificuldade.
+
 ## 2026-12-26 (sábado; coleta 05:21–05:27, America/Sao_Paulo)
 Números como vieram do Orion.
 - Instagram: 659 seguidores. Conta em 30 dias, até 25/12: 245.068 views (12.287 views e 9.318 viewers só em 25/12, 97,3% de não seguidores no período),

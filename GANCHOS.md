@@ -168,6 +168,19 @@ Sinal de 21/12: folha 25.110 views (+9.600 num dia), skip caiu para 33,6%. Segue
   checkbox escondido com autoteste (@mero.sys, Windows desligando o mouse, 101.352). Molde para os próximos itens de Windows:
   vilão oculto + "no seu PC pode estar ligado" + autoteste. Só número que o vídeo prova; afirmação técnica conferida antes de entrar na fala.
 
+### Entradas de 27/12/2026 (métricas e virais do Orion)
+- (a) Comparação binária concreta + autodiagnóstico de slot gera comentário mesmo em tema repetido: item 84 (dual channel 2x8 x 1x16)
+  like rate 3,3% e 7 comentários, com as mesmas views dos outros mitos do dia.
+- (b) "Depende" quebra o mito ou verdade: item 82 (GPU/gargalo) recebeu comentário atacando o "depende". Resposta tem que ser binária.
+- (c) Caso real sem vilão universal nem dano no quadro 1, com checklist só na legenda = skip perto de 50% (item 81: 49,7%, save 0,3%).
+- (d) Mito sem dano nem checklist = save 0% (item 83, RAM sobrando).
+- (e) Quiz difícil demais pode derrubar comentário mantendo views (item 88: 2 comentários x 5 nos níveis 1 a 3). HIPÓTESE, medir o item 89.
+- (f) Molde da pesquisa de 27/12 (números como vieram do Orion): vilão Windows/processo com nome roubando FPS (@thisiskover 378.046 views;
+  @mero.sys 1.028 comentários; @octaneoptimizer 3 vezes no top 10 do TikTok) e contra-conselho com número (@xillyoptimizations, 211.147 views
+  em 2 dias desmentindo ajuste famoso de registro). Para nós: "esse ajuste que todo mundo manda fazer piora" + número que o vídeo prova + como desfazer.
+- (g) Formato de 7 s (pedido do Diogo, 27/12; EM TESTE, item 90): texto grande desde o 1º quadro, curiosidade com dano físico, o vídeo provoca
+  e manda pra legenda, legenda carrega explicação + checklist + pergunta de contagem, loop limpo. Medir contra os Reels de 30 a 40 s.
+
 ### Formatos de vídeo longo em teste (Orion, 21/12/2026; o Diogo produz com o Ultron)
 - Quiz "Ache o erro no PC": pergunta com 3 opções em 3D, pausa de 5 s, revelação, explicação de 20 a 40 s, placar. Comentário ANTES da revelação.
 - "Mito ou verdade": a afirmação tem que ter uma resposta só. Se a resposta for "depende", reescreva a afirmação.
