@@ -2380,5 +2380,46 @@
   "status": "pendente",
   "instagram": null,
   "youtube": null
+ },
+ {
+  "n": 91,
+  "canal": "instagram_tiktok",
+  "data": "2027-01-04",
+  "dia": "Seg",
+  "hora": "17:30",
+  "tema": "Mesmos 32 GB, desempenho diferente: 1, 2 ou 4 pentes de RAM (continuação do item 84 com dado novo)",
+  "titulo_tela": "MESMOS 32 GB. UM ENTREGA O DOBRO",
+  "falas": [
+   "Mesmos 32 giga de RAM. Só que um desses PCs entrega o dobro. Adivinha qual.",
+   "Camada um: um pente só de 32. É estrada de uma faixa: 48 giga por segundo, no DDR5 6000.",
+   "Camada dois: dois pentes de 16, nos slots 2 e 4. Duas faixas: 96 giga por segundo. O dobro, no papel.",
+   "Camada três: quatro pentes. Mais pente, mais rápido, né? No Ryzen 7 9700X, a velocidade garantida cai de 5600 pra 3600. Virou engarrafamento.",
+   "Resultado: ganhou o de dois pentes iguais, nos slots 2 e 4, com XMP ou EXPO ligado na BIOS.",
+   "Confere sem abrir o PC: Gerenciador de Tarefas, Desempenho, Memória, Slots usados.",
+   "Procura PC em Camadas no YouTube pro vídeo completo.",
+   "E o seu, quantos pentes tem? Um, dois ou quatro? Comenta só o número.",
+   "Mesmos 32 giga... e um entrega o dobro."
+  ],
+  "legenda": "Quantos pentes de RAM tem no seu PC? Comenta só o número 👇\n\nMesmos 32 GB, desempenho diferente:\n1 pente de 32 (DDR5-6000) = 1 canal, 48 GB/s (teórico).\n2 pentes de 16 nos slots 2 e 4 = 2 canais, 96 GB/s (teórico).\n4 pentes: no Ryzen 7 9700X a velocidade máxima garantida cai de DDR5-5600 para DDR5-3600 (especificação da AMD).\n\nSalva o checklist:\n1. Dois pentes iguais.\n2. Slots 2 e 4 (contando a partir do processador; confira no manual da placa).\n3. XMP ou EXPO ligado na BIOS.\n4. Confere em Gerenciador de Tarefas > Desempenho > Memória > Slots usados.\n\nO ganho em FPS depende do jogo e do processador.\n\nVídeo completo no YouTube: link na bio.\n\n#memoriaram #dualchannel #ddr5 #pcgamer #dicasdepc #pcemcamadas",
+  "youtube_titulo": "Mesmos 32GB de RAM... e um PC entrega o DOBRO #shorts",
+  "cenas": "PRIMEIRO TESTE do modelo curiosidade → construção → resultado (Orion/Diogo 27/12, referência de formato @feitonopapel_, sem copiar). Visual bancada + motion design de 27/12. 0-4s: dois PCs iguais lado a lado no gabinete transparente, cada um com etiqueta '32 GB', e um medidor de dados com '?' em cima de cada; texto grande MESMOS 32 GB. UM ENTREGA O DOBRO. Câmera colada nos slots e PULLBACK revelando os dois PCs; dados já correndo (rastro) nos dois, um mais lento. Nada parado. 4-9s CAMADA 1: um pente de 32 GB desce no slot com easing; estrada de 1 faixa saindo do pente até a CPU; medidor marca 48 GB/s (rótulo pequeno 'DDR5-6000, teórico'). 9-14s CAMADA 2: dois pentes de 16 GB entram nos slots 2 e 4 (slots numerados 1-2-3-4 a partir da CPU, 2 e 4 acesos em azul); estrada vira 2 faixas; medidor 96 GB/s, selo 'O DOBRO' com mask reveal. 14-21s CAMADA 3 (a virada): quatro pentes entram, todos os slots acesos; faixas engarrafam (carrinhos de dados parando, vermelho), medidor de velocidade cai de 5600 para 3600 com glitch curto; rótulo 'Ryzen 7 9700X, spec AMD'. Nada de número de FPS na tela. 21-25s RESULTADO de uma vez: troféu/selo VENCEDOR no PC de 2 pentes nos slots 2 e 4, chave XMP/EXPO ligando na BIOS. 25-29s caminho copiável parado 2 s: GERENCIADOR DE TAREFAS > DESEMPENHO > MEMÓRIA > SLOTS USADOS. Card final pausável por 4 a 5 s (durante a chamada e a pergunta): 1) 2 PENTES IGUAIS. 2) SLOTS 2 E 4. 3) XMP/EXPO LIGADO. 4) 4 PENTES: VELOCIDADE PODE CAIR. Último quadro: pergunta escrita grande 'QUANTOS PENTES: 1, 2 OU 4?', parada 1 s, depois volta ao quadro da abertura (loop). PARALLAX: bancada, gabinetes e pentes/rótulos em velocidades diferentes. Nada importante na faixa de baixo nem colado na borda direita. Áudio alvo 33 a 37 s; se passar, corte respiros ou a frase do XMP da fala (fica no card), nunca a chamada nem a pergunta.",
+  "animacao_3d": "Placa-mãe com 4 slots DIMM numerados (1 a 4 a partir da CPU), pentes DDR5 com chips, contatos dourados e barra de LED (iso.led), estrada de dados entre slots e CPU (1 faixa, 2 faixas, engarrafamento), medidor de GB/s e de MT/s. Acabamento 3D de 21/12 e motion de 27/12 (pullback, parallax, split text do Remotion, mask reveal e glitch só na virada, efeito sonoro curto nos encaixes dos pentes).",
+  "origem": "Orion 27/12 07:21 (pedido do Diogo: números de RAM do reel do @linkipite, '48 contra 96' na tela, autodiagnóstico, pergunta de contagem, continuação do item 84 sem repetir roteiro). Roteiro escrito pelo Ultron em 27/12 e usado como 1º teste do modelo curiosidade → construção → resultado (Orion 27/12 07:03). Números: 48 x 96 GB/s é a conta da largura de banda teórica do DDR5-6000 (6000 MT/s x 8 bytes = 48 GB/s por canal); 5600 → 3600 com 4 pentes é a especificação oficial do Ryzen 7 9700X na página da AMD (2x1R/2x2R DDR5-5600; 4x1R/4x2R DDR5-3600), conferida pelo Ultron em 27/12. Ficaram FORA da fala e da tela por não terem sido conferidos pelo Ultron: '~10% mais FPS', '+51% em Marvel Rivals', 'notebook 25 x 45 FPS' e '3 pentes de 16'. Regras: RAM volta com vilão novo (4 pentes) e comparação concreta + autodiagnóstico (APRENDIZADOS 27/12, regra 2); resposta parcial até 15 s (48 e 96 aparecem até ~14 s) e a virada/resultado no fim (o modelo pede segurar a revelação); não repete tema dos vizinhos (01/01 temperatura ambiente, 04/01 08:30 GPU controle).",
+  "falas_tiktok": [
+   "Quatro pentes de RAM? Pode deixar seu PC mais lento que dois.",
+   "Camada um: um pente só de 32. É estrada de uma faixa: 48 giga por segundo, no DDR5 6000.",
+   "Camada dois: dois pentes de 16, nos slots 2 e 4. Duas faixas: 96 giga por segundo. O dobro, no papel.",
+   "Camada três: quatro pentes. No Ryzen 7 9700X, a velocidade garantida cai de 5600 pra 3600. Virou engarrafamento.",
+   "Resultado: ganhou o de dois pentes iguais, nos slots 2 e 4, com XMP ou EXPO ligado na BIOS.",
+   "Procura PC em Camadas no YouTube pro vídeo completo.",
+   "E o seu, quantos pentes tem? Um, dois ou quatro? Comenta só o número.",
+   "Quatro pentes... e mais lento que dois."
+  ],
+  "cenas_tiktok": "Mesma animação. Abertura com veredito (Fórmula 5): texto grande '4 PENTES DE RAM? PODE SER PIOR', câmera já nos 4 pentes engarrafados em vermelho no 1º segundo, depois pullback e as camadas 1, 2 e 3. Sem a frase do Gerenciador de Tarefas na fala (o caminho fica na tela e no card). Fim em loop no quadro dos 4 pentes engarrafados.",
+  "legenda_tiktok": "4 pentes de RAM podem ser piores que 2 🧠 Mesmos 32 GB: 1 pente = 48 GB/s, 2 pentes nos slots 2 e 4 = 96 GB/s (teórico, DDR5-6000). Com 4 pentes, no Ryzen 7 9700X a velocidade garantida cai de 5600 para 3600 (AMD). Quantos pentes tem no seu? Comenta só o número. Procura PC em Camadas no YouTube pro vídeo completo. #memoriaram #dualchannel #pcgamer #pcemcamadas",
+  "status": "pendente",
+  "instagram": null,
+  "youtube": null,
+  "nota": "Teste de variável única: formato curiosidade → construção → resultado contra os Reels normais (comparar skip, watch e comentários com o item 84). Não sobe no YouTube (frente YouTube = quiz)."
  }
 ]

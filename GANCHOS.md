@@ -2,6 +2,17 @@
 
 Base: análise de concorrentes (CarterPCs, Branch Education, META PCs, Hall Of Tech, perfis brasileiros) em dez/2026.
 
+## Entradas de 27/12/2026 (Orion, pedido do Diogo)
+1. Modelo CURIOSIDADE → CONSTRUÇÃO → RESULTADO (EM TESTE; referência de formato @feitonopapel_ "Construindo um Computador",
+   26.645 curtidas e 141 comentários, números como vieram do Orion; aproveitar o modelo, não copiar o vídeo):
+   1. Abertura = curiosidade/pergunta com consequência física, sem entregar a resposta ("esse PC liga sem essa peça?", "mesmos 32 GB, um entrega o dobro").
+   2. Meio = construção camada por camada, peça entrando com easing; cada camada aumenta a pergunta. Para cumprir a regra dos 15 s,
+      cada camada pode mostrar um número parcial, mas a virada fica guardada.
+   3. Final = resultado de uma vez (ligou/não ligou, GB/s, temperatura, o que quebrou), card pausável e pergunta de contagem escrita grande, loop.
+   4. Combina com o formato de 7 s (item 90): curiosidade em texto grande na tela, resultado no fim ou na legenda.
+   5. Primeiro teste: item 91 (04/01 17:30, RAM 1/2/4 pentes). Medir por taxa (skip, watch, comentários) contra o item 84, uma variável por vez.
+2. Números de outro perfil só entram na fala depois de conferidos na fonte original; senão, ficam fora (ou "exemplo ilustrativo" só na tela).
+
 ## Entradas de 25/12/2026 (métricas e referência do Orion)
 1. Erro binário físico "dois iguais, um queima": os dois objetos lado a lado e o dano acontecendo no quadro 1 = menor skip da conta
    (item 50, cabo PCIe x EPS: skip 27,3%, save rate 0,8%, 2.636 views em ~12 h). Mesma família da ventoinha.

@@ -431,3 +431,13 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
   de trás de uma linha), grain e glow leves e efeito sonoro curto acompanhando os movimentos principais (continua sem música).
   Com moderação: nada que suje o fundo da bancada ou deixe o texto menos legível. Na nota do item, registre quais efeitos entraram de verdade.
 - Os itens 85, 86, 87 e 89 (domingo, "agendado") não mudam: são vídeos prontos da tarefa do fim de semana.
+
+## Ajustes de 27/12 à tarde (e-mails do Orion: números de RAM e modelo curiosidade → construção → resultado)
+- Item 91 (seg 04/01 17:30, Instagram + corte TikTok): "MESMOS 32 GB. UM ENTREGA O DOBRO" (1, 2 ou 4 pentes). É a continuação do item 84 com dado novo
+  e o PRIMEIRO TESTE do modelo curiosidade → construção → resultado (GANCHOS.md, entradas de 27/12). Siga as "cenas" do item.
+- Na fala e na tela só entram os números conferidos: 48 x 96 GB/s (conta teórica do DDR5-6000) e 5600 → 3600 com 4 pentes no Ryzen 7 9700X (página da AMD).
+  "+10% de FPS", "+51% em Marvel Rivals", "notebook 25 x 45 FPS" e "3 pentes de 16" ficam fora enquanto ninguém conferir na fonte.
+- Modelo curiosidade → construção → resultado: entra como formato de TESTE, um item por vez, sem mexer no controle da semana. Não aplique em outros itens
+  da fila até o Orion trazer as taxas do item 91 (skip, watch, comentários) contra o item 84. A regra de resposta até os 15 s continua: um pedaço da
+  resposta aparece até os 15 s (cada camada mostra um número) e a virada/resultado completo fica para o fim.
+- Vagas livres: Instagram + TikTok a partir de ter 05/01 08:30.
