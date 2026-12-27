@@ -243,3 +243,8 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 
 - Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/85-mais-pasta-tiktok.mp4
 - Legenda: Mais pasta térmica esfria mais? 🥶 Mito! A pasta só preenche os buraquinhos entre o processador e o cooler. Camada grossa atrapalha. Um grão de ervilha no meio resolve. Quantos graus o seu processador chega jogando? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
+
+## 2026-12-27 15:00 — CABO DE REDE DÁ PING MAIS ESTÁVEL QUE WI-FI?
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/86-cabo-ou-wifi-tiktok.mp4
+- Legenda: Cabo de rede dá ping mais estável que Wi-Fi? 🌐 Verdade! O Wi-Fi sofre com parede e interferência, e o ping fica pulando. No cabo, a conexão fica bem mais estável. Quanto dá o seu ping jogando? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
