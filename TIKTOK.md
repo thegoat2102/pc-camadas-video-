@@ -248,3 +248,8 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 
 - Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/86-cabo-ou-wifi-tiktok.mp4
 - Legenda: Cabo de rede dá ping mais estável que Wi-Fi? 🌐 Verdade! O Wi-Fi sofre com parede e interferência, e o ping fica pulando. No cabo, a conexão fica bem mais estável. Quanto dá o seu ping jogando? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
+
+## 2026-12-27 18:30 — SSD ACABA RÁPIDO SE USAR MUITO?
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/87-ssd-acaba-tiktok.mp4
+- Legenda: SSD acaba rápido se usar muito? 💾 Mito! Um SSD de 1 TB costuma aguentar centenas de terabytes gravados (confere o TBW do seu modelo). No uso normal de quem joga, dá muitos anos. Quantos anos tem o seu SSD? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
