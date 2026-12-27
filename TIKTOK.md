@@ -238,3 +238,8 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 
 - Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/84-dois-pentes-tiktok.mp4
 - Legenda: Dois pentes de 8 GB rendem mais que um de 16? 🔥 Verdade! Com dois pentes a placa liga o dual channel e a memória ganha o dobro de caminho. Na maioria das placas, vai no 2º e no 4º slot (confere no manual da sua). Quantos pentes de RAM tem no seu PC? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
+
+## 2026-12-27 12:00 — MAIS PASTA TÉRMICA ESFRIA MAIS?
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/85-mais-pasta-tiktok.mp4
+- Legenda: Mais pasta térmica esfria mais? 🥶 Mito! A pasta só preenche os buraquinhos entre o processador e o cooler. Camada grossa atrapalha. Um grão de ervilha no meio resolve. Quantos graus o seu processador chega jogando? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
