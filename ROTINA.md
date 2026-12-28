@@ -445,4 +445,10 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 ## Ajustes de 27/12 (noite): regra do Diogo + novo fluxo do Orion
 - NÃO repetir formato em sequência no Instagram e no TikTok. Ordem da fila: nunca dois itens seguidos com o mesmo "formato" (erro_conferivel, comparacao_binaria, curiosidade, respondendo_comentario, sete_segundos, mito_ou_verdade, construcao_resultado...). YouTube mantém a série de quiz. Todo item novo precisa do campo "formato".
 - O Orion agora posta no TikTok. A cada vídeo pronto, além da fila do TIKTOK.md, acrescente um bloco em ENTREGA.md (plataforma, arquivo exato, link raw, formato, legenda do TikTok com hashtags, data e horário, "status: pronto"). Item sem bloco completo o Orion não posta.
-- Instagram segue com a automação (Windsor). YouTube segue com a automação até o Diogo decidir se passa para o Orion; enquanto isso o Orion não posta no YouTube (evita vídeo duplicado).
+- Instagram segue com a automação (Windsor). YouTube: decidido pelo Diogo às 21:18 de 27/12 (ver a seção seguinte).
+
+## Decisão do Diogo, 27/12 21:18: o Orion posta YouTube e TikTok
+- A produção NÃO sobe mais nada no YouTube. Faz o vídeo do YouTube (quiz), salva em videos/<n>-<slug>.mp4 e escreve o bloco em ENTREGA.md: plataforma YouTube Shorts, arquivo exato, link raw, título (youtube_titulo, title.py nota 90 ou mais), descrição (legenda), data e horário (seg a sex 08:30, 1 por dia) e "status: pronto". No calendario.json, o item do YouTube fica com "status": "pronto".
+- TikTok: o corte com gancho próprio também vai em ENTREGA.md (arquivo do corte, legenda com hashtags, data e horário, "status: pronto"). O Orion posta e troca para "postado".
+- Instagram continua com a automação (Windsor), como sempre.
+- FINANCAS.md e NEGOCIADOR.md saíram do repositório público. Quem guarda agora é o Orion (enviados por e-mail em 27/12). O resumo financeiro de sexta e os aprendizados do negociador vão por e-mail para ele. Nunca recriar esses arquivos aqui.

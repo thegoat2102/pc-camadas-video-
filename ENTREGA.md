@@ -1,8 +1,8 @@
-# ENTREGA: vídeos prontos para o Orion postar no TikTok
+# ENTREGA: vídeos prontos para o Orion postar (YouTube e TikTok)
 
 Um bloco por item e por plataforma. O Orion posta, troca `status: pronto` por `status: postado` e acrescenta o link e o horário real.
 Antes de postar: confira no perfil se o vídeo já está lá (alguns podem ter sido postados à mão pelo Diogo). Nunca poste duplicado.
-Instagram continua com a automação do Ultron (Windsor). YouTube também, até o Diogo decidir quem posta lá.
+Instagram continua com a automação do Ultron (Windsor). YouTube e TikTok são do Orion desde 27/12 (decisão do Diogo): a produção não sobe mais no YouTube.
 
 Cadência sugerida no TikTok: 1 vídeo por janela, 08:30 e 17:30, seg a sex, alternando formato (nunca dois iguais seguidos).
 
