@@ -146,3 +146,12 @@ YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 - legenda: Frente de vidro é linda, mas seu PC respira por um canudinho? 👀 Teste da folha na entrada de ar: grudou, respira; caiu, pouco ar. Manda pra quem tem gabinete de vidro. Quantas fans tem na frente do seu? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #gabinete #airflow #pcgamer #dicasdepc
 - data e horário: seg 28/12/2026, 08:30
 - status: pronto
+
+## Item 67: ESSE I7 PERDE PRA UM I3
+- plataforma: TikTok
+- arquivo: videos/67-i7-perde-pra-i3-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/67-i7-perde-pra-i3-tiktok.mp4
+- formato: comparacao_binaria (vertical 1080x1920, 30 fps, ~65 s)
+- legenda: Pagou preço de i7 num chip pior que um i3? 👀 i7-2600 é de 2011, i3-12100 é de 2022: o número depois do nome entrega a geração. Manda pra quem vai comprar PC usado. Qual a geração do seu processador? Comenta o número 👇 Procura PC em Camadas no YouTube pro vídeo completo. #processador #intel #pcgamer #pcemcamadas
+- data e horário: seg 28/12/2026, 12:30
+- status: pronto

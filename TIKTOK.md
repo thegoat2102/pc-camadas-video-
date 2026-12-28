@@ -263,3 +263,10 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 - Título: `Frente de vidro é linda, mas seu PC respira por um canudinho?`
 - Legenda: Frente de vidro é linda, mas seu PC respira por um canudinho? 👀 Teste da folha na entrada de ar: grudou, respira; caiu, pouco ar. Manda pra quem tem gabinete de vidro. Quantas fans tem na frente do seu? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #gabinete #airflow #pcgamer #dicasdepc
 - Comentário para fixar: `Quantas fans tem na frente do seu gabinete? Comenta o número.`
+
+## 2026-12-28 12:30 — PREÇO DE i7, FORÇA MENOR QUE i3 (item 67, ESSE I7 PERDE PRA UM I3)
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/67-i7-perde-pra-i3-tiktok.mp4
+- Título: `Pagou preço de i7 num chip pior que um i3?`
+- Legenda: Pagou preço de i7 num chip pior que um i3? 👀 i7-2600 é de 2011, i3-12100 é de 2022: o número depois do nome entrega a geração. Manda pra quem vai comprar PC usado. Qual a geração do seu processador? Comenta o número 👇 Procura PC em Camadas no YouTube pro vídeo completo. #processador #intel #pcgamer #pcemcamadas
+- Comentário para fixar: `Qual a geração do seu processador? Comenta o número.`
