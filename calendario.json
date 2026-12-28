@@ -685,7 +685,8 @@
   "youtube": null,
   "canal": "instagram_tiktok",
   "origem": "Reserva (curiosidade). 19/12: vira o CONTROLE da semana de 21 a 25/12 (1 curiosidade por semana). Não aplique a fórmula nem promessa de próximo tema; compare com o item 42 (controle anterior).",
-  "nota": " | 25/12: movido para 01/01 08:30; 25/12 tem as curiosidades às 13:00 e 17:00 (pedido do Diogo). | 26/12 (Orion): CONTROLE da semana de 04/01, sem mudança no roteiro. Saiu de sex 01/01 08:30 porque ficaria colado no item 18 (qui 31/12 17:30, controle da semana de 28/12, CPU por dentro): duas curiosidades de peça por dentro em dias seguidos e dois controles na mesma semana."
+  "nota": " | 25/12: movido para 01/01 08:30; 25/12 tem as curiosidades às 13:00 e 17:00 (pedido do Diogo). | 26/12 (Orion): CONTROLE da semana de 04/01, sem mudança no roteiro. Saiu de sex 01/01 08:30 porque ficaria colado no item 18 (qui 31/12 17:30, controle da semana de 28/12, CPU por dentro): duas curiosidades de peça por dentro em dias seguidos e dois controles na mesma semana.",
+  "formato": "curiosidade"
  },
  {
   "n": 54,
@@ -711,14 +712,15 @@
   "origem": "Orion 19/12 (pacote de sexta 18/12), ajustado pelo Ultron em 19/12: autodiagnóstico virou pergunta binária (tem respiro ou não); termômetro sem número; fica na seg 28/12 para abrir espaço ao controle da semana.; 21/12: réplica do teste da folha (15.510 views em 20/12) em outro tema: é o principal teste do mecanismo na semana de 28/12",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "formato": "erro_conferivel"
  },
  {
   "n": 55,
   "canal": "instagram_tiktok",
-  "data": "2026-12-28",
-  "dia": "Seg",
-  "hora": "17:30",
+  "data": "2026-12-29",
+  "dia": "Ter",
+  "hora": "08:30",
   "tema": "Windows prendendo o monitor em 60 Hz",
   "titulo_tela": "WINDOWS ESCOLHEU 60",
   "falas": [
@@ -738,13 +740,14 @@
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "nota": " | 23/12: quadro 1 com dois números brigando (Windows de fábrica segurando o PC, padrão das 3 plataformas na pesquisa do Orion). | 24/12: vilão com rótulo de ladrão, caminho do menu copiável na tela e pergunta escrita no fim. | 25/12: objeção nomeada no gancho ('sem trocar de monitor') e pergunta final de número ('60 ou 144?') na fala, na tela e na 1ª linha da legenda (Orion 25/12)."
+  "nota": "23/12: quadro 1 com dois números brigando (Windows de fábrica segurando o PC, padrão das 3 plataformas na pesquisa do Orion). | 24/12: vilão com rótulo de ladrão, caminho do menu copiável na tela e pergunta escrita no fim. | 25/12: objeção nomeada no gancho ('sem trocar de monitor') e pergunta final de número ('60 ou 144?') na fala, na tela e na 1ª linha da legenda (Orion 25/12). | 27/12: movido de 2026-12-28 17:30 para 2026-12-29 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok).",
+  "formato": "erro_conferivel"
  },
  {
   "n": 56,
   "canal": "instagram_tiktok",
-  "data": "2026-12-29",
-  "dia": "Ter",
+  "data": "2026-12-30",
+  "dia": "Qua",
   "hora": "08:30",
   "tema": "3 erros atrás do PC (checklist)",
   "titulo_tela": "3 ERROS ATRÁS",
@@ -779,13 +782,15 @@
    "Três erros, e nenhum aparece na frente do PC. E o seu, achou quantos?"
   ],
   "cenas_tiktok": "Versão só do TikTok, 45 a 55 s, com as mesmas cenas e peças da versão principal. 0-5s igual à abertura principal (três círculos vermelhos na traseira). 5-9s câmera gira o gabinete de frente para trás. 9-19s erro 1 com a placa de vídeo cinza DE ENFEITE e o cabo descendo para a porta certa. 19-29s erro 2: corte dos conectores iguais por fora com fios trocados por dentro ('exemplo ilustrativo'), cabo da própria fonte entrando. 29-37s erro 3: fan virada com redemoinho, gira 180 graus e o fluxo se acerta. 37-42s os três círculos verdes. Depois, card final (as mesmas 4 linhas da versão principal) parado por pelo menos 3 s, durante 'Printa isso aqui' e a pergunta, sem selo SEGUE. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
-  "legenda_tiktok": "Quantos desses 3 erros tem atrás do seu PC? Printa o checklist, confere hoje e comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #pcgamer #montagempc #hardware #pcemcamadas"
+  "legenda_tiktok": "Quantos desses 3 erros tem atrás do seu PC? Printa o checklist, confere hoje e comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #pcgamer #montagempc #hardware #pcemcamadas",
+  "formato": "erro_conferivel",
+  "nota": "27/12: movido de 2026-12-29 08:30 para 2026-12-30 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok)."
  },
  {
   "n": 67,
   "canal": "instagram_tiktok",
-  "data": "2026-12-29",
-  "dia": "Ter",
+  "data": "2026-12-28",
+  "dia": "Seg",
   "hora": "17:30",
   "tema": "i7 antigo perdendo pra i3 novo (ler o nome completo do processador)",
   "titulo_tela": "ESSE I7 PERDE PRA UM I3",
@@ -820,7 +825,9 @@
    "Porque às vezes você pagou preço de i7 num processador mais fraco que um i3."
   ],
   "cenas_tiktok": "Versão só do TikTok, 45 a 65 s, mesmas peças. 0-3s veredito na tela: PREÇO DE i7, FORÇA DE... MENOS QUE i3, com o anúncio vilão de etiqueta de preço vermelha e o i7 vovô. Depois as mesmas cenas da lupa (2600 = 2011, 12100 = 2022) e a pista. Cena extra das letras K, F, U em chips grandes. Card final (as mesmas 4 linhas) parado por pelo menos 3 s durante 'Printa isso aqui'. Gerenciador de Tarefas, chamada e pergunta. Última fala volta ao quadro da etiqueta de preço (loop). Nada importante na faixa de baixo nem colado na borda direita.",
-  "legenda_tiktok": "Pagou preço de i7 num processador mais fraco que um i3? Comenta o nome completo do seu processador, com número e letra 👇 Vídeo completo: procura PC em Camadas no YouTube. #processador #intel #pcgamer #pcemcamadas"
+  "legenda_tiktok": "Pagou preço de i7 num processador mais fraco que um i3? Comenta o nome completo do seu processador, com número e letra 👇 Vídeo completo: procura PC em Camadas no YouTube. #processador #intel #pcgamer #pcemcamadas",
+  "formato": "comparacao_binaria",
+  "nota": "27/12: movido de 2026-12-29 17:30 para 2026-12-28 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok)."
  },
  {
   "n": 62,
@@ -1134,8 +1141,8 @@
  },
  {
   "n": 18,
-  "data": "2026-12-31",
-  "dia": "Qui",
+  "data": "2026-12-30",
+  "dia": "Qua",
   "hora": "17:30",
   "tema": "Como a CPU executa uma instrução",
   "titulo_tela": "DENTRO DA CPU",
@@ -1153,7 +1160,8 @@
   "youtube": null,
   "canal": "instagram_tiktok",
   "origem": "Reserva (curiosidade). 20/12: vira o CONTROLE da semana de 28/12 a 01/01 (1 curiosidade por semana). Não aplique a fórmula; compare com os itens 42 e 24.",
-  "nota": " | 26/12: segue CONTROLE da semana de 28/12 (único da semana)."
+  "nota": "26/12: segue CONTROLE da semana de 28/12 (único da semana). | 27/12: movido de 2026-12-31 17:30 para 2026-12-30 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok).",
+  "formato": "curiosidade"
  },
  {
   "n": 19,
@@ -1814,8 +1822,8 @@
  {
   "n": 68,
   "canal": "instagram_tiktok",
-  "data": "2026-12-30",
-  "dia": "Qua",
+  "data": "2026-12-31",
+  "dia": "Qui",
   "hora": "08:30",
   "tema": "Cabo de fonte da mesma marca também pode queimar (teste da gaveta)",
   "titulo_tela": "MESMA MARCA. QUEIMA?",
@@ -1849,14 +1857,16 @@
   "legenda_tiktok": "O cabo que encaixa perfeito é o que mais me preocupa ⚠️ Quantos cabos sem dono tem na sua gaveta? Vídeo completo: procura PC em Camadas no YouTube. #fonte #montagempc #pcgamer #pcemcamadas",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "formato": "erro_conferivel",
+  "nota": "27/12: movido de 2026-12-30 08:30 para 2026-12-31 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok)."
  },
  {
   "n": 69,
   "canal": "instagram_tiktok",
-  "data": "2026-12-31",
-  "dia": "Qui",
-  "hora": "08:30",
+  "data": "2027-01-01",
+  "dia": "Sex",
+  "hora": "17:30",
   "tema": "Espaço atrás do gabinete: teste do punho (parede, ângulo novo)",
   "titulo_tela": "SEU PUNHO PASSA AQUI?",
   "falas": [
@@ -1889,7 +1899,9 @@
   "legenda_tiktok": "Sua parede pode estar segurando seu FPS, e você nem mediu 🧱 Passou ou travou? Comenta uma palavra. Vídeo completo: procura PC em Camadas no YouTube. #airflow #gabinete #pcgamer #pcemcamadas",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "formato": "erro_conferivel",
+  "nota": "27/12: movido de 2026-12-31 08:30 para 2027-01-01 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok)."
  },
  {
   "n": 70,
@@ -1975,8 +1987,8 @@
  {
   "n": 73,
   "canal": "instagram_tiktok",
-  "data": "2026-12-30",
-  "dia": "Qua",
+  "data": "2026-12-29",
+  "dia": "Ter",
   "hora": "17:30",
   "tema": "Respondendo comentário: todas as fans só tiram ar, nenhuma puxa de fora (pressão negativa)",
   "titulo_tela": "TODAS TIRANDO AR?",
@@ -2012,7 +2024,9 @@
   "legenda_tiktok": "Todas as fans soprando pra fora? Seu PC tá puxando poeira pelas frestas 🌪️ Quantas puxam ar pra dentro? Comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #airflow #ventoinha #pcgamer #pcemcamadas",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "formato": "respondendo_comentario",
+  "nota": "27/12: movido de 2026-12-30 17:30 para 2026-12-29 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok)."
  },
  {
   "n": 74,
@@ -2083,8 +2097,8 @@
  {
   "n": 78,
   "canal": "instagram_tiktok",
-  "data": "2027-01-01",
-  "dia": "Sex",
+  "data": "2026-12-31",
+  "dia": "Qui",
   "hora": "17:30",
   "tema": "Respondendo comentário: cidade de 40 graus esquenta o PC? (temperatura ambiente)",
   "titulo_tela": "CIDADE DE 40°?",
@@ -2118,7 +2132,9 @@
   "origem": "comentario. Vídeo de origem: ventoinha virada (item 43, 16/12). Comentário enviado pelo Orion em 23/12 (0 curtidas): seguidor de cidade com 40° todo dia, PC de menos de 2 meses a 82° no alto sem ar-condicionado. Roteiro escrito pelo Ultron em 23/12 (série 'Respondendo comentário'), com o gancho da ventoinha e o teste da folha. Fatos: o cooler esfria em relação ao ar que entra, então a temperatura ambiente soma quase grau por grau; nenhum número de temperatura das peças na fala (o 82° do seguidor não diz qual peça). Pergunta de 1 número que a pessoa sabe sem abrir o PC. Fica em sex 01/01 17:30, a vaga livre mais distante do item 69 (31/12 08:30, punho atrás do gabinete, outro ângulo de airflow), com o controle (item 18) entre os dois; sex 01/01 08:30 continua livre para o pacote de sexta 25/12 do Orion.",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "formato": "respondendo_comentario",
+  "nota": "27/12: movido de 2027-01-01 17:30 para 2026-12-31 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok)."
  },
  {
   "n": 79,
@@ -2379,7 +2395,8 @@
   "nota": "TikTok: mesmo vídeo de 7 s (o formato não comporta gancho falado diferente); se sobrar cota, troque só o texto da tela do corte do TikTok pelo veredito 'O PARAFUSO MAIS PERIGOSO DO SEU PC'.",
   "status": "pendente",
   "instagram": null,
-  "youtube": null
+  "youtube": null,
+  "formato": "sete_segundos"
  },
  {
   "n": 91,
@@ -2420,6 +2437,7 @@
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "nota": "Teste de variável única: formato curiosidade → construção → resultado contra os Reels normais (comparar skip, watch e comentários com o item 84). Não sobe no YouTube (frente YouTube = quiz)."
+  "nota": "Teste de variável única: formato curiosidade → construção → resultado contra os Reels normais (comparar skip, watch e comentários com o item 84). Não sobe no YouTube (frente YouTube = quiz).",
+  "formato": "construcao_resultado"
  }
 ]

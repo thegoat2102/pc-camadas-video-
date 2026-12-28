@@ -441,3 +441,8 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
   da fila até o Orion trazer as taxas do item 91 (skip, watch, comentários) contra o item 84. A regra de resposta até os 15 s continua: um pedaço da
   resposta aparece até os 15 s (cada camada mostra um número) e a virada/resultado completo fica para o fim.
 - Vagas livres: Instagram + TikTok a partir de ter 05/01 08:30.
+
+## Ajustes de 27/12 (noite): regra do Diogo + novo fluxo do Orion
+- NÃO repetir formato em sequência no Instagram e no TikTok. Ordem da fila: nunca dois itens seguidos com o mesmo "formato" (erro_conferivel, comparacao_binaria, curiosidade, respondendo_comentario, sete_segundos, mito_ou_verdade, construcao_resultado...). YouTube mantém a série de quiz. Todo item novo precisa do campo "formato".
+- O Orion agora posta no TikTok. A cada vídeo pronto, além da fila do TIKTOK.md, acrescente um bloco em ENTREGA.md (plataforma, arquivo exato, link raw, formato, legenda do TikTok com hashtags, data e horário, "status: pronto"). Item sem bloco completo o Orion não posta.
+- Instagram segue com a automação (Windsor). YouTube segue com a automação até o Diogo decidir se passa para o Orion; enquanto isso o Orion não posta no YouTube (evita vídeo duplicado).

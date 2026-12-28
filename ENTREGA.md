@@ -1,0 +1,88 @@
+# ENTREGA: vídeos prontos para o Orion postar no TikTok
+
+Um bloco por item e por plataforma. O Orion posta, troca `status: pronto` por `status: postado` e acrescenta o link e o horário real.
+Antes de postar: confira no perfil se o vídeo já está lá (alguns podem ter sido postados à mão pelo Diogo). Nunca poste duplicado.
+Instagram continua com a automação do Ultron (Windsor). YouTube também, até o Diogo decidir quem posta lá.
+
+Cadência sugerida no TikTok: 1 vídeo por janela, 08:30 e 17:30, seg a sex, alternando formato (nunca dois iguais seguidos).
+
+## Item 79: 95°C E NÃO DERRETE?
+- plataforma: TikTok
+- arquivo: videos/79-cpu-95-graus-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/79-cpu-95-graus-tiktok.mp4
+- formato: curiosidade_impossivel
+- legenda: Seu processador a 95°C e não derrete 🔥 Por quê? Camada por camada. E o seu, chega a quantos graus? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #cpu #curiosidades
+- data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
+- status: pronto
+
+## Item 80: RAM ESQUECE TUDO?
+- plataforma: TikTok
+- arquivo: videos/80-ram-esquece-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/80-ram-esquece-tiktok.mp4
+- formato: curiosidade_impossivel
+- legenda: Sua RAM esquece tudo se ninguém lembrar ela 🧠 Refresh a cada 64 ms! Já perdeu trabalho numa queda de luz? Comenta! Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #ram #curiosidades
+- data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
+- status: pronto
+
+## Item 81: TRAVANDO NUM JOGO DE PS2?
+- plataforma: TikTok
+- arquivo: videos/81-ps2-travando-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/81-ps2-travando-tiktok.mp4
+- formato: caso_real
+- legenda: Meu PC travava num jogo de PS2 🎮 2 ajustes no PCSX2 e foi de menos de 40% pra 100% da velocidade. Qual jogo trava no seu? Comenta! Procura PC em Camadas no YouTube pro vídeo completo. #pcsx2 #ps2 #pcfraco
+- data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
+- status: pronto
+
+## Item 82: PLACA DE VÍDEO NOVA SEMPRE DÁ MAIS FPS?
+- plataforma: TikTok
+- arquivo: videos/82-gpu-nova-fps-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/82-gpu-nova-fps-tiktok.mp4
+- formato: mito_ou_verdade
+- legenda: Placa de vídeo nova sempre dá mais FPS? 🎮 Depende! Se o processador for fraco, ele vira gargalo e a placa fica esperando. Quantos núcleos tem o seu processador? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
+- data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
+- status: pronto
+
+## Item 85: MAIS PASTA TÉRMICA ESFRIA MAIS?
+- plataforma: TikTok
+- arquivo: videos/85-mais-pasta-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/85-mais-pasta-tiktok.mp4
+- formato: mito_ou_verdade
+- legenda: Mais pasta térmica esfria mais? 🥶 Mito! A pasta só preenche os buraquinhos entre o processador e o cooler. Camada grossa atrapalha. Um grão de ervilha no meio resolve. Quantos graus o seu processador chega jogando? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
+- data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
+- status: pronto
+
+## Item 83: RAM SOBRANDO É SINAL DE PC RÁPIDO?
+- plataforma: TikTok
+- arquivo: videos/83-ram-livre-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/83-ram-livre-tiktok.mp4
+- formato: mito_ou_verdade
+- legenda: RAM sobrando é sinal de PC rápido? 🧠 Mito! O Windows usa a memória livre como cache pra abrir os programas mais rápido. Fechar tudo não acelera nada. Quantos gigas de RAM o seu PC usa parado? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
+- data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
+- status: pronto
+
+## Item 86: CABO DE REDE DÁ PING MAIS ESTÁVEL QUE WI-FI?
+- plataforma: TikTok
+- arquivo: videos/86-cabo-ou-wifi-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/86-cabo-ou-wifi-tiktok.mp4
+- formato: mito_ou_verdade
+- legenda: Cabo de rede dá ping mais estável que Wi-Fi? 🌐 Verdade! O Wi-Fi sofre com parede e interferência, e o ping fica pulando. No cabo, a conexão fica bem mais estável. Quanto dá o seu ping jogando? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
+- data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
+- status: pronto
+
+## Item 84: DOIS PENTES DE 8 GB RENDEM MAIS QUE UM DE 16?
+- plataforma: TikTok
+- arquivo: videos/84-dois-pentes-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/84-dois-pentes-tiktok.mp4
+- formato: mito_ou_verdade
+- legenda: Dois pentes de 8 GB rendem mais que um de 16? 🔥 Verdade! Com dois pentes a placa liga o dual channel e a memória ganha o dobro de caminho. Na maioria das placas, vai no 2º e no 4º slot (confere no manual da sua). Quantos pentes de RAM tem no seu PC? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
+- data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
+- status: pronto
+
+## Item 87: SSD ACABA RÁPIDO SE USAR MUITO?
+- plataforma: TikTok
+- arquivo: videos/87-ssd-acaba-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/87-ssd-acaba-tiktok.mp4
+- formato: mito_ou_verdade
+- legenda: SSD acaba rápido se usar muito? 💾 Mito! Um SSD de 1 TB costuma aguentar centenas de terabytes gravados (confere o TBW do seu modelo). No uso normal de quem joga, dá muitos anos. Quantos anos tem o seu SSD? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
+- data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
+- status: pronto
