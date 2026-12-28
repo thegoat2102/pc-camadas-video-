@@ -484,3 +484,9 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
   que é quem reconecta o Windsor. Arquivo acima de 100 MB o GitHub recusa: comprimir antes do push. Depois do push, o link raw pode levar alguns minutos
   para atualizar: o bloco do ENTREGA.md só vira "pronto" depois do push.
 
+
+## Plano B a Z v2 (28/12)
+- O Diogo autorizou: se a produção do Ultron parar por mais de 48 h, o Orion posta no Instagram os Reels marcados "estoque" no ENTREGA.md, um por slot.
+- Estoque a montar: 2 Reels "estoque" (Instagram), 5 a 10 quizzes extras (YouTube), 3 a 6 cortes (TikTok). Ordem quando a cota apertar: Reel do slot, corte do TikTok, quizzes do dia, estoque.
+- Ninguém apaga publicação sem o Diogo: vídeo errado vira privado ou arquivado.
+- Repositório: o .git tinha 1,3 GB em 28/12 (GitHub recomenda menos de 1 GB e, com força, menos de 5 GB; arquivo até 100 MB). Plano: vídeos num repositório separado por mês, quando o Diogo aprovar.
