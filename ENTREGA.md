@@ -155,3 +155,12 @@ YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 - legenda: Pagou preço de i7 num chip pior que um i3? 👀 i7-2600 é de 2011, i3-12100 é de 2022: o número depois do nome entrega a geração. Manda pra quem vai comprar PC usado. Qual a geração do seu processador? Comenta o número 👇 Procura PC em Camadas no YouTube pro vídeo completo. #processador #intel #pcgamer #pcemcamadas
 - data e horário: seg 28/12/2026, 12:30
 - status: pronto
+
+## Item 55: WINDOWS ESCOLHEU 60
+- plataforma: TikTok
+- arquivo: videos/55-windows-escolheu-60-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/55-windows-escolheu-60-tiktok.mp4
+- formato: erro_conferivel (vertical 1080x1920, 30 fps, ~41 s)
+- legenda: Seu monitor de 144 tá rodando a 60? 👀 A culpa pode ser do Windows: confere em Configurações, Sistema, Tela, Tela avançada e escolhe a maior taxa da lista. Só aparece 60? Pode ser o cabo (DisplayPort ou HDMI compatível). Manda pra quem tem monitor 144 Hz. O seu tá em 60 ou 144? Comenta só o número 👇 Procura PC em Camadas no YouTube pro vídeo completo. #monitor #144hz #pcgamer #dicasdepc
+- data e horário: seg 28/12/2026, 17:30
+- status: pronto
