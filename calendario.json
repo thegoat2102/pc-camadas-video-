@@ -2549,5 +2549,47 @@
   "status": "pronto",
   "nivel": "difícil",
   "nota": "Quiz difícil (SATA III 6 Gb/s, ATX 24 pinos, DDR5 com 2 subcanais). Questionador: fraco = duas perguntas de número seguidas; troca = USB 3.2 trocado pelo conector ATX; oposto = difícil só de conceito, sem número. Quadros conferidos: OK. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
+ },
+ {
+  "n": 96,
+  "canal": "instagram_tiktok",
+  "data": "2027-01-04",
+  "dia": "Seg",
+  "hora": "08:30",
+  "tema": "Intel ou Ryzen: o que realmente muda (encaixe, núcleos e cache), com conferência no próprio PC",
+  "titulo_tela": "RYZEN EM PLACA INTEL? NÃO ENTRA",
+  "falas": [
+   "Ryzen numa placa Intel? Não entra nem com reza.",
+   "Olha o seu aí: Gerenciador de Tarefas, Desempenho, CPU. Tá escrito Intel ou AMD lá em cima.",
+   "Os dois rodam os mesmos jogos. A diferença tá em três camadas. Camada um, o encaixe: placa Intel só aceita Intel, placa AMD só aceita Ryzen.",
+   "Camada dois, os núcleos: os Intel novos misturam núcleo forte com núcleo econômico. O Ryzen de desktop costuma ter um tipo só, e cada núcleo toca duas tarefas.",
+   "Por isso contar só núcleo engana. É tipo contar jogador sem ver quem é o goleiro.",
+   "Camada três, o cache: Ryzen com X3D no nome tem um andar extra de cache empilhado, e isso costuma ajudar em jogo.",
+   "Procura PC em Camadas no YouTube pro vídeo completo.",
+   "E aí, time Intel ou time Ryzen? Comenta quantos núcleos tem o seu.",
+   "Porque Ryzen em placa Intel... não entra nem com reza."
+  ],
+  "legenda": "Time Intel ou time Ryzen? Comenta quantos núcleos tem o seu 👇\n\nO que realmente muda entre eles, em 3 camadas:\n1. Encaixe: cada marca tem o seu soquete. Processador Intel não entra em placa AMD, e Ryzen não entra em placa Intel.\n2. Núcleos: os Intel novos misturam núcleos de desempenho e de eficiência; o Ryzen de desktop costuma ter um tipo só, com 2 threads por núcleo. Comparar só a quantidade de núcleos engana.\n3. Cache: os Ryzen X3D têm cache extra empilhado (3D V-Cache), que costuma ajudar em jogos.\n\nConfere o seu sem abrir o PC: Gerenciador de Tarefas > Desempenho > CPU.\n\nManda pra quem vai montar ou trocar de PC.\n\nVídeo completo no YouTube: link na bio.\n\n#processador #intel #ryzen #amd #pcgamer #montagemdepc #pcemcamadas",
+  "youtube_titulo": "Ryzen em placa Intel? NÃO entra 🔥 #shorts",
+  "cenas": "PRIMEIRO TESTE do formato 'X ou Y: o que realmente muda?' (Orion/Diogo 28/12, referência de formato do reel Intel x Ryzen do @circuito.tec, roteiro nosso, sem copiar texto nem quadros). Visual bancada + motion design de 27/12. 0-3s: VILÃO EM AÇÃO: processador Ryzen (rótulo vermelho 'RYZEN') descendo num soquete Intel e emperrando, pinos/contatos acendendo em vermelho com faísca curta; texto grande RYZEN EM PLACA INTEL? NÃO ENTRA. Desde o 1º segundo, pílula pequena no topo 'OLHA O SEU: GERENCIADOR > CPU'. Câmera colada no soquete e PULLBACK revelando duas placas lado a lado, etiquetas 'INTEL' (azul) e 'AMD' (laranja). 3-8s miniatura genérica do Gerenciador de Tarefas > Desempenho > CPU com o nome do processador destacado (nome genérico, não de um PC real); caminho copiável parado 2 s. 8-14s CAMADA 1 ENCAIXE: cada processador entra na placa da própria marca com easing e trava com clique (selo verde), o errado volta com X vermelho. 14-22s CAMADA 2 NÚCLEOS: o chip Intel abre em corte (detalhe em círculo) com blocos grandes 'DESEMPENHO' e blocos pequenos 'EFICIÊNCIA'; o Ryzen abre com blocos iguais, cada um com 2 setinhas de tarefa; durante a piada, os núcleos viram jogadores num campinho e um deles de luvas (goleiro). Nenhum número de núcleos, FPS ou desempenho na tela. 22-27s CAMADA 3 CACHE: bloco 'X3D' desce e empilha em cima do chip Ryzen com mask reveal da palavra CACHE; controle de videogame acende ao lado. Card final pausável por 4 a 5 s (durante a chamada e a pergunta): 1) ENCAIXE: CADA MARCA NA SUA PLACA. 2) NÚCLEO NÃO É TUDO. 3) X3D = CACHE EXTRA PRA JOGO. 4) MANDA PRA QUEM VAI MONTAR PC. Último quadro: pergunta escrita grande 'QUANTOS NÚCLEOS TEM O SEU?', parada 1 s, depois volta ao quadro da abertura (loop). Nada importante na faixa de baixo nem colado na borda direita.",
+  "animacao_3d": "Dois processadores 3D (Intel azul, Ryzen laranja) com contatos dourados e serigrafia legível; duas placas-mãe na bancada com soquetes diferentes; corte em círculo mostrando os núcleos por dentro; bloco de cache empilhando; faísca curta e X vermelho no encaixe errado.",
+  "status": "pendente",
+  "instagram": null,
+  "youtube": null,
+  "formato": "comparacao_binaria",
+  "origem": "Orion 28/12 21:16 (reel enviado pelo Diogo: Intel x Ryzen, @circuito.tec, 187.256 views; pedido: adaptar o modelo). Roteiro do Ultron: estrutura em camadas (encaixe, núcleos, cache), vilão com dano no quadro 1 (processador que não entra) e 'olha o seu aí' em 5 s. Ordem mudada: o encaixe veio para a camada 1 porque é o erro que custa dinheiro e é a resposta até os 15 s. Fora da fala e da tela por falta de fonte conferida: 'AM5 prometido até 2029' e qualquer número de núcleos, FPS ou preço. Sem promessa de próximo vídeo (regra do Diogo de 19/12): a série i3/i5/i7 e letras K/F/T só entra se o Diogo aprovar antes.",
+  "nota": "28/12: entrou na primeira vaga livre (seg 04/01 08:30), depois do item 31 (tutorial, sex 01/01 17:30); não repete formato nem tema de processador em dias seguidos (item 67, i7 x i3, saiu em 28/12). Questionador: (1) pergunta de time é quase binária; fica a contagem de núcleos como resposta. (2) Termos 'núcleo de eficiência' e 'X3D' só depois dos 14 s. (3) Oposto: abrir pela curiosidade 'o que muda' sem vilão; descartado pela regra de 24/12 (escolha A ou B precisa de vilão no quadro 1).",
+  "falas_tiktok": [
+   "Pra mim, o erro mais caro de quem monta PC é esse: comprar a placa da marca errada.",
+   "A prova: Ryzen não entra em placa Intel, e Intel não entra em placa AMD. O encaixe é outro.",
+   "Olha o seu: Gerenciador de Tarefas, Desempenho, CPU. Tá escrito Intel ou AMD lá em cima.",
+   "Depois do encaixe, muda o miolo: Intel novo mistura núcleo forte com núcleo econômico. Ryzen de desktop costuma ter um tipo só, com duas tarefas por núcleo.",
+   "E Ryzen com X3D no nome tem cache empilhado, que costuma ajudar em jogo.",
+   "Procura PC em Camadas no YouTube pro vídeo completo.",
+   "Quantos núcleos tem o seu? Comenta o número e o time.",
+   "Porque a placa da marca errada... não aceita nem com reza."
+  ],
+  "cenas_tiktok": "Mesma animação. Abertura: veredito no 1º segundo com o Ryzen emperrando no soquete Intel (texto grande O ERRO MAIS CARO: PLACA DA MARCA ERRADA). Checklist só no fim, loop no quadro da abertura.",
+  "legenda_tiktok": "O erro mais caro de quem monta PC: placa da marca errada 👀 Ryzen não entra em placa Intel e Intel não entra em placa AMD. Confere o seu: Gerenciador de Tarefas > Desempenho > CPU. Manda pra quem vai montar PC. Quantos núcleos tem o seu? Comenta o número e o time 👇 Procura PC em Camadas no YouTube pro vídeo completo. #processador #intel #ryzen #pcgamer #montagemdepc"
  }
 ]

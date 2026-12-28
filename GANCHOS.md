@@ -205,6 +205,14 @@ Sinal de 21/12: folha 25.110 views (+9.600 num dia), skip caiu para 33,6%. Segue
 - (g) Sintoma + lista de causas ("PC desligando sozinho no meio do jogo?", Brunão Grape Tec) e erro físico "sem sinal de vídeo" no primeiro PC
   (@qualpcmontar) — mesma família do erro conferível.
 - (h) Objeto impossível + upgrade físico (mini PC de 1 litro virando gamer, @itggear, 1.415.083 views). Candidato ao modelo construção → resultado.
+- (i) Formato "X ou Y: o que realmente muda?" (EM TESTE; Diogo via Orion, 28/12; referência de formato: reel Intel x Ryzen do @circuito.tec,
+  187.256 views, 196 comentários na coleta de 28/12 18:14, números como vieram do Orion; roteiro nosso, sem copiar texto nem quadros).
+  Estrutura: dupla com torcida (time A x time B) → mesma função → diferença 1 → diferença 2 → encaixe/uso prático → pergunta de time + contagem.
+  Para nós, com as regras vivas: vilão com dano no quadro 1 (a escolha errada custando), "olha o seu aí" em 5 s, a diferença que custa dinheiro
+  vem primeiro (resposta até 15 s), pergunta final com número, card com motivo de mandar, formato "comparacao_binaria" intercalado.
+  Sem a "promessa do próximo" do original (regra do Diogo de 19/12: só com vídeo já aprovado por ele).
+  Primeiro teste: item 96 (seg 04/01 08:30, Intel x Ryzen). Duplas candidatas, só depois das taxas do 96: SSD x HD, 1 pente grande x 2 pentes
+  (cuidado: RAM já tem os itens 84 e 91), cabo x Wi-Fi (já saiu como mito no item 86) e air x water (item 49 fraco: 961 views; só com vilão novo).
 
 ### Formatos de vídeo longo em teste (Orion, 21/12/2026; o Diogo produz com o Ultron)
 - Quiz "Ache o erro no PC": pergunta com 3 opções em 3D, pausa de 5 s, revelação, explicação de 20 a 40 s, placar. Comentário ANTES da revelação.

@@ -472,3 +472,15 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 - Mito ou verdade fora do Instagram/TikTok até nova ordem (APRENDIZADOS 28/12, regra 4). Os itens 18 e 24 (controles) não mudam.
 - Itens sem "falas_tiktok": o produtor escreve o gancho próprio do TikTok (Fórmula 5), como já está na regra de 20/12.
 - Continuam SEM aceite direto do Diogo: carrossel 1 por dia e 5+5 no fim de semana.
+
+## Ajustes de 28/12 à noite (e-mails do Orion: postados, modelo Intel x Ryzen, Plano B a Z)
+- ENTREGA.md atualizado com o que o Orion postou em 28/12: YouTube 71, 92, 93, 94, 95 e TikTok 54, 67, 55 ("postado", com link).
+- Item 96 (seg 04/01 08:30): primeiro teste do formato "X ou Y: o que realmente muda?" (GANCHOS.md, entrada 28/12 i), Intel x Ryzen, com corte próprio do TikTok.
+  Siga as "cenas". Nenhum número de núcleos, FPS, preço ou "AM5 até 2029" na fala ou na tela.
+- Vagas livres: Instagram + TikTok a partir de seg 04/01 12:30.
+- Plano B a Z do Orion (v1, 28/12), parte da produção. Ordem de prioridade quando a cota apertar: 1) Reel do slot do Instagram, 2) corte do TikTok do mesmo item,
+  3) quizzes do dia, 4) estoque de emergência. Ferramenta caiu (voz, Remotion, Gemini): troca pelo plano B do CEO e anota; nunca publica vídeo quebrado.
+  Instagram não publicou (Windsor desconectado ou recusou): a próxima execução publica só um, sem juntar dois na mesma janela, e o Orion avisa o Diogo,
+  que é quem reconecta o Windsor. Arquivo acima de 100 MB o GitHub recusa: comprimir antes do push. Depois do push, o link raw pode levar alguns minutos
+  para atualizar: o bloco do ENTREGA.md só vira "pronto" depois do push.
+

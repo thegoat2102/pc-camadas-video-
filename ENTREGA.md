@@ -7,6 +7,9 @@ Instagram continua com a automação do Ultron (Windsor). YouTube e TikTok são 
 Cadência no TikTok (ritmo confirmado pelo Diogo em 28/12): 3 por dia, 08:30, 12:30 e 17:30, seg a sex, alternando formato (nunca dois iguais seguidos).
 YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 
+Mito ou verdade fora do Instagram/TikTok até nova ordem (APRENDIZADOS 28/12, regra 4): os itens 82, 83, 84, 85, 86 e 87 abaixo NÃO entram na fila normal do TikTok.
+Ficam só como estoque de emergência (Plano B a Z), um por dia no máximo, nunca dois seguidos. Fila normal do TikTok: 79, 80, 81 e os cortes novos de cada dia.
+
 ## Item 79: 95°C E NÃO DERRETE?
 - plataforma: TikTok
 - arquivo: videos/79-cpu-95-graus-tiktok.mp4
@@ -96,7 +99,7 @@ YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 - título: Quiz de PC básico: acerta as 3? 🔥 #shorts
 - descrição: Quiz de PC nível normal em 3 perguntas: qual peça dá energia pro PC, quem apaga ao desligar (RAM ou SSD) e qual peça desenha a imagem do jogo. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #pcgamer #hardware #shorts
 - data e horário: seg 28/12/2026, 11:30
-- status: pronto
+- status: postado (28/12 12:43, slot 11:30 atrasado por falha de upload) — https://youtube.com/shorts/LdEpCOW8zM8
 
 ## Item 71: QUIZ: FAN DO TOPO (normal)
 - plataforma: YouTube Shorts
@@ -106,7 +109,7 @@ YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 - título: Quiz de PC: fan do topo, acerta as 3? 🔥 #shorts
 - descrição: Quiz de PC nível normal em 3 perguntas: fan do topo puxa ou sopra, o teste da folha e a seta que mostra o lado do ar. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #airflow #pcgamer #hardware #shorts
 - data e horário: seg 28/12/2026, 08:30
-- status: pronto
+- status: postado (28/12 ~12:50, slot 08:30 atrasado por falha de upload; segunda tentativa autorizada pelo Diogo às 12:42) — https://youtube.com/shorts/fn8uI3E1dAU
 
 ## Item 93: QUIZ DE PC: MÉDIO (médio)
 - plataforma: YouTube Shorts
@@ -116,7 +119,7 @@ YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 - título: Quiz de PC médio: acerta as 3? 🔥 #shorts
 - descrição: Quiz de PC nível médio em 3 perguntas: SSD M.2 é sempre NVMe?, DDR4 no slot DDR5 e o K no nome do processador Intel. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #ssd #ddr5 #pcgamer #shorts
 - data e horário: seg 28/12/2026, 14:30
-- status: pronto
+- status: postado (agendado 28/12 14:30) — https://youtube.com/shorts/apyL9jUnAHE
 
 ## Item 94: QUIZ DE PC: MÉDIO (médio)
 - plataforma: YouTube Shorts
@@ -126,7 +129,7 @@ YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 - título: Quiz de PC médio 2: acerta as 3? 🔥 #shorts
 - descrição: Quiz de PC nível médio em 3 perguntas: atalho do Gerenciador de Tarefas, fonte modular e o EXPO da BIOS. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #windows #bios #pcgamer #shorts
 - data e horário: seg 28/12/2026, 17:30
-- status: pronto
+- status: postado (agendado 28/12 17:30) — https://youtube.com/shorts/atMMO-l3L2g
 
 ## Item 95: QUIZ DE PC: DIFÍCIL (difícil)
 - plataforma: YouTube Shorts
@@ -136,7 +139,7 @@ YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 - título: Quiz de PC DIFÍCIL: acerta as 3? 🔥 #shorts
 - descrição: Quiz de PC nível difícil em 3 perguntas: teto do SATA III, pinos do conector ATX da placa-mãe e subcanais da DDR5. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #hardware #ddr5 #pcgamer #shorts
 - data e horário: seg 28/12/2026, 20:30
-- status: pronto
+- status: postado (agendado 28/12 20:30) — https://youtube.com/shorts/f5HrcR3pB8s
 
 ## Item 54: VIDRO NA FRENTE
 - plataforma: TikTok
@@ -145,7 +148,7 @@ YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 - formato: erro_conferivel
 - legenda: Frente de vidro é linda, mas seu PC respira por um canudinho? 👀 Teste da folha na entrada de ar: grudou, respira; caiu, pouco ar. Manda pra quem tem gabinete de vidro. Quantas fans tem na frente do seu? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #gabinete #airflow #pcgamer #dicasdepc
 - data e horário: seg 28/12/2026, 08:30
-- status: pronto
+- status: postado (28/12 18:04, slot 08:30 travado por CAPTCHA/login) — https://www.tiktok.com/@pcemcamadas/video/7724463615910104341
 
 ## Item 67: ESSE I7 PERDE PRA UM I3
 - plataforma: TikTok
@@ -154,7 +157,7 @@ YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 - formato: comparacao_binaria (vertical 1080x1920, 30 fps, ~65 s)
 - legenda: Pagou preço de i7 num chip pior que um i3? 👀 i7-2600 é de 2011, i3-12100 é de 2022: o número depois do nome entrega a geração. Manda pra quem vai comprar PC usado. Qual a geração do seu processador? Comenta o número 👇 Procura PC em Camadas no YouTube pro vídeo completo. #processador #intel #pcgamer #pcemcamadas
 - data e horário: seg 28/12/2026, 12:30
-- status: pronto
+- status: postado (agendado 28/12 19:30, slot 12:30 travado por CAPTCHA/login) — https://www.tiktok.com/@pcemcamadas/video/7724464563185323285
 
 ## Item 55: WINDOWS ESCOLHEU 60
 - plataforma: TikTok
@@ -163,4 +166,4 @@ YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 - formato: erro_conferivel (vertical 1080x1920, 30 fps, ~41 s)
 - legenda: Seu monitor de 144 tá rodando a 60? 👀 A culpa pode ser do Windows: confere em Configurações, Sistema, Tela, Tela avançada e escolhe a maior taxa da lista. Só aparece 60? Pode ser o cabo (DisplayPort ou HDMI compatível). Manda pra quem tem monitor 144 Hz. O seu tá em 60 ou 144? Comenta só o número 👇 Procura PC em Camadas no YouTube pro vídeo completo. #monitor #144hz #pcgamer #dicasdepc
 - data e horário: seg 28/12/2026, 17:30
-- status: pronto
+- status: postado (agendado 28/12 21:30, slot 17:30 travado por CAPTCHA/login) — https://www.tiktok.com/@pcemcamadas/video/7724464955315047732
