@@ -126,3 +126,13 @@ Cadência sugerida no TikTok: 1 vídeo por janela, 08:30 e 17:30, seg a sex, alt
 - descrição: Quiz de PC nível médio em 3 perguntas: atalho do Gerenciador de Tarefas, fonte modular e o EXPO da BIOS. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #windows #bios #pcgamer #shorts
 - data e horário: seg 28/12/2026, 17:30
 - status: pronto
+
+## Item 95: QUIZ DE PC: DIFÍCIL (difícil)
+- plataforma: YouTube Shorts
+- arquivo: videos/95-quiz-dificil-3.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/95-quiz-dificil-3.mp4
+- formato: quiz
+- título: Quiz de PC DIFÍCIL: acerta as 3? 🔥 #shorts
+- descrição: Quiz de PC nível difícil em 3 perguntas: teto do SATA III, pinos do conector ATX da placa-mãe e subcanais da DDR5. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #hardware #ddr5 #pcgamer #shorts
+- data e horário: seg 28/12/2026, 20:30
+- status: pronto

@@ -2505,5 +2505,21 @@
   "status": "pronto",
   "nivel": "médio",
   "nota": "Quiz médio (Ctrl+Shift+Esc, fonte modular, EXPO). Questionador: fraco = pergunta de Windows com visual de peça (CPU); troca = rótulo TAREFAS liga a cena à pergunta; oposto = quiz só de Windows (fica para outro dia). Quadros conferidos: OK. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
+ },
+ {
+  "n": 95,
+  "canal": "youtube",
+  "data": "2026-12-28",
+  "dia": "Seg",
+  "hora": "20:30",
+  "titulo_tela": "QUIZ DE PC: DIFÍCIL",
+  "youtube_titulo": "Quiz de PC DIFÍCIL: acerta as 3? 🔥 #shorts",
+  "legenda": "Quiz de PC nível difícil em 3 perguntas: teto do SATA III, pinos do conector ATX da placa-mãe e subcanais da DDR5. Quantas você acertou? Comenta o número.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#quizdepc #hardware #ddr5 #pcgamer #shorts",
+  "formato": "quiz",
+  "arquivo": "videos/95-quiz-dificil-3.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/95-quiz-dificil-3.mp4",
+  "status": "pronto",
+  "nivel": "difícil",
+  "nota": "Quiz difícil (SATA III 6 Gb/s, ATX 24 pinos, DDR5 com 2 subcanais). Questionador: fraco = duas perguntas de número seguidas; troca = USB 3.2 trocado pelo conector ATX; oposto = difícil só de conceito, sem número. Quadros conferidos: OK. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
  }
 ]
