@@ -116,3 +116,13 @@ Cadência sugerida no TikTok: 1 vídeo por janela, 08:30 e 17:30, seg a sex, alt
 - descrição: Quiz de PC nível médio em 3 perguntas: SSD M.2 é sempre NVMe?, DDR4 no slot DDR5 e o K no nome do processador Intel. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #ssd #ddr5 #pcgamer #shorts
 - data e horário: seg 28/12/2026, 14:30
 - status: pronto
+
+## Item 94: QUIZ DE PC: MÉDIO (médio)
+- plataforma: YouTube Shorts
+- arquivo: videos/94-quiz-medio-windows-fonte-expo.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/94-quiz-medio-windows-fonte-expo.mp4
+- formato: quiz
+- título: Quiz de PC médio 2: acerta as 3? 🔥 #shorts
+- descrição: Quiz de PC nível médio em 3 perguntas: atalho do Gerenciador de Tarefas, fonte modular e o EXPO da BIOS. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #windows #bios #pcgamer #shorts
+- data e horário: seg 28/12/2026, 17:30
+- status: pronto
