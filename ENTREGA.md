@@ -4,7 +4,8 @@ Um bloco por item e por plataforma. O Orion posta, troca `status: pronto` por `s
 Antes de postar: confira no perfil se o vídeo já está lá (alguns podem ter sido postados à mão pelo Diogo). Nunca poste duplicado.
 Instagram continua com a automação do Ultron (Windsor). YouTube e TikTok são do Orion desde 27/12 (decisão do Diogo): a produção não sobe mais no YouTube.
 
-Cadência sugerida no TikTok: 1 vídeo por janela, 08:30 e 17:30, seg a sex, alternando formato (nunca dois iguais seguidos).
+Cadência no TikTok (ritmo confirmado pelo Diogo em 28/12): 3 por dia, 08:30, 12:30 e 17:30, seg a sex, alternando formato (nunca dois iguais seguidos).
+YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 
 ## Item 79: 95°C E NÃO DERRETE?
 - plataforma: TikTok

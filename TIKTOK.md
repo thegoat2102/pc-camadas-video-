@@ -1,5 +1,8 @@
 # Fila do TikTok (postagem manual do Diogo)
 
+> Desde 27/12 quem posta no TikTok é o Orion, pelos blocos de ENTREGA.md (3 por dia: 08:30, 12:30 e 17:30, seg a sex; ritmo confirmado pelo Diogo em 28/12).
+> Esta fila continua como registro e plano B para postagem manual.
+
 Janelas livres do Diogo, de segunda a sexta: MANHÃ 05:30–06:40 e NOITE 17:40–22:00.
 Os vídeos ficam em `videos/`. Toque no link, baixe e poste no TikTok copiando a legenda.
 

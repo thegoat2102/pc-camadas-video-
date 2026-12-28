@@ -461,3 +461,14 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 - Quiz: 3 perguntas por vídeo, nunca repetir pergunta já usada (QUIZ_BANCO.md guarda todas). Alternar níveis: 2 normais, 2 médios, 1 difícil por dia. Só fatos estáveis e conferíveis; número só com fonte. Título com número, title.py nota 90 ou mais.
 - Novos roteiros do Orion entram nas vagas 08:30, 12:30 e 17:30, de segunda a sexta.
 - Se a cota acabar no meio do dia, o item fica "pendente" (não "erro") e a próxima execução continua de onde parou.
+- 28/12 06:10: o Diogo confirmou este ritmo direto com o Orion (e-mail do Orion de 28/12). Decisão fechada.
+
+## Ajustes de 28/12 (métricas do Orion)
+- Antes do áudio, confira: nos 5 primeiros segundos tem algo que a pessoa confere no próprio PC ("olha o seu aí": seta, slot, cabo, posição, número)?
+  Se não tem, mude o enquadramento antes de produzir (APRENDIZADOS 28/12, regra 1).
+- Card final: a última linha é o motivo de compartilhar ("MANDA PRA QUEM..."), e a legenda repete esse motivo antes da pergunta. Na fala, CTA único = pergunta.
+- Itens 31, 32 e 33 (antigas reservas) foram reescritos nessa regra: 33 "UM CABO, DOIS PLUGUES?" (qui 31/12 17:30), 32 "SUA PLACA TÁ NO SLOT CERTO?"
+  (sex 01/01 12:30, virou erro_conferivel) e 31 "ESQUECEU O SSD? DESMONTA TUDO" (sex 01/01 17:30, tutorial). Siga as "cenas" de cada um.
+- Mito ou verdade fora do Instagram/TikTok até nova ordem (APRENDIZADOS 28/12, regra 4). Os itens 18 e 24 (controles) não mudam.
+- Itens sem "falas_tiktok": o produtor escreve o gancho próprio do TikTok (Fórmula 5), como já está na regra de 20/12.
+- Continuam SEM aceite direto do Diogo: carrossel 1 por dia e 5+5 no fim de semana.

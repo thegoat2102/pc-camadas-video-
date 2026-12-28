@@ -192,6 +192,20 @@ Sinal de 21/12: folha 25.110 views (+9.600 num dia), skip caiu para 33,6%. Segue
 - (g) Formato de 7 s (pedido do Diogo, 27/12; EM TESTE, item 90): texto grande desde o 1º quadro, curiosidade com dano físico, o vídeo provoca
   e manda pra legenda, legenda carrega explicação + checklist + pergunta de contagem, loop limpo. Medir contra os Reels de 30 a 40 s.
 
+### Entradas de 28/12/2026 (métricas, análise dos 38 reels e virais do Orion)
+- (a) Erro conferível em 5 s ("olha o seu aí"): os 10 primeiros dos 38 reels são erro físico que a pessoa confere no próprio PC (ventoinha 158.083 views,
+  folha 26.894, cabo que queima 10.585, monitor em cima ou embaixo 8.294, pentes 5.754). Mito conceitual e curiosidade pura ficam embaixo.
+- (b) Compartilhamento é o motor: topo com 49 a 854 shares, fracos com 0 a 4, os 3 mitos de 27/12 com 0 (teto de 1,3 mil views).
+  Fecho com motivo de mandar pra alguém + checklist salvável no card.
+- (c) Pergunta de contagem: dual channel "quantos pentes?" 10 comentários; pasta térmica 4; mitos sem contagem 0. 21 dos 38 reels com 0 comentários.
+- (d) Vilão com percentual no quadro 1 (pesquisa: @octaneoptimizer, serviço do Windows "roubando 20% do processador", 48.969 views; 4 variações no top 10,
+  números como vieram do Orion). Para nós: só percentual que o vídeo prova; nunca o mesmo vilão em sequência.
+- (e) Orçamento fechado + jogo-âncora + "mudaria algo?" (pesquisa: @pccomponentes, PC pra GTA VI, 302 comentários). Preço só com fonte e data.
+- (f) Proibição no gancho ("não compre placa de vídeo até ver isso", @ryanlucasytb, 11,5 mil curtidas no TikTok). Só com motivo verdadeiro no vídeo.
+- (g) Sintoma + lista de causas ("PC desligando sozinho no meio do jogo?", Brunão Grape Tec) e erro físico "sem sinal de vídeo" no primeiro PC
+  (@qualpcmontar) — mesma família do erro conferível.
+- (h) Objeto impossível + upgrade físico (mini PC de 1 litro virando gamer, @itggear, 1.415.083 views). Candidato ao modelo construção → resultado.
+
 ### Formatos de vídeo longo em teste (Orion, 21/12/2026; o Diogo produz com o Ultron)
 - Quiz "Ache o erro no PC": pergunta com 3 opções em 3D, pausa de 5 s, revelação, explicação de 20 a 40 s, placar. Comentário ANTES da revelação.
 - "Mito ou verdade": a afirmação tem que ter uma resposta só. Se a resposta for "depende", reescreva a afirmação.

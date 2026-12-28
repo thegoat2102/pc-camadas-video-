@@ -2,6 +2,43 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-28 (segunda; coleta: Instagram 05:25, YouTube/TikTok 06:03–06:15, America/Sao_Paulo)
+Números como vieram do Orion.
+- Instagram: 699 seguidores. Conta em 30 dias, até 27/12: 264.261 views, 161.763 viewers, 4.901 likes, 112 comentários, 1.210 compartilhamentos,
+  2.050 salvamentos, 696 visitas ao perfil, 18 toques no link da bio. Views só em 27/12: 8.557 (26/12: 10.627). 97,1% das views de não seguidores.
+  Publicados em 27/12 (domingo), os 3 em mito ou verdade seguidos:
+  - Pasta térmica (item 85, 12:32): 1.334 views, 34 likes, 4 comentários, 0 compartilhamentos.
+  - Cabo de rede x Wi-Fi (item 86, 15:32): 1.224 views, 36 likes, 0 comentários, 0 compartilhamentos.
+  - SSD acaba rápido (item 87, 18:32): 1.264 views, 31 likes, 0 comentários, 0 compartilhamentos.
+  Skip dos 3 primeiros segundos, watch médio, salvamentos e follows por vídeo: não vieram no relatório de hoje.
+  - Ventoinha virada (item 43, 16/12): 158.927 views, 2.847 likes, 68 comentários, 859 compartilhamentos; 99,5% das views de não seguidores.
+  - Dual channel (item 84, 26/12), para comparação: 1.761 views, 49 likes, 10 comentários.
+  - Análise dos 38 reels (coleta de 27/12 21:01): topo ventoinha 158.083 views/854 shares; folha 26.894/64; cabo que queima 10.585/54;
+    monitor em cima ou embaixo 8.294/65; pentes colados ou separados 5.754/49; segundo SSD 5.714; montou sozinho 4.465; RAM em quanto 3.424;
+    parede 2.850; ventilador roubando ar 2.462. Fracos: cooler air/water 961; mito SSD acaba 507; plástico no cooler 505; RAM abaixo da velocidade 492;
+    SSD baratear 457; pente colado slot errado 400; placa de vídeo 5 camadas 366. 21 dos 38 com zero comentários.
+- YouTube (público): 21 inscritos, 15 vídeos. Quiz de PC difícil 2 (item 89, 27/12): 1,1 mil views, 28 likes, 2 comentários.
+  Quiz difícil (88): 1,2 mil/29/4; nível 3 (76): 1,2 mil/27/11 comentários; nível 2 (75): 1,3 mil/39/11; primeiro quiz: 1,2 mil/28/3.
+  Longos: "7 erros" 337 views/5 likes/1 comentário; "Todas as peças" 8 views; "Gargalo" 15 views.
+- TikTok (público): 4 seguidores, 107 curtidas no perfil. Views por vídeo indisponíveis (CAPTCHA na coleta).
+Comparação com 27/12: seguidores 676 → 699; conta em 30 dias 255.696 → 264.261 views (janela desliza um dia), likes 4.702 → 4.901,
+comentários 95 → 112, compartilhamentos 1.188 → 1.210, salvamentos 1.999 → 2.050, visitas ao perfil 667 → 696, link da bio 18 → 18;
+ventoinha 155.213 → 158.927 views, 2.779 → 2.847 likes, 64 → 68 comentários, 837 → 859 compartilhamentos. Views do dia 10.627 (26/12) → 8.557 (27/12).
+YouTube inscritos 21 → 21. TikTok curtidas 107 → 107.
+Melhor vídeo do dia anterior (publicados em 27/12, views + salvamentos no Instagram): pasta térmica (item 85), 1.334 views (salvamentos por vídeo
+não informados; ranking só por views). Depois SSD acaba rápido (1.264) e cabo x Wi-Fi (1.224). Não vai pro YouTube: a frente YouTube é o quiz.
+Leitura: 6 mitos seguidos em 26–27/12 ficaram entre 1,2 e 1,6 mil views; os 3 de 27/12 tiveram 0 compartilhamentos. O topo da conta é erro físico que a
+pessoa confere no próprio PC em 5 s. Não é a animação, é o erro conferível.
+Regras novas ou ajustadas:
+1. "Olha o seu aí" nos 5 primeiros segundos de TODO Reel/TikTok: algo que a pessoa confere no próprio PC (seta da fan, slot, cabo, posição, número na tela).
+   Se o tema não deixa conferir, troque o enquadramento, não o tema (top 10 dos 38 reels: todos assim; mitos conceituais: 1,2–1,3 mil e 0 shares).
+2. Compartilhamento é o motor (topo: 49 a 854 shares; fracos: 0 a 4). Todo vídeo leva um motivo concreto de mandar pra alguém ("manda pra quem montou
+   o PC sozinho") na legenda e como última linha do card final. Na fala, o CTA único continua sendo a pergunta.
+3. Pergunta de contagem confirmada: dual channel ("quantos pentes?") 10 comentários, pasta térmica 4; os mitos sem contagem, 0. Sim/não não volta.
+4. Mito ou verdade sai do Instagram/TikTok até nova ordem: só volta com dano físico + conferência no próprio PC + card. O mito segue no quiz do YouTube.
+5. YouTube: quiz nível 2 e 3 = 11 comentários cada; os dois difíceis (88 e 89) ficaram com 4 e 2. Difícil no máximo 1 por dia (já é a regra do ritmo novo),
+   no último horário; níveis normal e médio puxam a conversa.
+
 ## 2026-12-27 (domingo; coleta 05:21–05:27, America/Sao_Paulo)
 Números como vieram do Orion.
 - Instagram: 676 seguidores. Conta em 30 dias, até 26/12: 255.696 views, 156.973 viewers, 97,3% das views de reels de não seguidores,
