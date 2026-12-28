@@ -256,3 +256,10 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 
 - Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/87-ssd-acaba-tiktok.mp4
 - Legenda: SSD acaba rápido se usar muito? 💾 Mito! Um SSD de 1 TB costuma aguentar centenas de terabytes gravados (confere o TBW do seu modelo). No uso normal de quem joga, dá muitos anos. Quantos anos tem o seu SSD? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
+
+## 2026-12-28 08:30 — SEU PC RESPIRA POR CANUDINHO (item 54, VIDRO NA FRENTE)
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/54-vidro-na-frente-tiktok.mp4
+- Título: `Frente de vidro é linda, mas seu PC respira por um canudinho?`
+- Legenda: Frente de vidro é linda, mas seu PC respira por um canudinho? 👀 Teste da folha na entrada de ar: grudou, respira; caiu, pouco ar. Manda pra quem tem gabinete de vidro. Quantas fans tem na frente do seu? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #gabinete #airflow #pcgamer #dicasdepc
+- Comentário para fixar: `Quantas fans tem na frente do seu gabinete? Comenta o número.`

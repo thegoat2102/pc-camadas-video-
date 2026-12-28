@@ -137,3 +137,12 @@ YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 - descrição: Quiz de PC nível difícil em 3 perguntas: teto do SATA III, pinos do conector ATX da placa-mãe e subcanais da DDR5. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #hardware #ddr5 #pcgamer #shorts
 - data e horário: seg 28/12/2026, 20:30
 - status: pronto
+
+## Item 54: VIDRO NA FRENTE
+- plataforma: TikTok
+- arquivo: videos/54-vidro-na-frente-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/54-vidro-na-frente-tiktok.mp4
+- formato: erro_conferivel
+- legenda: Frente de vidro é linda, mas seu PC respira por um canudinho? 👀 Teste da folha na entrada de ar: grudou, respira; caiu, pouco ar. Manda pra quem tem gabinete de vidro. Quantas fans tem na frente do seu? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #gabinete #airflow #pcgamer #dicasdepc
+- data e horário: seg 28/12/2026, 08:30
+- status: pronto
