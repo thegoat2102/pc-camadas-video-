@@ -2473,5 +2473,21 @@
   "status": "pronto",
   "nivel": "normal",
   "nota": "Quiz normal (fonte, RAM x SSD, placa de vídeo). Questionador: fraco = fácil demais; troca = resposta explica a consequência (fonte ruim, FPS); oposto = começar pela difícil (fica no 95). Quadros conferidos (intro, pergunta, revelação, final): OK. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
+ },
+ {
+  "n": 93,
+  "canal": "youtube",
+  "data": "2026-12-28",
+  "dia": "Seg",
+  "hora": "14:30",
+  "titulo_tela": "QUIZ DE PC: MÉDIO",
+  "youtube_titulo": "Quiz de PC médio: acerta as 3? 🔥 #shorts",
+  "legenda": "Quiz de PC nível médio em 3 perguntas: SSD M.2 é sempre NVMe?, DDR4 no slot DDR5 e o K no nome do processador Intel. Quantas você acertou? Comenta o número.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#quizdepc #ssd #ddr5 #pcgamer #shorts",
+  "formato": "quiz",
+  "arquivo": "videos/93-quiz-medio-ssd-ddr-intel.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/93-quiz-medio-ssd-ddr-intel.mp4",
+  "status": "pronto",
+  "nivel": "médio",
+  "nota": "Quiz médio (M.2 SATA x NVMe, DDR4 no slot DDR5, K da Intel). Questionador: fraco = 'só os de 2 TB' é distrator bobo; troca = mantido porque a pegadinha forte é a A; oposto = perguntar o F (sem vídeo), citado na resposta. Quadros conferidos: OK. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
  }
 ]
