@@ -86,3 +86,13 @@ Cadência sugerida no TikTok: 1 vídeo por janela, 08:30 e 17:30, seg a sex, alt
 - legenda: SSD acaba rápido se usar muito? 💾 Mito! Um SSD de 1 TB costuma aguentar centenas de terabytes gravados (confere o TBW do seu modelo). No uso normal de quem joga, dá muitos anos. Quantos anos tem o seu SSD? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #mitoouverdade
 - data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
 - status: pronto
+
+## Item 92: QUIZ DE PC (normal)
+- plataforma: YouTube Shorts
+- arquivo: videos/92-quiz-fonte-ram-gpu.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/92-quiz-fonte-ram-gpu.mp4
+- formato: quiz
+- título: Quiz de PC básico: acerta as 3? 🔥 #shorts
+- descrição: Quiz de PC nível normal em 3 perguntas: qual peça dá energia pro PC, quem apaga ao desligar (RAM ou SSD) e qual peça desenha a imagem do jogo. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #pcgamer #hardware #shorts
+- data e horário: seg 28/12/2026, 11:30
+- status: pronto

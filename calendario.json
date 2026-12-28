@@ -2453,5 +2453,21 @@
   "youtube": null,
   "nota": "Teste de variável única: formato curiosidade → construção → resultado contra os Reels normais (comparar skip, watch e comentários com o item 84). Não sobe no YouTube (frente YouTube = quiz). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-04 17:30 pendente.",
   "formato": "construcao_resultado"
+ },
+ {
+  "n": 92,
+  "canal": "youtube",
+  "data": "2026-12-28",
+  "dia": "Seg",
+  "hora": "11:30",
+  "titulo_tela": "QUIZ DE PC",
+  "youtube_titulo": "Quiz de PC básico: acerta as 3? 🔥 #shorts",
+  "legenda": "Quiz de PC nível normal em 3 perguntas: qual peça dá energia pro PC, quem apaga ao desligar (RAM ou SSD) e qual peça desenha a imagem do jogo. Quantas você acertou? Comenta o número.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#quizdepc #pcgamer #hardware #shorts",
+  "formato": "quiz",
+  "arquivo": "videos/92-quiz-fonte-ram-gpu.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/92-quiz-fonte-ram-gpu.mp4",
+  "status": "pronto",
+  "nivel": "normal",
+  "nota": "Quiz normal (fonte, RAM x SSD, placa de vídeo). Questionador: fraco = fácil demais; troca = resposta explica a consequência (fonte ruim, FPS); oposto = começar pela difícil (fica no 95). Quadros conferidos (intro, pergunta, revelação, final): OK. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
  }
 ]
