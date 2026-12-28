@@ -452,3 +452,12 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 - TikTok: o corte com gancho próprio também vai em ENTREGA.md (arquivo do corte, legenda com hashtags, data e horário, "status: pronto"). O Orion posta e troca para "postado".
 - Instagram continua com a automação (Windsor), como sempre.
 - FINANCAS.md e NEGOCIADOR.md saíram do repositório público. Quem guarda agora é o Orion (enviados por e-mail em 27/12). O resumo financeiro de sexta e os aprendizados do negociador vão por e-mail para ele. Nunca recriar esses arquivos aqui.
+
+## Ritmo novo (Diogo, 27/12 21:26): vale a partir de seg 28/12, de segunda a sexta
+- Instagram: 3 Reels por dia, às 08:30, 12:30 e 17:30. A produção roda às 08:12, 12:12 e 17:12 e publica o Instagram pelo Windsor.
+- TikTok: 3 por dia, os cortes próprios dos 3 Reels. O Orion posta pelo ENTREGA.md.
+- YouTube: 5 Shorts por dia, todos quiz (modelo-quiz/, visual bancada), às 08:30, 11:30, 14:30, 17:30 e 20:30. Uma tarefa própria ("YouTube: 5 quizzes do dia", 05:12) produz os 5 e escreve os 5 blocos em ENTREGA.md; o Orion posta. A produção de Reels não faz mais YouTube.
+- Os 3 Reels do dia nunca repetem formato em sequência (incluindo o último de ontem e o primeiro de hoje).
+- Quiz: 3 perguntas por vídeo, nunca repetir pergunta já usada (QUIZ_BANCO.md guarda todas). Alternar níveis: 2 normais, 2 médios, 1 difícil por dia. Só fatos estáveis e conferíveis; número só com fonte. Título com número, title.py nota 90 ou mais.
+- Novos roteiros do Orion entram nas vagas 08:30, 12:30 e 17:30, de segunda a sexta.
+- Se a cota acabar no meio do dia, o item fica "pendente" (não "erro") e a próxima execução continua de onde parou.

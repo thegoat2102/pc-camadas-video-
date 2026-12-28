@@ -666,8 +666,8 @@
  },
  {
   "n": 24,
-  "data": "2027-01-04",
-  "dia": "Seg",
+  "data": "2026-12-31",
+  "dia": "Qui",
   "hora": "08:30",
   "tema": "Núcleos da placa de vídeo",
   "titulo_tela": "POR QUE A GPU TEM MIL NÚCLEOS",
@@ -685,7 +685,7 @@
   "youtube": null,
   "canal": "instagram_tiktok",
   "origem": "Reserva (curiosidade). 19/12: vira o CONTROLE da semana de 21 a 25/12 (1 curiosidade por semana). Não aplique a fórmula nem promessa de próximo tema; compare com o item 42 (controle anterior).",
-  "nota": " | 25/12: movido para 01/01 08:30; 25/12 tem as curiosidades às 13:00 e 17:00 (pedido do Diogo). | 26/12 (Orion): CONTROLE da semana de 04/01, sem mudança no roteiro. Saiu de sex 01/01 08:30 porque ficaria colado no item 18 (qui 31/12 17:30, controle da semana de 28/12, CPU por dentro): duas curiosidades de peça por dentro em dias seguidos e dois controles na mesma semana.",
+  "nota": "25/12: movido para 01/01 08:30; 25/12 tem as curiosidades às 13:00 e 17:00 (pedido do Diogo). | 26/12 (Orion): CONTROLE da semana de 04/01, sem mudança no roteiro. Saiu de sex 01/01 08:30 porque ficaria colado no item 18 (qui 31/12 17:30, controle da semana de 28/12, CPU por dentro): duas curiosidades de peça por dentro em dias seguidos e dois controles na mesma semana. | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-04 08:30 pendente.",
   "formato": "curiosidade"
  },
  {
@@ -713,14 +713,15 @@
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "formato": "erro_conferivel"
+  "formato": "erro_conferivel",
+  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-28 08:30 pendente."
  },
  {
   "n": 55,
   "canal": "instagram_tiktok",
-  "data": "2026-12-29",
-  "dia": "Ter",
-  "hora": "08:30",
+  "data": "2026-12-28",
+  "dia": "Seg",
+  "hora": "17:30",
   "tema": "Windows prendendo o monitor em 60 Hz",
   "titulo_tela": "WINDOWS ESCOLHEU 60",
   "falas": [
@@ -740,15 +741,15 @@
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "nota": "23/12: quadro 1 com dois números brigando (Windows de fábrica segurando o PC, padrão das 3 plataformas na pesquisa do Orion). | 24/12: vilão com rótulo de ladrão, caminho do menu copiável na tela e pergunta escrita no fim. | 25/12: objeção nomeada no gancho ('sem trocar de monitor') e pergunta final de número ('60 ou 144?') na fala, na tela e na 1ª linha da legenda (Orion 25/12). | 27/12: movido de 2026-12-28 17:30 para 2026-12-29 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok).",
+  "nota": "23/12: quadro 1 com dois números brigando (Windows de fábrica segurando o PC, padrão das 3 plataformas na pesquisa do Orion). | 24/12: vilão com rótulo de ladrão, caminho do menu copiável na tela e pergunta escrita no fim. | 25/12: objeção nomeada no gancho ('sem trocar de monitor') e pergunta final de número ('60 ou 144?') na fala, na tela e na 1ª linha da legenda (Orion 25/12). | 27/12: movido de 2026-12-28 17:30 para 2026-12-29 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-29 08:30 pendente.",
   "formato": "erro_conferivel"
  },
  {
   "n": 56,
   "canal": "instagram_tiktok",
-  "data": "2026-12-30",
-  "dia": "Qua",
-  "hora": "08:30",
+  "data": "2026-12-29",
+  "dia": "Ter",
+  "hora": "12:30",
   "tema": "3 erros atrás do PC (checklist)",
   "titulo_tela": "3 ERROS ATRÁS",
   "falas": [
@@ -784,14 +785,14 @@
   "cenas_tiktok": "Versão só do TikTok, 45 a 55 s, com as mesmas cenas e peças da versão principal. 0-5s igual à abertura principal (três círculos vermelhos na traseira). 5-9s câmera gira o gabinete de frente para trás. 9-19s erro 1 com a placa de vídeo cinza DE ENFEITE e o cabo descendo para a porta certa. 19-29s erro 2: corte dos conectores iguais por fora com fios trocados por dentro ('exemplo ilustrativo'), cabo da própria fonte entrando. 29-37s erro 3: fan virada com redemoinho, gira 180 graus e o fluxo se acerta. 37-42s os três círculos verdes. Depois, card final (as mesmas 4 linhas da versão principal) parado por pelo menos 3 s, durante 'Printa isso aqui' e a pergunta, sem selo SEGUE. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
   "legenda_tiktok": "Quantos desses 3 erros tem atrás do seu PC? Printa o checklist, confere hoje e comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #pcgamer #montagempc #hardware #pcemcamadas",
   "formato": "erro_conferivel",
-  "nota": "27/12: movido de 2026-12-29 08:30 para 2026-12-30 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok)."
+  "nota": "27/12: movido de 2026-12-29 08:30 para 2026-12-30 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-30 08:30 pendente."
  },
  {
   "n": 67,
   "canal": "instagram_tiktok",
   "data": "2026-12-28",
   "dia": "Seg",
-  "hora": "17:30",
+  "hora": "12:30",
   "tema": "i7 antigo perdendo pra i3 novo (ler o nome completo do processador)",
   "titulo_tela": "ESSE I7 PERDE PRA UM I3",
   "falas": [
@@ -827,7 +828,7 @@
   "cenas_tiktok": "Versão só do TikTok, 45 a 65 s, mesmas peças. 0-3s veredito na tela: PREÇO DE i7, FORÇA DE... MENOS QUE i3, com o anúncio vilão de etiqueta de preço vermelha e o i7 vovô. Depois as mesmas cenas da lupa (2600 = 2011, 12100 = 2022) e a pista. Cena extra das letras K, F, U em chips grandes. Card final (as mesmas 4 linhas) parado por pelo menos 3 s durante 'Printa isso aqui'. Gerenciador de Tarefas, chamada e pergunta. Última fala volta ao quadro da etiqueta de preço (loop). Nada importante na faixa de baixo nem colado na borda direita.",
   "legenda_tiktok": "Pagou preço de i7 num processador mais fraco que um i3? Comenta o nome completo do seu processador, com número e letra 👇 Vídeo completo: procura PC em Camadas no YouTube. #processador #intel #pcgamer #pcemcamadas",
   "formato": "comparacao_binaria",
-  "nota": "27/12: movido de 2026-12-29 17:30 para 2026-12-28 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok)."
+  "nota": "27/12: movido de 2026-12-29 17:30 para 2026-12-28 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-28 17:30 pendente."
  },
  {
   "n": 62,
@@ -1141,8 +1142,8 @@
  },
  {
   "n": 18,
-  "data": "2026-12-30",
-  "dia": "Qua",
+  "data": "2026-12-29",
+  "dia": "Ter",
   "hora": "17:30",
   "tema": "Como a CPU executa uma instrução",
   "titulo_tela": "DENTRO DA CPU",
@@ -1160,7 +1161,7 @@
   "youtube": null,
   "canal": "instagram_tiktok",
   "origem": "Reserva (curiosidade). 20/12: vira o CONTROLE da semana de 28/12 a 01/01 (1 curiosidade por semana). Não aplique a fórmula; compare com os itens 42 e 24.",
-  "nota": "26/12: segue CONTROLE da semana de 28/12 (único da semana). | 27/12: movido de 2026-12-31 17:30 para 2026-12-30 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok).",
+  "nota": "26/12: segue CONTROLE da semana de 28/12 (único da semana). | 27/12: movido de 2026-12-31 17:30 para 2026-12-30 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-30 17:30 pendente.",
   "formato": "curiosidade"
  },
  {
@@ -1396,9 +1397,9 @@
  },
  {
   "n": 31,
-  "data": "2026-12-28",
-  "dia": "Seg",
-  "hora": "08:30",
+  "data": "2027-01-01",
+  "dia": "Sex",
+  "hora": "17:30",
   "tema": "Ordem pra montar o PC",
   "titulo_tela": "ORDEM CERTA DE MONTAR",
   "falas": [
@@ -1410,16 +1411,18 @@
   ],
   "legenda": "Montar o PC na ordem errada pode te obrigar a desmontar tudo. #pcgamer #dicasdepc #hardware #pcemcamadas",
   "youtube_titulo": "Ordem pra montar o PC #shorts",
-  "status": "reserva",
+  "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "canal": "instagram_tiktok"
+  "canal": "instagram_tiktok",
+  "formato": "tutorial",
+  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-28 08:30 reserva."
  },
  {
   "n": 32,
-  "data": "2026-12-28",
-  "dia": "Seg",
-  "hora": "17:30",
+  "data": "2027-01-01",
+  "dia": "Sex",
+  "hora": "12:30",
   "tema": "O que é PCIe",
   "titulo_tela": "O QUE É PCIe?",
   "falas": [
@@ -1431,16 +1434,18 @@
   ],
   "legenda": "Sua placa de vídeo e seu SSD usam a mesma estrada. #pcgamer #dicasdepc #hardware #pcemcamadas",
   "youtube_titulo": "O que é PCIe #shorts",
-  "status": "reserva",
+  "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "canal": "instagram_tiktok"
+  "canal": "instagram_tiktok",
+  "formato": "curiosidade",
+  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-28 17:30 reserva."
  },
  {
   "n": 33,
-  "data": "2026-12-29",
-  "dia": "Ter",
-  "hora": "08:30",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "hora": "17:30",
   "tema": "Cabo da placa de vídeo",
   "titulo_tela": "CABO DA GPU: CUIDADO",
   "falas": [
@@ -1452,10 +1457,12 @@
   ],
   "legenda": "Um cabo só pra placa de vídeo pode virar um problema. #pcgamer #dicasdepc #hardware #pcemcamadas",
   "youtube_titulo": "Cabo da placa de vídeo #shorts",
-  "status": "reserva",
+  "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "canal": "instagram_tiktok"
+  "canal": "instagram_tiktok",
+  "formato": "erro_conferivel",
+  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-29 08:30 reserva."
  },
  {
   "n": 34,
@@ -1822,8 +1829,8 @@
  {
   "n": 68,
   "canal": "instagram_tiktok",
-  "data": "2026-12-31",
-  "dia": "Qui",
+  "data": "2026-12-30",
+  "dia": "Qua",
   "hora": "08:30",
   "tema": "Cabo de fonte da mesma marca também pode queimar (teste da gaveta)",
   "titulo_tela": "MESMA MARCA. QUEIMA?",
@@ -1859,13 +1866,13 @@
   "instagram": null,
   "youtube": null,
   "formato": "erro_conferivel",
-  "nota": "27/12: movido de 2026-12-30 08:30 para 2026-12-31 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok)."
+  "nota": "27/12: movido de 2026-12-30 08:30 para 2026-12-31 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 08:30 pendente."
  },
  {
   "n": 69,
   "canal": "instagram_tiktok",
-  "data": "2027-01-01",
-  "dia": "Sex",
+  "data": "2026-12-30",
+  "dia": "Qua",
   "hora": "17:30",
   "tema": "Espaço atrás do gabinete: teste do punho (parede, ângulo novo)",
   "titulo_tela": "SEU PUNHO PASSA AQUI?",
@@ -1901,7 +1908,7 @@
   "instagram": null,
   "youtube": null,
   "formato": "erro_conferivel",
-  "nota": "27/12: movido de 2026-12-31 08:30 para 2027-01-01 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok)."
+  "nota": "27/12: movido de 2026-12-31 08:30 para 2027-01-01 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-01 17:30 pendente."
  },
  {
   "n": 70,
@@ -1989,7 +1996,7 @@
   "canal": "instagram_tiktok",
   "data": "2026-12-29",
   "dia": "Ter",
-  "hora": "17:30",
+  "hora": "08:30",
   "tema": "Respondendo comentário: todas as fans só tiram ar, nenhuma puxa de fora (pressão negativa)",
   "titulo_tela": "TODAS TIRANDO AR?",
   "falas": [
@@ -2026,7 +2033,7 @@
   "instagram": null,
   "youtube": null,
   "formato": "respondendo_comentario",
-  "nota": "27/12: movido de 2026-12-30 17:30 para 2026-12-29 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok)."
+  "nota": "27/12: movido de 2026-12-30 17:30 para 2026-12-29 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-29 17:30 pendente."
  },
  {
   "n": 74,
@@ -2097,9 +2104,9 @@
  {
   "n": 78,
   "canal": "instagram_tiktok",
-  "data": "2026-12-31",
-  "dia": "Qui",
-  "hora": "17:30",
+  "data": "2026-12-30",
+  "dia": "Qua",
+  "hora": "12:30",
   "tema": "Respondendo comentário: cidade de 40 graus esquenta o PC? (temperatura ambiente)",
   "titulo_tela": "CIDADE DE 40°?",
   "falas": [
@@ -2134,7 +2141,7 @@
   "instagram": null,
   "youtube": null,
   "formato": "respondendo_comentario",
-  "nota": "27/12: movido de 2027-01-01 17:30 para 2026-12-31 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok)."
+  "nota": "27/12: movido de 2027-01-01 17:30 para 2026-12-31 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 17:30 pendente."
  },
  {
   "n": 79,
@@ -2392,7 +2399,7 @@
   "animacao_3d": "Placa-mãe com o nível de detalhe do modelo (trilhas finas, componentes pequenos, furos de fixação com anel metálico), espaçadores dourados hexagonais com rosca, chapa do gabinete escura. Motion design de 27/12: pullback, parallax, split text do Remotion, mask reveal e glitch só na virada, efeito sonoro curto no recuo e na faísca.",
   "origem": "Orion 27/12 06:27 (pedido direto do Diogo: vídeo de 7 s com gancho de curiosidade, conteúdo na legenda, formato da referência @afonsomolina sem copiar). Roteiro escrito pelo Ultron em 27/12: tema do banco de pautas (nº 12, espaçador a mais = curto), erro físico com dano, ainda não publicado; não repete tema dos vizinhos (31/12 17:30 CPU por dentro, 01/01 17:30 temperatura ambiente). Fato: espaçador sem furo correspondente pode encostar no verso da placa e causar curto; 'pode' porque nem sempre encosta numa trilha. Sem número na fala nem na tela. Pergunta de contagem que a pessoa sabe sem abrir o PC, só na legenda. Não saiu no domingo 27/12 como o e-mail pedia: a rotina não publica fora do calendário nem no fim de semana; ficou na primeira vaga livre da frente.",
   "legenda_tiktok": "Um parafuso a mais pode queimar sua placa-mãe 🔥 O espaçador que sobra onde a placa não tem furo encosta nas trilhas de baixo e pode dar curto. Checklist: conta os furos da placa, um espaçador por furo, tira o que sobrar, placa assenta sem forçar. Quantos PCs você já montou? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #montagempc #placamae #pcgamer #pcemcamadas",
-  "nota": "TikTok: mesmo vídeo de 7 s (o formato não comporta gancho falado diferente); se sobrar cota, troque só o texto da tela do corte do TikTok pelo veredito 'O PARAFUSO MAIS PERIGOSO DO SEU PC'.",
+  "nota": "TikTok: mesmo vídeo de 7 s (o formato não comporta gancho falado diferente); se sobrar cota, troque só o texto da tela do corte do TikTok pelo veredito 'O PARAFUSO MAIS PERIGOSO DO SEU PC'. | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-01 08:30 pendente.",
   "status": "pendente",
   "instagram": null,
   "youtube": null,
@@ -2401,9 +2408,9 @@
  {
   "n": 91,
   "canal": "instagram_tiktok",
-  "data": "2027-01-04",
-  "dia": "Seg",
-  "hora": "17:30",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "hora": "12:30",
   "tema": "Mesmos 32 GB, desempenho diferente: 1, 2 ou 4 pentes de RAM (continuação do item 84 com dado novo)",
   "titulo_tela": "MESMOS 32 GB. UM ENTREGA O DOBRO",
   "falas": [
@@ -2437,7 +2444,7 @@
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "nota": "Teste de variável única: formato curiosidade → construção → resultado contra os Reels normais (comparar skip, watch e comentários com o item 84). Não sobe no YouTube (frente YouTube = quiz).",
+  "nota": "Teste de variável única: formato curiosidade → construção → resultado contra os Reels normais (comparar skip, watch e comentários com o item 84). Não sobe no YouTube (frente YouTube = quiz). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-04 17:30 pendente.",
   "formato": "construcao_resultado"
  }
 ]
