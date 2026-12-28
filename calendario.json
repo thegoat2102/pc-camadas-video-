@@ -1951,7 +1951,7 @@
   "dia": "Seg",
   "hora": "08:30",
   "tema": "Fan do topo virada esquenta o PC? (YouTube)",
-  "titulo_tela": "FAN DO TOPO VIRADA?",
+  "titulo_tela": "QUIZ: FAN DO TOPO",
   "falas": [
    "Essa fan do topo tá devolvendo o ar quente pra dentro do seu PC. Que gentileza!",
    "O ar quente sobe, tá quase indo embora, e ela puxa ele de volta pra festa.",
@@ -1961,15 +1961,19 @@
    "Quantas fans entram e quantas saem no seu?",
    "Confere, porque ela pode estar devolvendo o calor agora."
   ],
-  "legenda": "Fan do topo virada esquenta o PC? Pode esquentar: ela puxa de volta o ar quente que estava saindo. Faz o teste da folha: voou, tá soprando pra fora; grudou, tá puxando pra dentro. Quantas fans entram e quantas saem no seu? Vídeo completo, 7 erros que roubam FPS: https://www.youtube.com/watch?v=RNcUENTbrRg #airflow #pcgamer #hardware #shorts",
-  "youtube_titulo": "Fan do topo virada esquenta o PC? Teste da folha 📄 #shorts",
+  "legenda": "Quiz de PC nível normal em 3 perguntas: fan do topo puxa ou sopra, o teste da folha e a seta que mostra o lado do ar. Quantas você acertou? Comenta o número.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#quizdepc #airflow #pcgamer #hardware #shorts",
+  "youtube_titulo": "Quiz de PC: fan do topo, acerta as 3? 🔥 #shorts",
   "cenas": "Fórmula 2 do YouTube, 24 a 35 s. 0-3s fan do topo vermelha (a vilã, rótulo VIRADA) puxando partículas vermelhas de volta pra dentro; texto FAN DO TOPO VIRADA?. 3-9s ar quente subindo da placa de vídeo e voltando. 9-16s folha de papel em cima da grade: selos VOOU = CERTA e GRUDOU = VIRADA. 16-23s fan gira 180 graus, o ar sai, regra desenhada no gabinete. Sem termômetro com número. Fecho em loop no quadro da abertura. Comentário para o Diogo fixar: 'Quantas fans entram e quantas saem no seu?'. Nada importante na faixa de baixo nem colado na borda direita.",
   "animacao_3d": "Reaproveitar as peças dos itens 63 (folha) e 64 (fan do topo).",
   "origem": "Orion 21/12 (YouTube Shorts, 'Fan do topo virada esquenta o PC?', veio só o título), roteiro escrito pelo Ultron em 21/12 juntando o item 64 com o teste da folha do 63, o vídeo mais forte de 20/12. Tema vizinho do Short da ventoinha (item 43): o ângulo aqui é o topo e o teste caseiro.",
-  "status": "pendente",
+  "status": "pronto",
   "instagram": null,
   "youtube": null,
-  "nota": " | 22/12: movido para 28/12."
+  "nota": " | 22/12: movido para 28/12. | 28/12: Roteiro normal do item virou quiz (regra de 22/12: Shorts do YouTube = quiz), mesmo tema: fan do topo, teste da folha e seta da fan. Questionador: fraco = Q1 vizinha da pergunta 'pra onde vai o ar quente' do banco; troca = pergunta sobre o papel da fan do topo, não sobre o ar; oposto = só teste da folha em 3 casos. Quadros: rótulo PUXANDO sobrepunha o título na 2ª revelação; rótulo tirado e vídeo refeito. Revisão Gemini pulada: chave ausente na sessão. Orion posta.",
+  "formato": "quiz",
+  "arquivo": "videos/71-quiz-fan-do-topo.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/71-quiz-fan-do-topo.mp4",
+  "nivel": "normal"
  },
  {
   "n": 72,

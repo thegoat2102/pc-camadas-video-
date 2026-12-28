@@ -96,3 +96,13 @@ Cadência sugerida no TikTok: 1 vídeo por janela, 08:30 e 17:30, seg a sex, alt
 - descrição: Quiz de PC nível normal em 3 perguntas: qual peça dá energia pro PC, quem apaga ao desligar (RAM ou SSD) e qual peça desenha a imagem do jogo. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #pcgamer #hardware #shorts
 - data e horário: seg 28/12/2026, 11:30
 - status: pronto
+
+## Item 71: QUIZ: FAN DO TOPO (normal)
+- plataforma: YouTube Shorts
+- arquivo: videos/71-quiz-fan-do-topo.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/71-quiz-fan-do-topo.mp4
+- formato: quiz
+- título: Quiz de PC: fan do topo, acerta as 3? 🔥 #shorts
+- descrição: Quiz de PC nível normal em 3 perguntas: fan do topo puxa ou sopra, o teste da folha e a seta que mostra o lado do ar. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #airflow #pcgamer #hardware #shorts
+- data e horário: seg 28/12/2026, 08:30
+- status: pronto
