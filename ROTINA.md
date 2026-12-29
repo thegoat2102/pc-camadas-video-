@@ -512,3 +512,12 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
   O Orion só posta estoque se a produção parar por mais de 48 h, um por slot, conferindo antes para não duplicar.
 - Repositório de janeiro (thegoat2102/pc-camadas-videos-2027-01): criado pelo Orion, mas o app do GitHub do Claude ainda não tem acesso a ele (29/12).
   Até o Diogo liberar, os vídeos continuam em videos/ deste repositório.
+
+## Ajustes de 29/12 à noite (e-mails do Orion: SSD aprovado, slot 17:30 de 01/01, YouTube de 30/12)
+- Sex 01/01: 69 (08:30, erro_conferivel), 102 (12:30, curiosidade_impossivel: "1 TB E NADA GIRANDO?", SSD; aprovado pelo Diogo em 29/12) e
+  103 (17:30, tutorial: "TELA PRETA? 4 TECLAS", Win+Ctrl+Shift+B). Os dois com corte próprio do TikTok (falas_tiktok). Siga as "cenas".
+  No 102, 7.450 MB/s só com o nome do modelo (Samsung 990 PRO) do lado; nenhum número de células na fala ou na tela.
+- YouTube qua 30/12: os 5 slots têm roteiro do Orion (itens 104 a 108: ache o erro, quiz médio, comparação HD x SSD, curiosidade do cabo de rede,
+  erro conferível do teclado). A tarefa do YouTube produz os 5 no formato de cada um (só o 105 é quiz, no modelo-quiz) e escreve os 5 blocos no ENTREGA.md.
+  Nenhum slot fica para quiz novo. As perguntas do 105 entram no QUIZ_BANCO.md quando ele for produzido.
+- Vagas livres: Instagram + TikTok a partir de ter 05/01 08:30 (seg 04/01 está cheia: 96, 56, 24).
