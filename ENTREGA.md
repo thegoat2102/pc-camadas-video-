@@ -167,3 +167,13 @@ Ficam só como estoque de emergência (Plano B a Z), um por dia no máximo, nunc
 - legenda: Seu monitor de 144 tá rodando a 60? 👀 A culpa pode ser do Windows: confere em Configurações, Sistema, Tela, Tela avançada e escolhe a maior taxa da lista. Só aparece 60? Pode ser o cabo (DisplayPort ou HDMI compatível). Manda pra quem tem monitor 144 Hz. O seu tá em 60 ou 144? Comenta só o número 👇 Procura PC em Camadas no YouTube pro vídeo completo. #monitor #144hz #pcgamer #dicasdepc
 - data e horário: seg 28/12/2026, 17:30
 - status: postado (agendado 28/12 21:30, slot 17:30 travado por CAPTCHA/login) — https://www.tiktok.com/@pcemcamadas/video/7724464955315047732
+
+## Item 97: QUIZ DE PC (normal)
+- plataforma: YouTube Shorts
+- arquivo: videos/97-quiz-windows-pasta-monitor.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/97-quiz-windows-pasta-monitor.mp4
+- formato: quiz
+- título: Quiz de PC: Win+D, pasta e monitor. Acerta as 3? 🔥 #shorts
+- descrição: Quiz de PC nível normal em 3 perguntas: o que faz a tecla Windows + D, onde fica a pasta térmica e onde ligar o monitor quando tem placa de vídeo. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #windows #pcgamer #hardware #shorts
+- data e horário: ter 29/12/2026, 08:30
+- status: pronto

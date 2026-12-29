@@ -2591,5 +2591,21 @@
   ],
   "cenas_tiktok": "Mesma animação. Abertura: veredito no 1º segundo com o Ryzen emperrando no soquete Intel (texto grande O ERRO MAIS CARO: PLACA DA MARCA ERRADA). Checklist só no fim, loop no quadro da abertura.",
   "legenda_tiktok": "O erro mais caro de quem monta PC: placa da marca errada 👀 Ryzen não entra em placa Intel e Intel não entra em placa AMD. Confere o seu: Gerenciador de Tarefas > Desempenho > CPU. Manda pra quem vai montar PC. Quantos núcleos tem o seu? Comenta o número e o time 👇 Procura PC em Camadas no YouTube pro vídeo completo. #processador #intel #ryzen #pcgamer #montagemdepc"
+ },
+ {
+  "n": 97,
+  "canal": "youtube",
+  "data": "2026-12-29",
+  "dia": "Ter",
+  "hora": "08:30",
+  "titulo_tela": "QUIZ DE PC",
+  "youtube_titulo": "Quiz de PC: Win+D, pasta e monitor. Acerta as 3? 🔥 #shorts",
+  "legenda": "Quiz de PC nível normal em 3 perguntas: o que faz a tecla Windows + D, onde fica a pasta térmica e onde ligar o monitor quando tem placa de vídeo. Quantas você acertou? Comenta o número.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#quizdepc #windows #pcgamer #hardware #shorts",
+  "formato": "quiz",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/97-quiz-windows-pasta-monitor.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/97-quiz-windows-pasta-monitor.mp4",
+  "status": "pronto",
+  "nivel": "normal",
+  "nota": "Quiz normal (Win+D, pasta térmica, monitor na placa de vídeo). Questionador: fraco = Win+D foge de hardware; troca = resposta com consequência (placa de vídeo parada); oposto = quiz só de Windows. Quadros conferidos (intro, pergunta, revelação, final): OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
  }
 ]
