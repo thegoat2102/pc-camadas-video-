@@ -490,3 +490,8 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 - Estoque a montar: 2 Reels "estoque" (Instagram), 5 a 10 quizzes extras (YouTube), 3 a 6 cortes (TikTok). Ordem quando a cota apertar: Reel do slot, corte do TikTok, quizzes do dia, estoque.
 - Ninguém apaga publicação sem o Diogo: vídeo errado vira privado ou arquivado.
 - Repositório: o .git tinha 1,3 GB em 28/12 (GitHub recomenda menos de 1 GB e, com força, menos de 5 GB; arquivo até 100 MB). Plano: vídeos num repositório separado por mês, quando o Diogo aprovar.
+
+## Decisões do Diogo, 28/12 21:55
+- YouTube continua com 5 Shorts por dia. Para não ficar repetitivo, o Orion manda os roteiros do YouTube todo dia (formatos variados). A tarefa do YouTube produz PRIMEIRO os itens "youtube" pendentes de hoje (roteiros do Orion), no formato que o roteiro pedir; só completa com quiz novo se faltar roteiro para os 5 horários.
+- TikTok: todo post sai com o rótulo "conteúdo gerado por IA" (o Orion marca ao postar). Todo bloco de TikTok no ENTREGA.md leva a linha "- rótulo de IA: sim".
+- Repositório de vídeos por mês: o Orion cria (público) thegoat2102/pc-camadas-videos-AAAA-MM, começando por pc-camadas-videos-2027-01. Quando ele existir e o add_repo der acesso "push", os vídeos novos daquele mês vão para lá, na raiz (ex.: 95-quiz-x.mp4), e o link raw passa a ser https://raw.githubusercontent.com/thegoat2102/pc-camadas-videos-AAAA-MM/main/<arquivo>. O campo "arquivo" do calendário e o bloco do ENTREGA.md levam o link completo. Se o repositório do mês não existir ou não der acesso, continue em videos/ deste repositório e avise o Orion no resumo.
