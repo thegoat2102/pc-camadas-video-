@@ -227,3 +227,14 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - data e horário: ter 29/12/2026, 20:30
 - status: agendado
 - link publicado: https://youtube.com/shorts/uK2cXAz5a08
+
+## Item 73: TODAS TIRANDO AR?
+- plataforma: TikTok
+- arquivo: videos/73-todas-tirando-ar-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/73-todas-tirando-ar-tiktok.mp4
+- formato: respondendo_comentario (vertical 1080x1920, 30 fps, ~57 s)
+- legenda: Todas as fans soprando pra fora? Seu PC tá puxando poeira pelas frestas 🌪️ Quantas puxam ar pra dentro? Comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #airflow #ventoinha #pcgamer #pcemcamadas
+- comentário para fixar: Quantas fans do seu PC puxam ar pra dentro? Comenta o número.
+- data e horário: ter 29/12/2026, 08:30
+- rótulo de IA: sim
+- status: pronto

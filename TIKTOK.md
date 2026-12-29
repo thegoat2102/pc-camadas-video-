@@ -277,3 +277,10 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 - Título: `Seu monitor de 144 tá rodando a 60?`
 - Legenda: Seu monitor de 144 tá rodando a 60? 👀 A culpa pode ser do Windows: confere em Configurações, Sistema, Tela, Tela avançada e escolhe a maior taxa da lista. Só aparece 60? Pode ser o cabo (DisplayPort ou HDMI compatível). Manda pra quem tem monitor 144 Hz. O seu tá em 60 ou 144? Comenta só o número 👇 Procura PC em Camadas no YouTube pro vídeo completo. #monitor #144hz #pcgamer #dicasdepc
 - Comentário para fixar: `O seu monitor tá em 60 ou 144? Comenta só o número.`
+
+## 2026-12-29 08:30 — TODAS PRA FORA = POEIRA DENTRO (item 73, TODAS TIRANDO AR?)
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/73-todas-tirando-ar-tiktok.mp4
+- Título: `Todas as fans soprando pra fora? Seu PC tá puxando poeira pelas frestas`
+- Legenda: Todas as fans soprando pra fora? Seu PC tá puxando poeira pelas frestas 🌪️ Quantas puxam ar pra dentro? Comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #airflow #ventoinha #pcgamer #pcemcamadas
+- Comentário para fixar: `Quantas fans do seu PC puxam ar pra dentro? Comenta o número.`

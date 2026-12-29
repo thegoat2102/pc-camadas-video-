@@ -2040,9 +2040,9 @@
   "tema": "Respondendo comentário: todas as fans só tiram ar, nenhuma puxa de fora (pressão negativa)",
   "titulo_tela": "TODAS TIRANDO AR?",
   "falas": [
-   "Todas as fans do seu PC soprando pra fora? Então ele tá aspirando poeira pelas frestas.",
+   "Todas as fans do seu PC soprando pra fora? Ele tá aspirando poeira pelas frestas.",
    "Olha o seu aí: quantas setinhas na lateral das fans apontam pra dentro?",
-   "O ar entra mesmo assim, pelas frestas, sem filtro, com poeira de brinde.",
+   "O ar entra assim mesmo, pelas frestas, com poeira de brinde.",
    "E a poeira nem é o pior: esse ar pode nem passar pela placa de vídeo.",
    "Zero pra dentro? Vira uma da frente ou de baixo pra puxar ar, atrás do filtro.",
    "Lugar úmido? A fan de entrada só escolhe por onde o ar passa.",
@@ -2070,11 +2070,14 @@
   ],
   "cenas_tiktok": "Versão só do TikTok, 45 a 60 s, mesmas peças. 0-3s veredito na tela: TODAS PRA FORA = POEIRA DENTRO, gabinete com fiapos cinza entrando pelas frestas, print do comentário pequeno no canto. Depois o mesmo miolo, card final (as mesmas 4 linhas) parado por pelo menos 3 s. Final volta à poeira entrando (loop). Nada importante na faixa de baixo nem colado na borda direita.",
   "legenda_tiktok": "Todas as fans soprando pra fora? Seu PC tá puxando poeira pelas frestas 🌪️ Quantas puxam ar pra dentro? Comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #airflow #ventoinha #pcgamer #pcemcamadas",
-  "status": "pendente",
-  "instagram": null,
-  "youtube": null,
+  "status": "publicado",
+  "instagram": "18188894971427167",
+  "youtube": "não sobe (frente Instagram + TikTok)",
   "formato": "respondendo_comentario",
-  "nota": "27/12: movido de 2026-12-30 17:30 para 2026-12-29 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-29 17:30 pendente. | 29/12 (Orion, métricas 29/12): 1º teste das 8 peças (loop aberto 'E a poeira nem é o pior', GANCHOS 29/12). Falas de 153 para 113 palavras (meta 30-40 s); 'olha o seu aí' na 2ª fala; motivo de compartilhar no card e na legenda; pergunta escrita no último quadro. Ar contornando a placa de vídeo dito com 'pode'."
+  "nota": "27/12: movido de 2026-12-30 17:30 para 2026-12-29 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-29 17:30 pendente. | 29/12 (Orion, métricas 29/12): 1º teste das 8 peças (loop aberto 'E a poeira nem é o pior', GANCHOS 29/12). Falas de 153 para 113 palavras (meta 30-40 s); 'olha o seu aí' na 2ª fala; motivo de compartilhar no card e na legenda; pergunta escrita no último quadro. Ar contornando a placa de vídeo dito com 'pode'. | 29/12 08:12 (rotina): publicado no Instagram 29/12 ~08:36 (media 18188894971427167). Roteirista: falas 1 e 3 encurtadas para caber (fala 39,5 s; vídeo 41,9 s); corte TikTok 56,9 s com as falas_tiktok. Produtor: modelo-quiz (gabinete) no visual bancada, voz Inworld witty-fox 1.05, mix loudnorm -14. Efeitos que entraram: pullback na abertura (close nas fans → gabinete inteiro) e volta ao close no loop, parallax leve do fundo, mask reveal no 'E O PIOR NEM É ISSO', legenda Remotion palavra por palavra, efeitos sonoros curtos. loop aberto: E a poeira nem é o pior. Legendista: Remotion OK. Questionador: fraco = o dano no quadro 1 é poeira (sem número, porque número de temperatura não tem fonte); trocar seria mostrar a contagem 0 já no quadro 1; oposto = abrir direto no print do comentário (ficou junto do título). Diretor OK (10 quadros conferidos, nada cortado, nada na faixa de baixo). Juiz APROVADO pela conferência dos quadros; revisão Gemini pulada: sem chave em ~/.config/watch/.env nesta sessão. CEO: sem trocas. Repositório de vídeos: videos/ deste repositório (não existe pc-camadas-videos-2026-12, e o de 2027-01 ainda não tem acesso).",
+  "arquivo": "videos/73-todas-tirando-ar.mp4",
+  "arquivo_tiktok": "videos/73-todas-tirando-ar-tiktok.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/73-todas-tirando-ar.mp4"
  },
  {
   "n": 74,
