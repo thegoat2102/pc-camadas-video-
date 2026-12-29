@@ -181,7 +181,8 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - título: Quiz de PC: Win+D, pasta e monitor. Acerta as 3? 🔥 #shorts
 - descrição: Quiz de PC nível normal em 3 perguntas: o que faz a tecla Windows + D, onde fica a pasta térmica e onde ligar o monitor quando tem placa de vídeo. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #windows #pcgamer #hardware #shorts
 - data e horário: ter 29/12/2026, 08:30
-- status: pronto
+- status: agendado
+- link publicado: https://youtube.com/shorts/xxBSPJKpdIE
 
 ## Item 98: QUIZ DE PC: MÉDIO (médio)
 - plataforma: YouTube Shorts
@@ -191,7 +192,8 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - título: Quiz médio: HD, bateria e USB-C. Acerta as 3? 🔥 #shorts
 - descrição: Quiz de PC nível médio em 3 perguntas: HD ou SSD: qual tem disco girando, pra que serve a bateria da placa-mãe e se USB-C é sempre rápido. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #ssd #usbc #pcgamer #shorts
 - data e horário: ter 29/12/2026, 11:30
-- status: pronto
+- status: agendado
+- link publicado: https://youtube.com/shorts/CS-UaoUcuEk
 
 ## Item 99: QUIZ DE PC (normal)
 - plataforma: YouTube Shorts
@@ -201,7 +203,8 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - título: Quiz de PC: placa-mãe, 144Hz e fonte. Acerta as 3? 🔥 #shorts
 - descrição: Quiz de PC nível normal em 3 perguntas: em qual peça todas as outras encaixam, o que é o 144 do monitor de 144 Hz e o que a fonte faz com a energia da tomada. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #monitor #fonte #pcgamer #shorts
 - data e horário: ter 29/12/2026, 14:30
-- status: pronto
+- status: agendado
+- link publicado: https://youtube.com/shorts/BGy6130Asdw
 
 ## Item 100: QUIZ DE PC: MÉDIO (médio)
 - plataforma: YouTube Shorts
@@ -211,7 +214,8 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - título: Quiz de PC médio: M.2, X3D e Intel F. Acerta as 3? 🔥 #shorts
 - descrição: Quiz de PC nível médio em 3 perguntas: o que é o 2280 do SSD M.2, o que o Ryzen X3D tem a mais e o que muda no Intel com F no nome. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #ssd #ryzen #intel #pcgamer #shorts
 - data e horário: ter 29/12/2026, 17:30
-- status: pronto
+- status: agendado
+- link publicado: https://youtube.com/shorts/bkI-Urbv81I
 
 ## Item 101: QUIZ DE PC: DIFÍCIL (difícil)
 - plataforma: YouTube Shorts
@@ -221,4 +225,5 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - título: Quiz DIFÍCIL: 3 perguntas de USB, memória e cabo 🔥 #shorts
 - descrição: Quiz de PC nível difícil em 3 perguntas: velocidade do USB 3.2 Gen 2, onde fica o controle de tensão na DDR5 e a banda máxima do HDMI 2.1. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #hardware #ddr5 #hdmi #pcgamer #shorts
 - data e horário: ter 29/12/2026, 20:30
-- status: pronto
+- status: agendado
+- link publicado: https://youtube.com/shorts/uK2cXAz5a08
