@@ -2655,5 +2655,21 @@
   "status": "pronto",
   "nivel": "médio",
   "nota": "Quiz médio (M.2 2280, Ryzen X3D, Intel F). Questionador: fraco = a opção '22 x 80 mm' entrega a resposta da 1ª pergunta; troca = mantida para não refazer o render, as outras duas seguram o nível; oposto = opções todas em número (2280 = 22x80, 22x42, 22x110). Cache 'junto do chip' (não 'em cima', que muda conforme a geração). Quadros conferidos: OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
+ },
+ {
+  "n": 101,
+  "canal": "youtube",
+  "data": "2026-12-29",
+  "dia": "Ter",
+  "hora": "20:30",
+  "titulo_tela": "QUIZ DE PC: DIFÍCIL",
+  "youtube_titulo": "Quiz DIFÍCIL: 3 perguntas de USB, memória e cabo 🔥 #shorts",
+  "legenda": "Quiz de PC nível difícil em 3 perguntas: velocidade do USB 3.2 Gen 2, onde fica o controle de tensão na DDR5 e a banda máxima do HDMI 2.1. Quantas você acertou? Comenta o número.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#quizdepc #hardware #ddr5 #hdmi #pcgamer #shorts",
+  "formato": "quiz",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/101-quiz-dificil-usb-ddr5-hdmi.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/101-quiz-dificil-usb-ddr5-hdmi.mp4",
+  "status": "pronto",
+  "nivel": "difícil",
+  "nota": "Quiz difícil (USB 3.2 Gen 2 = 10 Gb/s, PMIC no pente da DDR5, HDMI 2.1 = 48 Gb/s). Questionador: fraco = dois números de padrão; troca = pergunta do meio é conceito (PMIC), não número; oposto = difícil só de conceito. Fica no último horário (APRENDIZADOS 28/12, regra 5). Quadros conferidos: OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
  }
 ]

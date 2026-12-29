@@ -207,3 +207,13 @@ Ficam só como estoque de emergência (Plano B a Z), um por dia no máximo, nunc
 - descrição: Quiz de PC nível médio em 3 perguntas: o que é o 2280 do SSD M.2, o que o Ryzen X3D tem a mais e o que muda no Intel com F no nome. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #ssd #ryzen #intel #pcgamer #shorts
 - data e horário: ter 29/12/2026, 17:30
 - status: pronto
+
+## Item 101: QUIZ DE PC: DIFÍCIL (difícil)
+- plataforma: YouTube Shorts
+- arquivo: videos/101-quiz-dificil-usb-ddr5-hdmi.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/101-quiz-dificil-usb-ddr5-hdmi.mp4
+- formato: quiz
+- título: Quiz DIFÍCIL: 3 perguntas de USB, memória e cabo 🔥 #shorts
+- descrição: Quiz de PC nível difícil em 3 perguntas: velocidade do USB 3.2 Gen 2, onde fica o controle de tensão na DDR5 e a banda máxima do HDMI 2.1. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #hardware #ddr5 #hdmi #pcgamer #shorts
+- data e horário: ter 29/12/2026, 20:30
+- status: pronto
