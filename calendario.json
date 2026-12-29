@@ -2623,5 +2623,21 @@
   "status": "pronto",
   "nivel": "médio",
   "nota": "Quiz médio (HD x SSD, bateria da placa-mãe, USB-C). Questionador: fraco = 'guarda a BIOS' não vale em toda placa; troca = 'em muitas placas' na fala; oposto = perguntar a pilha pelo modelo (CR2032), descartado por ser número. Quadros conferidos (intro, pergunta, revelação, 3ª pergunta): OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
+ },
+ {
+  "n": 99,
+  "canal": "youtube",
+  "data": "2026-12-29",
+  "dia": "Ter",
+  "hora": "14:30",
+  "titulo_tela": "QUIZ DE PC",
+  "youtube_titulo": "Quiz de PC: placa-mãe, 144Hz e fonte. Acerta as 3? 🔥 #shorts",
+  "legenda": "Quiz de PC nível normal em 3 perguntas: em qual peça todas as outras encaixam, o que é o 144 do monitor de 144 Hz e o que a fonte faz com a energia da tomada. Quantas você acertou? Comenta o número.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#quizdepc #monitor #fonte #pcgamer #shorts",
+  "formato": "quiz",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/99-quiz-placa-hz-fonte.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/99-quiz-placa-hz-fonte.mp4",
+  "status": "pronto",
+  "nivel": "normal",
+  "nota": "Quiz normal (placa-mãe, 144 Hz, fonte AC em DC). Questionador: fraco = '144 quadros' confunde Hz com FPS; troca = '144 vezes por segundo' e 'se o PC acompanhar'; oposto = perguntar FPS x Hz direto, guardado para outro quiz. Quadros conferidos (intro, pergunta, revelação, 3ª pergunta): OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
  }
 ]

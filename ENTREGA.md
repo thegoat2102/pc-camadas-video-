@@ -187,3 +187,13 @@ Ficam só como estoque de emergência (Plano B a Z), um por dia no máximo, nunc
 - descrição: Quiz de PC nível médio em 3 perguntas: HD ou SSD: qual tem disco girando, pra que serve a bateria da placa-mãe e se USB-C é sempre rápido. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #ssd #usbc #pcgamer #shorts
 - data e horário: ter 29/12/2026, 11:30
 - status: pronto
+
+## Item 99: QUIZ DE PC (normal)
+- plataforma: YouTube Shorts
+- arquivo: videos/99-quiz-placa-hz-fonte.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/99-quiz-placa-hz-fonte.mp4
+- formato: quiz
+- título: Quiz de PC: placa-mãe, 144Hz e fonte. Acerta as 3? 🔥 #shorts
+- descrição: Quiz de PC nível normal em 3 perguntas: em qual peça todas as outras encaixam, o que é o 144 do monitor de 144 Hz e o que a fonte faz com a energia da tomada. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #monitor #fonte #pcgamer #shorts
+- data e horário: ter 29/12/2026, 14:30
+- status: pronto
