@@ -2607,5 +2607,21 @@
   "status": "pronto",
   "nivel": "normal",
   "nota": "Quiz normal (Win+D, pasta térmica, monitor na placa de vídeo). Questionador: fraco = Win+D foge de hardware; troca = resposta com consequência (placa de vídeo parada); oposto = quiz só de Windows. Quadros conferidos (intro, pergunta, revelação, final): OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
+ },
+ {
+  "n": 98,
+  "canal": "youtube",
+  "data": "2026-12-29",
+  "dia": "Ter",
+  "hora": "11:30",
+  "titulo_tela": "QUIZ DE PC: MÉDIO",
+  "youtube_titulo": "Quiz médio: HD, bateria e USB-C. Acerta as 3? 🔥 #shorts",
+  "legenda": "Quiz de PC nível médio em 3 perguntas: HD ou SSD: qual tem disco girando, pra que serve a bateria da placa-mãe e se USB-C é sempre rápido. Quantas você acertou? Comenta o número.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#quizdepc #ssd #usbc #pcgamer #shorts",
+  "formato": "quiz",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/98-quiz-medio-hd-bateria-usbc.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/98-quiz-medio-hd-bateria-usbc.mp4",
+  "status": "pronto",
+  "nivel": "médio",
+  "nota": "Quiz médio (HD x SSD, bateria da placa-mãe, USB-C). Questionador: fraco = 'guarda a BIOS' não vale em toda placa; troca = 'em muitas placas' na fala; oposto = perguntar a pilha pelo modelo (CR2032), descartado por ser número. Quadros conferidos (intro, pergunta, revelação, 3ª pergunta): OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
  }
 ]

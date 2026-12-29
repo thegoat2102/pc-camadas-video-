@@ -177,3 +177,13 @@ Ficam só como estoque de emergência (Plano B a Z), um por dia no máximo, nunc
 - descrição: Quiz de PC nível normal em 3 perguntas: o que faz a tecla Windows + D, onde fica a pasta térmica e onde ligar o monitor quando tem placa de vídeo. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #windows #pcgamer #hardware #shorts
 - data e horário: ter 29/12/2026, 08:30
 - status: pronto
+
+## Item 98: QUIZ DE PC: MÉDIO (médio)
+- plataforma: YouTube Shorts
+- arquivo: videos/98-quiz-medio-hd-bateria-usbc.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/98-quiz-medio-hd-bateria-usbc.mp4
+- formato: quiz
+- título: Quiz médio: HD, bateria e USB-C. Acerta as 3? 🔥 #shorts
+- descrição: Quiz de PC nível médio em 3 perguntas: HD ou SSD: qual tem disco girando, pra que serve a bateria da placa-mãe e se USB-C é sempre rápido. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #ssd #usbc #pcgamer #shorts
+- data e horário: ter 29/12/2026, 11:30
+- status: pronto
