@@ -495,3 +495,20 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 - YouTube continua com 5 Shorts por dia. Para não ficar repetitivo, o Orion manda os roteiros do YouTube todo dia (formatos variados). A tarefa do YouTube produz PRIMEIRO os itens "youtube" pendentes de hoje (roteiros do Orion), no formato que o roteiro pedir; só completa com quiz novo se faltar roteiro para os 5 horários.
 - TikTok: todo post sai com o rótulo "conteúdo gerado por IA" (o Orion marca ao postar). Todo bloco de TikTok no ENTREGA.md leva a linha "- rótulo de IA: sim".
 - Repositório de vídeos por mês: o Orion cria (público) thegoat2102/pc-camadas-videos-AAAA-MM, começando por pc-camadas-videos-2027-01. Quando ele existir e o add_repo der acesso "push", os vídeos novos daquele mês vão para lá, na raiz (ex.: 95-quiz-x.mp4), e o link raw passa a ser https://raw.githubusercontent.com/thegoat2102/pc-camadas-videos-AAAA-MM/main/<arquivo>. O campo "arquivo" do calendário e o bloco do ENTREGA.md levam o link completo. Se o repositório do mês não existir ou não der acesso, continue em videos/ deste repositório e avise o Orion no resumo.
+
+## Ajustes de 29/12 (e-mails do Orion: métricas, 8 peças, estoque de emergência, repositório de janeiro)
+- Fila nova do Instagram + TikTok (temas espalhados: airflow e cabo de fonte não ficam em dias seguidos; formatos sempre alternados):
+  ter 29/12: 73 (08:30), 33 (12:30), 18 (17:30, controle da semana de 28/12) · qua 30/12: 91, 32, 31 · qui 31/12: 78, 68, 90 (teste de 7 s) ·
+  sex 01/01: 69 (08:30); 12:30 e 17:30 livres · seg 04/01: 96 (08:30), 56 (12:30), 24 (17:30, controle da semana de 04/01).
+  Os horários de 91, 90, 96 e 24 citados nas seções antigas valem como estão aqui.
+- Loop aberto (GANCHOS.md, Fórmula 7, EM TESTE): itens 73 e 33 já têm a frase nas falas e nas cenas. Nos outros pendentes (91, 32, 31, 78, 68, 69, 96, 56),
+  o Roteirista põe UMA frase curta de loop aberto (até 8 palavras, verdadeira) antes da revelação, nas falas e no corte do TikTok, sem passar de 40 s.
+  Não vale nos controles (18, 24) nem no item 90 (7 s). Na nota do item: "loop aberto: <frase>".
+- Antes do áudio, confira (APRENDIZADOS 29/12): quadro 1 com vilão + dano + número (nunca só a pergunta); motivo de compartilhar nomeando quem tem o objeto
+  ("manda pra quem tem ..."), na última linha do card e na legenda; tema de compra fecha com pergunta de número do próprio PC.
+- Estoque de emergência do Instagram (autorizado pelo Diogo via Orion em 28/12; Plano B a Z v2): em 29/12 o estoque está VAZIO. Depois dos 3 Reels do dia,
+  se sobrar cota (prioridade 4), produza 1 Reel de estoque por vez a partir de uma reserva reescrita nas regras de 28/12 e 29/12, até ter 2 ou 3.
+  Cada um vira um bloco na seção "Estoque de emergência do Instagram" do ENTREGA.md, com "status: estoque". Nunca use vídeo já publicado no Instagram.
+  O Orion só posta estoque se a produção parar por mais de 48 h, um por slot, conferindo antes para não duplicar.
+- Repositório de janeiro (thegoat2102/pc-camadas-videos-2027-01): criado pelo Orion, mas o app do GitHub do Claude ainda não tem acesso a ele (29/12).
+  Até o Diogo liberar, os vídeos continuam em videos/ deste repositório.

@@ -2,6 +2,39 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-29 (terça; coleta 05:20–05:27, America/Sao_Paulo)
+Números como vieram do Orion. Instagram pela conta conectada; YouTube público; TikTok indisponível (CAPTCHA na página pública).
+- Instagram: 706 seguidores. Conta em 30 dias, até 28/12: 271.719 views, 164.699 viewers, 5.049 likes, 118 comentários, 1.252 compartilhamentos,
+  2.092 salvamentos, 718 visitas ao perfil, 18 toques no link da bio. Views só em 28/12: 7.448, 95,1% de não seguidores.
+  Publicados em 28/12 (3/3, formatos alternados):
+  - Frente de vidro / quantas fans (item 54, 08:30): 2.435 views, 37 likes, 0 comentários, 12 compartilhamentos, 9 salvamentos, skip 37,8%,
+    watch médio 14 s, 2 follows.
+  - Geração do processador (item 67, 12:30): 1.824 views, 54 likes (like rate 3,3%), 0 comentários, 5 compartilhamentos, 9 salvamentos,
+    skip 33,5%, watch médio 13 s, 0 follows.
+  - Monitor 60 ou 144 Hz (item 55, 17:30): 413 views, 4 likes, 2 comentários, 0 compartilhamentos, 1 salvamento, skip 56,5%, watch médio 5 s, 0 follows.
+  - Ventoinha virada (item 43): 161.225 views, 2.892 likes, 72 comentários, 878 compartilhamentos, 1.408 salvamentos, skip 34,9%, watch médio 15 s,
+    498 follows no total.
+- YouTube (público): 23 inscritos, 20 vídeos. Os 5 quizzes de 28/12: básico 346 views/4 likes/0 comentários; fan do topo 507/10/1;
+  médio 169/3/0; médio 2 160/4/0; difícil 92/4/1. Total 1.274 views.
+- TikTok: indisponível nesta coleta (CAPTCHA). Sem número.
+Comparação com 28/12: seguidores 699 → 706; conta em 30 dias 264.261 → 271.719 views, viewers 161.763 → 164.699, likes 4.901 → 5.049,
+comentários 112 → 118, compartilhamentos 1.210 → 1.252, salvamentos 2.050 → 2.092, visitas ao perfil 696 → 718, link da bio 18 → 18;
+ventoinha 158.927 → 161.225 views, 2.847 → 2.892 likes, 68 → 72 comentários, 859 → 878 compartilhamentos. Views do dia 8.557 (27/12) → 7.448 (28/12).
+YouTube inscritos 21 → 23, vídeos 15 → 20.
+Melhor vídeo do dia anterior (publicados em 28/12, views + salvamentos no Instagram): frente de vidro (item 54), 2.435 + 9 = 2.444
+(item 67: 1.824 + 9 = 1.833; item 55: 413 + 1 = 414). Não vai pro YouTube: a frente YouTube é quiz/roteiro do Orion.
+Leitura: erro conferível com vilão visual liderou em views, shares e follows; compra (geração) teve a melhor aprovação e o menor skip, mas 0 comentários;
+pergunta no quadro 1 sem dano nomeado (monitor) perdeu a pessoa nos 3 primeiros segundos.
+Regras novas ou ajustadas:
+1. Quadro 1 = vilão + dano + número, nunca só a pergunta (item 55: skip 56,5%, watch 5 s; itens 54 e 67: 37,8% e 33,5%).
+   Ex.: "seu monitor de 144 tá rodando a 60 e você nem sabe", não "60 ou 144?".
+2. Motivo de compartilhar nomeia QUEM tem o objeto do vídeo ("manda pra quem tem frente de vidro"), no card e na legenda (item 54: 12 shares; 67: 5; 55: 0).
+3. Tema de compra (geração, Intel x Ryzen) aprova mas não comenta: fecha com pergunta de número do próprio PC ("qual geração é o seu?") e motivo de mandar
+   pra quem vai comprar (itens 54 e 67: 0 comentários).
+4. EM TESTE: 8 peças do @czaar.dev com loop aberto no meio ("e o pior nem é esse") antes da revelação (GANCHOS 29/12). Primeiro teste nos itens 73 e 33
+   (29/12); medir skip e watch contra os itens 54 e 67.
+5. YouTube: quiz com tema concreto de airflow liderou (fan do topo: 507 views, 10 likes) contra 92 a 346 dos outros; tema concreto no título e na 1ª pergunta.
+
 ## 2026-12-28 (segunda; coleta: Instagram 05:25, YouTube/TikTok 06:03–06:15, America/Sao_Paulo)
 Números como vieram do Orion.
 - Instagram: 699 seguidores. Conta em 30 dias, até 27/12: 264.261 views, 161.763 viewers, 4.901 likes, 112 comentários, 1.210 compartilhamentos,

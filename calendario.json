@@ -666,9 +666,9 @@
  },
  {
   "n": 24,
-  "data": "2026-12-31",
-  "dia": "Qui",
-  "hora": "08:30",
+  "data": "2027-01-04",
+  "dia": "Seg",
+  "hora": "17:30",
   "tema": "Núcleos da placa de vídeo",
   "titulo_tela": "POR QUE A GPU TEM MIL NÚCLEOS",
   "falas": [
@@ -685,7 +685,7 @@
   "youtube": null,
   "canal": "instagram_tiktok",
   "origem": "Reserva (curiosidade). 19/12: vira o CONTROLE da semana de 21 a 25/12 (1 curiosidade por semana). Não aplique a fórmula nem promessa de próximo tema; compare com o item 42 (controle anterior).",
-  "nota": "25/12: movido para 01/01 08:30; 25/12 tem as curiosidades às 13:00 e 17:00 (pedido do Diogo). | 26/12 (Orion): CONTROLE da semana de 04/01, sem mudança no roteiro. Saiu de sex 01/01 08:30 porque ficaria colado no item 18 (qui 31/12 17:30, controle da semana de 28/12, CPU por dentro): duas curiosidades de peça por dentro em dias seguidos e dois controles na mesma semana. | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-04 08:30 pendente.",
+  "nota": "25/12: movido para 01/01 08:30; 25/12 tem as curiosidades às 13:00 e 17:00 (pedido do Diogo). | 26/12 (Orion): CONTROLE da semana de 04/01, sem mudança no roteiro. Saiu de sex 01/01 08:30 porque ficaria colado no item 18 (qui 31/12 17:30, controle da semana de 28/12, CPU por dentro): duas curiosidades de peça por dentro em dias seguidos e dois controles na mesma semana. | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-04 08:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-31 08:30 para 2027-01-04 17:30: volta a ser o CONTROLE da semana de 04/01; a semana de 28/12 já tem o item 18 (1 curiosidade de controle por semana).",
   "formato": "curiosidade",
   "legenda_tiktok": "Por que a placa de vídeo tem milhares de núcleos e o processador só alguns? 🎮 Quantos núcleos tem o seu processador? Comenta! Procura PC em Camadas no YouTube pro vídeo completo. #gpu #placadevideo #pcgamer #hardware"
  },
@@ -763,8 +763,8 @@
  {
   "n": 56,
   "canal": "instagram_tiktok",
-  "data": "2026-12-29",
-  "dia": "Ter",
+  "data": "2027-01-04",
+  "dia": "Seg",
   "hora": "12:30",
   "tema": "3 erros atrás do PC (checklist)",
   "titulo_tela": "3 ERROS ATRÁS",
@@ -801,7 +801,7 @@
   "cenas_tiktok": "Versão só do TikTok, 45 a 55 s, com as mesmas cenas e peças da versão principal. 0-5s igual à abertura principal (três círculos vermelhos na traseira). 5-9s câmera gira o gabinete de frente para trás. 9-19s erro 1 com a placa de vídeo cinza DE ENFEITE e o cabo descendo para a porta certa. 19-29s erro 2: corte dos conectores iguais por fora com fios trocados por dentro ('exemplo ilustrativo'), cabo da própria fonte entrando. 29-37s erro 3: fan virada com redemoinho, gira 180 graus e o fluxo se acerta. 37-42s os três círculos verdes. Depois, card final (as mesmas 4 linhas da versão principal) parado por pelo menos 3 s, durante 'Printa isso aqui' e a pergunta, sem selo SEGUE. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
   "legenda_tiktok": "Quantos desses 3 erros tem atrás do seu PC? Printa o checklist, confere hoje e comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #pcgamer #montagempc #hardware #pcemcamadas",
   "formato": "erro_conferivel",
-  "nota": "27/12: movido de 2026-12-29 08:30 para 2026-12-30 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-30 08:30 pendente."
+  "nota": "27/12: movido de 2026-12-29 08:30 para 2026-12-30 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-30 08:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-29 12:30 para 2027-01-04 12:30: longe do item 68 (cabo de outra fonte) e do 73 (fan); formatos alternados."
  },
  {
   "n": 67,
@@ -1417,8 +1417,8 @@
  },
  {
   "n": 31,
-  "data": "2027-01-01",
-  "dia": "Sex",
+  "data": "2026-12-30",
+  "dia": "Qua",
   "hora": "17:30",
   "tema": "Ordem pra montar o PC",
   "titulo_tela": "ESQUECEU O SSD? DESMONTA TUDO",
@@ -1438,15 +1438,15 @@
   "youtube": null,
   "canal": "instagram_tiktok",
   "formato": "tutorial",
-  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-28 08:30 reserva. | 28/12 (Orion, métricas): roteiro reescrito pelo Ultron: 'olha o seu aí' nos 5 primeiros s, tom engraçado, chamada do YouTube no lugar do 'Segue pra próxima camada', pergunta de contagem escrita grande, motivo de compartilhar na legenda e no card (APRENDIZADOS 28/12).",
+  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-28 08:30 reserva. | 28/12 (Orion, métricas): roteiro reescrito pelo Ultron: 'olha o seu aí' nos 5 primeiros s, tom engraçado, chamada do YouTube no lugar do 'Segue pra próxima camada', pergunta de contagem escrita grande, motivo de compartilhar na legenda e no card (APRENDIZADOS 28/12). | 29/12 (Orion, métricas 29/12): movido de 2027-01-01 17:30 para 2026-12-30 17:30: dia sem airflow nem cabo; formatos alternados.",
   "legenda_tiktok": "Montou o PC e esqueceu o SSD? Desmonta tudo 🔧 Quantos PCs você já montou? Comenta o número! Manda pra quem vai montar o primeiro PC. Procura PC em Camadas no YouTube pro vídeo completo. #montagemdepc #pcgamer #hardware #setup",
   "cenas": "0-1 s: gabinete fechado e montado; o SSD M.2 sozinho na bancada piscando em vermelho (rótulo 'ESQUECIDO'); a placa-mãe sai do gabinete de volta (rebobinar rápido). 1-6 s: placa-mãe deitada sobre a caixa. 6-15 s: processador, M.2 e pentes entram em sequência com easing, cada um com número 1, 2, 3. 15-22 s: cooler de ar, placa entra no gabinete, fonte, placa de vídeo por último. Card final (4-5 s, pausável): '1. CPU, M.2 E RAM FORA' / '2. COOLER DE AR' / '3. PLACA NO GABINETE' / '4. FONTE E PLACA DE VÍDEO'. Último quadro: 'QUANTOS PCs?' escrito grande, parado 1 s, volta ao SSD esquecido (loop).",
   "animacao_3d": "Visual bancada. Montagem camada por camada (combina com o 'em camadas'), peças entrando com easing e sombra; rebobinar no início com rastro leve."
  },
  {
   "n": 32,
-  "data": "2027-01-01",
-  "dia": "Sex",
+  "data": "2026-12-30",
+  "dia": "Qua",
   "hora": "12:30",
   "tema": "Placa de vídeo no slot PCIe de baixo (menos pistas)",
   "titulo_tela": "SUA PLACA TÁ NO SLOT CERTO?",
@@ -1466,22 +1466,23 @@
   "youtube": null,
   "canal": "instagram_tiktok",
   "formato": "erro_conferivel",
-  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-28 17:30 reserva. | 28/12 (Orion, métricas): roteiro reescrito pelo Ultron: 'olha o seu aí' nos 5 primeiros s, tom engraçado, chamada do YouTube no lugar do 'Segue pra próxima camada', pergunta de contagem escrita grande, motivo de compartilhar na legenda e no card (APRENDIZADOS 28/12).",
+  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-28 17:30 reserva. | 28/12 (Orion, métricas): roteiro reescrito pelo Ultron: 'olha o seu aí' nos 5 primeiros s, tom engraçado, chamada do YouTube no lugar do 'Segue pra próxima camada', pergunta de contagem escrita grande, motivo de compartilhar na legenda e no card (APRENDIZADOS 28/12). | 29/12 (Orion, métricas 29/12): movido de 2027-01-01 12:30 para 2026-12-30 12:30: dia sem airflow nem cabo; formatos alternados.",
   "legenda_tiktok": "Sua placa de vídeo tá no slot certo? 🛣️ Contando de cima, ela tá no slot 1, 2 ou 3? Comenta o número! Manda pra quem montou o PC sozinho. Procura PC em Camadas no YouTube pro vídeo completo. #placadevideo #pcie #pcgamer #hardware",
   "cenas": "0-1 s: close na placa de vídeo encaixada no slot comprido de BAIXO (vilão em vermelho, rótulo 'SLOT DE BAIXO'); pullback revela a placa-mãe com 2 ou 3 slots compridos. 1-6 s: os slots viram estradas vistas por dentro (corte em círculo). 6-13 s: estrada de cima com 16 pistas até o processador; a de baixo com 4 pistas (números 'x16' e 'x4' na tela). Até 15 s: a placa sobe para o slot de cima, carros (dados) fluindo nas 16 pistas. Card final (4-5 s, pausável): 'SLOT DE CIMA = PRINCIPAL' / 'MANUAL MOSTRA AS PISTAS' / 'GPU-Z: BUS INTERFACE' / 'MANDA PRA QUEM MONTOU SOZINHO'. Último quadro: 'SLOT 1, 2 OU 3?' escrito grande, parado 1 s, volta ao close do slot de baixo (loop). Sem número de perda de FPS: varia com a placa e o jogo.",
   "animacao_3d": "Visual bancada. Placa-mãe ATX cheia de peças com 3 slots PCIe compridos; trilhas internas acendendo (16 no de cima, 4 no de baixo). Dados como carrinhos com rastro. Match cut: o slot vira a estrada."
  },
  {
   "n": 33,
-  "data": "2026-12-31",
-  "dia": "Qui",
-  "hora": "17:30",
+  "data": "2026-12-29",
+  "dia": "Ter",
+  "hora": "12:30",
   "tema": "Cabo em Y (um cabo só) na placa de vídeo",
   "titulo_tela": "UM CABO, DOIS PLUGUES?",
   "falas": [
    "Olha o cabo da sua placa de vídeo: tem um plugue extra pendurado nele?",
    "É o cabo em Y: dois plugues de oito pinos saindo do mesmo fio. Encaixa direitinho e o PC liga.",
-   "Só que numa placa que puxa muita energia, tudo passa por esse fio sozinho, fazendo hora extra e esquentando, coitado.",
+   "Mas o plugue pendurado nem é o problema.",
+   "Numa placa que puxa muita energia, tudo passa por esse fio sozinho, fazendo hora extra e esquentando, coitado.",
    "Muitos fabricantes de fonte recomendam um cabo separado pra cada conector da placa. Confere o manual da sua.",
    "Mais erros desses tão no vídeo completo: procura PC em Camadas no YouTube.",
    "Quantos cabos separados chegam na sua placa? Comenta só o número.",
@@ -1494,9 +1495,9 @@
   "youtube": null,
   "canal": "instagram_tiktok",
   "formato": "erro_conferivel",
-  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-29 08:30 reserva. | 28/12 (Orion, métricas): roteiro reescrito pelo Ultron: 'olha o seu aí' nos 5 primeiros s, tom engraçado, chamada do YouTube no lugar do 'Segue pra próxima camada', pergunta de contagem escrita grande, motivo de compartilhar na legenda e no card (APRENDIZADOS 28/12).",
+  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-29 08:30 reserva. | 28/12 (Orion, métricas): roteiro reescrito pelo Ultron: 'olha o seu aí' nos 5 primeiros s, tom engraçado, chamada do YouTube no lugar do 'Segue pra próxima camada', pergunta de contagem escrita grande, motivo de compartilhar na legenda e no card (APRENDIZADOS 28/12). | 29/12 (Orion, métricas 29/12): movido de 2026-12-31 17:30 para 2026-12-29 12:30: espalhar temas (airflow e cabo de fonte não ficam em dias seguidos), formatos alternados. | 29/12 (Orion, métricas 29/12): 2º teste das 8 peças (loop aberto 'Mas o plugue pendurado nem é o problema'). Sem falas_tiktok: o produtor escreve o corte (Fórmula 5) mantendo o loop aberto.",
   "legenda_tiktok": "Tem plugue extra pendurado no cabo da sua placa de vídeo? ⚡ Quantos cabos separados chegam na sua placa? Comenta o número! Manda pra quem ligou a placa com um cabo só. Procura PC em Camadas no YouTube pro vídeo completo. #placadevideo #fonte #pcgamer #hardware",
-  "cenas": "0-1 s: close no conector da placa de vídeo com o cabo em Y, o plugue extra balançando pendurado (vilão em vermelho, rótulo 'PLUGUE EXTRA'); pullback revela o PC. 1-6 s: o cabo em Y destacado, os dois plugues no mesmo fio. 6-13 s: fluxo de energia (partículas) passando todo pelo fio único, que fica laranja/vermelho. Até 15 s: a correção aparece — dois cabos separados saindo da fonte, um em cada conector, fio volta à cor normal. Card final (4-5 s, pausável): '1 CABO POR CONECTOR' / 'PLUGUE EXTRA PODE SOBRAR' / 'CONFERE O MANUAL DA FONTE' / 'MANDA PRA QUEM TEM PLACA FORTE'. Último quadro: 'QUANTOS CABOS?' escrito grande, parado 1 s, depois volta ao close do plugue pendurado (loop).",
+  "cenas": "0-1 s: close no conector da placa de vídeo com o cabo em Y, o plugue extra balançando pendurado (vilão em vermelho, rótulo 'PLUGUE EXTRA'); pullback revela o PC. 1-6 s: o cabo em Y destacado, os dois plugues no mesmo fio. 6-8 s LOOP ABERTO: texto 'O PROBLEMA NEM É O PLUGUE' (mask reveal), câmera desce do plugue pro fio. 8-13 s: fluxo de energia (partículas) passando todo pelo fio único, que fica laranja/vermelho. Até 15 s: a correção aparece — dois cabos separados saindo da fonte, um em cada conector, fio volta à cor normal. Card final (4-5 s, pausável): '1 CABO POR CONECTOR' / 'PLUGUE EXTRA PODE SOBRAR' / 'CONFERE O MANUAL DA FONTE' / 'MANDA PRA QUEM TEM PLACA FORTE'. Último quadro: 'QUANTOS CABOS?' escrito grande, parado 1 s, depois volta ao close do plugue pendurado (loop).",
   "animacao_3d": "Visual bancada (iso.persp 16, iso.round 10). Placa de vídeo grande com 2 conectores de 8 pinos, fonte modular embaixo, cabo em Y com o plugue extra. Partículas de energia com rastro; fio esquentando em degradê laranja-vermelho. Parallax entre fundo, gabinete e rótulos."
  },
  {
@@ -1864,9 +1865,9 @@
  {
   "n": 68,
   "canal": "instagram_tiktok",
-  "data": "2026-12-30",
-  "dia": "Qua",
-  "hora": "08:30",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "hora": "12:30",
   "tema": "Cabo de fonte da mesma marca também pode queimar (teste da gaveta)",
   "titulo_tela": "MESMA MARCA. QUEIMA?",
   "falas": [
@@ -1901,14 +1902,14 @@
   "instagram": null,
   "youtube": null,
   "formato": "erro_conferivel",
-  "nota": "27/12: movido de 2026-12-30 08:30 para 2026-12-31 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 08:30 pendente."
+  "nota": "27/12: movido de 2026-12-30 08:30 para 2026-12-31 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 08:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 08:30 para 2026-12-31 12:30: longe do item 56 (os dois têm cabo de outra fonte)."
  },
  {
   "n": 69,
   "canal": "instagram_tiktok",
-  "data": "2026-12-30",
-  "dia": "Qua",
-  "hora": "17:30",
+  "data": "2027-01-01",
+  "dia": "Sex",
+  "hora": "08:30",
   "tema": "Espaço atrás do gabinete: teste do punho (parede, ângulo novo)",
   "titulo_tela": "SEU PUNHO PASSA AQUI?",
   "falas": [
@@ -1943,7 +1944,7 @@
   "instagram": null,
   "youtube": null,
   "formato": "erro_conferivel",
-  "nota": "27/12: movido de 2026-12-31 08:30 para 2027-01-01 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-01 17:30 pendente."
+  "nota": "27/12: movido de 2026-12-31 08:30 para 2027-01-01 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-01 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 17:30 para 2027-01-01 08:30: formatos alternados."
  },
  {
   "n": 70,
@@ -2039,25 +2040,26 @@
   "tema": "Respondendo comentário: todas as fans só tiram ar, nenhuma puxa de fora (pressão negativa)",
   "titulo_tela": "TODAS TIRANDO AR?",
   "falas": [
-   "Todas as fans do seu PC tiram ar, e nenhuma puxa de fora? Então o ar entra pelo lugar errado.",
-   "Um seguidor perguntou isso no vídeo da ventoinha virada. E é ótima pergunta.",
-   "Se todo mundo empurra pra fora, o ar entra mesmo assim, só que pelas frestas: sem filtro, trazendo poeira de brinde.",
-   "Teste de cinco segundos: olha a setinha na lateral de cada fan. Quantas apontam pra dentro do gabinete?",
-   "Zero? Vira uma da frente ou de baixo pra puxar ar, de preferência atrás de um filtro. Frente e baixo entram, trás e topo saem.",
-   "E lugar úmido? O ar que entra é o mesmo de qualquer jeito. A fan de entrada só escolhe por onde ele passa.",
-   "O vídeo completo dos sete erros tá no link da bio.",
-   "Quantas fans do seu PC puxam ar pra dentro? Comenta o número.",
-   "Porque se nenhuma puxa, o ar entra pelo lugar errado."
+   "Todas as fans do seu PC soprando pra fora? Então ele tá aspirando poeira pelas frestas.",
+   "Olha o seu aí: quantas setinhas na lateral das fans apontam pra dentro?",
+   "O ar entra mesmo assim, pelas frestas, sem filtro, com poeira de brinde.",
+   "E a poeira nem é o pior: esse ar pode nem passar pela placa de vídeo.",
+   "Zero pra dentro? Vira uma da frente ou de baixo pra puxar ar, atrás do filtro.",
+   "Lugar úmido? A fan de entrada só escolhe por onde o ar passa.",
+   "Os sete erros tão no vídeo completo, link da bio.",
+   "Quantas fans do seu puxam ar pra dentro? Comenta o número.",
+   "Porque se nenhuma puxa, ele tá aspirando poeira agora."
   ],
-  "legenda": "Quantas fans do seu PC puxam ar pra dentro? Comenta o número 👇 Se todas só tiram ar, ele entra pelas frestas, sem filtro, com poeira. Salva a regra: frente e baixo entram, trás e topo saem. Vídeo completo no YouTube: link na bio. #airflow #ventoinha #pcgamer #dicasdepc #pcemcamadas",
+  "legenda": "Quantas fans do seu PC puxam ar pra dentro? Comenta o número 👇 Se todas só tiram ar, ele entra pelas frestas, sem filtro, com poeira, e pode nem passar pela placa de vídeo. Salva a regra: frente e baixo entram, trás e topo saem. Manda pra quem tem todas as fans soprando pra fora. Vídeo completo no YouTube: link na bio. #airflow #ventoinha #pcgamer #dicasdepc #pcemcamadas",
   "youtube_titulo": "Todas as fans tirando ar? Seu PC puxa poeira #shorts",
-  "cenas": "0-2s print do comentário na tela, grande, sem nome (arroba '@***'): 'Enquanto as minhas só tiram calor, nenhuma puxa ar de fora, onde eu moro é úmido'; ao fundo gabinete transparente com todas as fans soprando pra fora (setas vermelhas). Texto TODAS TIRANDO AR?. 2-8s ar entrando pelas frestas (slots traseiros, vãos do painel) como fiapos cinza de poeira, sem número de temperatura. 8-14s teste: close na seta lateral de uma fan, contador na tela 'PUXANDO PRA DENTRO: 0'. 14-21s fan da frente gira o sentido, filtro aparece na frente, setas azuis entrando e vermelhas saindo atrás e no topo; contador vira 1. 21-26s gota estilizada com o texto 'MESMO AR, OUTRO CAMINHO'. Card final por 4 a 5 s, parado durante a chamada e a pergunta: 1) CONTE AS SETAS. 2) FRENTE E BAIXO: ENTRAM. 3) TRÁS E TOPO: SAEM. 4) ENTRADA COM FILTRO. Final no quadro da abertura (gabinete com todas soprando). Nada importante na faixa de baixo nem colado na borda direita.",
+  "cenas": "0-2s print do comentário na tela, grande, sem nome (arroba '@***'): 'Enquanto as minhas só tiram calor, nenhuma puxa ar de fora, onde eu moro é úmido'; ao fundo gabinete transparente com todas as fans soprando pra fora (setas vermelhas). Texto TODAS TIRANDO AR?. 2-8s ar entrando pelas frestas (slots traseiros, vãos do painel) como fiapos cinza de poeira, sem número de temperatura. 2-5s 'OLHA O SEU AÍ': close na seta lateral de uma fan, contador na tela 'PUXANDO PRA DENTRO: 0'. 8-12s LOOP ABERTO: texto 'E O PIOR NEM É ISSO' (mask reveal); setas cinza entram pelos slots de trás e saem direto pela fan traseira, contornando a placa de vídeo, que ganha brilho vermelho (sem número). 14-21s fan da frente gira o sentido, filtro aparece na frente, setas azuis entrando e vermelhas saindo atrás e no topo; contador vira 1. 21-26s gota estilizada com o texto 'MESMO AR, OUTRO CAMINHO'. Card final por 4 a 5 s, parado durante a chamada e a pergunta: 1) CONTE AS SETAS. 2) FRENTE E BAIXO: ENTRAM (COM FILTRO). 3) TRÁS E TOPO: SAEM. 4) MANDA PRA QUEM SÓ TEM FAN SOPRANDO. Último quadro: pergunta escrita grande 'QUANTAS PUXAM?', parada 1 s antes do loop. Final no quadro da abertura (gabinete com todas soprando). Nada importante na faixa de baixo nem colado na borda direita.",
   "animacao_3d": "Mesma identidade do item 43 (ventoinha virada): gabinete transparente, fans com anel de LED, setas azuis (ar frio) e vermelhas (ar quente), poeira como partículas cinza.",
   "origem": "comentario. Vídeo de origem: ventoinha virada (item 43, 16/12). Comentário enviado pelo Orion em 22/12 (1 curtida), escolhido pelo Ultron em 22/12 pela série 'Respondendo comentário': dúvida concreta, que muita gente tem, com resposta 3D. Usa o gancho e o autodiagnóstico da seta do item 43. Umidade: só se afirma que a fan não muda o ar que entra (verdadeiro), sem promessa sobre umidade. Pergunta contável de baixa fricção (regra de 22/12). Fica na qua 30/12 17:30, a vaga livre mais próxima; o item 68 (cabo) da manhã é de outro tema.",
   "falas_tiktok": [
    "Pra mim, PC com todas as fans soprando pra fora tá puxando poeira pelas frestas.",
    "Um seguidor perguntou: e se nenhuma puxa ar de fora? O ar entra assim mesmo, só que pelo buraco que ele quiser.",
    "Sem filtro, a poeira entra de carona e gruda em tudo.",
+   "E a poeira nem é o pior: esse ar pode nem passar pela placa de vídeo.",
    "Olha a setinha na lateral de cada fan e conta quantas apontam pra dentro.",
    "Zero? Vira uma da frente ou de baixo pra puxar ar, com filtro. Frente e baixo entram, trás e topo saem.",
    "Lugar úmido? O ar é o mesmo de qualquer jeito. A fan de entrada só escolhe a porta.",
@@ -2072,7 +2074,7 @@
   "instagram": null,
   "youtube": null,
   "formato": "respondendo_comentario",
-  "nota": "27/12: movido de 2026-12-30 17:30 para 2026-12-29 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-29 17:30 pendente."
+  "nota": "27/12: movido de 2026-12-30 17:30 para 2026-12-29 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-29 17:30 pendente. | 29/12 (Orion, métricas 29/12): 1º teste das 8 peças (loop aberto 'E a poeira nem é o pior', GANCHOS 29/12). Falas de 153 para 113 palavras (meta 30-40 s); 'olha o seu aí' na 2ª fala; motivo de compartilhar no card e na legenda; pergunta escrita no último quadro. Ar contornando a placa de vídeo dito com 'pode'."
  },
  {
   "n": 74,
@@ -2143,9 +2145,9 @@
  {
   "n": 78,
   "canal": "instagram_tiktok",
-  "data": "2026-12-30",
-  "dia": "Qua",
-  "hora": "12:30",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "hora": "08:30",
   "tema": "Respondendo comentário: cidade de 40 graus esquenta o PC? (temperatura ambiente)",
   "titulo_tela": "CIDADE DE 40°?",
   "falas": [
@@ -2180,7 +2182,7 @@
   "instagram": null,
   "youtube": null,
   "formato": "respondendo_comentario",
-  "nota": "27/12: movido de 2027-01-01 17:30 para 2026-12-31 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 17:30 pendente."
+  "nota": "27/12: movido de 2027-01-01 17:30 para 2026-12-31 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 12:30 para 2026-12-31 08:30: longe do item 73 (mesmo tema de comentário de airflow)."
  },
  {
   "n": 79,
@@ -2423,9 +2425,9 @@
  {
   "n": 90,
   "canal": "instagram_tiktok",
-  "data": "2027-01-01",
-  "dia": "Sex",
-  "hora": "08:30",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "hora": "17:30",
   "tema": "Espaçador a mais embaixo da placa-mãe pode dar curto (formato de 7 s)",
   "titulo_tela": "1 PARAFUSO A MAIS PODE QUEIMAR SUA PLACA-MÃE",
   "falas": [
@@ -2438,7 +2440,7 @@
   "animacao_3d": "Placa-mãe com o nível de detalhe do modelo (trilhas finas, componentes pequenos, furos de fixação com anel metálico), espaçadores dourados hexagonais com rosca, chapa do gabinete escura. Motion design de 27/12: pullback, parallax, split text do Remotion, mask reveal e glitch só na virada, efeito sonoro curto no recuo e na faísca.",
   "origem": "Orion 27/12 06:27 (pedido direto do Diogo: vídeo de 7 s com gancho de curiosidade, conteúdo na legenda, formato da referência @afonsomolina sem copiar). Roteiro escrito pelo Ultron em 27/12: tema do banco de pautas (nº 12, espaçador a mais = curto), erro físico com dano, ainda não publicado; não repete tema dos vizinhos (31/12 17:30 CPU por dentro, 01/01 17:30 temperatura ambiente). Fato: espaçador sem furo correspondente pode encostar no verso da placa e causar curto; 'pode' porque nem sempre encosta numa trilha. Sem número na fala nem na tela. Pergunta de contagem que a pessoa sabe sem abrir o PC, só na legenda. Não saiu no domingo 27/12 como o e-mail pedia: a rotina não publica fora do calendário nem no fim de semana; ficou na primeira vaga livre da frente.",
   "legenda_tiktok": "Um parafuso a mais pode queimar sua placa-mãe 🔥 O espaçador que sobra onde a placa não tem furo encosta nas trilhas de baixo e pode dar curto. Checklist: conta os furos da placa, um espaçador por furo, tira o que sobrar, placa assenta sem forçar. Quantos PCs você já montou? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #montagempc #placamae #pcgamer #pcemcamadas",
-  "nota": "TikTok: mesmo vídeo de 7 s (o formato não comporta gancho falado diferente); se sobrar cota, troque só o texto da tela do corte do TikTok pelo veredito 'O PARAFUSO MAIS PERIGOSO DO SEU PC'. | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-01 08:30 pendente.",
+  "nota": "TikTok: mesmo vídeo de 7 s (o formato não comporta gancho falado diferente); se sobrar cota, troque só o texto da tela do corte do TikTok pelo veredito 'O PARAFUSO MAIS PERIGOSO DO SEU PC'. | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-01 08:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2027-01-01 08:30 para 2026-12-31 17:30: formatos alternados; continua o teste de 7 s.",
   "status": "pendente",
   "instagram": null,
   "youtube": null,
@@ -2447,9 +2449,9 @@
  {
   "n": 91,
   "canal": "instagram_tiktok",
-  "data": "2026-12-31",
-  "dia": "Qui",
-  "hora": "12:30",
+  "data": "2026-12-30",
+  "dia": "Qua",
+  "hora": "08:30",
   "tema": "Mesmos 32 GB, desempenho diferente: 1, 2 ou 4 pentes de RAM (continuação do item 84 com dado novo)",
   "titulo_tela": "MESMOS 32 GB. UM ENTREGA O DOBRO",
   "falas": [
@@ -2483,7 +2485,7 @@
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "nota": "Teste de variável única: formato curiosidade → construção → resultado contra os Reels normais (comparar skip, watch e comentários com o item 84). Não sobe no YouTube (frente YouTube = quiz). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-04 17:30 pendente.",
+  "nota": "Teste de variável única: formato curiosidade → construção → resultado contra os Reels normais (comparar skip, watch e comentários com o item 84). Não sobe no YouTube (frente YouTube = quiz). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-04 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-31 12:30 para 2026-12-30 08:30: dia sem airflow nem cabo; formatos alternados.",
   "formato": "construcao_resultado"
  },
  {

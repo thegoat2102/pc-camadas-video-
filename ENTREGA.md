@@ -10,6 +10,11 @@ YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 Mito ou verdade fora do Instagram/TikTok até nova ordem (APRENDIZADOS 28/12, regra 4): os itens 82, 83, 84, 85, 86 e 87 abaixo NÃO entram na fila normal do TikTok.
 Ficam só como estoque de emergência (Plano B a Z), um por dia no máximo, nunca dois seguidos. Fila normal do TikTok: 79, 80, 81 e os cortes novos de cada dia.
 
+## Estoque de emergência do Instagram (Plano B a Z v2; autorizado pelo Diogo via Orion em 28/12)
+Só vale se a produção do Ultron parar por mais de 48 h: o Orion posta 1 Reel de estoque por slot (08:30, 12:30, 17:30), conferindo antes no perfil para não duplicar,
+e troca "status: estoque" por "status: postado" com link e horário. Só bloco completo (plataforma, arquivo, link raw, formato, legenda, status) pode ser postado.
+Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar cota. Os mitos 82 a 87 e qualquer vídeo já publicado no Instagram NÃO são estoque do Instagram.
+
 ## Item 79: 95°C E NÃO DERRETE?
 - plataforma: TikTok
 - arquivo: videos/79-cpu-95-graus-tiktok.mp4

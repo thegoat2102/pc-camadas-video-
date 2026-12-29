@@ -214,6 +214,27 @@ Sinal de 21/12: folha 25.110 views (+9.600 num dia), skip caiu para 33,6%. Segue
   Primeiro teste: item 96 (seg 04/01 08:30, Intel x Ryzen). Duplas candidatas, só depois das taxas do 96: SSD x HD, 1 pente grande x 2 pentes
   (cuidado: RAM já tem os itens 84 e 91), cabo x Wi-Fi (já saiu como mito no item 86) e air x water (item 49 fraco: 961 views; só com vilão novo).
 
+### Entradas de 29/12/2026 (métricas, 8 peças e virais do Orion)
+- (i) Vilão visual + teste caseiro como variante da Fórmula 1 (ventoinha): frente de vidro sufocando as fans (item 54) = 2.435 views, 12 shares,
+  9 salvamentos, 2 follows, skip 37,8%, o melhor de 28/12. Teste caseiro de apoio: folha na frente do gabinete (Fórmula 6).
+- (ii) Quadro 1 sem dano nomeado = skip acima de 55%: monitor 60 ou 144 (item 55) skip 56,5%, watch 5 s, contra 33,5% a 37,8% com vilão nomeado
+  (itens 67 e 54). Pergunta genérica nunca abre o vídeo sozinha.
+- (iii) Da pesquisa das 04:00 de 29/12 (números como vieram do Orion; adaptar o mecanismo, não copiar):
+  checklist pós-compra "Comprou um PC? Faz essas 5 coisas antes de jogar" (@octaneoptimizer, 290.828 views, 21.608 curtidas);
+  vilão = configuração padrão da Nvidia/Windows (@galdino.tech 427.362 views; @getpctips_ 128 comentários no mesmo vilão);
+  ranking/comparação binária que gera torcida (TikTok @ryanvanin.tech, 680 comentários). Casa com o item 96 (Intel x Ryzen).
+  Só entra com passo que o vídeo mostra e número com fonte.
+
+### Fórmula 7: 8 peças com loop aberto (EM TESTE; referência mandada pelo Diogo via Orion, 28/12: reel do @czaar.dev, 31.474 views, 810 curtidas,
+1.118 comentários na coleta de 28/12 21:42, números como vieram do Orion; comentário alto porque pede uma palavra em troca de brinde: isso NÃO copiamos)
+Ordem: 1) gancho que quebra o que a pessoa vinha vendo; 2) o que ela ganha se ficar ("olha o seu aí" em 5 s); 3) primeiro corpo, algo útil que ela não sabia;
+4) LOOP ABERTO ("e o pior nem é esse", "mas isso nem é o problema"); 5) segundo corpo (a revelação); 6) outro loop aberto, se couber; 7) último corpo;
+8) CTA único = pergunta de contagem, depois a frase de loop.
+Para nós: o loop aberto fica entre o gancho e a pergunta final, sempre verdadeiro (o "pior" tem que ser mesmo pior ou mais escondido), curto (até 8 palavras),
+e não estoura 30 a 40 s de fala; a correção continua aparecendo até os 15 s. Na tela: frase do loop com mask reveal.
+Primeiro teste: itens 73 ("E a poeira nem é o pior") e 33 ("Mas o plugue pendurado nem é o problema"), 29/12. Medir skip e watch contra os itens 54 e 67.
+Não vale nos controles (18, 24) nem no formato de 7 s (item 90).
+
 ### Formatos de vídeo longo em teste (Orion, 21/12/2026; o Diogo produz com o Ultron)
 - Quiz "Ache o erro no PC": pergunta com 3 opções em 3D, pausa de 5 s, revelação, explicação de 20 a 40 s, placar. Comentário ANTES da revelação.
 - "Mito ou verdade": a afirmação tem que ter uma resposta só. Se a resposta for "depende", reescreva a afirmação.
