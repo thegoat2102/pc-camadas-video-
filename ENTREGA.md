@@ -238,3 +238,14 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - data e horário: ter 29/12/2026, 08:30
 - rótulo de IA: sim
 - status: pronto
+
+## Item 33: UM CABO, DOIS PLUGUES?
+- plataforma: TikTok
+- arquivo: videos/33-um-cabo-dois-plugues-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/33-um-cabo-dois-plugues-tiktok.mp4
+- formato: erro_conferivel (vertical 1080x1920, 30 fps, ~56 s)
+- legenda: Tem plugue extra pendurado no cabo da sua placa de vídeo? ⚡ Quantos cabos separados chegam na sua placa? Comenta o número! Manda pra quem ligou a placa com um cabo só. Procura PC em Camadas no YouTube pro vídeo completo. #placadevideo #fonte #pcgamer #hardware
+- comentário para fixar: Quantos cabos separados chegam na sua placa? Comenta o número.
+- data e horário: ter 29/12/2026, 12:30
+- rótulo de IA: sim
+- status: pronto

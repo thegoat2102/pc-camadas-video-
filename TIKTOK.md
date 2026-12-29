@@ -284,3 +284,10 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 - Título: `Todas as fans soprando pra fora? Seu PC tá puxando poeira pelas frestas`
 - Legenda: Todas as fans soprando pra fora? Seu PC tá puxando poeira pelas frestas 🌪️ Quantas puxam ar pra dentro? Comenta o número. Vídeo completo: procura PC em Camadas no YouTube. #airflow #ventoinha #pcgamer #pcemcamadas
 - Comentário para fixar: `Quantas fans do seu PC puxam ar pra dentro? Comenta o número.`
+
+## 2026-12-29 12:30 — PLACA FORTE NUM CABO SÓ = GAMBIARRA (item 33, UM CABO, DOIS PLUGUES?)
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/33-um-cabo-dois-plugues-tiktok.mp4
+- Título: `Tem plugue extra pendurado no cabo da sua placa de vídeo?`
+- Legenda: Tem plugue extra pendurado no cabo da sua placa de vídeo? ⚡ Quantos cabos separados chegam na sua placa? Comenta o número! Manda pra quem ligou a placa com um cabo só. Procura PC em Camadas no YouTube pro vídeo completo. #placadevideo #fonte #pcgamer #hardware
+- Comentário para fixar: `Quantos cabos separados chegam na sua placa? Comenta o número.`
