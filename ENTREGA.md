@@ -197,3 +197,13 @@ Ficam só como estoque de emergência (Plano B a Z), um por dia no máximo, nunc
 - descrição: Quiz de PC nível normal em 3 perguntas: em qual peça todas as outras encaixam, o que é o 144 do monitor de 144 Hz e o que a fonte faz com a energia da tomada. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #monitor #fonte #pcgamer #shorts
 - data e horário: ter 29/12/2026, 14:30
 - status: pronto
+
+## Item 100: QUIZ DE PC: MÉDIO (médio)
+- plataforma: YouTube Shorts
+- arquivo: videos/100-quiz-medio-m2-x3d-intel-f.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/100-quiz-medio-m2-x3d-intel-f.mp4
+- formato: quiz
+- título: Quiz de PC médio: M.2, X3D e Intel F. Acerta as 3? 🔥 #shorts
+- descrição: Quiz de PC nível médio em 3 perguntas: o que é o 2280 do SSD M.2, o que o Ryzen X3D tem a mais e o que muda no Intel com F no nome. Quantas você acertou? Comenta o número. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #ssd #ryzen #intel #pcgamer #shorts
+- data e horário: ter 29/12/2026, 17:30
+- status: pronto

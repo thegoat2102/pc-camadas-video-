@@ -2639,5 +2639,21 @@
   "status": "pronto",
   "nivel": "normal",
   "nota": "Quiz normal (placa-mãe, 144 Hz, fonte AC em DC). Questionador: fraco = '144 quadros' confunde Hz com FPS; troca = '144 vezes por segundo' e 'se o PC acompanhar'; oposto = perguntar FPS x Hz direto, guardado para outro quiz. Quadros conferidos (intro, pergunta, revelação, 3ª pergunta): OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
+ },
+ {
+  "n": 100,
+  "canal": "youtube",
+  "data": "2026-12-29",
+  "dia": "Ter",
+  "hora": "17:30",
+  "titulo_tela": "QUIZ DE PC: MÉDIO",
+  "youtube_titulo": "Quiz de PC médio: M.2, X3D e Intel F. Acerta as 3? 🔥 #shorts",
+  "legenda": "Quiz de PC nível médio em 3 perguntas: o que é o 2280 do SSD M.2, o que o Ryzen X3D tem a mais e o que muda no Intel com F no nome. Quantas você acertou? Comenta o número.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#quizdepc #ssd #ryzen #intel #pcgamer #shorts",
+  "formato": "quiz",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/100-quiz-medio-m2-x3d-intel-f.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/100-quiz-medio-m2-x3d-intel-f.mp4",
+  "status": "pronto",
+  "nivel": "médio",
+  "nota": "Quiz médio (M.2 2280, Ryzen X3D, Intel F). Questionador: fraco = a opção '22 x 80 mm' entrega a resposta da 1ª pergunta; troca = mantida para não refazer o render, as outras duas seguram o nível; oposto = opções todas em número (2280 = 22x80, 22x42, 22x110). Cache 'junto do chip' (não 'em cima', que muda conforme a geração). Quadros conferidos: OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Orion posta."
  }
 ]
