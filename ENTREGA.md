@@ -249,3 +249,14 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - data e horário: ter 29/12/2026, 12:30
 - rótulo de IA: sim
 - status: pronto
+
+## Item 18: DENTRO DA CPU
+- plataforma: TikTok
+- arquivo: videos/18-dentro-da-cpu-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/18-dentro-da-cpu-tiktok.mp4
+- formato: curiosidade (controle; vertical 1080x1920, 30 fps, ~28 s)
+- legenda: Seu processador faz bilhões de tarefas por segundo, sem reclamar 🧠 Quantos núcleos tem o seu? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #processador #cpu #pcgamer #hardware
+- comentário para fixar: Quantos núcleos tem o seu processador? Comenta o número.
+- data e horário: ter 29/12/2026, 17:30
+- rótulo de IA: sim
+- status: pronto

@@ -1175,14 +1175,26 @@
   ],
   "legenda": "Seu processador faz isso bilhões de vezes por segundo 🧠\nBuscar a instrução, entender o que ela pede e executar: camada por camada, dentro da CPU.\n\nQuantos núcleos tem o seu processador? Comenta o número 👇\n\nVídeo completo no YouTube: link na bio.\n\n#pcgamer #processador #cpu #hardware #pcemcamadas",
   "youtube_titulo": "Como a CPU executa uma instrução #shorts",
-  "status": "pendente",
-  "instagram": null,
-  "youtube": null,
+  "status": "publicado",
+  "instagram": "17985435768154214",
+  "youtube": "não sobe (frente Instagram + TikTok)",
   "canal": "instagram_tiktok",
   "origem": "Reserva (curiosidade). 20/12: vira o CONTROLE da semana de 28/12 a 01/01 (1 curiosidade por semana). Não aplique a fórmula; compare com os itens 42 e 24.",
-  "nota": "26/12: segue CONTROLE da semana de 28/12 (único da semana). | 27/12: movido de 2026-12-31 17:30 para 2026-12-30 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-30 17:30 pendente.",
+  "nota": "26/12: segue CONTROLE da semana de 28/12 (único da semana). | 27/12: movido de 2026-12-31 17:30 para 2026-12-30 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-30 17:30 pendente. | 29/12 17:12 (rotina): publicado no Instagram 29/12 ~17:31 (media 17985435768154214). CONTROLE: falas e legenda do calendário sem mudança (só direções de voz em inglês); vídeo 27 s. Roteirista: corte TikTok 28 s com gancho próprio ('Seu processador faz bilhões de tarefas por segundo, sem reclamar!', 4,5 s) e chamada 'procura PC em Camadas no YouTube'. Produtor: modelo/ no visual bancada, film.js novo (placa-mãe com VRM aletado, RAM com LED, tampa da CPU levantando, die com 4 núcleos e 4 estações BUSCA/DECODIFICA/EXECUTA/GUARDA, instrução viajando da RAM, inset '2 + 3 = 5' com 'exemplo ilustrativo', ciclo rápido nos 4 núcleos com '4 núcleos: exemplo ilustrativo', card do ciclo, 'QUANTOS NÚCLEOS?' grande, tampa volta e fecha no quadro da abertura = loop). Voz Inworld witty-fox 1.05, mix loudnorm -14 AAC. Efeitos que entraram: pullback na abertura, parallax do fundo da bancada, rastro nos pacotes, efeitos sonoros curtos, legenda Remotion. Legendista: Remotion OK. Questionador: fraco = sem vilão nem número conferível no quadro 1 (é o controle, de propósito); trocar seria abrir no contador de núcleos do Gerenciador de Tarefas; oposto = contar o ciclo do ponto de vista da instrução. Diretor OK (quadros conferidos nas duas versões; corrigida a ordem de desenho que escondia os núcleos de trás e a perspectiva no close). Juiz APROVADO pela conferência dos quadros; revisão Gemini pulada: sem chave em ~/.config/watch/.env nesta sessão. CEO: sem trocas. Repositório de vídeos: videos/ deste repositório (sem pc-camadas-videos-2026-12; add_repo indisponível nesta sessão).",
   "formato": "curiosidade",
-  "legenda_tiktok": "Seu processador faz isso bilhões de vezes por segundo 🧠 Quantos núcleos tem o seu? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #processador #cpu #pcgamer #hardware"
+  "legenda_tiktok": "Seu processador faz bilhões de tarefas por segundo, sem reclamar 🧠 Quantos núcleos tem o seu? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #processador #cpu #pcgamer #hardware",
+  "arquivo": "videos/18-dentro-da-cpu.mp4",
+  "arquivo_tiktok": "videos/18-dentro-da-cpu-tiktok.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/18-dentro-da-cpu.mp4",
+  "link_tiktok": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/18-dentro-da-cpu-tiktok.mp4",
+  "publicado_em": "2026-12-29 ~17:31 (Instagram)",
+  "falas_tiktok_usadas": [
+   "Seu processador faz bilhões de tarefas por segundo, sem reclamar!",
+   "Ele busca a instrução na memória, decodifica o que ela pede e executa.",
+   "Depois guarda o resultado e já parte para a próxima instrução.",
+   "Esse ciclo se repete bilhões de vezes por segundo, em vários núcleos ao mesmo tempo. Procura PC em Camadas no YouTube.",
+   "Quantos núcleos tem o seu processador? Comenta o número."
+  ]
  },
  {
   "n": 19,
