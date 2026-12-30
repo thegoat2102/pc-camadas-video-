@@ -325,3 +325,15 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - data e horário: qua 30/12/2026, 17:30
 - status: agendado
 - link publicado: https://youtube.com/shorts/vqzjEZ-0Ugk
+
+## Item 91: 4 PENTES DE RAM? PODE SER PIOR
+- plataforma: TikTok
+- arquivo: videos/91-mesmos-32gb-um-entrega-o-dobro-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/91-mesmos-32gb-um-entrega-o-dobro-tiktok.mp4
+- formato: construcao_resultado (vertical 1080x1920, 30 fps, ~36 s)
+- legenda: 4 pentes de RAM podem ser piores que 2 🧠 Mesmos 32 GB: 1 pente = 48 GB/s, 2 pentes nos slots 2 e 4 = 96 GB/s (teórico, DDR5-6000). Com 4 pentes, no Ryzen 7 9700X a velocidade garantida cai de 5600 para 3600 (AMD). Quantos pentes tem no seu? Comenta só o número. Procura PC em Camadas no YouTube pro vídeo completo. #memoriaram #dualchannel #pcgamer #pcemcamadas
+- gancho: Quatro pentes de RAM? Pode deixar seu PC mais lento que dois! (veredito, Fórmula 5)
+- comentário para fixar: Quantos pentes tem no seu PC? Comenta só o número.
+- data e horário: qua 30/12/2026, 08:30
+- rótulo de IA: sim
+- status: pronto

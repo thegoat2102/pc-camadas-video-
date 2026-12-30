@@ -298,3 +298,10 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 - Título: `Seu processador faz bilhões de tarefas por segundo, sem reclamar`
 - Legenda: Seu processador faz bilhões de tarefas por segundo, sem reclamar 🧠 Quantos núcleos tem o seu? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #processador #cpu #pcgamer #hardware
 - Comentário para fixar: `Quantos núcleos tem o seu processador? Comenta o número.`
+
+## 2026-12-30 08:30 — 4 PENTES PODEM SER PIORES QUE 2 (item 91, MESMOS 32 GB. UM ENTREGA O DOBRO)
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/91-mesmos-32gb-um-entrega-o-dobro-tiktok.mp4
+- Título: `4 pentes de RAM podem ser piores que 2`
+- Legenda: 4 pentes de RAM podem ser piores que 2 🧠 Mesmos 32 GB: 1 pente = 48 GB/s, 2 pentes nos slots 2 e 4 = 96 GB/s (teórico, DDR5-6000). Com 4 pentes, no Ryzen 7 9700X a velocidade garantida cai de 5600 para 3600 (AMD). Quantos pentes tem no seu? Comenta só o número. Procura PC em Camadas no YouTube pro vídeo completo. #memoriaram #dualchannel #pcgamer #pcemcamadas
+- Comentário para fixar: `Quantos pentes tem no seu PC? Comenta só o número.`

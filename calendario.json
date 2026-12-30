@@ -2517,11 +2517,37 @@
   ],
   "cenas_tiktok": "Mesma animação. Abertura com veredito (Fórmula 5): texto grande '4 PENTES DE RAM? PODE SER PIOR', câmera já nos 4 pentes engarrafados em vermelho no 1º segundo, depois pullback e as camadas 1, 2 e 3. Sem a frase do Gerenciador de Tarefas na fala (o caminho fica na tela e no card). Fim em loop no quadro dos 4 pentes engarrafados.",
   "legenda_tiktok": "4 pentes de RAM podem ser piores que 2 🧠 Mesmos 32 GB: 1 pente = 48 GB/s, 2 pentes nos slots 2 e 4 = 96 GB/s (teórico, DDR5-6000). Com 4 pentes, no Ryzen 7 9700X a velocidade garantida cai de 5600 para 3600 (AMD). Quantos pentes tem no seu? Comenta só o número. Procura PC em Camadas no YouTube pro vídeo completo. #memoriaram #dualchannel #pcgamer #pcemcamadas",
-  "status": "pendente",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "18153464617604819",
   "youtube": null,
-  "nota": "Teste de variável única: formato curiosidade → construção → resultado contra os Reels normais (comparar skip, watch e comentários com o item 84). Não sobe no YouTube (frente YouTube = quiz). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-04 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-31 12:30 para 2026-12-30 08:30: dia sem airflow nem cabo; formatos alternados. | 30/12 Ultron (métricas Orion 30/12): 1ª fala ganhou 'olha o seu aí' ('E o seu pode ser o lento'), motivo de compartilhar falado + última linha do card + legenda. Resto do teste construção → resultado sem mudança.",
-  "formato": "construcao_resultado"
+  "nota": "Teste de variável única: formato curiosidade → construção → resultado contra os Reels normais (comparar skip, watch e comentários com o item 84). Não sobe no YouTube (frente YouTube = quiz). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-04 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-31 12:30 para 2026-12-30 08:30: dia sem airflow nem cabo; formatos alternados. | 30/12 Ultron (métricas Orion 30/12): 1ª fala ganhou 'olha o seu aí' ('E o seu pode ser o lento'), motivo de compartilhar falado + última linha do card + legenda. Resto do teste construção → resultado sem mudança. | 30/12 08:12 produção (Ultron): publicado no Instagram às 08:3x (media 18153464617604819). Roteirista: a voz (velocidade 1.05) deu 69 s com as falas originais; falas encurtadas para caber (~42 s IG, ~36 s TikTok): números 48/96 falados, 5600→3600 e Ryzen 7 9700X só na tela (medidor com 'spec AMD'), XMP/EXPO e o caminho do Gerenciador de Tarefas ficaram no card (a fala do caminho saiu), respiros encurtados. Loop aberto: 'Mais rápido, né? Nada!' (a frase 'Mas espera a camada três' saiu por tempo). Piada: 'Engarrafamento!'. Ficou ~42 s, acima do alvo de 37-40. Produtor: 3D novo com 2 placas (1 pente x 2 pentes nos slots 2 e 4), estradas de dados com 1/2 faixas, engarrafamento vermelho com 4 pentes, insets (chips do pente e BIOS XMP/EXPO), troféu. Efeitos de motion que entraram: pullback na abertura, parallax do fundo da bancada, legenda Remotion, mask reveal no 'O DOBRO', glitch curto na virada, grain leve, efeitos sonoros curtos; loop volta ao close da abertura. Legendista: Remotion, conferida contra a fala. Questionador: o roteiro original não cabia no tempo; o oposto seria cortar uma camada inteira; escolhi manter as 3 camadas e tirar números falados. Diretor OK (16 quadros conferidos, nada cortado, nada na faixa de baixo). Juiz APROVADO pela conferência dos quadros; revisão Gemini pulada: sem chave em ~/.config/watch/.env nesta sessão. CEO: sem trocas. Repositório de vídeos: videos/ deste repositório (não existe pc-camadas-videos-2026-12).",
+  "formato": "construcao_resultado",
+  "falas_usadas": [
+   "Mesmos 32 giga, e um PC entrega o dobro. O seu pode ser o lento!",
+   "Camada um: um pente. Uma faixa: 48 giga por segundo.",
+   "Camada dois: dois pentes, slots 2 e 4. Duas faixas: 96. O dobro!",
+   "Quatro pentes? Mais rápido, né? Nada! Nesse Ryzen, a velocidade garantida cai. Engarrafamento!",
+   "Ganhou o de dois pentes, slots 2 e 4.",
+   "Manda pra quem tem um pente só.",
+   "Procura PC em Camadas no YouTube pro vídeo completo.",
+   "E o seu: um, dois ou quatro pentes? Comenta o número.",
+   "Mesmos 32 giga, e um entrega o dobro."
+  ],
+  "falas_tiktok_usadas": [
+   "Quatro pentes de RAM? Pode deixar seu PC mais lento que dois!",
+   "Camada um: um pente. Uma faixa: 48 giga por segundo.",
+   "Camada dois: dois pentes, slots 2 e 4. Duas faixas: 96. O dobro!",
+   "Quatro pentes? Mais rápido, né? Nada! Nesse Ryzen, a velocidade garantida cai. Engarrafamento!",
+   "Ganhou o de dois pentes, slots 2 e 4.",
+   "Procura PC em Camadas no YouTube pro vídeo completo.",
+   "E o seu: um, dois ou quatro pentes? Comenta o número.",
+   "Quatro pentes... e mais lento que dois."
+  ],
+  "arquivo": "videos/91-mesmos-32gb-um-entrega-o-dobro.mp4",
+  "arquivo_tiktok": "videos/91-mesmos-32gb-um-entrega-o-dobro-tiktok.mp4",
+  "gancho": "Mesmos 32 giga, e um PC entrega o dobro. O seu pode ser o lento!",
+  "gancho_tipo": "curiosidade (construção → resultado) + olha o seu aí",
+  "gancho_tiktok": "Quatro pentes de RAM? Pode deixar seu PC mais lento que dois!"
  },
  {
   "n": 92,
