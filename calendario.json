@@ -2807,22 +2807,27 @@
   "titulo_tela": "QUAL DESSES QUEIMA?",
   "falas": [
    "Um desses cabos de oito pinos pode fritar seu PC. Qual?",
-   "O do processador é o EPS, quatro mais quatro, e mora lá em cima, coladinho na CPU.",
-   "O da placa de vídeo é o PCIe, seis mais dois. Parecem gêmeos, mas os fios de doze volts e de terra ficam em lados trocados.",
+   "Esse é o do processador, quatro mais quatro. Mora lá em cima, coladinho nele.",
+   "O da placa de vídeo é seis mais dois. Parecem gêmeos, mas os fios de doze volts e de terra ficam em lados trocados.",
    "E tem um detalhe que entrega o certo sem ler nada.",
    "Olha os buraquinhos do plugue: uns quadrados, outros chanfrados, cada um numa ordem. Precisou forçar? Tá errado. Cabo certo entra macio, sem academia.",
-   "Vídeo completo aqui no canal.",
+   "O que frita não é o cabo. É o cabo certo no lugar errado.",
    "Quantos pinos tem o cabo da sua placa de vídeo? Comenta só o número.",
-   "Porque dois cabos de oito pinos não são a mesma coisa."
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
   ],
-  "legenda": "Dois cabos de 8 pinos, dois destinos: CPU (EPS 4+4) e placa de vídeo (PCIe 6+2). Os fios de 12 V e de terra ficam em lados trocados, e forçar o errado pode dar curto. Precisou forçar? Tá errado. Quantos pinos tem o cabo da sua placa de vídeo? Comenta só o número. Manda pra quem vai montar o primeiro PC.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\nFontes: especificação ATX12V/EPS12V da Intel e especificação PCI Express de 8 pinos (pinagem dos conectores), manuais de fontes modulares. #acheoerro #fonte #pcgamer #hardware #shorts",
-  "youtube_titulo": "Ache o erro: esse cabo de 8 pinos frita seu PC? 🔥 #shorts",
+  "legenda": "Dois cabos de 8 pinos, dois destinos: CPU (EPS 4+4) e placa de vídeo (PCIe 6+2). Os fios de 12 V e de terra ficam em lados trocados, e o encaixe (cavidades quadradas e chanfradas) entrega o certo. Precisou forçar? Tá errado. Quantos pinos tem o cabo da sua placa de vídeo? Comenta só o número.\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#acheoerro #fonte #pcgamer #hardware #shorts",
+  "youtube_titulo": "Ache o erro: 2 cabos de 8 pinos, 1 frita o PC #shorts",
   "cenas": "Visual bancada, gabinete transparente. 0-2s pullback: dois cabos de 8 pinos lado a lado, um piscando vermelho com faísca; texto grande QUAL QUEIMA? e 8 PINOS. 2-8s câmera desce na placa-mãe, conector de 8 pinos ao lado do soquete da CPU acende; rótulo CPU: EPS 4+4. 8-15s câmera vai para a placa de vídeo, conector acende em outra cor; rótulo GPU: PCIe 6+2; corte em círculo mostra os fios amarelos (12 V) de um lado no EPS e do outro no PCIe. 15-19s loop com mask reveal: O DETALHE QUE ENTREGA; os dois cabos chegando nos conectores errados, congela antes de encaixar. 19-29s zoom no plugue: buraquinhos quadrados e chanfrados desalinhados no errado (X vermelho, FORÇOU? ERROU) e alinhados no certo (entra macio). 29-36s os dois encaixados certos, PC liga. Último quadro: QUANTOS PINOS? escrito grande, parado 1 s, volta aos dois cabos (loop).",
   "animacao_3d": "Bancada padrão, cabos de fonte com fios amarelos e pretos visíveis, plugues com buraquinhos quadrados e chanfrados em relevo, placa-mãe e placa de vídeo com o acabamento de sempre.",
   "formato": "ache_o_erro",
   "origem": "Orion 29/12 (roteiros YouTube 30/12, slot 08:30), melhorado pelo Ultron",
-  "status": "pendente",
-  "nota": "29/12 Ultron: 'pininhos quadrados e redondos' virou 'buraquinhos do plugue quadrados e chanfrados' (o formato é da carcaça, não do pino); acrescentado o fato que explica o curto (12 V e terra em lados trocados); tom engraçado ('sem academia'); chamada do canal; loop final no gancho."
+  "status": "pronto",
+  "nota": "29/12 Ultron: 'pininhos quadrados e redondos' virou 'buraquinhos do plugue quadrados e chanfrados' (o formato é da carcaça, não do pino); acrescentado o fato que explica o curto (12 V e terra em lados trocados); tom engraçado ('sem academia'); chamada do canal; loop final no gancho. | 30/12 produção YouTube (5 Shorts): modelo/ + base de Shorts (visual bancada, legenda Remotion). Questionador: fraco = o gancho pergunta 'qual queima' e o roteiro não respondia; troca = fala nova 'o que frita não é o cabo, é o cabo certo no lugar errado'; oposto = abrir já com a resposta. CPU/EPS sem sigla falada (lida errada pela voz), sigla só na tela. Fecho: inscrição + aviso do ultra difícil das 19h. Quadros conferidos (início, meio, virada, final): OK. title.py 98. Revisão Gemini pulada: chave ausente na sessão. Orion posta.",
+  "nivel": "MÉDIO",
+  "gancho": "Um desses cabos de oito pinos pode fritar seu PC. Qual?",
+  "gancho_tipo": "erro conferível (ache o erro)",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/104-ache-o-erro-cabo-8-pinos.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/104-ache-o-erro-cabo-8-pinos.mp4"
  },
  {
   "n": 105,

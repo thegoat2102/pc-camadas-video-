@@ -260,3 +260,15 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - data e horário: ter 29/12/2026, 17:30
 - rótulo de IA: sim
 - status: pronto
+
+## Item 104: QUAL DESSES QUEIMA? (médio)
+- plataforma: YouTube Shorts
+- arquivo: videos/104-ache-o-erro-cabo-8-pinos.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/104-ache-o-erro-cabo-8-pinos.mp4
+- formato: ache_o_erro (vertical 1080x1920, 30 fps, ~47 s)
+- título: Ache o erro: 2 cabos de 8 pinos, 1 frita o PC #shorts
+- descrição: Dois cabos de 8 pinos, dois destinos: CPU (EPS 4+4) e placa de vídeo (PCIe 6+2). Os fios de 12 V e de terra ficam em lados trocados, e o encaixe (cavidades quadradas e chanfradas) entrega o certo. Precisou forçar? Tá errado. Quantos pinos tem o cabo da sua placa de vídeo? Comenta só o número. Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #acheoerro #fonte #pcgamer #hardware #shorts
+- gancho: Um desses cabos de oito pinos pode fritar seu PC. Qual? (erro conferível (ache o erro))
+- nível: MÉDIO
+- data e horário: qua 30/12/2026, 08:30
+- status: pronto
