@@ -312,3 +312,10 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 - Título: `Slot de baixo pode ser armadilha pra placa de vídeo`
 - Legenda: Slot de baixo pode ser armadilha pra placa de vídeo 🛣️ Os slots compridos parecem iguais, mas em muitas placas-mãe só o de cima tem 16 pistas ligadas ao processador; o de baixo pode ter só 4. Confere sem abrir: GPU-Z, campo Bus Interface. Contando de cima, a sua tá no slot 1, 2 ou 3? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #placadevideo #pcie #pcgamer #hardware #pcemcamadas
 - Comentário para fixar: `Contando de cima, sua placa tá no slot 1, 2 ou 3? Comenta o número.`
+
+## 2026-12-30 17:30 — ESQUECEU O SSD? DESMONTA O PC INTEIRO (item 31, ESQUECEU O SSD? DESMONTA TUDO)
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/31-esqueceu-o-ssd-tiktok.mp4
+- Título: `Esqueceu o SSD? Vai ter que desmontar o PC inteiro`
+- Legenda: Esqueceu o SSD? Vai ter que desmontar o PC inteiro 🔧 Com a placa-mãe ainda fora do gabinete: processador, SSD M.2 e memória (muitas vezes o cooler de ar também). Depois: gabinete, fonte e, por último, a placa de vídeo. Quantos PCs você já montou? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #montagemdepc #pcgamer #hardware #setup #pcemcamadas
+- Comentário para fixar: `Quantos PCs você já montou? Comenta só o número.`

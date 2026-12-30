@@ -382,3 +382,15 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - gancho: Nove perguntas de PC, e a última rodada é tão difícil que só existe aqui no episódio. (desafio)
 - data e horário: qua 30/12/2026, 19:00
 - status: pronto
+
+## Item 31: TikTok — ESQUECEU O SSD? DESMONTA TUDO
+- plataforma: TikTok
+- arquivo: videos/31-esqueceu-o-ssd-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/31-esqueceu-o-ssd-tiktok.mp4
+- formato: tutorial (vertical 1080x1920, 30 fps, ~38 s)
+- legenda: Esqueceu o SSD? Vai ter que desmontar o PC inteiro 🔧 Com a placa-mãe ainda fora do gabinete: processador, SSD M.2 e memória (muitas vezes o cooler de ar também). Depois: gabinete, fonte e, por último, a placa de vídeo. Quantos PCs você já montou? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #montagemdepc #pcgamer #hardware #setup #pcemcamadas
+- gancho: Esqueceu o SSD? Vai ter que desmontar o PC inteiro! (veredito + vilão, Fórmula 5)
+- comentário para fixar: Quantos PCs você já montou? Comenta só o número.
+- data e horário: qua 30/12/2026, 17:30
+- rótulo de IA: sim
+- status: pronto
