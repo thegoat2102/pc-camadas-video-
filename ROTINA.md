@@ -533,3 +533,8 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 - Placar: cada desafio vale as perguntas que tem (quiz = 3, outros formatos = 1). No fim, o nível de quem assistiu: iniciante, montador ou técnico (por terços do total).
 - Ferramenta: tools/episodio.py (gera episodio.mp4, capa.jpg e capitulos.txt). Tarefa "YouTube: episódio do dia", 15:12.
 - Título do longo com número e conflito, ex.: "15 perguntas de PC: você é iniciante ou técnico?". A descrição leva os capítulos (capitulos.txt) e o aviso do nível ultra.
+
+## 29/12 23h (Diogo): ganchos, ultra difícil do Orion e capas
+- Ganchos: o Orion pesquisa às 04:00 e manda um gancho diferente para cada vídeo. Todo item (Reel, Short e episódio) leva o campo "gancho" (o texto da primeira frase ou da primeira tela) e o campo "gancho_tipo" (ex.: pergunta impossível, erro conferível, número chocante, desafio). O bloco do ENTREGA.md repete o gancho. Isso é o que permite comparar views por gancho.
+- Ultra difícil: o Orion pode mandar as perguntas do ULTRA DIFÍCIL do episódio (detalhe técnico de padrão, especificação, manual, fonte). Elas entram no calendário como item "youtube" com "formato": "ultra_episodio", "nivel": "ULTRA DIFÍCIL" e a data do episódio. Esse item NUNCA vira Short: só a tarefa do episódio usa. O Ultron pode alterar essas perguntas sem pedir permissão (autorização do Diogo, 29/12). Regra que não muda: toda resposta tem que ser conferível numa fonte oficial (padrão ATX/PCIe/JEDEC/80 Plus, ficha ou manual do fabricante); pergunta de modelo específico sem fonte sai. Difícil sim, impossível de conferir não.
+- Capas: o Orion também pesquisa quais capas e miniaturas chamam mais atenção no nicho, e a capa do episódio segue o que ele achar.
