@@ -2907,21 +2907,26 @@
   "falas": [
    "Seu cabo de rede tem limite pra morrer: cem metros.",
    "O sinal viaja dentro do fio como uma ondinha. No começo vai forte, todo animado.",
-   "Só que cada metro rouba um pouco da força dele. A norma do Cat5e e do Cat6 garante o canal até cem metros: noventa de cabo fixo e dez de cordões.",
+   "Só que cada metro rouba um pouco da força dele. A norma do Cat5e e do Cat6 garante o canal até 100 metros: 90 de cabo fixo e 10 de cordões.",
    "Então como um prédio inteiro tem internet? O truque tá no meio do caminho.",
-   "Um switch no meio recebe o sinal cansado e manda ele novinho de novo. Cada trecho ganha seus cem metros. Sem isso, passou do limite, a velocidade ou a conexão podem cair.",
-   "Vídeo completo aqui no canal.",
+   "Um switch no meio recebe o sinal cansado e manda ele novinho de novo. Cada trecho ganha seus cem metros.",
+   "Porque depois dos cem metros, o sinal chega cansado e a conexão pode cair.",
    "Quantos metros tem o cabo de rede aí da sua casa? Comenta só o número.",
-   "Porque depois dos cem metros, o sinal chega cansado."
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
   ],
-  "legenda": "Cabo de rede tem limite: 100 metros no canal padrão Cat5e/Cat6 (90 m de cabo fixo + 10 m de cordões). Passou disso, o sinal enfraquece e a velocidade ou a conexão podem cair; o switch no meio do caminho renova o sinal. Quantos metros tem o cabo de rede aí da sua casa? Comenta só o número.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\nFonte: norma TIA/EIA-568 (canal de 100 m). #curiosidades #redes #internet #pcgamer #shorts",
+  "legenda": "Cabo de rede tem limite: 100 metros no canal padrão Cat5e/Cat6 (90 m de cabo fixo + 10 m de cordões, norma TIA-568). Passou disso, o sinal enfraquece e a velocidade ou a conexão podem cair; um switch no meio do caminho manda o sinal novinho de novo. Quantos metros tem o cabo de rede aí da sua casa? Comenta só o número.\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#curiosidades #redes #internet #pcgamer #shorts",
   "youtube_titulo": "Seu cabo de rede MORRE depois de 100 metros? 🌐 #shorts",
   "cenas": "Visual bancada. 0-2s pullback: cabo azul saindo do PC e sumindo no horizonte, contador de metros subindo até 100 e o sinal ficando vermelho; texto grande MORRE: 100 m. 2-8s onda forte dentro do cabo. 8-16s onda enfraquecendo e deformando ao longo do cabo; rótulos 90 m FIXO + 10 m CORDÕES. 16-20s loop com mask reveal: E O PRÉDIO?; prédio com cabos entre andares. 20-30s switch no meio recebe a onda fraca e solta forte; cada trecho com sua régua de 100 m; trecho sem switch fica vermelho com velocidade caindo (sem número). Último quadro: QUANTOS METROS? escrito grande, parado 1 s, volta ao cabo sumindo no horizonte (loop).",
   "animacao_3d": "Bancada padrão, cabo de rede com plugue RJ45 detalhado, onda de sinal luminosa dentro do cabo, switch com LEDs, prédio low-poly.",
   "formato": "curiosidade_impossivel",
   "origem": "Orion 29/12 (roteiros YouTube 30/12, slot 17:30), melhorado pelo Ultron",
-  "status": "pendente",
-  "nota": "29/12 Ultron: 'data pra morrer' virou 'limite pra morrer' (é distância, não tempo); 'cai a velocidade ou cai a conexão' virou 'podem cair' (nem sempre cai); tom engraçado ('todo animado', 'sinal cansado'); chamada do canal; loop final no gancho."
+  "status": "pronto",
+  "nota": "29/12 Ultron: 'data pra morrer' virou 'limite pra morrer' (é distância, não tempo); 'cai a velocidade ou cai a conexão' virou 'podem cair' (nem sempre cai); tom engraçado ('todo animado', 'sinal cansado'); chamada do canal; loop final no gancho. | 30/12 produção YouTube: modelo/ + base de Shorts (visual bancada, legenda Remotion). Questionador: fraco = a 1ª versão corria o cabo na direção da câmera (o fim saía da tela e 90/100 m sumiam) e as marcas de metro apareciam atrás da faixa do ultra; troca = cabo na horizontal da tela e marcas só nas falas 3 e 6, renderizado de novo; oposto = abrir pelo prédio com internet (descartado: o número no 1º segundo prende mais). Recap ganhou 'e a conexão pode cair'. Fecho: inscrição + aviso do ultra difícil das 19h. Quadros conferidos: OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Orion posta.",
+  "nivel": "MÉDIO",
+  "gancho": "Seu cabo de rede tem limite pra morrer: cem metros.",
+  "gancho_tipo": "número chocante (curiosidade impossível)",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/107-cabo-de-rede-100-metros.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/107-cabo-de-rede-100-metros.mp4"
  },
  {
   "n": 108,

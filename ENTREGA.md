@@ -308,3 +308,15 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - nível: FÁCIL
 - data e horário: qua 30/12/2026, 20:30
 - status: pronto
+
+## Item 107: CABO DE REDE MORRE EM 100 m? (médio)
+- plataforma: YouTube Shorts
+- arquivo: videos/107-cabo-de-rede-100-metros.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/107-cabo-de-rede-100-metros.mp4
+- formato: curiosidade_impossivel (vertical 1080x1920, 30 fps, ~49 s)
+- título: Seu cabo de rede MORRE depois de 100 metros? 🌐 #shorts
+- descrição: Cabo de rede tem limite: 100 metros no canal padrão Cat5e/Cat6 (90 m de cabo fixo + 10 m de cordões, norma TIA-568). Passou disso, o sinal enfraquece e a velocidade ou a conexão podem cair; um switch no meio do caminho manda o sinal novinho de novo. Quantos metros tem o cabo de rede aí da sua casa? Comenta só o número. Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #curiosidades #redes #internet #pcgamer #shorts
+- gancho: Seu cabo de rede tem limite pra morrer: cem metros. (número chocante (curiosidade impossível))
+- nível: MÉDIO
+- data e horário: qua 30/12/2026, 17:30
+- status: pronto
