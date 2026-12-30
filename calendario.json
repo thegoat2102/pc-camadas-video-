@@ -2933,21 +2933,26 @@
   "titulo_tela": "TECLADO DOIDO? NÃO É DEFEITO",
   "falas": [
    "Seu teclado ficou doido no meio do jogo? Não é defeito. É você, sem querer.",
-   "Se o Windows tem mais de um teclado instalado, Alt e Shift juntos trocam o layout na hora.",
-   "Aí o cedilha some, os símbolos mudam de lugar e parece que o teclado quebrou bem na hora da trocação.",
+   "Se o Windows tem mais de um idioma de teclado instalado, Alt e Shift juntos trocam o teclado na hora.",
+   "Aí o cedilha some, os símbolos mudam de lugar, e parece que o teclado quebrou bem na hora da trocação.",
    "E dá pra conferir em dois segundos. Olha esse cantinho aqui.",
-   "No canto da barra de tarefas aparece a sigla do teclado, tipo POR ou ENG. Aperta Windows e Espaço e volta pro português. Teclado curado.",
-   "Vídeo completo aqui no canal.",
+   "No canto da barra de tarefas aparece a sigla do idioma. Não tá POR, de português? Aperta Windows e Espaço e escolhe o certo. Teclado curado.",
+   "Porque às vezes o teclado doido é só um atalho.",
    "Quantas vezes isso já te matou no jogo? Comenta só o número.",
-   "Porque às vezes o teclado doido é só um atalho."
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
   ],
-  "legenda": "Apertou Alt+Shift sem querer e o teclado trocou de layout: o ç some e os símbolos mudam de lugar no meio do jogo (acontece quando o Windows tem mais de um teclado instalado). Confere a sigla no canto da barra de tarefas e volta pro português com Windows+Espaço. Quantas vezes isso já te matou no jogo? Comenta só o número. Manda pra aquele amigo que vive culpando o teclado.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\nFonte: suporte da Microsoft (atalhos de idioma e layout de teclado do Windows). #dicasdepc #teclado #windows #pcgamer #shorts",
-  "youtube_titulo": "Teclado DOIDO no jogo? Não é defeito ⌨️ #shorts",
+  "legenda": "Apertou Alt+Shift sem querer e o teclado trocou de idioma: o ç some e os símbolos mudam de lugar no meio do jogo (acontece quando o Windows tem mais de um idioma de teclado instalado). Confere a sigla no canto da barra de tarefas (POR = português) e volta com Windows+Espaço. Quantas vezes isso já te matou no jogo? Comenta só o número.\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#dicasdepc #teclado #windows #pcgamer #shorts",
+  "youtube_titulo": "Teclado DOIDO no jogo? 2 teclas explicam ⌨️ #shorts",
   "cenas": "Visual bancada. 0-2s pullback: personagem no jogo andando de lado, teclas com símbolos trocados flutuando em vermelho; texto grande NÃO É DEFEITO. 2-9s zoom nas teclas ALT e SHIFT descendo juntas sem querer, rótulo ALT + SHIFT. 9-15s layout mudando em 3D: o Ç some, símbolos trocam de lugar; rótulo Ç SUMIU. 15-19s loop com mask reveal: CONFERE AQUI; barra de tarefas com a sigla piscando. 19-29s sigla ENG em vermelho, teclas WIN + ESPAÇO acendem, lista de teclados aparece, volta para POR em azul; rótulo WIN + ESPAÇO. 29-34s personagem volta a andar certo. Último quadro: QUANTAS VEZES? escrito grande, parado 1 s, volta ao personagem andando de lado (loop).",
   "animacao_3d": "Bancada padrão, teclado 3D com teclas em relevo, barra de tarefas do Windows como painel 3D com a sigla do layout.",
   "formato": "erro_conferivel",
   "origem": "Orion 29/12 (roteiros YouTube 30/12, slot 20:30), melhorado pelo Ultron",
-  "status": "pendente",
-  "nota": "29/12 Ultron: acrescentada a condição real ('se o Windows tem mais de um teclado instalado'; sem isso o Alt+Shift não troca nada); solução ganhou a sigla do layout (POR/ENG) para o autodiagnóstico; o 'manda pro amigo' saiu da fala e foi para a descrição (CTA único = pergunta)."
+  "status": "pronto",
+  "nota": "29/12 Ultron: acrescentada a condição real ('se o Windows tem mais de um teclado instalado'; sem isso o Alt+Shift não troca nada); solução ganhou a sigla do layout (POR/ENG) para o autodiagnóstico; o 'manda pro amigo' saiu da fala e foi para a descrição (CTA único = pergunta). | 30/12 produção YouTube: modelo/ + base de Shorts (visual bancada, legenda Remotion). Questionador: fraco = 'mais de um teclado instalado' (o Alt+Shift troca o idioma; dois layouts no mesmo idioma trocam com Ctrl+Shift); troca = 'mais de um idioma de teclado instalado'; oposto = abrir pela solução (Win+Espaço) — descartado, a dor vem primeiro. Sigla ENG fica só na tela (a voz lê siglas mal). Fecho: inscrição + aviso do ultra difícil das 19h. Quadros conferidos: OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Não entra no episódio das 19h (slot das 20:30). Orion posta.",
+  "nivel": "FÁCIL",
+  "gancho": "Seu teclado ficou doido no meio do jogo? Não é defeito. É você, sem querer.",
+  "gancho_tipo": "erro conferível (culpa invertida)",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/108-teclado-doido-alt-shift.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/108-teclado-doido-alt-shift.mp4"
  }
 ]

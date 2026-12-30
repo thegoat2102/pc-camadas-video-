@@ -296,3 +296,15 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - nível: FÁCIL
 - data e horário: qua 30/12/2026, 14:30
 - status: pronto
+
+## Item 108: TECLADO DOIDO? NÃO É DEFEITO (fácil)
+- plataforma: YouTube Shorts
+- arquivo: videos/108-teclado-doido-alt-shift.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/108-teclado-doido-alt-shift.mp4
+- formato: erro_conferivel (vertical 1080x1920, 30 fps, ~46 s)
+- título: Teclado DOIDO no jogo? 2 teclas explicam ⌨️ #shorts
+- descrição: Apertou Alt+Shift sem querer e o teclado trocou de idioma: o ç some e os símbolos mudam de lugar no meio do jogo (acontece quando o Windows tem mais de um idioma de teclado instalado). Confere a sigla no canto da barra de tarefas (POR = português) e volta com Windows+Espaço. Quantas vezes isso já te matou no jogo? Comenta só o número. Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #dicasdepc #teclado #windows #pcgamer #shorts
+- gancho: Seu teclado ficou doido no meio do jogo? Não é defeito. É você, sem querer. (erro conferível (culpa invertida))
+- nível: FÁCIL
+- data e horário: qua 30/12/2026, 20:30
+- status: pronto
