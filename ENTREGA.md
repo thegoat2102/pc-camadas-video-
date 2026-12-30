@@ -8,7 +8,7 @@ Cadência no TikTok (ritmo confirmado pelo Diogo em 28/12): 3 por dia, 08:30, 12
 YouTube: 5 quizzes por dia, 08:30, 11:30, 14:30, 17:30 e 20:30, seg a sex.
 
 Mito ou verdade fora do Instagram/TikTok até nova ordem (APRENDIZADOS 28/12, regra 4): os itens 82, 83, 84, 85, 86 e 87 abaixo NÃO entram na fila normal do TikTok.
-Ficam só como estoque de emergência (Plano B a Z), um por dia no máximo, nunca dois seguidos. Fila normal do TikTok: 79, 80, 81 e os cortes novos de cada dia.
+Ficam só como estoque de emergência (Plano B a Z), um por dia no máximo, nunca dois seguidos. Fila normal do TikTok: os cortes novos de cada dia (79, 80 e 81 já saíram em 29/12, segundo o Orion).
 
 ## Estoque de emergência do Instagram (Plano B a Z v2; autorizado pelo Diogo via Orion em 28/12)
 Só vale se a produção do Ultron parar por mais de 48 h: o Orion posta 1 Reel de estoque por slot (08:30, 12:30, 17:30), conferindo antes no perfil para não duplicar,
@@ -22,7 +22,7 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - formato: curiosidade_impossivel
 - legenda: Seu processador a 95°C e não derrete 🔥 Por quê? Camada por camada. E o seu, chega a quantos graus? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #cpu #curiosidades
 - data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
-- status: pronto
+- status: postado (Orion: saiu/agendado em 29/12; link não capturado por CAPTCHA)
 
 ## Item 80: RAM ESQUECE TUDO?
 - plataforma: TikTok
@@ -31,7 +31,7 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - formato: curiosidade_impossivel
 - legenda: Sua RAM esquece tudo se ninguém lembrar ela 🧠 Refresh a cada 64 ms! Já perdeu trabalho numa queda de luz? Comenta! Procura PC em Camadas no YouTube pro vídeo completo. #pcgamer #ram #curiosidades
 - data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
-- status: pronto
+- status: postado (Orion: saiu/agendado em 29/12; link não capturado por CAPTCHA)
 
 ## Item 81: TRAVANDO NUM JOGO DE PS2?
 - plataforma: TikTok
@@ -40,7 +40,7 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - formato: caso_real
 - legenda: Meu PC travava num jogo de PS2 🎮 2 ajustes no PCSX2 e foi de menos de 40% pra 100% da velocidade. Qual jogo trava no seu? Comenta! Procura PC em Camadas no YouTube pro vídeo completo. #pcsx2 #ps2 #pcfraco
 - data e horário: próxima janela livre (fila em ordem; não juntar dois mito_ou_verdade seguidos)
-- status: pronto
+- status: postado (Orion: saiu/agendado em 29/12; link não capturado por CAPTCHA)
 
 ## Item 82: PLACA DE VÍDEO NOVA SEMPRE DÁ MAIS FPS?
 - plataforma: TikTok
@@ -271,7 +271,8 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - gancho: Um desses cabos de oito pinos pode fritar seu PC. Qual? (erro conferível (ache o erro))
 - nível: MÉDIO
 - data e horário: qua 30/12/2026, 08:30
-- status: pronto
+- status: agendado
+- link publicado: https://youtube.com/shorts/yTP9HnRYrzE
 
 ## Item 105: QUIZ DE PC: MÉDIO (médio)
 - plataforma: YouTube Shorts
@@ -283,7 +284,8 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - gancho: Quiz de PC: sua fonte de quinhentos watts entrega quinhentos watts? (pergunta impossível)
 - nível: MÉDIO
 - data e horário: qua 30/12/2026, 11:30
-- status: pronto
+- status: agendado
+- link publicado: https://youtube.com/shorts/AOu032bgLRs
 
 ## Item 106: HD OU SSD? (fácil)
 - plataforma: YouTube Shorts
@@ -295,7 +297,8 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - gancho: PC demora uma eternidade pra ligar? HD ou SSD: o que realmente muda? (comparação binária (dor + escolha))
 - nível: FÁCIL
 - data e horário: qua 30/12/2026, 14:30
-- status: pronto
+- status: agendado
+- link publicado: https://youtube.com/shorts/WM0u4ylq-PY
 
 ## Item 108: TECLADO DOIDO? NÃO É DEFEITO (fácil)
 - plataforma: YouTube Shorts
@@ -307,7 +310,8 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - gancho: Seu teclado ficou doido no meio do jogo? Não é defeito. É você, sem querer. (erro conferível (culpa invertida))
 - nível: FÁCIL
 - data e horário: qua 30/12/2026, 20:30
-- status: pronto
+- status: agendado
+- link publicado: https://youtube.com/shorts/VkMp9NnOAM4
 
 ## Item 107: CABO DE REDE MORRE EM 100 m? (médio)
 - plataforma: YouTube Shorts
@@ -319,4 +323,5 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - gancho: Seu cabo de rede tem limite pra morrer: cem metros. (número chocante (curiosidade impossível))
 - nível: MÉDIO
 - data e horário: qua 30/12/2026, 17:30
-- status: pronto
+- status: agendado
+- link publicado: https://youtube.com/shorts/vqzjEZ-0Ugk

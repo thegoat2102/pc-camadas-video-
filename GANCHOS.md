@@ -225,6 +225,21 @@ Sinal de 21/12: folha 25.110 views (+9.600 num dia), skip caiu para 33,6%. Segue
   ranking/comparação binária que gera torcida (TikTok @ryanvanin.tech, 680 comentários). Casa com o item 96 (Intel x Ryzen).
   Só entra com passo que o vídeo mostra e número com fonte.
 
+### Entradas de 30/12/2026 (métricas e virais do Orion; banco de fórmulas pedido pelo Orion)
+- (a) Erro conferível + vilão com número + "olha o seu aí" em 5 s = menor skip: cabo em Y (item 33), skip 30,6%, watch 15 s.
+- (b) Curiosidade abstrata sem vilão = skip alto: ciclo da CPU (item 18), skip 57,9%, watch 7 s. Não repetir sem autodiagnóstico.
+- (c) Tema colado no viral satura: fans/airflow (item 73) skip 39,8%, 0 follows, mesmo com loop aberto.
+- (d) Número + vilão nomeado no gancho (pesquisa 30/12, números como vieram do Orion): "Windows has 10 gamer traps" (@mecefps, 929.893 views, 1.632 comentários
+  com 6.538 seguidores) e "3 configurações grátis de BIOS" (@luminecherry_, 46.665 views). Otimização abre com número e vilão, nunca com "dica de otimização".
+- (e) Checklist numerado: "comprou um PC? faz essas 5 coisas antes de jogar" (Short, views indisponíveis) e "liga mas não dá vídeo" (@viniciusferreiratecnico,
+  41.458 views com 897 seguidores). Para nós SEM a promessa de parte 2 (regra do Diogo de 19/12): o checklist fica na tela tempo de salvar.
+- (f) Motivo de compartilhar/salvar falado e na tela, não só na legenda (itens 73, 33 e 18: 1 a 2 shares; ventoinha: 895).
+- (g) Pergunta de contagem escrita na tela no fim (três reels de 29/12 com 0 comentários).
+- (h) Quiz/Short do YouTube: tema universal distribui, sigla obscura mata (Short 97: 542 views; Short 100, X3D/Intel F: 39).
+- Vilão mais forte da pesquisa: cabo de vídeo na placa-mãe em vez da placa de vídeo (@pichauoficial, 1.833.144 views, meme sem fala). Candidato a roteiro de
+  erro conferível ("seu cabo tá na placa-mãe ou na placa de vídeo?"). Atenção: o Short 99 (YouTube, 29/12) e o QUIZ_BANCO já usaram "o monitor vai onde";
+  no Instagram/TikTok o tema ainda não saiu como Reel.
+
 ### Fórmula 7: 8 peças com loop aberto (EM TESTE; referência mandada pelo Diogo via Orion, 28/12: reel do @czaar.dev, 31.474 views, 810 curtidas,
 1.118 comentários na coleta de 28/12 21:42, números como vieram do Orion; comentário alto porque pede uma palavra em troca de brinde: isso NÃO copiamos)
 Ordem: 1) gancho que quebra o que a pessoa vinha vendo; 2) o que ela ganha se ficar ("olha o seu aí" em 5 s); 3) primeiro corpo, algo útil que ela não sabia;

@@ -2,6 +2,43 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-30 (quarta; coleta 05:20–05:27, America/Sao_Paulo)
+Números como vieram do Orion. Instagram pela conta conectada (período de 30 dias até 29/12); YouTube e TikTok públicos (TikTok com CAPTCHA na grade).
+- Instagram: 709 seguidores. Conta em 30 dias: 277.709 views, 166.757 viewers, 5.160 likes, 118 comentários, 1.278 compartilhamentos,
+  2.127 salvamentos, 8.915 interações com o conteúdo, 729 visitas ao perfil, 18 toques no link da bio.
+  Dia 29/12: 5.984 views e 201 interações (28/12: 7.454 views e 287 interações, como o Orion mandou hoje).
+  Publicados em 29/12 (3/3, formatos alternados):
+  - Fans todas tirando ar (item 73, 08:30, respondendo_comentario, loop aberto): 1.612 views, 20 likes, 0 comentários, 1 compartilhamento,
+    7 salvamentos, skip 39,8%, watch médio 13 s, 0 follows.
+  - Cabo em Y da placa de vídeo (item 33, 12:30, erro_conferivel, loop aberto): 1.648 views, 28 likes, 0 comentários, 2 compartilhamentos,
+    3 salvamentos, skip 30,6%, watch médio 15 s, 1 follow.
+  - Ciclo da CPU (item 18, 17:30, curiosidade, controle): 370 views, 3 likes, 0 comentários, 1 compartilhamento, 2 salvamentos, skip 57,9%,
+    watch médio 7 s, 1 follow.
+  - Ventoinha virada (item 43): 163.070 views, 2.942 likes, 72 comentários, 895 compartilhamentos, 1.422 salvamentos, skip 34,8%, watch médio 15 s,
+    501 follows no total.
+- YouTube (público): 25 inscritos, 25 vídeos. Shorts de 29/12: 97 Win+D/pasta/monitor 542 views/8 likes/0 comentários; 98 HD/bateria/USB-C 256/4/2;
+  99 placa-mãe/144Hz/fonte 389/9/0; 100 M.2/X3D/Intel F 39/3/1; 101 difícil USB/memória/cabo 139/3/1. Total 1.365 views.
+- TikTok (público): 6 seguidores, 7 seguindo, 130 curtidas no total. Views por vídeo indisponíveis (CAPTCHA); itens 79, 80 e 81 sem número.
+Comparação com 29/12: seguidores 706 → 709; conta em 30 dias 271.719 → 277.709 views, viewers 164.699 → 166.757, likes 5.049 → 5.160,
+comentários 118 → 118, compartilhamentos 1.252 → 1.278, salvamentos 2.092 → 2.127, visitas ao perfil 718 → 729, link da bio 18 → 18;
+ventoinha 161.225 → 163.070 views, 1.408 → 1.422 salvamentos, 878 → 895 compartilhamentos, 498 → 501 follows. Views do dia 7.454 (28/12) → 5.984 (29/12).
+YouTube inscritos 23 → 25, vídeos 20 → 25, Shorts do dia 1.274 → 1.365 views. TikTok 4 seguidores/107 curtidas (28/12) → 6/130.
+Melhor vídeo do dia anterior (publicados em 29/12, views + salvamentos no Instagram): cabo em Y (item 33), 1.648 + 3 = 1.651
+(item 73: 1.612 + 7 = 1.619; item 18: 370 + 2 = 372). Não vai pro YouTube: a frente YouTube é dos roteiros do Orion/quiz.
+Loop aberto (Fórmula 7, 1º teste nos itens 73 e 33) contra 54 e 67: skip 39,8% e 30,6% contra 37,8% e 33,5%; watch 13 s e 15 s contra 14 s e 13 s.
+Resultado misto (o 33 melhorou, o 73 piorou com tema de fan): inconclusivo, segue EM TESTE.
+Leitura: erro conferível com vilão concreto segurou (33); curiosidade abstrata sem autodiagnóstico caiu (18); tema colado no viral de fan saturou (73).
+Os três fecharam com 0 comentários e 1 a 2 compartilhamentos.
+Regras novas ou ajustadas:
+1. Curiosidade (fora do controle) só com autodiagnóstico nos 5 primeiros segundos ("olha o seu aí"); sem isso, abra pelo prejuízo
+   (item 18: skip 57,9%, watch 7 s; item 33: 30,6%, 15 s).
+2. Fan/airflow saturado no Instagram/TikTok: no máximo 1 por semana e só com vilão novo; nunca abrir pela fan quando o tema é outro (item 73: skip 39,8%, 0 follows).
+3. Motivo de compartilhar FALADO (1 frase curta, "manda pra quem ..."), além da última linha do card e da legenda. A pergunta continua sendo o único CTA de
+   comentário (itens 73, 33 e 18: 1 a 2 compartilhamentos com o motivo só no card/legenda). Já aplicado nos pendentes 91, 32, 31, 78 e 68.
+4. Pergunta de contagem escrita grande no último quadro: o Diretor confere antes de publicar (três reels de 29/12 com 0 comentários).
+5. YouTube: tema universal no título e no quadro 1; sigla de nicho só com tradução imediata ("Intel F" = "a letra que tira o vídeo do seu PC")
+   (Short 100, X3D/Intel F: 39 views; Short 97, Win+D/monitor: 542).
+
 ## 2026-12-29 (terça; coleta 05:20–05:27, America/Sao_Paulo)
 Números como vieram do Orion. Instagram pela conta conectada; YouTube público; TikTok indisponível (CAPTCHA na página pública).
 - Instagram: 706 seguidores. Conta em 30 dias, até 28/12: 271.719 views, 164.699 viewers, 5.049 likes, 118 comentários, 1.252 compartilhamentos,

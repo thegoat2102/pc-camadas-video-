@@ -546,3 +546,17 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 
 ## 30/12 (tarefa do YouTube): modelo-short/
 - Roteiros do Orion em formato livre (ache o erro, comparação, curiosidade, erro conferível) saem pela base `modelo-short/` (LEIA.md lá dentro): mesma bancada, legenda Remotion e cartão final com a faixa do ultra difícil. Fecho padrão: pergunta de número + "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
+
+## Ajustes de 30/12 (e-mails do Orion: métricas, confirmação do episódio, vigilância)
+- Episódio das 19:00 CONFIRMADO pelo Diogo direto com o Orion em 30/12 de manhã (vale a seção "Episódio do dia no YouTube" e "29/12 23h"). Bloco pronto no
+  ENTREGA.md até ~16:30 (tarefa das 15:12); sem bloco completo até 18:45, o Orion não posta nada no lugar. Se não funcionar, o Diogo muda a estratégia: medir de perto.
+- Ultra difícil: o Orion manda 3 perguntas "ultra_episodio" por dia no e-mail de roteiros, com fonte oficial e link. Entram no calendário como item "youtube",
+  "formato": "ultra_episodio", data e hora 19:00 (hoje: item 109). Nunca viram Short; a tarefa do episódio pode trocar pergunta sem fonte.
+- Ganchos: todo item novo leva "gancho" e "gancho_tipo"; o Orion registra os usados do lado dele (ganchos-usados.md) e confere antes de fechar roteiro.
+- Pesquisa das 04:00 do Orion passa a trazer as 3 melhores capas de vídeo longo do nicho (link + cor/texto/peça/número): a capa do episódio segue o modelo padrão
+  que sair disso.
+- Antes do áudio dos Reels, confira (APRENDIZADOS 30/12): curiosidade com autodiagnóstico em 5 s; motivo de compartilhar FALADO numa frase curta, além do card
+  e da legenda (já posto nos itens 91, 32, 31, 78 e 68); pergunta de contagem escrita grande no último quadro; nada de abrir pela fan (tema saturado).
+- TikTok: os blocos do dia aparecem no ENTREGA.md logo depois de cada Reel (execuções 08:12, 12:12 e 17:12). Os itens 79, 80 e 81 já saíram no TikTok
+  (Orion, 29/12, link não capturado por CAPTCHA): não estão mais na fila.
+

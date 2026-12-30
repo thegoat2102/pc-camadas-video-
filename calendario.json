@@ -1439,6 +1439,7 @@
    "Tem peça que é muito mais fácil pôr com a placa-mãe fora do gabinete, deitada em cima da caixa dela.",
    "Primeiro o processador, depois o SSD M.2 e a memória. Em muitos casos o cooler de ar também, porque depois falta espaço pras mãos.",
    "Só então a placa vai pro gabinete, depois a fonte e por último a placa de vídeo, a mais pesada.",
+   "Manda pra quem vai montar o primeiro PC.",
    "O passo a passo completo tá no YouTube: procura PC em Camadas.",
    "Quantos PCs você já montou? Comenta só o número.",
    "Ou vai esquecer o SSD de novo?"
@@ -1450,9 +1451,9 @@
   "youtube": null,
   "canal": "instagram_tiktok",
   "formato": "tutorial",
-  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-28 08:30 reserva. | 28/12 (Orion, métricas): roteiro reescrito pelo Ultron: 'olha o seu aí' nos 5 primeiros s, tom engraçado, chamada do YouTube no lugar do 'Segue pra próxima camada', pergunta de contagem escrita grande, motivo de compartilhar na legenda e no card (APRENDIZADOS 28/12). | 29/12 (Orion, métricas 29/12): movido de 2027-01-01 17:30 para 2026-12-30 17:30: dia sem airflow nem cabo; formatos alternados.",
+  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-28 08:30 reserva. | 28/12 (Orion, métricas): roteiro reescrito pelo Ultron: 'olha o seu aí' nos 5 primeiros s, tom engraçado, chamada do YouTube no lugar do 'Segue pra próxima camada', pergunta de contagem escrita grande, motivo de compartilhar na legenda e no card (APRENDIZADOS 28/12). | 29/12 (Orion, métricas 29/12): movido de 2027-01-01 17:30 para 2026-12-30 17:30: dia sem airflow nem cabo; formatos alternados. | 30/12 Ultron: motivo de compartilhar falado e como última linha do card (linhas 3 e 4 juntadas).",
   "legenda_tiktok": "Montou o PC e esqueceu o SSD? Desmonta tudo 🔧 Quantos PCs você já montou? Comenta o número! Manda pra quem vai montar o primeiro PC. Procura PC em Camadas no YouTube pro vídeo completo. #montagemdepc #pcgamer #hardware #setup",
-  "cenas": "0-1 s: gabinete fechado e montado; o SSD M.2 sozinho na bancada piscando em vermelho (rótulo 'ESQUECIDO'); a placa-mãe sai do gabinete de volta (rebobinar rápido). 1-6 s: placa-mãe deitada sobre a caixa. 6-15 s: processador, M.2 e pentes entram em sequência com easing, cada um com número 1, 2, 3. 15-22 s: cooler de ar, placa entra no gabinete, fonte, placa de vídeo por último. Card final (4-5 s, pausável): '1. CPU, M.2 E RAM FORA' / '2. COOLER DE AR' / '3. PLACA NO GABINETE' / '4. FONTE E PLACA DE VÍDEO'. Último quadro: 'QUANTOS PCs?' escrito grande, parado 1 s, volta ao SSD esquecido (loop).",
+  "cenas": "0-1 s: gabinete fechado e montado; o SSD M.2 sozinho na bancada piscando em vermelho (rótulo 'ESQUECIDO'); a placa-mãe sai do gabinete de volta (rebobinar rápido). 1-6 s: placa-mãe deitada sobre a caixa. 6-15 s: processador, M.2 e pentes entram em sequência com easing, cada um com número 1, 2, 3. 15-22 s: cooler de ar, placa entra no gabinete, fonte, placa de vídeo por último. Card final (4-5 s, pausável): '1. CPU, M.2 E RAM FORA' / '2. COOLER DE AR' / '3. GABINETE, FONTE, PLACA DE VÍDEO' / '4. MANDA PRA QUEM VAI MONTAR'. Último quadro: 'QUANTOS PCs?' escrito grande, parado 1 s, volta ao SSD esquecido (loop).",
   "animacao_3d": "Visual bancada. Montagem camada por camada (combina com o 'em camadas'), peças entrando com easing e sombra; rebobinar no início com rastro leve."
  },
  {
@@ -1467,6 +1468,7 @@
    "Os slots compridos parecem iguais, mas por dentro são estradas com número diferente de pistas.",
    "Em muitas placas-mãe, o de cima tem dezesseis pistas ligadas direto no processador. O de baixo pode ter só quatro, mesmo sendo do mesmo tamanho.",
    "Placa de vídeo na estrada de quatro pistas é carro esportivo no congestionamento: pode render menos. O certo é o slot que o manual chama de principal.",
+   "Manda pra quem montou o PC sozinho.",
    "Mais erros desses tão no vídeo completo: procura PC em Camadas no YouTube.",
    "Contando de cima, sua placa tá no slot um, dois ou três? Comenta só o número.",
    "Agora olha de novo pro seu slot..."
@@ -1478,7 +1480,7 @@
   "youtube": null,
   "canal": "instagram_tiktok",
   "formato": "erro_conferivel",
-  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-28 17:30 reserva. | 28/12 (Orion, métricas): roteiro reescrito pelo Ultron: 'olha o seu aí' nos 5 primeiros s, tom engraçado, chamada do YouTube no lugar do 'Segue pra próxima camada', pergunta de contagem escrita grande, motivo de compartilhar na legenda e no card (APRENDIZADOS 28/12). | 29/12 (Orion, métricas 29/12): movido de 2027-01-01 12:30 para 2026-12-30 12:30: dia sem airflow nem cabo; formatos alternados.",
+  "nota": "27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-28 17:30 reserva. | 28/12 (Orion, métricas): roteiro reescrito pelo Ultron: 'olha o seu aí' nos 5 primeiros s, tom engraçado, chamada do YouTube no lugar do 'Segue pra próxima camada', pergunta de contagem escrita grande, motivo de compartilhar na legenda e no card (APRENDIZADOS 28/12). | 29/12 (Orion, métricas 29/12): movido de 2027-01-01 12:30 para 2026-12-30 12:30: dia sem airflow nem cabo; formatos alternados. | 30/12 Ultron: motivo de compartilhar agora falado (antes só no card/legenda; APRENDIZADOS 30/12 regra 3).",
   "legenda_tiktok": "Sua placa de vídeo tá no slot certo? 🛣️ Contando de cima, ela tá no slot 1, 2 ou 3? Comenta o número! Manda pra quem montou o PC sozinho. Procura PC em Camadas no YouTube pro vídeo completo. #placadevideo #pcie #pcgamer #hardware",
   "cenas": "0-1 s: close na placa de vídeo encaixada no slot comprido de BAIXO (vilão em vermelho, rótulo 'SLOT DE BAIXO'); pullback revela a placa-mãe com 2 ou 3 slots compridos. 1-6 s: os slots viram estradas vistas por dentro (corte em círculo). 6-13 s: estrada de cima com 16 pistas até o processador; a de baixo com 4 pistas (números 'x16' e 'x4' na tela). Até 15 s: a placa sobe para o slot de cima, carros (dados) fluindo nas 16 pistas. Card final (4-5 s, pausável): 'SLOT DE CIMA = PRINCIPAL' / 'MANUAL MOSTRA AS PISTAS' / 'GPU-Z: BUS INTERFACE' / 'MANDA PRA QUEM MONTOU SOZINHO'. Último quadro: 'SLOT 1, 2 OU 3?' escrito grande, parado 1 s, volta ao close do slot de baixo (loop). Sem número de perda de FPS: varia com a placa e o jogo.",
   "animacao_3d": "Visual bancada. Placa-mãe ATX cheia de peças com 3 slots PCIe compridos; trilhas internas acendendo (16 no de cima, 4 no de baixo). Dados como carrinhos com rastro. Match cut: o slot vira a estrada."
@@ -1902,13 +1904,14 @@
    "Por fora, gêmeos. Por dentro, os fios podem trocar de lugar de um modelo pra outro. É o gêmeo que apronta.",
    "Teste da gaveta: pega um cabo que sobrou. Você sabe de qual fonte ele veio?",
    "Não sabe? Nem encosta no PC. Sabe? Só na mesma fonte, ou em modelo que o fabricante confirma.",
+   "Manda pra quem trocou de fonte.",
    "O vídeo completo dos sete erros tá no link da bio.",
    "Quantos cabos sem dono tem na sua gaveta? Comenta o número.",
    "Porque até da mesma marca, encaixa perfeito e pode fritar."
   ],
-  "legenda": "Quantos cabos sem dono tem na sua gaveta? Comenta o número 👇 Nem cabo da mesma marca é garantia: a ordem dos fios pode mudar de um modelo pra outro. Salva antes de mexer na gaveta de cabos. Vídeo completo no YouTube: link na bio. #fonte #montagempc #pcgamer #dicasdepc #pcemcamadas",
+  "legenda": "Quantos cabos sem dono tem na sua gaveta? Comenta o número 👇 Nem cabo da mesma marca é garantia: a ordem dos fios pode mudar de um modelo pra outro. Salva antes de mexer na gaveta de cabos e manda pra quem trocou de fonte. Vídeo completo no YouTube: link na bio. #fonte #montagempc #pcgamer #dicasdepc #pcemcamadas",
   "youtube_titulo": "Cabo da MESMA marca pode queimar seu PC? #shorts",
-  "cenas": "0-3s dois cabos modulares idênticos lado a lado, um azul (rótulo SUA FONTE) e um vermelho (o vilão, rótulo MESMA MARCA, OUTRO MODELO), o vermelho encaixando e soltando faísca; texto MESMA MARCA. QUEIMA?. Nada parado. 3-9s corte dos dois conectores: por fora iguais, por dentro os fios coloridos em ordem diferente ('exemplo ilustrativo' em letra pequena). 9-14s teste da gaveta: gaveta 3D abre cheia de cabos, mão puxa um, dois selos na tela: SEI DE QUAL FONTE / NÃO SEI. 14-21s NÃO SEI: cabo volta pra gaveta com um X; SEI: cabo entra na própria fonte e o PC liga em azul. Card final por 4 a 5 s, parado durante a chamada e a pergunta: 1) SABE DE QUAL FONTE VEIO? 2) MESMA MARCA NÃO GARANTE. 3) SÓ O MODELO QUE O FABRICANTE CONFIRMA. 4) NA DÚVIDA, NÃO LIGA. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
+  "cenas": "0-3s dois cabos modulares idênticos lado a lado, um azul (rótulo SUA FONTE) e um vermelho (o vilão, rótulo MESMA MARCA, OUTRO MODELO), o vermelho encaixando e soltando faísca; texto MESMA MARCA. QUEIMA?. Nada parado. 3-9s corte dos dois conectores: por fora iguais, por dentro os fios coloridos em ordem diferente ('exemplo ilustrativo' em letra pequena). 9-14s teste da gaveta: gaveta 3D abre cheia de cabos, mão puxa um, dois selos na tela: SEI DE QUAL FONTE / NÃO SEI. 14-21s NÃO SEI: cabo volta pra gaveta com um X; SEI: cabo entra na própria fonte e o PC liga em azul. Card final por 4 a 5 s, parado durante a chamada e a pergunta: 1) SABE DE QUAL FONTE VEIO? 2) MESMA MARCA NÃO GARANTE. 3) NA DÚVIDA, NÃO LIGA. 4) MANDA PRA QUEM TROCOU DE FONTE. Último quadro: pergunta escrita grande 'QUANTOS CABOS SEM DONO?', parada 1 s antes do loop. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
   "animacao_3d": "Mesma identidade do item 39 (conectores explodidos pino a pino, fios como tubos coloridos, energia como pulsos), com a gaveta de cabos como cenário novo.",
   "origem": "Orion 21/12 (pacote 21 a 27/12, roteiro 9, 'ENCAIXA PERFEITO. QUEIMA.'), ajustado pelo Ultron em 21/12: o item 39 e o 57 já dizem 'cabo de outra marca', então o ângulo novo é a mesma marca com outro modelo; teste caseiro binário da gaveta; 'queima' virou 'pode fritar' (depende do modelo); pergunta sim/não virou marca e modelo da fonte. 22/12: pergunta final trocada por resposta de 1 palavra/número que a pessoa sabe sem abrir o PC (e-mail do Orion: XMP e SSD pediram dado técnico e tiveram 0 comentários).",
   "falas_tiktok": [
@@ -1918,7 +1921,7 @@
    "Aí a peça que esperava 5 volts pode receber 12. É tipo pedir café e receber molho de pimenta.",
    "Teste da gaveta: pega um cabo que sobrou. Sabe de qual fonte ele veio? Se não sabe, ele não entra no PC.",
    "Pra mim, a regra é: trocou a fonte, troca todos os cabos junto.",
-   "Printa isso aqui.",
+   "Printa isso e manda pra quem trocou de fonte.",
    "Esse é um dos sete erros do vídeo completo. Procura PC em Camadas no YouTube.",
    "Quantos cabos sem dono tem na sua gaveta? Comenta o número.",
    "Porque o que encaixa perfeito é o que mais me preocupa."
@@ -1929,7 +1932,7 @@
   "instagram": null,
   "youtube": null,
   "formato": "erro_conferivel",
-  "nota": "27/12: movido de 2026-12-30 08:30 para 2026-12-31 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 08:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 08:30 para 2026-12-31 12:30: longe do item 56 (os dois têm cabo de outra fonte)."
+  "nota": "27/12: movido de 2026-12-30 08:30 para 2026-12-31 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 08:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 08:30 para 2026-12-31 12:30: longe do item 56 (os dois têm cabo de outra fonte). | 30/12 Ultron: motivo de compartilhar falado, na última linha do card e na legenda; pergunta escrita grande no último quadro (faltava)."
  },
  {
   "n": 69,
@@ -2186,13 +2189,14 @@
    "O cooler só esfria até perto da temperatura do ar que entra. Quarto mais quente, peça mais quente, quase grau por grau.",
    "Então o jeito é dar margem pro ar. Teste da folha na grade da frente: grudou, tá puxando. Voou, tem fan virada.",
    "Frente e baixo puxam, trás e topo sopram, e nada de gabinete abraçado na parede.",
+   "Manda pra quem mora no calor.",
    "O vídeo completo dos sete erros tá no link da bio.",
    "Quantos graus faz aí hoje? Comenta só o número.",
    "Porque cidade de 40 graus já deixa seu PC suado antes do jogo."
   ],
-  "legenda": "Quantos graus faz aí na sua cidade hoje? Comenta só o número 👇 Calor no quarto vira calor nas peças, quase grau por grau. Salva o checklist: teste da folha, frente puxa, trás e topo sopram, longe da parede. Vídeo completo no YouTube: link na bio. #airflow #calor #pcgamer #dicasdepc #pcemcamadas",
+  "legenda": "Quantos graus faz aí na sua cidade hoje? Comenta só o número 👇 Calor no quarto vira calor nas peças, quase grau por grau. Salva o checklist: teste da folha, frente puxa, trás e topo sopram, longe da parede. Manda pra quem mora no calor. Vídeo completo no YouTube: link na bio. #airflow #calor #pcgamer #dicasdepc #pcemcamadas",
   "youtube_titulo": "Cidade de 40°? Seu PC já nasce quente 🔥 #shorts",
-  "cenas": "0-2s print do comentário na tela, grande, sem nome (arroba '@***'): 'Aqui na minha cidade faz 40° todos os dias. Isso influencia?'; ao fundo gabinete transparente sob um sol 3D, peças com brilho vermelho e gotinhas de suor estilizadas (prejuízo físico visível, sem número de temperatura das peças). Texto CIDADE DE 40°?. Nada parado. 2-8s ar quente (setas laranja) entrando pela frente e passando pelas peças. 8-14s dois termômetros sem número lado a lado, QUARTO e PEÇAS, subindo juntos. 14-21s teste da folha: folha de papel 3D na grade da frente gruda (selo GRUDOU = PUXA) ou voa (selo VOOU = FAN VIRADA). Sem dedo perto de fan girando. 21-26s gabinete se afasta da parede, setas azuis entrando na frente e embaixo, vermelhas saindo atrás e no topo. Card final por 4 a 5 s, parado durante a chamada e a pergunta: 1) TESTE DA FOLHA NA FRENTE. 2) FRENTE E BAIXO PUXAM. 3) TRÁS E TOPO SOPRAM. 4) LONGE DA PAREDE. Último quadro: pergunta escrita grande 'QUANTOS GRAUS AÍ?', 1 s parada antes do loop. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
+  "cenas": "0-2s print do comentário na tela, grande, sem nome (arroba '@***'): 'Aqui na minha cidade faz 40° todos os dias. Isso influencia?'; ao fundo gabinete transparente sob um sol 3D, peças com brilho vermelho e gotinhas de suor estilizadas (prejuízo físico visível, sem número de temperatura das peças). Texto CIDADE DE 40°?. Nada parado. 2-8s ar quente (setas laranja) entrando pela frente e passando pelas peças. 8-14s dois termômetros sem número lado a lado, QUARTO e PEÇAS, subindo juntos. 14-21s teste da folha: folha de papel 3D na grade da frente gruda (selo GRUDOU = PUXA) ou voa (selo VOOU = FAN VIRADA). Sem dedo perto de fan girando. 21-26s gabinete se afasta da parede, setas azuis entrando na frente e embaixo, vermelhas saindo atrás e no topo. Card final por 4 a 5 s, parado durante a chamada e a pergunta: 1) TESTE DA FOLHA NA FRENTE. 2) FRENTE PUXA, TRÁS E TOPO SOPRAM. 3) LONGE DA PAREDE. 4) MANDA PRA QUEM MORA NO CALOR. Último quadro: pergunta escrita grande 'QUANTOS GRAUS AÍ?', 1 s parada antes do loop. Final no quadro da abertura. Nada importante na faixa de baixo nem colado na borda direita.",
   "animacao_3d": "Mesma identidade do item 43 (ventoinha virada) e do 63 (folha): gabinete transparente, fans com anel de LED, setas azuis e vermelhas, sol 3D low-poly no fundo.",
   "falas_tiktok": [
    "Pra mim, quem mora em cidade de 40 graus tem que caprichar no airflow.",
@@ -2200,7 +2204,7 @@
    "O cooler só esfria até perto do ar que entra. Quarto quente, peça quente.",
    "Teste da folha na grade da frente: grudou, tá puxando. Voou, tem fan virada.",
    "Frente e baixo puxam, trás e topo sopram, e longe da parede.",
-   "Printa isso aqui.",
+   "Printa isso e manda pra quem mora no calor.",
    "Os outros erros tão no vídeo completo. Procura PC em Camadas no YouTube.",
    "Quantos graus faz aí hoje? Comenta só o número.",
    "Porque quem mora em cidade de 40 graus tem que caprichar no airflow."
@@ -2212,7 +2216,7 @@
   "instagram": null,
   "youtube": null,
   "formato": "respondendo_comentario",
-  "nota": "27/12: movido de 2027-01-01 17:30 para 2026-12-31 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 12:30 para 2026-12-31 08:30: longe do item 73 (mesmo tema de comentário de airflow)."
+  "nota": "27/12: movido de 2027-01-01 17:30 para 2026-12-31 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 12:30 para 2026-12-31 08:30: longe do item 73 (mesmo tema de comentário de airflow). | 30/12 Ultron: motivo de compartilhar falado, no card e na legenda. Tema de fan saturado (item 73: skip 39,8%, 0 follows): a abertura segue no calor/temperatura do quarto, não na fan; não abrir com fan."
  },
  {
   "n": 79,
@@ -2485,19 +2489,20 @@
   "tema": "Mesmos 32 GB, desempenho diferente: 1, 2 ou 4 pentes de RAM (continuação do item 84 com dado novo)",
   "titulo_tela": "MESMOS 32 GB. UM ENTREGA O DOBRO",
   "falas": [
-   "Mesmos 32 giga de RAM. Só que um desses PCs entrega o dobro. Adivinha qual.",
+   "Mesmos 32 giga de RAM. Só que um desses PCs entrega o dobro. E o seu pode ser o lento.",
    "Camada um: um pente só de 32. É estrada de uma faixa: 48 giga por segundo, no DDR5 6000.",
    "Camada dois: dois pentes de 16, nos slots 2 e 4. Duas faixas: 96 giga por segundo. O dobro, no papel.",
    "Camada três: quatro pentes. Mais pente, mais rápido, né? No Ryzen 7 9700X, a velocidade garantida cai de 5600 pra 3600. Virou engarrafamento.",
    "Resultado: ganhou o de dois pentes iguais, nos slots 2 e 4, com XMP ou EXPO ligado na BIOS.",
    "Confere sem abrir o PC: Gerenciador de Tarefas, Desempenho, Memória, Slots usados.",
+   "Manda pra quem tem um pente só.",
    "Procura PC em Camadas no YouTube pro vídeo completo.",
    "E o seu, quantos pentes tem? Um, dois ou quatro? Comenta só o número.",
    "Mesmos 32 giga... e um entrega o dobro."
   ],
-  "legenda": "Quantos pentes de RAM tem no seu PC? Comenta só o número 👇\n\nMesmos 32 GB, desempenho diferente:\n1 pente de 32 (DDR5-6000) = 1 canal, 48 GB/s (teórico).\n2 pentes de 16 nos slots 2 e 4 = 2 canais, 96 GB/s (teórico).\n4 pentes: no Ryzen 7 9700X a velocidade máxima garantida cai de DDR5-5600 para DDR5-3600 (especificação da AMD).\n\nSalva o checklist:\n1. Dois pentes iguais.\n2. Slots 2 e 4 (contando a partir do processador; confira no manual da placa).\n3. XMP ou EXPO ligado na BIOS.\n4. Confere em Gerenciador de Tarefas > Desempenho > Memória > Slots usados.\n\nO ganho em FPS depende do jogo e do processador.\n\nVídeo completo no YouTube: link na bio.\n\n#memoriaram #dualchannel #ddr5 #pcgamer #dicasdepc #pcemcamadas",
+  "legenda": "Quantos pentes de RAM tem no seu PC? Comenta só o número 👇\n\nMesmos 32 GB, desempenho diferente:\n1 pente de 32 (DDR5-6000) = 1 canal, 48 GB/s (teórico).\n2 pentes de 16 nos slots 2 e 4 = 2 canais, 96 GB/s (teórico).\n4 pentes: no Ryzen 7 9700X a velocidade máxima garantida cai de DDR5-5600 para DDR5-3600 (especificação da AMD).\n\nSalva o checklist:\n1. Dois pentes iguais.\n2. Slots 2 e 4 (contando a partir do processador; confira no manual da placa).\n3. XMP ou EXPO ligado na BIOS.\n4. Confere em Gerenciador de Tarefas > Desempenho > Memória > Slots usados.\n\nManda pra quem tem 32 GB num pente só.\n\nO ganho em FPS depende do jogo e do processador.\n\nVídeo completo no YouTube: link na bio.\n\n#memoriaram #dualchannel #ddr5 #pcgamer #dicasdepc #pcemcamadas",
   "youtube_titulo": "Mesmos 32GB de RAM... e um PC entrega o DOBRO #shorts",
-  "cenas": "PRIMEIRO TESTE do modelo curiosidade → construção → resultado (Orion/Diogo 27/12, referência de formato @feitonopapel_, sem copiar). Visual bancada + motion design de 27/12. 0-4s: dois PCs iguais lado a lado no gabinete transparente, cada um com etiqueta '32 GB', e um medidor de dados com '?' em cima de cada; texto grande MESMOS 32 GB. UM ENTREGA O DOBRO. Câmera colada nos slots e PULLBACK revelando os dois PCs; dados já correndo (rastro) nos dois, um mais lento. Nada parado. 4-9s CAMADA 1: um pente de 32 GB desce no slot com easing; estrada de 1 faixa saindo do pente até a CPU; medidor marca 48 GB/s (rótulo pequeno 'DDR5-6000, teórico'). 9-14s CAMADA 2: dois pentes de 16 GB entram nos slots 2 e 4 (slots numerados 1-2-3-4 a partir da CPU, 2 e 4 acesos em azul); estrada vira 2 faixas; medidor 96 GB/s, selo 'O DOBRO' com mask reveal. 14-21s CAMADA 3 (a virada): quatro pentes entram, todos os slots acesos; faixas engarrafam (carrinhos de dados parando, vermelho), medidor de velocidade cai de 5600 para 3600 com glitch curto; rótulo 'Ryzen 7 9700X, spec AMD'. Nada de número de FPS na tela. 21-25s RESULTADO de uma vez: troféu/selo VENCEDOR no PC de 2 pentes nos slots 2 e 4, chave XMP/EXPO ligando na BIOS. 25-29s caminho copiável parado 2 s: GERENCIADOR DE TAREFAS > DESEMPENHO > MEMÓRIA > SLOTS USADOS. Card final pausável por 4 a 5 s (durante a chamada e a pergunta): 1) 2 PENTES IGUAIS. 2) SLOTS 2 E 4. 3) XMP/EXPO LIGADO. 4) 4 PENTES: VELOCIDADE PODE CAIR. Último quadro: pergunta escrita grande 'QUANTOS PENTES: 1, 2 OU 4?', parada 1 s, depois volta ao quadro da abertura (loop). PARALLAX: bancada, gabinetes e pentes/rótulos em velocidades diferentes. Nada importante na faixa de baixo nem colado na borda direita. Áudio alvo 33 a 37 s; se passar, corte respiros ou a frase do XMP da fala (fica no card), nunca a chamada nem a pergunta.",
+  "cenas": "PRIMEIRO TESTE do modelo curiosidade → construção → resultado (Orion/Diogo 27/12, referência de formato @feitonopapel_, sem copiar). Visual bancada + motion design de 27/12. 0-4s: dois PCs iguais lado a lado no gabinete transparente, cada um com etiqueta '32 GB', e um medidor de dados com '?' em cima de cada; texto grande MESMOS 32 GB. UM ENTREGA O DOBRO. Câmera colada nos slots e PULLBACK revelando os dois PCs; dados já correndo (rastro) nos dois, um mais lento. Nada parado. 4-9s CAMADA 1: um pente de 32 GB desce no slot com easing; estrada de 1 faixa saindo do pente até a CPU; medidor marca 48 GB/s (rótulo pequeno 'DDR5-6000, teórico'). 9-14s CAMADA 2: dois pentes de 16 GB entram nos slots 2 e 4 (slots numerados 1-2-3-4 a partir da CPU, 2 e 4 acesos em azul); estrada vira 2 faixas; medidor 96 GB/s, selo 'O DOBRO' com mask reveal. 14-21s CAMADA 3 (a virada): quatro pentes entram, todos os slots acesos; faixas engarrafam (carrinhos de dados parando, vermelho), medidor de velocidade cai de 5600 para 3600 com glitch curto; rótulo 'Ryzen 7 9700X, spec AMD'. Nada de número de FPS na tela. 21-25s RESULTADO de uma vez: troféu/selo VENCEDOR no PC de 2 pentes nos slots 2 e 4, chave XMP/EXPO ligando na BIOS. 25-29s caminho copiável parado 2 s: GERENCIADOR DE TAREFAS > DESEMPENHO > MEMÓRIA > SLOTS USADOS. Card final pausável por 4 a 5 s (durante a chamada e a pergunta): 1) 2 PENTES IGUAIS, SLOTS 2 E 4. 2) XMP/EXPO LIGADO. 3) 4 PENTES: VELOCIDADE PODE CAIR. 4) MANDA PRA QUEM TEM 1 PENTE SÓ. Último quadro: pergunta escrita grande 'QUANTOS PENTES: 1, 2 OU 4?', parada 1 s, depois volta ao quadro da abertura (loop). PARALLAX: bancada, gabinetes e pentes/rótulos em velocidades diferentes. Nada importante na faixa de baixo nem colado na borda direita. Áudio alvo 33 a 37 s; se passar, corte respiros ou a frase do XMP da fala (fica no card), nunca a chamada nem a pergunta. (30/12) Se o áudio passar de 37 s, corte primeiro o trecho 'com XMP ou EXPO ligado na BIOS' da fala do resultado (fica no card).",
   "animacao_3d": "Placa-mãe com 4 slots DIMM numerados (1 a 4 a partir da CPU), pentes DDR5 com chips, contatos dourados e barra de LED (iso.led), estrada de dados entre slots e CPU (1 faixa, 2 faixas, engarrafamento), medidor de GB/s e de MT/s. Acabamento 3D de 21/12 e motion de 27/12 (pullback, parallax, split text do Remotion, mask reveal e glitch só na virada, efeito sonoro curto nos encaixes dos pentes).",
   "origem": "Orion 27/12 07:21 (pedido do Diogo: números de RAM do reel do @linkipite, '48 contra 96' na tela, autodiagnóstico, pergunta de contagem, continuação do item 84 sem repetir roteiro). Roteiro escrito pelo Ultron em 27/12 e usado como 1º teste do modelo curiosidade → construção → resultado (Orion 27/12 07:03). Números: 48 x 96 GB/s é a conta da largura de banda teórica do DDR5-6000 (6000 MT/s x 8 bytes = 48 GB/s por canal); 5600 → 3600 com 4 pentes é a especificação oficial do Ryzen 7 9700X na página da AMD (2x1R/2x2R DDR5-5600; 4x1R/4x2R DDR5-3600), conferida pelo Ultron em 27/12. Ficaram FORA da fala e da tela por não terem sido conferidos pelo Ultron: '~10% mais FPS', '+51% em Marvel Rivals', 'notebook 25 x 45 FPS' e '3 pentes de 16'. Regras: RAM volta com vilão novo (4 pentes) e comparação concreta + autodiagnóstico (APRENDIZADOS 27/12, regra 2); resposta parcial até 15 s (48 e 96 aparecem até ~14 s) e a virada/resultado no fim (o modelo pede segurar a revelação); não repete tema dos vizinhos (01/01 temperatura ambiente, 04/01 08:30 GPU controle).",
   "falas_tiktok": [
@@ -2515,7 +2520,7 @@
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "nota": "Teste de variável única: formato curiosidade → construção → resultado contra os Reels normais (comparar skip, watch e comentários com o item 84). Não sobe no YouTube (frente YouTube = quiz). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-04 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-31 12:30 para 2026-12-30 08:30: dia sem airflow nem cabo; formatos alternados.",
+  "nota": "Teste de variável única: formato curiosidade → construção → resultado contra os Reels normais (comparar skip, watch e comentários com o item 84). Não sobe no YouTube (frente YouTube = quiz). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-04 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-31 12:30 para 2026-12-30 08:30: dia sem airflow nem cabo; formatos alternados. | 30/12 Ultron (métricas Orion 30/12): 1ª fala ganhou 'olha o seu aí' ('E o seu pode ser o lento'), motivo de compartilhar falado + última linha do card + legenda. Resto do teste construção → resultado sem mudança.",
   "formato": "construcao_resultado"
  },
  {
@@ -2959,5 +2964,103 @@
   "gancho_tipo": "erro conferível (culpa invertida)",
   "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/108-teclado-doido-alt-shift.mp4",
   "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/108-teclado-doido-alt-shift.mp4"
+ },
+ {
+  "n": 109,
+  "canal": "youtube",
+  "data": "2026-12-30",
+  "dia": "Qua",
+  "hora": "19:00",
+  "tema": "ULTRA DIFÍCIL do episódio de 30/12: DDR5 (bytes por burst), USB 3.2 Gen 2x2 e HDMI 2.1 FRL",
+  "titulo_tela": "NÍVEL ULTRA DIFÍCIL",
+  "falas": [],
+  "perguntas": [
+   {
+    "tela": [
+     "DDR5: 1 SUBCANAL,",
+     "BURST 16. QUANTOS BYTES?"
+    ],
+    "opcoes": [
+     "64 BYTES",
+     "32 BYTES",
+     "128 BYTES"
+    ],
+    "certa": 0,
+    "pergunta_falada": "um pente DDR5 tem dois subcanais de trinta e dois bits. Com burst de dezesseis, um subcanal sozinho entrega quantos bytes?",
+    "opcoes_faladas": [
+     "sessenta e quatro",
+     "trinta e dois",
+     "cento e vinte e oito"
+    ],
+    "resposta_falada": "É a A: trinta e dois bits vezes dezesseis dá quinhentos e doze bits, sessenta e quatro bytes. E o ECC dentro do chip não faz o pente virar memória ECC.",
+    "visual": {
+     "tipo": "peca",
+     "peca": "ram",
+     "rotulo": "DDR5"
+    },
+    "fonte": "https://www.kingston.com/unitedkingdom/en/blog/pc-performance/ddr5-overview"
+   },
+   {
+    "tela": [
+     "USB 3.2 GEN 2x2:",
+     "COMO CHEGA A 20 Gb/s?"
+    ],
+    "opcoes": [
+     "1 VIA DE 20 Gb/s",
+     "QUALQUER USB-C",
+     "2 VIAS DE 10 Gb/s"
+    ],
+    "certa": 2,
+    "pergunta_falada": "o USB três ponto dois Gen dois por dois chega a vinte gigabits por segundo como?",
+    "opcoes_faladas": [
+     "uma via de vinte",
+     "qualquer porta USB-C",
+     "duas vias de dez"
+    ],
+    "resposta_falada": "É a C: duas vias de dez gigabits juntas. E conector USB-C sozinho não garante essa velocidade.",
+    "visual": {
+     "tipo": "peca",
+     "peca": "placa",
+     "rotulo": "USB 20G"
+    },
+    "fonte": "https://www.usb.org/usb-32-0"
+   },
+   {
+    "tela": [
+     "HDMI 2.1 (48 Gb/s):",
+     "QUE SINALIZAÇÃO NOVA?"
+    ],
+    "opcoes": [
+     "TMDS",
+     "FRL",
+     "DSC"
+    ],
+    "certa": 1,
+    "pergunta_falada": "o HDMI dois ponto um de quarenta e oito gigabits usa qual sinalização nova, sem a qual 4K a 120 sem compressão não sai?",
+    "opcoes_faladas": [
+     "TMDS",
+     "FRL",
+     "DSC"
+    ],
+    "resposta_falada": "É a B: FRL, Fixed Rate Link. TMDS é a antiga, DSC é compressão. E os quarenta e oito gigabits pedem cabo Ultra High Speed certificado.",
+    "visual": {
+     "tipo": "peca",
+     "peca": "gpu",
+     "rotulo": "HDMI 2.1"
+    },
+    "fonte": "https://www.hdmi.org/blog/detail/118"
+   }
+  ],
+  "legenda": "",
+  "youtube_titulo": "",
+  "cenas": "Só para a tarefa do episódio (modelo-quiz, visual bancada, título/selo NÍVEL ULTRA DIFÍCIL). NUNCA vira Short.",
+  "animacao_3d": "modelo-quiz, visual bancada: pente DDR5, placa-mãe com porta USB-C, placa de vídeo com saída HDMI.",
+  "formato": "ultra_episodio",
+  "nivel": "ULTRA DIFÍCIL",
+  "gancho": "Agora o nível ultra difícil, que só existe aqui no episódio.",
+  "gancho_tipo": "desafio",
+  "origem": "Orion 30/12 06:34 (3 perguntas ultra com fonte oficial; Diogo confirmou o episódio das 19h direto com o Orion em 30/12).",
+  "status": "pendente",
+  "nota": "30/12 Ultron: viraram quiz de 3 opções; respostas espalhadas A, C, B; distratores reais (TMDS = sinalização antiga, DSC = compressão). Não repetem o QUIZ_BANCO.md: lá já tem 'DDR5 tem quantos subcanais' (dois), 'USB 3.2 Gen 2' (10 Gb/s) e 'HDMI 2.1 banda máxima' (48 Gb/s); aqui as perguntas são outras (bytes por burst, como soma 20 Gb/s, nome da sinalização), mas a fala não pode repetir a resposta antiga como novidade. A tarefa do episódio pode trocar pergunta sem fonte."
  }
 ]
