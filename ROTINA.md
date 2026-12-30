@@ -525,3 +525,11 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 ## 29/12 (Diogo): crescer inscritos no YouTube
 - Todo quiz termina com: "Comenta o número aqui embaixo e se inscreve pra testar o próximo nível." (padrão do modelo-quiz). Roteiros do Orion também fecham pedindo inscrição com motivo (o próximo episódio, o próximo nível).
 - Vídeo longo todo dia: decidido pelo Diogo em 29/12. Formato e horário em definição (ver a próxima seção quando existir).
+
+## Episódio do dia no YouTube (Diogo, 29/12 22:40) — vale a partir de qua 30/12
+- Todo dia útil, às 19:00, sai um vídeo longo (deitado, 1920x1080, 8 a 10 min) com capítulos: o "Episódio do dia". Quem posta é o Orion, pelo ENTREGA.md.
+- Níveis: FÁCIL, MÉDIO e DIFÍCIL nos Shorts. O nível ULTRA DIFÍCIL só existe no episódio: é o último desafio, um quiz exclusivo de 3 perguntas que nunca sai em Short. Todo Short avisa isso no fim (fala e faixa amarela "ULTRA DIFÍCIL: EPISÓDIO DAS 19H").
+- Conteúdo: os 4 primeiros Shorts do YouTube do dia (08:30, 11:30, 14:30 e 17:30), cada um seguido de "Por que é isso?" (explicação mais funda, 20 a 45 s de fala), e no fim o ULTRA DIFÍCIL. O Short das 20:30 não entra.
+- Placar: cada desafio vale as perguntas que tem (quiz = 3, outros formatos = 1). No fim, o nível de quem assistiu: iniciante, montador ou técnico (por terços do total).
+- Ferramenta: tools/episodio.py (gera episodio.mp4, capa.jpg e capitulos.txt). Tarefa "YouTube: episódio do dia", 15:12.
+- Título do longo com número e conflito, ex.: "15 perguntas de PC: você é iniciante ou técnico?". A descrição leva os capítulos (capitulos.txt) e o aviso do nível ultra.

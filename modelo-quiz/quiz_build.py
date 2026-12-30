@@ -19,7 +19,7 @@ def falas():
         ask = (f"{ordw}: " if n > 1 else '') + f"{pf} A, {op[0]}. B, {op[1]}. Ou C, {op[2]}."
         L.append({'id': f'l{2 + 2 * k:02d}', 'text': D_TEASE + ask})
         L.append({'id': f'l{3 + 2 * k:02d}', 'text': '[say enthusiastically] ' + q['resposta_falada']})
-    L.append({'id': f'l{2 + 2 * n:02d}', 'text': D_TEASE + QZ.get('fim_falado', 'E aí, quantas você acertou? Comenta o número e se inscreve: todo dia, às nove da noite, sai o quiz completo do dia aqui no canal.')})
+    L.append({'id': f'l{2 + 2 * n:02d}', 'text': D_TEASE + QZ.get('fim_falado', 'E aí, quantas você acertou? Comenta o número e se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal.')})
     import re
     for l in L: l['legenda'] = re.sub(r'\[[^\]]*\]\s*', '', l['text'])
     json.dump(L, open('lines.json', 'w'), ensure_ascii=False, indent=1); print(len(L), 'falas')
