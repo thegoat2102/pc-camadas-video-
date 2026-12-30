@@ -305,3 +305,10 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 - Título: `4 pentes de RAM podem ser piores que 2`
 - Legenda: 4 pentes de RAM podem ser piores que 2 🧠 Mesmos 32 GB: 1 pente = 48 GB/s, 2 pentes nos slots 2 e 4 = 96 GB/s (teórico, DDR5-6000). Com 4 pentes, no Ryzen 7 9700X a velocidade garantida cai de 5600 para 3600 (AMD). Quantos pentes tem no seu? Comenta só o número. Procura PC em Camadas no YouTube pro vídeo completo. #memoriaram #dualchannel #pcgamer #pcemcamadas
 - Comentário para fixar: `Quantos pentes tem no seu PC? Comenta só o número.`
+
+## 2026-12-30 12:30 — SLOT DE BAIXO = ARMADILHA (item 32, SUA PLACA TÁ NO SLOT CERTO?)
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/32-placa-no-slot-certo-tiktok.mp4
+- Título: `Slot de baixo pode ser armadilha pra placa de vídeo`
+- Legenda: Slot de baixo pode ser armadilha pra placa de vídeo 🛣️ Os slots compridos parecem iguais, mas em muitas placas-mãe só o de cima tem 16 pistas ligadas ao processador; o de baixo pode ter só 4. Confere sem abrir: GPU-Z, campo Bus Interface. Contando de cima, a sua tá no slot 1, 2 ou 3? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #placadevideo #pcie #pcgamer #hardware #pcemcamadas
+- Comentário para fixar: `Contando de cima, sua placa tá no slot 1, 2 ou 3? Comenta o número.`

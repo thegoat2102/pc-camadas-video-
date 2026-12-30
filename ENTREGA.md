@@ -337,3 +337,15 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - data e horário: qua 30/12/2026, 08:30
 - rótulo de IA: sim
 - status: pronto
+
+## Item 32: SLOT DE BAIXO = ARMADILHA
+- plataforma: TikTok
+- arquivo: videos/32-placa-no-slot-certo-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/32-placa-no-slot-certo-tiktok.mp4
+- formato: erro_conferivel (vertical 1080x1920, 30 fps, ~37 s)
+- legenda: Slot de baixo pode ser armadilha pra placa de vídeo 🛣️ Os slots compridos parecem iguais, mas em muitas placas-mãe só o de cima tem 16 pistas ligadas ao processador; o de baixo pode ter só 4. Confere sem abrir: GPU-Z, campo Bus Interface. Contando de cima, a sua tá no slot 1, 2 ou 3? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #placadevideo #pcie #pcgamer #hardware #pcemcamadas
+- gancho: Slot de baixo é armadilha pra placa de vídeo! (veredito, Fórmula 5)
+- comentário para fixar: Contando de cima, sua placa tá no slot 1, 2 ou 3? Comenta o número.
+- data e horário: qua 30/12/2026, 12:30
+- rótulo de IA: sim
+- status: pronto
