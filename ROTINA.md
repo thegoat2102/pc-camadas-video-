@@ -560,3 +560,11 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 - TikTok: os blocos do dia aparecem no ENTREGA.md logo depois de cada Reel (execuções 08:12, 12:12 e 17:12). Os itens 79, 80 e 81 já saíram no TikTok
   (Orion, 29/12, link não capturado por CAPTCHA): não estão mais na fila.
 
+
+## Ajustes de 30/12 à noite (e-mail do Orion: roteiros do YouTube de qui 31/12)
+- YouTube qui 31/12: os 5 slots têm roteiro do Orion (itens 111 a 115): 111 ache o erro do extensor/riser (08:30, MÉDIO), 112 erro conferível
+  "aprimorar precisão do ponteiro" (11:30, FÁCIL), 113 mito ou verdade do Modo de Jogo (14:30, FÁCIL), 114 comparação placa nova x usada (17:30, MÉDIO)
+  e 115 quiz difícil de contas de pixels e Hz (20:30, DIFÍCIL; único quiz, no modelo-quiz). Os outros saem pela base modelo-short/. Nenhum slot fica para quiz novo.
+- Item 116: as 3 perguntas ultra_episodio do episódio das 19:00 de 31/12 (PCIe 5.0 x8 x 4.0 x16, DSC 3:1, false sharing). Episódio = Shorts 111 a 114 + 116.
+- As fontes oficiais desses itens não puderam ser abertas na sessão do Ultron de 30/12 à noite (fetch bloqueado). A tarefa do YouTube e a do episódio
+  conferem cada link antes do áudio; link que não abre ou não diz o que o roteiro diz: troca a fonte ou a pergunta (vale a regra do ultra de 29/12 23h).

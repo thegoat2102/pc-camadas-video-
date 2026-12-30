@@ -3155,5 +3155,301 @@
   "capa": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2026-12-30-capa.jpg",
   "status": "pronto",
   "nota": "Episódio 30/12: Shorts 104, 105, 106, 107 + ultra (item 109, do Orion, ajustado). 9 perguntas, 8:08, 1920x1080. title.py 100/100 (capa: INICIANTE OU TÉCNICO?). Quadros olhados (abertura, desafio 2, por que é isso 2, ultra, fim, capa): sem corte, sem sobreposição (selo vermelho da abertura subiu para não encostar na legenda), capa sem resposta revelada. Revisão Gemini pulada: tarefa do episódio não tem a chave. Questionador: fraco = capa reaproveita a pergunta do ultra; mantida porque instiga sem revelar; oposto seria capa só com peça 3D grande, sem pergunta."
+ },
+ {
+  "canal": "youtube",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "status": "pendente",
+  "n": 111,
+  "hora": "08:30",
+  "tema": "Extensor (riser) PCIe de geração antiga travando placa de vídeo nova",
+  "titulo_tela": "O CABO CULPADO",
+  "falas": [
+   "Sua placa de vídeo nova trava por causa de um cabo que nem é dela.",
+   "Esse é o extensor, o riser: ele só estica o slot pra placa ficar em pé, toda exibida no vidro.",
+   "O problema: muito gabinete vem com extensor feito só pra geração três. A placa-mãe e a placa de vídeo de geração quatro tentam conversar rápido demais por ele, e a conversa quebra.",
+   "Tela azul, travada, sem imagem... e o teste que entrega o culpado leva um minuto.",
+   "Força o slot pra geração três na BIOS. Parou de travar? Achou o culpado. Ou liga a placa direto no slot pra confirmar. A solução de verdade é extensor da mesma geração do resto.",
+   "Manda pra quem montou a placa em pé.",
+   "E o seu extensor é de qual geração: três, quatro ou cinco? Comenta só o número.",
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
+  ],
+  "legenda": "Placa de vídeo na vertical travando, com tela azul ou sem imagem? O extensor (riser) pode ser o culpado: extensor feito só pra PCIe 3.0 numa placa-mãe e placa de vídeo PCIe 4.0 pode deixar o PC instável. Teste: força o slot em Gen 3 na BIOS ou liga a placa direto no slot. Manda pra quem montou a placa em pé. Seu extensor é de qual geração: 3, 4 ou 5? Comenta só o número.\n\nFontes: AMD PA-270 e ASUS FAQ 1041931.\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#acheoerro #placadevideo #pcgamer #hardware #shorts",
+  "legenda_tiktok": "",
+  "youtube_titulo": "Placa de vídeo nova TRAVANDO? O culpado é esse cabo #shorts",
+  "cenas": "Visual bancada, gabinete transparente, base modelo-short/. 0-2s pullback: placa de vídeo na vertical, tela do monitor congela e pisca; extensor em vermelho piscando; texto grande O CABO CULPADO. 2-9s câmera desce pelo extensor até o slot da placa-mãe; rótulo EXTENSOR (RISER): SÓ ESTICA. 9-17s selo GEN 3 no extensor, GEN 4 na placa-mãe e na placa de vídeo; dados com rastro falhando no meio do extensor; corte em círculo mostrando as trilhas do extensor. 17-22s loop aberto com mask reveal: O TESTE ENTREGA; tela azul subindo, congela antes do erro. 22-32s tela da BIOS em 3D: slot PCIe mudando de Auto para Gen 3, PC estável; depois placa direto no slot, estável; texto MESMA GERAÇÃO. 32-40s placa vertical estável, selo da geração aceso; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: QUAL GERAÇÃO? 3, 4 OU 5? escrito grande, parado 1 s, volta à placa vertical piscando (loop).",
+  "animacao_3d": "Bancada padrão, gabinete de vidro com placa de vídeo montada na vertical, extensor flexível com conector PCIe detalhado, placa-mãe completa, tela da BIOS com a opção do slot PCIe.",
+  "formato": "ache_o_erro",
+  "nivel": "MÉDIO",
+  "gancho": "Sua placa de vídeo nova trava por causa de um cabo que nem é dela.",
+  "gancho_tipo": "vilao_escondido_montagem",
+  "origem": "Orion 30/12 17:30 (roteiros YouTube 31/12, slot 08:30), melhorado pelo Ultron",
+  "nota": "30/12 Ultron: 'placa e GPU' virou 'placa-mãe e placa de vídeo' (placa era ambíguo); pergunta final reescrita ('quantas gerações tem o extensor' não fazia sentido: extensor tem uma geração); motivo de compartilhar falado; fecho padrão com inscrição e aviso do ultra. Fontes (AMD PA-270, ASUS FAQ 1041931) não puderam ser abertas na sessão do Ultron de 30/12 (fetch bloqueado): a produção confere antes do áudio; se a página não disser isso, o vídeo não sai com o número da geração como fato."
+ },
+ {
+  "canal": "youtube",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "status": "pendente",
+  "n": 112,
+  "hora": "11:30",
+  "tema": "Aprimorar precisão do ponteiro (Windows) mudando a mira",
+  "titulo_tela": "MIRA MUDA SOZINHA?",
+  "falas": [
+   "Sua mira muda sozinha? O Windows tá mexendo nela.",
+   "Olha: mesma distância no mousepad. Devagar, o cursor anda pouquinho. Rápido, ele sai voando que nem foguete.",
+   "Quem muda a regra no meio é uma caixinha do Windows: aprimorar precisão do ponteiro. Pra planilha ela ajuda. Pra mira, cada velocidade da mão vira uma sensibilidade diferente.",
+   "E dá pra conferir em dez segundos, sem instalar nada.",
+   "Configurações, Bluetooth e dispositivos, Mouse. Desliga o aprimorar precisão e testa a mesma cena. Se a mira ficar igual toda vez, era ele.",
+   "Manda pro amigo que culpa o mouse.",
+   "Quantos DPI você usa aí? Comenta só o número.",
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
+  ],
+  "legenda": "Mira mudando sozinha no jogo? A opção \"Aprimorar precisão do ponteiro\" do Windows faz o cursor andar diferente conforme a velocidade da mão: devagar anda pouco, rápido anda muito. Confere em Configurações > Bluetooth e dispositivos > Mouse (em algumas versões: Configurações adicionais do mouse > Opções de ponteiro) e testa ligado e desligado. Manda pro amigo que culpa o mouse. Quantos DPI você usa? Comenta só o número.\n\nFonte: suporte da Microsoft, \"Altere as configurações do mouse\".\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#dicasdepc #mouse #pcgamer #windows #shorts",
+  "legenda_tiktok": "",
+  "youtube_titulo": "Sua mira MUDA sozinha? O Windows tá mexendo nela 🎯 #shorts",
+  "cenas": "Visual bancada, base modelo-short/. 0-2s pullback: mira passando do alvo duas vezes, mão andando igual no mousepad; caixinha do Windows em vermelho piscando; texto grande MIRA MUDA? 2-10s mesma régua no mousepad: mão lenta = cursor curto, mão rápida = cursor longe (rastro de velocidade); texto MESMA DISTÂNCIA. 10-18s zoom na caixa APRIMORAR PRECISÃO DO PONTEIRO marcada, rótulo CAIXINHA CULPADA. 18-23s loop aberto: caminho das configurações abrindo, congela antes da caixinha; texto CONFERE EM 10 s. 23-33s caminho copiável na tela: CONFIGURAÇÕES > BLUETOOTH E DISPOSITIVOS > MOUSE, linha pequena 'ou: Configurações adicionais do mouse > Opções de ponteiro'; desmarca, mira parando no alvo igual nas duas velocidades. 33-40s mira cravada, número DPI gigante; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: QUANTOS DPI? escrito grande, parado 1 s, volta à mira passando do alvo (loop).",
+  "animacao_3d": "Bancada padrão, mouse e mousepad 3D com régua, monitor com alvo e mira, janela de configurações do Windows estilizada (sem logotipo).",
+  "formato": "erro_conferivel",
+  "nivel": "FÁCIL",
+  "gancho": "Sua mira muda sozinha? O Windows tá mexendo nela.",
+  "gancho_tipo": "culpa_transferida_autoteste",
+  "origem": "Orion 30/12 17:30 (roteiros YouTube 31/12, slot 11:30), melhorado pelo Ultron",
+  "nota": "30/12 Ultron: piada leve ('que nem foguete', 'pra planilha ajuda'); caminho alternativo da opção na tela e na legenda (em parte das versões do Windows 11 a caixa fica em Configurações adicionais do mouse > Opções de ponteiro), sem alongar a fala; motivo de compartilhar falado; fecho padrão. Nenhum número de desempenho. Fonte da Microsoft não aberta na sessão de 30/12 (fetch bloqueado): a produção confere o caminho antes do áudio."
+ },
+ {
+  "canal": "youtube",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "status": "pendente",
+  "n": 113,
+  "hora": "14:30",
+  "tema": "Modo de Jogo do Windows: cria FPS? (mito ou verdade)",
+  "titulo_tela": "FPS GRÁTIS?",
+  "falas": [
+   "Um botão do Windows promete FPS grátis. Mito ou verdade?",
+   "Primeiro o que ele faz de verdade: durante a partida, ele segura o Windows Update. Nada de instalar driver nem pedir reinício no meio do jogo.",
+   "E ele pode deixar a taxa de quadros mais estável, dependendo do jogo e do PC. Estável, repara: não é mais alta.",
+   "Então o botão cria FPS do nada? A resposta tá no que ele não faz.",
+   "Mito. Ele não acelera sua placa de vídeo, não cria memória e não muda o gráfico do jogo. Botão mágico de FPS, infelizmente, não veio na caixa.",
+   "Manda pra quem jura que o modo de jogo dobrou o FPS.",
+   "Quantos programas ficam abertos atrás do seu jogo? Comenta só o número.",
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
+  ],
+  "legenda": "Mito: o Modo de Jogo do Windows não cria FPS. Ele impede o Windows Update de instalar driver e de mandar aviso de reinício durante a partida e pode ajudar numa taxa de quadros mais estável, dependendo do jogo e do PC. Manda pra quem jura que o modo de jogo dobrou o FPS. Quantos programas ficam abertos atrás do seu jogo? Comenta só o número.\n\nFonte: suporte Xbox/Microsoft, \"Use o Modo de Jogo ao jogar no seu dispositivo Windows\".\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#mitoouverdade #windows #fps #pcgamer #shorts",
+  "legenda_tiktok": "",
+  "youtube_titulo": "Modo de Jogo do Windows dá FPS? Mito ou verdade 🎮 #shorts",
+  "cenas": "Visual bancada, base modelo-short/. 0-2s pullback: botão gigante MODO DE JOGO com número de FPS subindo em névoa; texto grande FPS GRÁTIS? 2-10s atrás do jogo, Windows Update tentando instalar driver e aviso de reinício pulando, os dois barrados por uma placa PAUSADO; rótulo SEGURA O UPDATE. 10-18s gráfico de FPS com quedas virando linha mais lisa, sem subir de patamar (sem número; se aparecer número, 'exemplo ilustrativo'); texto ESTÁVEL ≠ MAIS ALTO. 18-23s loop aberto: carimbo MITO x VERDADE girando, congela. 23-33s carimbo MITO cai com glitch curto; placa de vídeo e processador do mesmo tamanho antes/depois; lista X: NÃO ACELERA A PLACA, NÃO CRIA MEMÓRIA, NÃO MUDA O GRÁFICO. 33-40s alt-tab mostrando janelas abertas atrás do jogo, contador; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: QUANTOS ABERTOS? escrito grande, parado 1 s, volta ao botão MODO DE JOGO (loop).",
+  "animacao_3d": "Bancada padrão, monitor com jogo genérico, botão 3D grande, placa de vídeo e processador com o acabamento de sempre, janelas empilhadas atrás do jogo.",
+  "formato": "mito_ou_verdade",
+  "nivel": "FÁCIL",
+  "gancho": "Um botão do Windows promete FPS grátis. Mito ou verdade?",
+  "gancho_tipo": "promessa_gratis_desmascarada",
+  "origem": "Orion 30/12 17:30 (roteiros YouTube 31/12, slot 14:30), melhorado pelo Ultron",
+  "nota": "30/12 Ultron: tirada a frase 'se nada tá pesando atrás, ligar ou desligar quase não muda nada' (conclusão sem fonte); 'dependendo do jogo e do PC' na fala (é o que a Microsoft diz); piada leve ('não veio na caixa'); motivo de compartilhar falado; fecho padrão. Mito ou verdade continua fora só do Instagram/TikTok; no YouTube vale (resposta binária + autodiagnóstico). Fonte não aberta na sessão de 30/12 (fetch bloqueado): a produção confere."
+ },
+ {
+  "canal": "youtube",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "status": "pendente",
+  "n": 114,
+  "hora": "17:30",
+  "tema": "Placa de vídeo nova de entrada x antiga topo de linha usada",
+  "titulo_tela": "NOVA OU USADA?",
+  "falas": [
+   "Nova fraquinha ou usada monstra: qual você compra?",
+   "A nova de entrada perde no papel, mas vem com garantia e recurso atual. Deu problema, a loja resolve.",
+   "A usada topo de linha pode ter mais força bruta, mas vem sem garantia, bebendo mais da fonte e com um passado que você não viu. Vai que ela minerou a vida inteira.",
+   "E tem um número na ficha que decide essa briga em muita compra.",
+   "É a memória da placa, a VRAM. Jogo novo enche ela de textura rapidinho: placa forte com pouca VRAM pode engasgar mesmo assim. Confere os GB antes do nome bonito.",
+   "Manda pra quem tá montando PC agora.",
+   "Quantos GB de VRAM tem a sua placa? Comenta só o número.",
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
+  ],
+  "legenda": "Mesmo dinheiro, dois caminhos: placa de vídeo nova de entrada, com garantia, ou antiga topo de linha usada. Antes de decidir, confere 4 coisas: garantia, quantos GB de VRAM, consumo que sua fonte aguenta e estado da usada. Manda pra quem tá montando PC agora. Quantos GB de VRAM tem a sua placa? Comenta só o número.\n\nFontes: ficha técnica do fabricante de cada modelo (o vídeo não cita modelo nem número).\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#placadevideo #pcgamer #hardware #montagemdepc #shorts",
+  "legenda_tiktok": "",
+  "youtube_titulo": "Placa de vídeo NOVA fraca ou USADA monstra? Qual compra? #shorts",
+  "cenas": "Visual bancada, base modelo-short/. 0-2s pullback: duas placas de vídeo num ringue 3D, etiqueta de preço igual (sem valor) nas duas; a usada com faísca de fonte em vermelho; texto grande NOVA OU USADA? 2-10s placa nova com selo GARANTIA e caixa lacrada. 10-18s usada gigante com interrogação no histórico e medidor de consumo da fonte subindo (sem número); rótulo PASSADO OCULTO. 18-23s loop aberto: balança empatada, um item escondido atrás com mask reveal parcial; texto UM NÚMERO DECIDE. 23-33s zoom no campo GB DE VRAM das duas fichas (valores 'X GB', sem número real), texturas enchendo a memória até transbordar na placa forte; texto CONFERE A VRAM. 33-40s card checklist: GARANTIA / GB DE VRAM / CONSUMO x FONTE / MANDA PRA QUEM TÁ MONTANDO; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: QUANTOS GB? escrito grande, parado 1 s, volta ao ringue (loop).",
+  "animacao_3d": "Bancada padrão, duas placas de vídeo genéricas (sem marca), uma menor e nova, outra grande com 3 fans e marcas de uso; ringue low-poly; medidor de fonte; fichas técnicas flutuando.",
+  "formato": "comparacao_binaria",
+  "nivel": "MÉDIO",
+  "gancho": "Nova fraquinha ou usada monstra: qual você compra?",
+  "gancho_tipo": "escolha_de_compra_binaria",
+  "origem": "Orion 30/12 17:30 (roteiros YouTube 31/12, slot 17:30), melhorado pelo Ultron",
+  "nota": "30/12 Ultron: 'trava do mesmo jeito' virou 'pode engasgar mesmo assim' (não é sempre); 'driver novo' saiu (não dá pra garantir para todo modelo); vilão no quadro 1 (faísca de fonte na usada), pela regra de 24/12 para vídeo de escolha A ou B; pergunta final virou 1 número só (antes pedia time + GB); piada leve ('minerou a vida inteira'); motivo de compartilhar falado; fecho padrão. Nenhum modelo, preço ou número de VRAM real."
+ },
+ {
+  "canal": "youtube",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "status": "pendente",
+  "n": 115,
+  "hora": "20:30",
+  "tema": "Quiz difícil de contas: pixels do 1080p, tempo de quadro a 60 Hz e pixels do 1440p",
+  "titulo_tela": "QUIZ DE PC: SEM CHUTE",
+  "falas": [
+   "Quiz de PC: quantos pixels tem seu mil e oitenta p, sem chutar?",
+   "Pergunta um: A, um milhão. B, dois milhões. C, quatro milhões.",
+   "É a B: mil novecentos e vinte vezes mil e oitenta dá dois milhões, setenta e três mil e seiscentos pixels. Sua placa pinta todos, quadro a quadro.",
+   "Pergunta dois: a sessenta hertz, quanto tempo dura cada quadro? A, seis vírgula sete milissegundos. B, dezesseis vírgula sete. C, sessenta.",
+   "É a B: mil milissegundos divididos por sessenta.",
+   "E a última pega quem acha que mil quatrocentos e quarenta p é só um pouquinho maior.",
+   "Quantos pixels tem o mil quatrocentos e quarenta p? A, dois milhões e meio. B, três milhões e setecentos mil. C, cinco milhões.",
+   "É a B: dois mil quinhentos e sessenta vezes mil quatrocentos e quarenta. Quase setenta e oito por cento mais pixel pra sua placa desenhar.",
+   "Quantas você acertou? Comenta só o número: zero, um, dois ou três.",
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
+  ],
+  "perguntas": [
+   {
+    "tela": [
+     "1080p (1920x1080):",
+     "QUANTOS PIXELS?"
+    ],
+    "opcoes": [
+     "1 MILHÃO",
+     "2 MILHÕES",
+     "4 MILHÕES"
+    ],
+    "certa": 1,
+    "resposta": "1920 x 1080 = 2.073.600"
+   },
+   {
+    "tela": [
+     "MONITOR A 60 Hz:",
+     "QUANTO DURA 1 QUADRO?"
+    ],
+    "opcoes": [
+     "6,7 ms",
+     "16,7 ms",
+     "60 ms"
+    ],
+    "certa": 1,
+    "resposta": "1000 ms / 60 = 16,7 ms"
+   },
+   {
+    "tela": [
+     "1440p (2560x1440):",
+     "QUANTOS PIXELS?"
+    ],
+    "opcoes": [
+     "2,5 MILHÕES",
+     "3,7 MILHÕES",
+     "5 MILHÕES"
+    ],
+    "certa": 1,
+    "resposta": "2560 x 1440 = 3.686.400 (~77,8% a mais que 2.073.600)"
+   }
+  ],
+  "legenda": "Quiz de PC nível difícil, só de conta: pixels do 1080p, tempo de cada quadro a 60 Hz e pixels do 1440p. Quantas você acertou? Comenta o número: 0, 1, 2 ou 3.\n\nContas: 1920 x 1080 = 2.073.600 pixels; 1000 ms / 60 = 16,7 ms; 2560 x 1440 = 3.686.400 pixels (cerca de 78% a mais).\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#quizdepc #monitor #pcgamer #hardware #shorts",
+  "legenda_tiktok": "",
+  "youtube_titulo": "Quiz de PC: quantos pixels tem o 1080p? Acerta as 3? #shorts",
+  "cenas": "modelo-quiz, visual bancada. Pausa de 2 s com contagem antes de cada revelação (pausa no vídeo, não na fala). 0-2s monitor 1080p enchendo de pontinhos; texto grande SEM CHUTE. P1 monitor com grade de pixels, resposta B, conta 1920 x 1080 na tela. P2 relógio dividindo 1 segundo em 60 fatias, resposta B, conta 1000 / 60. Loop aberto com mask reveal: SÓ UM POUQUINHO MAIOR? (monitor 1440p crescendo ao lado do 1080p, congela). P3 resposta B, conta 2560 x 1440 e +78%. Placar 0-3 em 3D. Último quadro: QUANTAS ACERTOU? escrito grande, parado 1 s, volta ao monitor enchendo de pontinhos (loop).",
+  "animacao_3d": "modelo-quiz com visual bancada; monitores 3D com grade de pixels, relógio 3D.",
+  "formato": "quiz",
+  "nivel": "DIFÍCIL",
+  "gancho": "Quiz de PC: quantos pixels tem seu mil e oitenta p, sem chutar?",
+  "gancho_tipo": "desafio_sem_chute",
+  "origem": "Orion 30/12 17:30 (roteiros YouTube 31/12, slot 20:30; único quiz do dia), melhorado pelo Ultron",
+  "nota": "30/12 Ultron: contas conferidas (2.073.600; 16,67 ms; 3.686.400; +77,8%). Tirado 'é esse tempo que seu olho espera entre um quadro e outro' (impreciso: é quanto cada quadro fica na tela). Perguntas não repetem o QUIZ_BANCO.md (lá tem 144 Hz = vezes por segundo, outra pergunta); entram no banco quando for produzido. Fala dá ~45 s com as revelações; o produtor corta respiros se passar de 50 s, nunca a conta. Não entra no episódio (slot 20:30)."
+ },
+ {
+  "canal": "youtube",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "status": "pendente",
+  "n": 116,
+  "hora": "19:00",
+  "tema": "ULTRA DIFÍCIL do episódio de 31/12: PCIe 5.0 x8 x PCIe 4.0 x16, DSC 3:1 em 4K 240 Hz, false sharing",
+  "titulo_tela": "NÍVEL ULTRA DIFÍCIL",
+  "falas": [],
+  "perguntas": [
+   {
+    "tela": [
+     "PCIe 5.0 x8 OU",
+     "PCIe 4.0 x16: QUEM TEM MAIS?"
+    ],
+    "opcoes": [
+     "EMPATAM (~31,5 GB/s)",
+     "5.0 x8 (O DOBRO)",
+     "4.0 x16 (O DOBRO)"
+    ],
+    "certa": 0,
+    "pergunta_falada": "uma placa PCIe cinco em x8 e outra PCIe quatro em x16: qual tem mais banda teórica num sentido só?",
+    "opcoes_faladas": [
+     "empatam",
+     "a cinco em x8",
+     "a quatro em x16"
+    ],
+    "resposta_falada": "É a A: empatam em uns trinta e um vírgula cinco gigabytes por segundo. A geração cinco dobra a velocidade de cada pista, e metade das pistas anula o dobro.",
+    "visual": {
+     "tipo": "peca",
+     "peca": "placa",
+     "rotulo": "PCIe 5.0 x8"
+    },
+    "fonte": "https://americas.kioxia.com/en-ca/business/resources/faq/pcie-4-faq.html"
+   },
+   {
+    "tela": [
+     "4K 240 Hz, 24 BITS, DSC 3:1:",
+     "QUANTO PASSA NO CABO?"
+    ],
+    "opcoes": [
+     "~47,8 Gb/s",
+     "~24 Gb/s",
+     "~15,9 Gb/s"
+    ],
+    "certa": 2,
+    "pergunta_falada": "um monitor 4K a duzentos e quarenta hertz, cor de vinte e quatro bits, com DSC três pra um: só os pixels da imagem viram quantos gigabits por segundo no cabo?",
+    "opcoes_faladas": [
+     "quarenta e sete vírgula oito",
+     "vinte e quatro",
+     "quinze vírgula nove"
+    ],
+    "resposta_falada": "É a C: sem compressão, só os pixels dão uns quarenta e sete vírgula oito gigabits. O DSC baixa vinte e quatro bits pra oito por pixel, e a VESA chama isso de visualmente sem perda.",
+    "visual": {
+     "tipo": "peca",
+     "peca": "gpu",
+     "rotulo": "DSC 3:1"
+    },
+    "fonte": "https://vesa.org/vesa-display-compression-codecs/"
+   },
+   {
+    "tela": [
+     "2 NÚCLEOS, 2 VARIÁVEIS DIFERENTES.",
+     "POR QUE BRIGAM?"
+    ],
+    "opcoes": [
+     "DIVIDEM A RAM",
+     "MESMA LINHA DE CACHE",
+     "FALTA DE NÚCLEO"
+    ],
+    "certa": 1,
+    "pergunta_falada": "dois núcleos escrevem sem parar em duas variáveis diferentes, a poucos bytes uma da outra, e o programa fica lento. Por que eles brigam?",
+    "opcoes_faladas": [
+     "dividem a RAM",
+     "mesma linha de cache",
+     "falta de núcleo"
+    ],
+    "resposta_falada": "É a B: o cache move a linha inteira, de sessenta e quatro bytes. As duas variáveis moram na mesma linha, e cada escrita derruba a cópia do outro núcleo. Isso é false sharing.",
+    "visual": {
+     "tipo": "peca",
+     "peca": "cpu",
+     "rotulo": "CACHE 64 B"
+    },
+    "fonte": "https://www.intel.com/content/www/us/en/docs/vtune-profiler/user-guide/2026-1/cpu-metrics-reference.html"
+   }
+  ],
+  "legenda": "",
+  "youtube_titulo": "",
+  "cenas": "Só para a tarefa do episódio (modelo-quiz, visual bancada, título/selo NÍVEL ULTRA DIFÍCIL). NUNCA vira Short.",
+  "animacao_3d": "modelo-quiz, visual bancada: placa-mãe com slot PCIe e pistas acesas, placa de vídeo com saída de vídeo e cabo, processador com corte mostrando o cache.",
+  "formato": "ultra_episodio",
+  "nivel": "ULTRA DIFÍCIL",
+  "gancho": "Agora o nível ultra difícil, que só existe aqui no episódio.",
+  "gancho_tipo": "desafio",
+  "origem": "Orion 30/12 17:30 (3 perguntas ultra com fonte oficial e link, episódio das 19:00 de 31/12)",
+  "nota": "30/12 Ultron: viraram quiz de 3 opções; respostas espalhadas A, C, B. Conferido: 5.0 x8 e 4.0 x16 dão ~31,5 GB/s por sentido (128b/130b); 3840x2160x240x24 = 47,8 Gb/s só de pixels ativos (sem blanking, por isso 'só os pixels' na fala), /3 = 15,9 Gb/s; linha de cache de 64 bytes. Ultra 1 é parente do 'PCIe 4.0 x16 ~32 GB/s' do QUIZ_BANCO: a fala não apresenta esse número como novidade, a pergunta é a comparação. Links não puderam ser abertos na sessão do Ultron de 30/12 (fetch bloqueado): a tarefa do episódio confere; o link da Intel tem versão '2026-1' na URL e pode mudar; se não abrir, usar a página atual do CPU Metrics Reference do VTune ou trocar a pergunta. A tarefa do episódio pode trocar pergunta sem fonte."
  }
 ]
