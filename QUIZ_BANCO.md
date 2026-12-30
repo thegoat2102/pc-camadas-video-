@@ -48,3 +48,6 @@
 - FONTE DE 500W: ESSE 500 É O QUÊ?  (resposta: MÁXIMO QUE ENTREGA)
 - NO JOGO, O QUE É O TAL DO 1% LOW?  (resposta: MÉDIA DOS PIORES 1%)
 - V-SYNC LIGADO FAZ O QUÊ?  (resposta: PODE ATRASAR O MOUSE)
+- DDR5: 1 SUBCANAL, BURST 16. QUANTOS BYTES?  (resposta: 64 BYTES) (ultra, episódio) fonte: https://www.kingston.com/unitedkingdom/en/blog/pc-performance/ddr5-overview (2 subcanais de 32 bits, BL16; 32 x 16 = 512 bits = 64 bytes)
+- USB 3.2 GEN 2x2: COMO CHEGA A 20 Gb/s?  (resposta: 2 VIAS DE 10 Gb/s) (ultra, episódio) fonte: https://www.usb.org/usb-32-0
+- HDMI 2.1 (48 Gb/s): QUE SINALIZAÇÃO NOVA?  (resposta: FRL) (ultra, episódio) fonte: https://www.hdmi.org/blog/detail/118

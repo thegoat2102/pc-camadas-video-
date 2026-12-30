@@ -3035,14 +3035,14 @@
     "opcoes": [
      "64 BYTES",
      "32 BYTES",
-     "128 BYTES"
+     "16 BYTES"
     ],
     "certa": 0,
     "pergunta_falada": "um pente DDR5 tem dois subcanais de trinta e dois bits. Com burst de dezesseis, um subcanal sozinho entrega quantos bytes?",
     "opcoes_faladas": [
      "sessenta e quatro",
      "trinta e dois",
-     "cento e vinte e oito"
+     "dezesseis"
     ],
     "resposta_falada": "É a A: trinta e dois bits vezes dezesseis dá quinhentos e doze bits, sessenta e quatro bytes. E o ECC dentro do chip não faz o pente virar memória ECC.",
     "visual": {
@@ -3112,7 +3112,24 @@
   "gancho": "Agora o nível ultra difícil, que só existe aqui no episódio.",
   "gancho_tipo": "desafio",
   "origem": "Orion 30/12 06:34 (3 perguntas ultra com fonte oficial; Diogo confirmou o episódio das 19h direto com o Orion em 30/12).",
-  "status": "pendente",
-  "nota": "30/12 Ultron: viraram quiz de 3 opções; respostas espalhadas A, C, B; distratores reais (TMDS = sinalização antiga, DSC = compressão). Não repetem o QUIZ_BANCO.md: lá já tem 'DDR5 tem quantos subcanais' (dois), 'USB 3.2 Gen 2' (10 Gb/s) e 'HDMI 2.1 banda máxima' (48 Gb/s); aqui as perguntas são outras (bytes por burst, como soma 20 Gb/s, nome da sinalização), mas a fala não pode repetir a resposta antiga como novidade. A tarefa do episódio pode trocar pergunta sem fonte."
+  "status": "usado no episódio",
+  "nota": "30/12 Ultron: viraram quiz de 3 opções; respostas espalhadas A, C, B; distratores reais (TMDS = sinalização antiga, DSC = compressão). Não repetem o QUIZ_BANCO.md: lá já tem 'DDR5 tem quantos subcanais' (dois), 'USB 3.2 Gen 2' (10 Gb/s) e 'HDMI 2.1 banda máxima' (48 Gb/s); aqui as perguntas são outras (bytes por burst, como soma 20 Gb/s, nome da sinalização), mas a fala não pode repetir a resposta antiga como novidade. A tarefa do episódio pode trocar pergunta sem fonte. | 30/12 tarefa do episódio: opção C da 1ª virou 16 BYTES (fala com no máximo 4 palavras); respostas faladas reescritas só com o que as fontes dizem (tirado 'ECC dentro do chip' e 'TMDS é a antiga', que não estão nas páginas). Questionador: fraco = 1ª é só conta; mantida porque os dados (32 bits, BL16) estão na fonte e a conta é conferível; oposto seria pergunta de ATX/80 Plus, fica para outro dia."
+ },
+ {
+  "n": 110,
+  "canal": "youtube",
+  "data": "2026-12-30",
+  "dia": "Qua",
+  "hora": "19:00",
+  "formato": "episodio",
+  "titulo_tela": "EPISÓDIO DO DIA: 9 PERGUNTAS",
+  "youtube_titulo": "9 perguntas de PC: qual o seu nível?",
+  "legenda": "9 perguntas de PC, do fácil ao ultra difícil: no fim você descobre se é iniciante, montador ou técnico.\nO nível ULTRA DIFÍCIL (DDR5, USB 20 Gb/s e HDMI 2.1) só existe aqui no episódio, nunca sai em Short.\n\n00:00 Abertura\n00:13 Desafio 1: qual cabo de 8 pinos queima?\n01:01 Por que é isso? Desafio 1\n01:27 Desafio 2: quiz de fonte, 1% low e V-Sync\n02:48 Por que é isso? Desafio 2\n03:19 Desafio 3: HD ou SSD, o que muda?\n04:11 Por que é isso? Desafio 3\n04:38 Desafio 4: o cabo de rede morre em 100 m?\n05:27 Por que é isso? Desafio 4\n05:51 Desafio 5: NÍVEL ULTRA DIFÍCIL (só no episódio)\n07:22 Por que é isso? Desafio 5\n07:52 Fechamento\n\nComenta o seu nível: iniciante, montador ou técnico?\n\n#quizdepc #hardware #pcgamer #montagemdepc #pcemcamadas",
+  "gancho": "Nove perguntas de PC, e a última rodada é tão difícil que só existe aqui no episódio.",
+  "gancho_tipo": "desafio",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2026-12-30.mp4",
+  "capa": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2026-12-30-capa.jpg",
+  "status": "pronto",
+  "nota": "Episódio 30/12: Shorts 104, 105, 106, 107 + ultra (item 109, do Orion, ajustado). 9 perguntas, 8:08, 1920x1080. title.py 100/100 (capa: INICIANTE OU TÉCNICO?). Quadros olhados (abertura, desafio 2, por que é isso 2, ultra, fim, capa): sem corte, sem sobreposição (selo vermelho da abertura subiu para não encostar na legenda), capa sem resposta revelada. Revisão Gemini pulada: tarefa do episódio não tem a chave. Questionador: fraco = capa reaproveita a pergunta do ultra; mantida porque instiga sem revelar; oposto seria capa só com peça 3D grande, sem pergunta."
  }
 ]

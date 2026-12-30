@@ -349,3 +349,36 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - data e horário: qua 30/12/2026, 12:30
 - rótulo de IA: sim
 - status: pronto
+
+## Item 110: EPISÓDIO DO DIA 30/12 (9 perguntas, com NÍVEL ULTRA DIFÍCIL)
+- plataforma: YouTube (vídeo longo, NÃO é Short; deitado 1920x1080, 30 fps, 8:08, 43,6 MB)
+- item: 110 (calendario.json, formato episodio; Shorts 104, 105, 106 e 107 + ultra difícil do item 109)
+- arquivo: videos/episodio-2026-12-30.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2026-12-30.mp4
+- capa (miniatura personalizada, 1280x720): https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2026-12-30-capa.jpg
+- título: 9 perguntas de PC: qual o seu nível?
+- descrição (copiar tudo entre as linhas):
+-----
+9 perguntas de PC, do fácil ao ultra difícil: no fim você descobre se é iniciante, montador ou técnico.
+O nível ULTRA DIFÍCIL (DDR5, USB 20 Gb/s e HDMI 2.1) só existe aqui no episódio, nunca sai em Short.
+
+00:00 Abertura
+00:13 Desafio 1: qual cabo de 8 pinos queima?
+01:01 Por que é isso? Desafio 1
+01:27 Desafio 2: quiz de fonte, 1% low e V-Sync
+02:48 Por que é isso? Desafio 2
+03:19 Desafio 3: HD ou SSD, o que muda?
+04:11 Por que é isso? Desafio 3
+04:38 Desafio 4: o cabo de rede morre em 100 m?
+05:27 Por que é isso? Desafio 4
+05:51 Desafio 5: NÍVEL ULTRA DIFÍCIL (só no episódio)
+07:22 Por que é isso? Desafio 5
+07:52 Fechamento
+
+Comenta o seu nível: iniciante, montador ou técnico?
+
+#quizdepc #hardware #pcgamer #montagemdepc #pcemcamadas
+-----
+- gancho: Nove perguntas de PC, e a última rodada é tão difícil que só existe aqui no episódio. (desafio)
+- data e horário: qua 30/12/2026, 19:00
+- status: pronto

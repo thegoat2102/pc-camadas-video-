@@ -144,8 +144,8 @@ def main():
     hook = frame(Q[-1]['arquivo'], 11.0, os.path.join(tmp, 'hook.jpg')).resize((470, 836))
     d.rounded_rectangle((1258, 24, 1258 + 470 + 24, 24 + 836 + 24), 24, fill='#FFD21F')
     bg.paste(hook, (1270, 36))
-    d.rounded_rectangle((1180, 896, 1830, 960), 32, fill='#E0453A')
-    d.text((1505, 928), 'NO FIM: NÍVEL ULTRA DIFÍCIL', font=fit(d, 'NO FIM: NÍVEL ULTRA DIFÍCIL', 600, 40), fill='#FFFFFF', anchor='mm')
+    d.rounded_rectangle((1180, 846, 1830, 910), 32, fill='#E0453A')  # selo sobre a base do card: fica acima da legenda
+    d.text((1505, 878), 'NO FIM: NÍVEL ULTRA DIFÍCIL', font=fit(d, 'NO FIM: NÍVEL ULTRA DIFÍCIL', 600, 40), fill='#FFFFFF', anchor='mm')
     bg.save(os.path.join(tmp, 'intro.png'))
     segs.append(os.path.join(tmp, 's00.mp4')); caps.append((t, 'Abertura'))
     t += still(os.path.join(tmp, 'intro.png'), os.path.join(vdir, 'intro.wav'), segs[-1], words=W_['intro'])
