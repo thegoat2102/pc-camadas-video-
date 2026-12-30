@@ -2836,7 +2836,7 @@
   "dia": "Qua",
   "hora": "11:30",
   "tema": "Quiz médio: fonte de 500 W, 1% low e V-Sync",
-  "titulo_tela": "QUIZ: FONTE DE 500W?",
+  "titulo_tela": "QUIZ DE PC: MÉDIO",
   "falas": [
    "Quiz de PC: sua fonte de quinhentos watts entrega quinhentos watts? Bora ver quantas você acerta.",
    "Pergunta um: o quinhentos da fonte é o quê? A, o máximo que ela entrega pro PC. B, o que ela puxa da tomada. C, os dois.",
@@ -2850,15 +2850,19 @@
    "Quantas você acertou? Comenta só o número: zero, um, dois ou três.",
    "E a fonte de quinhentos? Entrega até quinhentos."
   ],
-  "legenda": "Quiz médio em 3 perguntas: o que o 500 W da fonte quer dizer, o que é o 1% low e o que o V-Sync faz com o atraso do mouse. Quantas você acertou? Comenta o número: 0, 1, 2 ou 3.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\nFontes: 500 W = potência de saída nominal da fonte (rótulo do fabricante); 80 PLUS (eficiência de conversão); 1% low = média do pior 1% dos frametimes (metodologia GamersNexus); V-Sync sincroniza com a taxa do monitor e pode adicionar latência (documentação Nvidia/AMD). #quizdepc #fonte #fps #pcgamer #shorts",
-  "youtube_titulo": "Quiz de PC: fonte de 500W entrega 500W? Acerta as 3? #shorts",
+  "legenda": "Quiz de PC nível médio em 3 perguntas: o que o 500 W da fonte quer dizer, o que é o 1% low e o que o V-Sync faz com o mouse. Quantas você acertou? Comenta o número: 0, 1, 2 ou 3.\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#quizdepc #fonte #fps #pcgamer #shorts",
+  "youtube_titulo": "Quiz de PC: acerta as 3 de fonte e FPS? 🔥 #shorts",
   "cenas": "modelo-quiz, visual bancada. Pausa de 2 s com contagem antes de cada revelação (pausa no vídeo, não na fala). 0-2s fonte gigante com 500W piscando; texto ENTREGA 500W?. P1 visual 'peca' fonte, rótulo 500W, resposta A. P2 gráfico de frametime com quedas em vermelho, resposta B. Loop com mask reveal: A QUE MAIS GENTE ERRA. P3 monitor com imagem rasgada que se alinha e um cursor atrasado, resposta C. Placar 0-3 em 3D. Último quadro: QUANTAS ACERTOU? escrito grande, parado 1 s, volta à fonte de 500W (loop).",
   "animacao_3d": "modelo-quiz com visual bancada; fonte, gráfico de frametime e monitor como peças 3D.",
   "formato": "quiz",
   "origem": "Orion 29/12 (roteiros YouTube 30/12, slot 11:30; único quiz do dia), melhorado pelo Ultron",
-  "status": "pendente",
-  "nota": "29/12 Ultron: respostas variadas A, B, C (a do V-Sync era B, igual à do 1% low; opções reordenadas); P1 reescrita como 'o máximo que ela entrega' (a fonte não empurra 500 W o tempo todo); perguntas conferidas no QUIZ_BANCO.md, nenhuma repetida; acrescentar as 3 ao QUIZ_BANCO.md quando produzir.",
-  "nivel": "médio"
+  "status": "pronto",
+  "nota": "29/12 Ultron: respostas variadas A, B, C (a do V-Sync era B, igual à do 1% low; opções reordenadas); P1 reescrita como 'o máximo que ela entrega' (a fonte não empurra 500 W o tempo todo); perguntas conferidas no QUIZ_BANCO.md, nenhuma repetida; acrescentar as 3 ao QUIZ_BANCO.md quando produzir. | 30/12 produção YouTube: modelo-quiz, visual bancada, titulo/selo QUIZ DE PC: MÉDIO, intro com o gancho do Orion. Respostas A, B, C. Questionador: fraco = opções longas batiam no X/check (vistas nos quadros); troca = 'PUXA DA TOMADA' e 'ATRASA O MOUSE' na tela, renderizado de novo; oposto = 3 perguntas só de fonte (descartado: repetitivo). Mask reveal 'a que mais gente erra' virou fala na P3 (o modelo não tem esse efeito). Quadros conferidos: OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Orion posta.",
+  "nivel": "MÉDIO",
+  "gancho": "Quiz de PC: sua fonte de quinhentos watts entrega quinhentos watts?",
+  "gancho_tipo": "pergunta impossível",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/105-quiz-medio-fonte-1low-vsync.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/105-quiz-medio-fonte-1low-vsync.mp4"
  },
  {
   "n": 106,

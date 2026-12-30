@@ -272,3 +272,15 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - nível: MÉDIO
 - data e horário: qua 30/12/2026, 08:30
 - status: pronto
+
+## Item 105: QUIZ DE PC: MÉDIO (médio)
+- plataforma: YouTube Shorts
+- arquivo: videos/105-quiz-medio-fonte-1low-vsync.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/105-quiz-medio-fonte-1low-vsync.mp4
+- formato: quiz (vertical 1080x1920, 30 fps, ~81 s)
+- título: Quiz de PC: acerta as 3 de fonte e FPS? 🔥 #shorts
+- descrição: Quiz de PC nível médio em 3 perguntas: o que o 500 W da fonte quer dizer, o que é o 1% low e o que o V-Sync faz com o mouse. Quantas você acertou? Comenta o número: 0, 1, 2 ou 3. Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #fonte #fps #pcgamer #shorts
+- gancho: Quiz de PC: sua fonte de quinhentos watts entrega quinhentos watts? (pergunta impossível)
+- nível: MÉDIO
+- data e horário: qua 30/12/2026, 11:30
+- status: pronto
