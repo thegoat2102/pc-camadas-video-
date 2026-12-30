@@ -521,3 +521,7 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
   erro conferível do teclado). A tarefa do YouTube produz os 5 no formato de cada um (só o 105 é quiz, no modelo-quiz) e escreve os 5 blocos no ENTREGA.md.
   Nenhum slot fica para quiz novo. As perguntas do 105 entram no QUIZ_BANCO.md quando ele for produzido.
 - Vagas livres: Instagram + TikTok a partir de ter 05/01 08:30 (seg 04/01 está cheia: 96, 56, 24).
+
+## 29/12 (Diogo): crescer inscritos no YouTube
+- Todo quiz termina com: "Comenta o número aqui embaixo e se inscreve pra testar o próximo nível." (padrão do modelo-quiz). Roteiros do Orion também fecham pedindo inscrição com motivo (o próximo episódio, o próximo nível).
+- Vídeo longo todo dia: decidido pelo Diogo em 29/12. Formato e horário em definição (ver a próxima seção quando existir).
