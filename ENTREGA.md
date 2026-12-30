@@ -284,3 +284,15 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - nível: MÉDIO
 - data e horário: qua 30/12/2026, 11:30
 - status: pronto
+
+## Item 106: HD OU SSD? (fácil)
+- plataforma: YouTube Shorts
+- arquivo: videos/106-hd-x-ssd-o-que-muda.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/106-hd-x-ssd-o-que-muda.mp4
+- formato: comparacao_binaria (vertical 1080x1920, 30 fps, ~52 s)
+- título: HD x SSD: 1 peça deixa seu PC lento? 💾 #shorts
+- descrição: HD mecânico ou SSD SATA? No HD o disco gira e o braço caça cada arquivo espalhado; no SSD não gira nada. Um SSD SATA como o Samsung 870 EVO lê até 560 MB/s (ficha da Samsung), e é na hora de ligar o Windows que a diferença aparece. Time HD ou time SSD? E quantos segundos seu PC leva pra ligar? Comenta o número. Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #ssd #hd #pcgamer #hardware #shorts
+- gancho: PC demora uma eternidade pra ligar? HD ou SSD: o que realmente muda? (comparação binária (dor + escolha))
+- nível: FÁCIL
+- data e horário: qua 30/12/2026, 14:30
+- status: pronto

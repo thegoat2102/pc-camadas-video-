@@ -2873,23 +2873,28 @@
   "tema": "HD x SSD SATA: o que realmente muda",
   "titulo_tela": "HD OU SSD?",
   "falas": [
-   "Seu PC demora uma eternidade pra ligar? Pode ser uma peça só. HD ou SSD: o que realmente muda?",
-   "No HD, um disco gira e uma agulhinha corre atrás do arquivo, tipo vinil procurando a música.",
-   "No SSD não gira nada: é chip de memória. Um SSD SATA como o Samsung 870 EVO lê até quinhentos e sessenta megas por segundo.",
+   "PC demora uma eternidade pra ligar? HD ou SSD: o que realmente muda?",
+   "No HD, um disco gira e um bracinho corre atrás do arquivo, tipo vinil procurando a música.",
+   "No SSD não gira nada, é só chip. Um SSD SATA como o Samsung 870 EVO lê até 560 megas por segundo.",
    "Mas o número que você sente no dia a dia nem é esse da caixa.",
-   "Ligar o Windows é abrir um montão de arquivinhos espalhados. A agulha do HD pula de um em um; o SSD pega tudo sem sair do lugar. É aí que PC velho parece novo.",
-   "Vídeo completo aqui no canal.",
+   "Ligar o Windows é abrir um montão de arquivinhos espalhados. O bracinho do HD pula de um em um, e o SSD pega tudo na hora. É aí que PC velho parece novo.",
+   "Porque às vezes a lentidão toda é uma peça só.",
    "Time HD ou time SSD? Comenta só uma palavra.",
-   "Porque às vezes a lentidão toda é uma peça só."
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
   ],
-  "legenda": "HD mecânico ou SSD SATA? Um SSD SATA como o Samsung 870 EVO lê até 560 MB/s (ficha da Samsung), sem nada girando; no HD, a agulha pula atrás de cada arquivinho espalhado, e é isso que você sente ao ligar o Windows. Time HD ou time SSD? Comenta só uma palavra. Manda pra quem ainda liga o PC e vai fazer café.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\nFonte: datasheet Samsung 870 EVO (leitura sequencial até 560 MB/s). Número do HD na tela: exemplo ilustrativo. #ssd #hd #pcgamer #hardware #shorts",
-  "youtube_titulo": "HD x SSD: o que REALMENTE muda no seu PC? 💾 #shorts",
+  "legenda": "HD mecânico ou SSD SATA? No HD o disco gira e o braço caça cada arquivo espalhado; no SSD não gira nada. Um SSD SATA como o Samsung 870 EVO lê até 560 MB/s (ficha da Samsung), e é na hora de ligar o Windows que a diferença aparece. Time HD ou time SSD? E quantos segundos seu PC leva pra ligar? Comenta o número.\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#ssd #hd #pcgamer #hardware #shorts",
+  "youtube_titulo": "HD x SSD: 1 peça deixa seu PC lento? 💾 #shorts",
   "cenas": "Visual bancada. 0-2s pullback: HD e SSD lado a lado, HD girando em vermelho e cronômetro correndo enquanto o Windows não carrega; texto grande HD OU SSD?. 2-9s HD aberto em 3D, prato girando e cabeça procurando. 9-16s SSD em camadas, chips acendendo sem parte móvel, barra até 560 MB/s com selo SAMSUNG 870 EVO; ao lado a barra do HD bem menor, sem número na fala, com 'exemplo ilustrativo' em letra pequena se aparecer valor. 16-20s loop com mask reveal: O NÚMERO QUE VOCÊ SENTE; tela dividida com o Windows ligando, congela no meio. 20-30s arquivinhos espalhados: a cabeça do HD pula de um em um; o SSD pega todos de uma vez. Último quadro: QUAL TIME? escrito grande, parado 1 s, volta ao HD girando (loop).",
   "animacao_3d": "Bancada padrão, HD com prato e cabeça, SSD SATA 2,5\" e chips, arquivinhos como cubos pequenos espalhados.",
   "formato": "comparacao_binaria",
   "origem": "Orion 29/12 (roteiros YouTube 30/12, slot 14:30), melhorado pelo Ultron",
-  "status": "pendente",
-  "nota": "29/12 Ultron: '~180 MB/s do WD Blue' e 'umas três vezes mais' saíram da fala (o valor varia por modelo e capacidade e não foi conferido; na tela só como exemplo ilustrativo); 'por causa de uma peça só' virou 'pode ser uma peça só' (nem todo PC lento é o disco); 'milhares de arquivinhos' virou 'um montão'; CTA único = time (antes pedia time E gigas)."
+  "status": "pronto",
+  "nota": "29/12 Ultron: '~180 MB/s do WD Blue' e 'umas três vezes mais' saíram da fala (o valor varia por modelo e capacidade e não foi conferido; na tela só como exemplo ilustrativo); 'por causa de uma peça só' virou 'pode ser uma peça só' (nem todo PC lento é o disco); 'milhares de arquivinhos' virou 'um montão'; CTA único = time (antes pedia time E gigas). | 30/12 produção YouTube: modelo/ + base de Shorts (visual bancada, legenda Remotion). Questionador: fraco = 'agulhinha' sugere que a cabeça encosta no disco e a 1ª fala tinha 7,6 s; troca = 'bracinho' e gancho cortado para 5,7 s; oposto = abrir pelo SSD já rápido (descartado: a dor vem primeiro). Barra do HD sem número, com 'exemplo ilustrativo'. Descrição pede o número de segundos para ligar, além do time. Fecho: inscrição + aviso do ultra difícil das 19h. Quadros conferidos: OK. title.py 100. Revisão Gemini pulada: chave ausente na sessão. Orion posta.",
+  "nivel": "FÁCIL",
+  "gancho": "PC demora uma eternidade pra ligar? HD ou SSD: o que realmente muda?",
+  "gancho_tipo": "comparação binária (dor + escolha)",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/106-hd-x-ssd-o-que-muda.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/106-hd-x-ssd-o-que-muda.mp4"
  },
  {
   "n": 107,
