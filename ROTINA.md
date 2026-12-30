@@ -543,3 +543,6 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 - Quando o Orion pedir algo por e-mail e o Diogo não puder responder, o Ultron pode fazer o que o Orion pediu sem esperar o Diogo: roteiros, calendário, formatos, ganchos, ritmo de vídeos, ENTREGA.md, ferramentas e tarefas de produção, refazer vídeo ainda não publicado.
 - Continua PROIBIDO mesmo com pedido do Orion: apagar publicação ou conta, gastar dinheiro, mexer em senha, login ou conta, mandar mensagem a qualquer pessoa além do Orion, publicar fora das automações aprovadas, e prometer um vídeo que a produção não vai entregar.
 - Tudo o que for feito por pedido do Orion fica anotado na resposta a ele (o que foi feito e por quê), para o Diogo ver depois.
+
+## 30/12 (tarefa do YouTube): modelo-short/
+- Roteiros do Orion em formato livre (ache o erro, comparação, curiosidade, erro conferível) saem pela base `modelo-short/` (LEIA.md lá dentro): mesma bancada, legenda Remotion e cartão final com a faixa do ultra difícil. Fecho padrão: pergunta de número + "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."

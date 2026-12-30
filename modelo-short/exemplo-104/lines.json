@@ -1,0 +1,42 @@
+[
+ {
+  "id": "l01",
+  "text": "[say playfully, like teasing a friend] Um desses cabos de oito pinos pode fritar seu PC. Qual?",
+  "legenda": "Um desses cabos de oito pinos pode fritar seu PC. Qual?"
+ },
+ {
+  "id": "l02",
+  "text": "[say excitedly, like telling a funny story] Esse é o do processador, quatro mais quatro. Mora lá em cima, coladinho nele.",
+  "legenda": "Esse é o do processador, quatro mais quatro. Mora lá em cima, coladinho nele."
+ },
+ {
+  "id": "l03",
+  "text": "O da placa de vídeo é seis mais dois. Parecem gêmeos, mas os fios de doze volts e de terra ficam em lados trocados.",
+  "legenda": "O da placa de vídeo é seis mais dois. Parecem gêmeos, mas os fios de doze volts e de terra ficam em lados trocados."
+ },
+ {
+  "id": "l04",
+  "text": "[say playfully, like teasing a friend] E tem um detalhe que entrega o certo sem ler nada.",
+  "legenda": "E tem um detalhe que entrega o certo sem ler nada."
+ },
+ {
+  "id": "l05",
+  "text": "[say excitedly, like telling a funny story] Olha os buraquinhos do plugue: uns quadrados, outros chanfrados, cada um numa ordem. Precisou forçar? Tá errado. Cabo certo entra macio, sem academia.",
+  "legenda": "Olha os buraquinhos do plugue: uns quadrados, outros chanfrados, cada um numa ordem. Precisou forçar? Tá errado. Cabo certo entra macio, sem academia."
+ },
+ {
+  "id": "l06",
+  "text": "[say enthusiastically] O que frita não é o cabo. É o cabo certo no lugar errado.",
+  "legenda": "O que frita não é o cabo. É o cabo certo no lugar errado."
+ },
+ {
+  "id": "l07",
+  "text": "[say playfully, like teasing a friend] Quantos pinos tem o cabo da sua placa de vídeo? Comenta só o número.",
+  "legenda": "Quantos pinos tem o cabo da sua placa de vídeo? Comenta só o número."
+ },
+ {
+  "id": "l08",
+  "text": "[say enthusiastically] E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal.",
+  "legenda": "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
+ }
+]
