@@ -106,6 +106,8 @@ function scoreCard(g, t, a) {
     g.save(); g.translate(x, 820); g.scale(r, r); g.beginPath(); g.roundRect(-70, -70, 140, 140, 30); g.fillStyle = k === Q.length ? '#FFD21F' : '#FFFDF7'; g.fill(); g.lineWidth = 5; g.strokeStyle = PAL.ink; g.stroke();
     haloText(g, s, 0, 32, { font: `700 90px ${FONT}`, align: 'center', halo: false }); g.restore(); });
   haloText(g, 'COMENTA O NÚMERO', W / 2, 990, { font: `700 48px ${FONT}`, align: 'center', color: C.cool, halo: false, track: 2 });
+  const AN = QX.anuncio === undefined ? 'QUIZ COMPLETO: TODO DIA ÀS 21H' : QX.anuncio;
+  if (AN) { g.beginPath(); g.roundRect(110, 1100, 860, 96, 48); g.fillStyle = '#FFD21F'; g.fill(); haloText(g, AN, W / 2, 1163, { font: `700 ${Math.min(42, Math.floor(1200 / AN.length))}px ${FONT}`, align: 'center', color: '#1E2127', halo: false }); }
   g.restore();
 }
 
