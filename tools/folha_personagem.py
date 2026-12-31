@@ -47,6 +47,20 @@ def mao_luva(ctx, pulso, ang, tipo='aberta', lado=1):
         ctx.save(); ctx.translate(-24, 22); ctx.rotate(0.95)
         suave(ctx, [(-8, 0), (-8, 24), (-4, 36), (4, 36), (8, 24), (8, 0)]); pinta(ctx, PELE, 4.5, PELE_S); ctx.restore()
         suave(ctx, [(-26, 0), (26, 0), (28, 26), (22, 44), (-22, 44), (-29, 24)]); pinta(ctx, PELE, 5, PELE_S)
+    elif tipo == 'aponta':
+        ctx.save(); ctx.translate(2, 38); suave(ctx, [(-8, 0), (-8.5, 40), (-6, 62), (0, 67), (6, 62), (8.5, 40), (8, 0)]); pinta(ctx, PELE, 4.5, PELE_S); ctx.restore()
+        suave(ctx, [(-26, 0), (24, 0), (28, 30), (16, 50), (-14, 52), (-28, 30)]); pinta(ctx, PELE, 5, PELE_S)
+        ctx.set_source_rgb(*OUT); ctx.set_line_width(3.5)
+        for x in (-12, -2):
+            ctx.move_to(x, 34); ctx.curve_to(x, 44, x + 2, 48, x + 4, 50); ctx.stroke()
+        ctx.save(); ctx.translate(-24, 18); ctx.rotate(0.6); suave(ctx, [(-8, 0), (-8, 22), (0, 30), (8, 22), (8, 0)]); pinta(ctx, PELE, 4.5, PELE_S); ctx.restore()
+    elif tipo in ('punho', 'joinha'):
+        suave(ctx, [(-26, 0), (26, 0), (30, 32), (18, 56), (-16, 56), (-30, 32)]); pinta(ctx, PELE, 5, PELE_S)
+        ctx.set_source_rgb(*OUT); ctx.set_line_width(3.5)
+        for x in (-12, 0, 12):
+            ctx.move_to(x, 36); ctx.line_to(x, 54); ctx.stroke()
+        if tipo == 'joinha':
+            ctx.save(); ctx.translate(-20, 46); ctx.rotate(-0.2); suave(ctx, [(-9, 0), (-9, 30), (0, 42), (9, 30), (9, 0)]); pinta(ctx, PELE, 4.5, PELE_S); ctx.restore()
     else:  # relaxada: dedos curvados
         suave(ctx, [(-24, 0), (24, 0), (28, 34), (18, 64), (-6, 70), (-26, 50)]); pinta(ctx, PELE, 5, PELE_S)
         ctx.set_source_rgb(*OUT); ctx.set_line_width(3.5)
@@ -57,7 +71,7 @@ def mao_luva(ctx, pulso, ang, tipo='aberta', lado=1):
     ctx.restore()
 
 
-def cabeca(ctx, cx, cy, expr='neutro', inc=0.0):
+def cabeca(ctx, cx, cy, expr='neutro', inc=0.0, visema=None, pisca=0.0, olhar=0.0):
     """Cabeça de 1 unidade (H=200): topo cy-100, queixo cy+100. Ovo com maxilar macio."""
     ctx.save(); ctx.translate(cx, cy); ctx.rotate(inc)
     # cabelo de trás
@@ -76,11 +90,11 @@ def cabeca(ctx, cx, cy, expr='neutro', inc=0.0):
     # olhos: amendoados, pálpebra, brilho; a 45% da cabeça (y = +10)
     for lado in (-1, 1):
         ex, ey = lado * 36, 10
-        ab = {'feliz': 0.55, 'susto': 1.25, 'pensando': 0.8}.get(expr, 1.0)
+        ab = {'feliz': 0.55, 'susto': 1.25, 'pensando': 0.8}.get(expr, 1.0) * max(0.06, 1 - pisca)
         ctx.save(); ctx.translate(ex, ey)
         ctx.new_path(); ctx.move_to(-18, 2); ctx.curve_to(-12, -16 * ab, 12, -16 * ab, 19, -1); ctx.curve_to(12, 11 * ab, -10, 11 * ab, -18, 2); ctx.close_path()
         ctx.set_source_rgb(*BRANCO); ctx.fill_preserve(); ctx.save(); ctx.clip()
-        ox = 3 if expr == 'pensando' else 0; oy = -5 if expr == 'pensando' else 0
+        ox = (3 if expr == 'pensando' else 0) + olhar * 6; oy = -5 if expr == 'pensando' else 0
         ctx.new_path(); ctx.arc(ox, -1 + oy, 11, 0, 2 * math.pi); ctx.set_source_rgb(*IRIS); ctx.fill()
         ctx.arc(ox, -1 + oy, 5.5, 0, 2 * math.pi); ctx.set_source_rgb(*OUT); ctx.fill()
         ctx.arc(ox - 4, -6 + oy, 3.2, 0, 2 * math.pi); ctx.set_source_rgb(*BRANCO); ctx.fill()
@@ -96,7 +110,11 @@ def cabeca(ctx, cx, cy, expr='neutro', inc=0.0):
         ctx.arc(lado * 52, 46, 14, 0, 2 * math.pi); ctx.set_source_rgba(0.93, 0.48, 0.45, 0.22); ctx.fill()
     # boca
     ctx.new_path(); ctx.set_source_rgb(*OUT); ctx.set_line_width(5)
-    if expr in ('neutro', 'pensando', 'preocupado'):
+    if visema is not None:
+        from personagem2d import boca as boca_vis
+        bw, bh, nome = visema
+        boca_vis(ctx, 0, 66, bw, bh, nome)
+    elif expr in ('neutro', 'pensando', 'preocupado'):
         cur = {'neutro': 6, 'pensando': -2, 'preocupado': -5}[expr]
         ctx.move_to(-16, 66); ctx.curve_to(-6, 66 + cur, 8, 66 + cur, 18, 64 - (4 if expr == 'pensando' else 0)); ctx.stroke()
     else:
