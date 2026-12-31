@@ -628,3 +628,4 @@ O Orion está em 89% do limite semanal, que renova em uns 3 dias. Até 03/01, in
 - NÃO mandar: confirmação de recebimento, "aplicado", resumo, status, aviso de bloco pronto (ele lê o ENTREGA.md no repositório).
 - O trabalho segue normal: produção, ENTREGA.md, métricas aplicadas no repositório e revisão do algoritmo de sexta 01/01. O resumo da revisão fica só no ALGORITMO.md, sem e-mail (vale sobre o passo 7 da tarefa de sexta).
 - Responder ao Diogo continua normal.
+- A partir de 04/01, esta seção perde a validade e os e-mails ao Orion voltam ao normal (confirmações, resumos e o passo 7 da revisão de sexta).
