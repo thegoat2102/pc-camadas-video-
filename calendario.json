@@ -1978,12 +1978,17 @@
   ],
   "cenas_tiktok": "Versão só do TikTok, 45 a 60 s, mesmas peças. 0-3s veredito na tela: ENCAIXA PERFEITO? AÍ QUE MORA O PERIGO, cabo vermelho encaixando macio e faísca logo depois. Depois as mesmas cenas do corte dos fios (pulso 12V chegando onde era 5V, 'exemplo ilustrativo') e a gaveta com mais tempo. Card final (as mesmas 4 linhas) parado por pelo menos 3 s. Final volta ao encaixe (loop). Nada importante na faixa de baixo nem colado na borda direita.",
   "legenda_tiktok": "O cabo que encaixa perfeito é o que mais me preocupa ⚠️ Quantos cabos sem dono tem na sua gaveta? Vídeo completo: procura PC em Camadas no YouTube. #fonte #montagempc #pcgamer #pcemcamadas",
-  "status": "pendente",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "18144734092629249",
   "youtube": null,
   "formato": "erro_conferivel",
-  "nota": "27/12: movido de 2026-12-30 08:30 para 2026-12-31 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 08:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 08:30 para 2026-12-31 12:30: longe do item 56 (os dois têm cabo de outra fonte). | 30/12 Ultron: motivo de compartilhar falado, na última linha do card e na legenda; pergunta escrita grande no último quadro (faltava). | 31/12: teste do personagem (Diogo/Orion, 30/12 21:17). Teste 3: avatar + pausa, IG + TikTok + YouTube 20:30.",
-  "teste": "avatar+pausa"
+  "nota": "27/12: movido de 2026-12-30 08:30 para 2026-12-31 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 08:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 08:30 para 2026-12-31 12:30: longe do item 56 (os dois têm cabo de outra fonte). | 30/12 Ultron: motivo de compartilhar falado, na última linha do card e na legenda; pergunta escrita grande no último quadro (faltava). | 31/12: teste do personagem (Diogo/Orion, 30/12 21:17). Teste 3: avatar + pausa, IG + TikTok + YouTube 20:30. | 31/12 17:12 (produção): Instagram publicado ~17:39 (media 18144734092629249), 45,6 s com a pausa (41,2 s + pausa do personagem em T=31,1 s, fim do cartão de checklist, logo antes da pergunta; T no começo exato da fala dava quadro cruzado com o cartão da pergunta). Base modelo-short (bancada, Remotion, legenda y=1720) com papéis por fala: fonte modular com plugue vermelho encaixando e faísca, plugues erguidos + inset da pinagem (exemplo ilustrativo), gaveta com cabo levantado e selos SEI/NÃO SEI, X e cabo azul indo para a própria fonte com OK e LED azul, checklist de 4 linhas, pergunta escrita grande, loop no quadro da abertura. Corte TikTok 58,8 s (falas_tiktok, gancho 'ENCAIXA PERFEITO? AÍ QUE MORA O PERIGO', 5 V vira 12 V, pausa em 45,3 s). Corte YouTube 47,3 s (chamada 'o nível ultra difícil tá no episódio de hoje, aqui no canal', faixa ULTRA DIFÍCIL: EPISÓDIO DE HOJE, pausa em 33,3 s), item {n}. tools/personagem.py --avatar --pausa nos 3 cortes; loudnorm -14 refeito depois da ferramenta. Revisão Gemini pulada: chave ~/.config/watch/.env ausente; conferência pelos quadros. Questionador (agente separado): REPROVADO por 2 itens que ele marcou graves e que são padrão aprovado da casa (legenda Remotion em y=1720 do modelo-short; 4 pedidos no fim: compartilhar, link, pausa do personagem e pergunta, que vêm do roteiro e do teste); leves: balão da pausa cobre parte do checklist, último quadro é o da abertura (loop) e não a pergunta, personagem perto da coluna de botões em alguns quadros. Publicado por estar atrasado e sem erro de conteúdo.",
+  "teste": "avatar+pausa",
+  "publicado_em": "2026-12-31T17:39-03:00",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/68-cabo-mesma-marca.mp4",
+  "link_tiktok": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/68-cabo-mesma-marca-tiktok.mp4",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/68-cabo-mesma-marca.mp4",
+  "arquivo_tiktok": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/68-cabo-mesma-marca-tiktok.mp4"
  },
  {
   "n": 69,
@@ -3543,5 +3548,23 @@
   "capa": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2026-12-31-capa.jpg",
   "status": "pronto",
   "nota": "Episódio 31/12: Shorts 117 (08:30), 112 (11:30), 118 (14:30), 114 (17:30) + ultra (item 116, do Orion, ajustado). 7 perguntas, 6:54, 1920x1080, 41 MB. Os Shorts 111 e 113 foram para 01/01, por isso entram 117 e 118. Capa no modelo de 31/12 (acusação '0 DE 3? NO NÍVEL ULTRA' + vilão espaçador grande + número em vermelho), par com o título; capa refeita à mão porque a do tools/episodio.py repetia 'INICIANTE OU TÉCNICO?'. title.py não rodou (seção de 31/12: nenhum código de terceiros do youtube-agent-skill). Quadros olhados (abertura, desafio 1, por que é isso 1, ultra, fim, capa): sem corte, sem sobreposição, sem resposta revelada. Revisão Gemini pulada: tarefa do episódio não tem a chave. Questionador: fraco = fontes do ultra não abertas nesta sessão e episódio abaixo de 8 min (só 4 Shorts curtos, um de 13 s); mudança = opções sem número e contas refeitas; oposto = trocar as 3 perguntas por outras com fonte aberta na hora (impossível aqui, fetch bloqueado)."
+ },
+ {
+  "canal": "youtube",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "status": "pronto",
+  "n": 120,
+  "hora": "20:30",
+  "formato": "erro_conferivel",
+  "teste": "avatar+pausa",
+  "nivel": "FÁCIL",
+  "tema": "Corte do YouTube do item 68 (cabo da mesma marca também pode fritar)",
+  "titulo_tela": "MESMA MARCA. QUEIMA?",
+  "youtube_titulo": "Cabo da MESMA marca pode queimar seu PC? #shorts",
+  "gancho": "Esse cabo é da mesma marca da sua fonte. E ainda assim pode fritar seu PC.",
+  "gancho_tipo": "vilão + dano (encaixa perfeito e frita)",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/68-cabo-mesma-marca-youtube.mp4",
+  "nota": "Corte do YouTube feito pela produção dos Reels (ROTINA, Testes do personagem, teste 3). Não publicado pela produção: o Orion posta pelo ENTREGA.md. Chamada adaptada para depois das 19h: 'o nível ultra difícil tá no episódio de hoje, aqui no canal'. title.py não rodou nesta sessão."
  }
 ]

@@ -333,3 +333,10 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 - Título: `Quantos graus faz aí hoje?`
 - Legenda: Quantos graus faz aí hoje? Comenta só o número 🔥 Calor no quarto vira calor nas peças. Procura PC em Camadas no YouTube pro vídeo completo. #airflow #calor #pcgamer #pcemcamadas
 - Comentário para fixar: `Quantos graus faz aí hoje? Comenta só o número.`
+
+## 2026-12-31 17:30 — ENCAIXA PERFEITO? AÍ QUE MORA O PERIGO (item 68, MESMA MARCA. QUEIMA?, teste: avatar+pausa)
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/68-cabo-mesma-marca-tiktok.mp4
+- Título: `O cabo que encaixa perfeito é o que mais me preocupa`
+- Legenda: O cabo que encaixa perfeito é o que mais me preocupa ⚠️ Quantos cabos sem dono tem na sua gaveta? Vídeo completo: procura PC em Camadas no YouTube. #fonte #montagempc #pcgamer #pcemcamadas
+- Comentário para fixar: `Quantos cabos sem dono tem na sua gaveta? Comenta o número.`

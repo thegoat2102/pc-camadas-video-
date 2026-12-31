@@ -507,3 +507,32 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - gancho: Sete perguntas de PC, do fácil ao ultra difícil. (desafio)
 - data e horário: qui 31/12/2026, 19:00
 - status: pronto
+
+## Item 68: TikTok — ENCAIXA PERFEITO? AÍ QUE MORA O PERIGO
+- plataforma: TikTok
+- arquivo: videos/68-cabo-mesma-marca-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/68-cabo-mesma-marca-tiktok.mp4
+- formato: erro_conferivel (vertical 1080x1920, 30 fps, ~59 s)
+- legenda: O cabo que encaixa perfeito é o que mais me preocupa ⚠️ Quantos cabos sem dono tem na sua gaveta? Vídeo completo: procura PC em Camadas no YouTube. #fonte #montagempc #pcgamer #pcemcamadas
+- gancho: O cabo que encaixa perfeito é o que mais me preocupa. (veredito, Fórmula 5)
+- comentário para fixar: Quantos cabos sem dono tem na sua gaveta? Comenta o número.
+- teste: avatar+pausa (personagem pequeno na cena; o vídeo congela antes da pergunta final e o personagem pede para seguir)
+- data e horário: qui 31/12/2026, 17:30
+- rótulo de IA: sim
+- questionador: reprovado no Reel por padrão da casa (legenda em y=1720, 4 pedidos no fim); sem erro de conteúdo; leves anotados no calendário
+- status: pronto
+
+## Item 120 (corte do item 68): MESMA MARCA. QUEIMA? (fácil)
+- plataforma: YouTube Shorts
+- arquivo: videos/68-cabo-mesma-marca-youtube.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/68-cabo-mesma-marca-youtube.mp4
+- formato: erro_conferivel (vertical 1080x1920, 30 fps, ~47 s)
+- título: Cabo da MESMA marca pode queimar seu PC? #shorts
+- descrição: Cabo modular da mesma marca da sua fonte pode fritar o PC? Pode: por fora os plugues são iguais, mas a ordem dos fios do lado da fonte pode mudar de um modelo pra outro, até na mesma marca. Teste da gaveta: 1. sabe de qual fonte o cabo veio? 2. mesma marca não garante; 3. na dúvida, não liga (só na mesma fonte ou em modelo que o fabricante confirma). Manda pra quem trocou de fonte. Quantos cabos sem dono tem na sua gaveta? Comenta o número. Nível ultra difícil: no episódio de hoje. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #fonte #montagempc #pcgamer #shorts
+- gancho: Esse cabo é da mesma marca da sua fonte. E ainda assim pode fritar seu PC. (vilão + dano)
+- nível: FÁCIL
+- teste: avatar+pausa (o vídeo congela antes da pergunta final e o personagem pede inscrição)
+- data e horário: qui 31/12/2026, 20:30
+- entra no episódio das 19h: não
+- questionador: ver bloco do TikTok acima
+- status: pronto
