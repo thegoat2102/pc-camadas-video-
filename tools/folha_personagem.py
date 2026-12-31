@@ -162,6 +162,16 @@ def corpo(ctx, x0, pose='contrapposto'):
     ctx.save(); ctx.translate(0, -560); ctx.rotate(omb); ctx.translate(0, 560)
     oe, od = (-122, -680), (122, -680)  # ombros mais altos (linha dos ombros logo abaixo do pescoço)
     # braço de trás (esquerdo da tela, relaxado)
+    membro_curvo(ctx, (oe[0] + 6, oe[1] + 14), (-158, -600), (-162, -520), 33, 29, MOL, MOL_S)
+    membro_curvo(ctx, (-162, -520), (-164, -450), (-160, -392), 29, 25, MOL, MOL_S)
+    mao_luva(ctx, (-158, -382), math.pi / 2 + 0.06, 'relaxada', -1)
+    if cp:
+        om, cot, pul = (od[0] - 6, od[1] + 14), (176, -520), (122, -604)
+        membro_curvo(ctx, om, ((om[0] + cot[0]) / 2 + 12, (om[1] + cot[1]) / 2), cot, 33, 29, MOL, MOL_S)
+    else:
+        membro_curvo(ctx, (od[0] - 6, od[1] + 14), (158, -600), (162, -520), 33, 29, MOL, MOL_S)
+        membro_curvo(ctx, (162, -520), (164, -450), (160, -392), 29, 25, MOL, MOL_S)
+        mao_luva(ctx, (158, -382), math.pi / 2 - 0.06, 'relaxada', 1)
     # capuz atrás do pescoço
     suave(ctx, [(-92, -716), (0, -736), (92, -716), (66, -680), (-66, -680)]); pinta(ctx, MOL_S, 5)
     # camiseta por baixo (aparece no meio do casaco aberto): branca com o logo de divisas
@@ -172,7 +182,7 @@ def corpo(ctx, x0, pose='contrapposto'):
         y = -612 + k * 28; ctx.move_to(-34, y); ctx.line_to(0, y + 22); ctx.line_to(34, y); ctx.stroke()
     # casaco ABERTO: dois painéis, ombro caído suave, cintura mais fina
     for lado in (-1, 1):
-        pts = [(lado * 46, -706), (lado * 100, -700), (lado * 126, -676), (lado * 128, -610), (lado * 116, -470), (lado * 116, -402),
+        pts = [(lado * 46, -706), (lado * 100, -702), (lado * 136, -686), (lado * 152, -650), (lado * 150, -604), (lado * 120, -470), (lado * 116, -402),
                (lado * 62, -396), (lado * 54, -470), (lado * 50, -600)]
         suave(ctx, pts if lado < 0 else pts); pinta(ctx, MOL, 6, MOL_S)
         # barra canelada do casaco
@@ -185,22 +195,13 @@ def corpo(ctx, x0, pose='contrapposto'):
         # cordão do capuz
         ctx.set_source_rgb(*BRANCO); ctx.set_line_width(5); ctx.move_to(lado * 40, -700); ctx.curve_to(lado * 40, -680, lado * 44, -650, lado * 46, -630); ctx.stroke()
         ctx.set_source_rgb(*CINZA); ctx.rectangle(lado * 46 - 4, -630, 8, 14); ctx.fill()
-    membro_curvo(ctx, (oe[0] + 6, oe[1] + 14), (-158, -600), (-162, -520), 33, 29, MOL, MOL_S)
-    membro_curvo(ctx, (-162, -520), (-164, -450), (-160, -392), 29, 25, MOL, MOL_S)
-    mao_luva(ctx, (-158, -382), math.pi / 2 + 0.06, 'relaxada', -1)
+    if cp:  # antebraço e mão que explicam ficam NA FRENTE do casaco
+        membro_curvo(ctx, cot, ((cot[0] + pul[0]) / 2 + 8, (cot[1] + pul[1]) / 2 + 6), pul, 29, 25, MOL, MOL_S)
+        mao_luva(ctx, (pul[0] - 8, pul[1] - 10), math.atan2(pul[1] - cot[1], pul[0] - cot[0]) - 0.35, 'aberta', 1)
     # pescoço + cabeça (cabeça levemente inclinada para o lado do braço que fala)
     ctx.new_path(); ctx.rectangle(-22, -716, 44, 36); pinta(ctx, PELE, 5, PELE_S)
     cabeca(ctx, 0, -800 - 4, 'feliz' if cp else 'neutro', math.radians(-4 if cp else 0))
     # braço da frente (direito da tela): explicando, mão aberta na altura do peito, cotovelo suave para baixo e para fora
-    if cp:
-        om, cot, pul = (od[0] - 6, od[1] + 14), (176, -520), (122, -604)
-        membro_curvo(ctx, om, ((om[0] + cot[0]) / 2 + 12, (om[1] + cot[1]) / 2), cot, 33, 29, MOL, MOL_S)
-        membro_curvo(ctx, cot, ((cot[0] + pul[0]) / 2 + 8, (cot[1] + pul[1]) / 2 + 6), pul, 29, 25, MOL, MOL_S)
-        mao_luva(ctx, (pul[0] - 8, pul[1] - 10), math.atan2(pul[1] - cot[1], pul[0] - cot[0]) - 0.35, 'aberta', 1)
-    else:
-        membro_curvo(ctx, (od[0] - 6, od[1] + 14), (158, -600), (162, -520), 33, 29, MOL, MOL_S)
-        membro_curvo(ctx, (162, -520), (164, -450), (160, -392), 29, 25, MOL, MOL_S)
-        mao_luva(ctx, (158, -382), math.pi / 2 - 0.06, 'relaxada', 1)
     ctx.restore()
     ctx.restore()
 
