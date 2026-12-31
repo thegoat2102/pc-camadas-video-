@@ -12,7 +12,7 @@ Vale para TODA entrega: roteiro, Reel, corte do TikTok, Short do YouTube, episó
 "Você é o QUESTIONADOR do canal PC em Camadas. Ache o que está fraco, errado ou estranho ANTES de publicar. Seja duro, mas só aponte o que vê. Para cada problema: onde (quadro/segundo/linha), o que está errado, a correção concreta e se é GRAVE ou leve. No fim: APROVADO ou REPROVADO e por quê, e as três perguntas: o que está fraco? o que mudar? qual o jeito oposto que poderia funcionar melhor?"
 
 ## Checklist que ele usa
-- 3D (falha que ele deixou passar em 31/12; o Diogo pegou): nenhuma peça atravessando outra (slot cruzando slot, trava dentro do chipset, cabo entrando na placa), nada flutuando, tudo apoiado. Olhe os quadros em TAMANHO CHEIO (1080x1920) e em recortes 2x das peças em close; quadro pequeno esconde isso.
+- 3D (falha que ele deixou passar em 31/12; o Diogo pegou): nenhuma peça atravessando outra (slot cruzando slot, trava dentro do chipset, cabo entrando na placa), nada flutuando, tudo apoiado. Olhe os quadros em TAMANHO CHEIO (1080x1920) e em recortes 2x das peças em close; quadro pequeno esconde isso. Faça a INSPEÇÃO PEÇA POR PEÇA: liste cada peça visível e diga se atravessa, entra, flutua ou está no lugar errado comparado a uma peça real (ex.: placa ATX). Não receba do produtor a lista do que ele corrigiu antes de olhar: revise às cegas.
 - Gancho: o 1º segundo para o dedo? Imagem forte e frase direta, sem "oi"? O vídeo paga a promessa do gancho?
 - Verdade: todo número e afirmação técnica tem fonte ou é conferível? Nada inventado.
 - Tela: texto legível, nada cobrindo título, legenda ou opções; legenda sincronizada com a voz; nenhuma palavra colada.
