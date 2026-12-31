@@ -447,3 +447,30 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - data e horário: qui 31/12/2026, 08:30
 - entra no episódio das 19h: sim
 - status: pronto
+
+## Item 78: TikTok — CIDADE DE 40°? CAPRICHA NO AR
+- plataforma: TikTok
+- arquivo: videos/78-cidade-de-40-graus-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/78-cidade-de-40-graus-tiktok.mp4
+- formato: respondendo_comentario (vertical 1080x1920, 30 fps, ~46 s)
+- legenda: Quantos graus faz aí hoje? Comenta só o número 🔥 Calor no quarto vira calor nas peças. Procura PC em Camadas no YouTube pro vídeo completo. #airflow #calor #pcgamer #pcemcamadas
+- gancho: Pra mim, cidade de 40 graus pede airflow caprichado. (veredito, Fórmula 5)
+- comentário para fixar: Quantos graus faz aí hoje? Comenta só o número.
+- teste: pausa (o vídeo congela no começo da pergunta final e o personagem pede para seguir)
+- data e horário: qui 31/12/2026, 12:30
+- rótulo de IA: sim
+- status: pronto
+
+## Item 118 (corte do item 78): CIDADE DE 40°? (fácil)
+- plataforma: YouTube Shorts
+- arquivo: videos/78-cidade-de-40-graus-youtube.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/78-cidade-de-40-graus-youtube.mp4
+- formato: respondendo_comentario (vertical 1080x1920, 30 fps, ~47 s)
+- título: Cidade de 40°? Seu PC já nasce quente 🔥 #shorts
+- descrição: Cidade de 40 graus esquenta o PC? Influencia, sim: o cooler só esfria até perto da temperatura do ar que entra, então quarto mais quente é peça mais quente. Checklist: 1. teste da folha na grade da frente (grudou = puxa, voou = fan virada); 2. frente e baixo puxam, trás e topo sopram; 3. gabinete longe da parede. Manda pra quem mora no calor. Quantos graus faz aí hoje? Comenta só o número. Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #airflow #calor #pcgamer #shorts
+- gancho: Mora numa cidade de 40 graus? Seu PC já acorda suado. (respondendo comentário + dano físico)
+- nível: FÁCIL
+- teste: pausa (o vídeo congela no começo da pergunta final e o personagem pede inscrição)
+- data e horário: qui 31/12/2026, 14:30
+- entra no episódio das 19h: não (o episódio de 31/12 usa os Shorts 111 a 114 + 116, ROTINA 30/12 à noite)
+- status: pronto
