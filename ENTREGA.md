@@ -407,3 +407,16 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - data e horário: qui 31/12/2026, 11:30
 - entra no episódio das 19h: sim
 - status: pronto
+
+## Item 114: NOVA OU USADA? (médio)
+- plataforma: YouTube Shorts
+- arquivo: videos/114-placa-nova-ou-usada.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/114-placa-nova-ou-usada.mp4
+- formato: comparacao_binaria (vertical 1080x1920, 30 fps, ~45 s)
+- título: Placa de vídeo: 1 NOVA fraca ou 1 USADA monstra? #shorts
+- descrição: Mesmo dinheiro, dois caminhos: placa de vídeo nova de entrada, com garantia, ou antiga topo de linha usada. Antes de decidir, confere 4 coisas: garantia, quantos GB de VRAM, consumo que sua fonte aguenta e estado da usada. Manda pra quem tá montando PC agora. Quantos GB de VRAM tem a sua? Comenta só o número. Fontes: ficha técnica do fabricante de cada modelo (o vídeo não cita modelo nem número). Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #placadevideo #pcgamer #hardware #montagemdepc #shorts
+- gancho: Nova fraquinha ou usada monstra: qual você compra? (escolha_de_compra_binaria)
+- nível: MÉDIO
+- data e horário: qui 31/12/2026, 17:30
+- entra no episódio das 19h: sim
+- status: pronto
