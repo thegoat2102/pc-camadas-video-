@@ -429,7 +429,7 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - legenda: O parafuso mais perigoso do seu PC tá embaixo da placa-mãe 🔥 O espaçador que sobra onde a placa não tem furo encosta nas trilhas de baixo e pode dar curto. Checklist: conta os furos da placa, um espaçador por furo, tira o que sobrar, placa assenta sem forçar. Quantos PCs você já montou? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #montagempc #placamae #pcgamer #pcemcamadas
 - gancho: O parafuso mais perigoso do seu PC tá embaixo da placa-mãe. (veredito, Fórmula 5)
 - comentário para fixar: Quantos PCs você já montou? Comenta só o número.
-- teste: avatar
+- teste: avatar (personagem NARRANDO, boca e braço com a voz; arquivo refeito 31/12 10:30, mesmo link)
 - data e horário: qui 31/12/2026, 08:30
 - rótulo de IA: sim
 - status: pronto
@@ -443,7 +443,7 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - descrição: 1 parafuso a mais embaixo da placa-mãe pode dar curto. O espaçador (parafusinho dourado que segura a placa longe da chapa do gabinete) que sobra onde a placa não tem furo encosta nas trilhas de baixo. Checklist: 1. conta os furos da placa-mãe; 2. um espaçador embaixo de cada furo, nenhum a mais; 3. sobrou espaçador sem furo? tira antes de colocar a placa; 4. a placa assenta sem forçar. Manda pra quem vai montar PC. Quantos PCs você já montou? Comenta só o número. Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #montagempc #placamae #pcgamer #shorts
 - gancho: Esse parafusinho intrometido embaixo da placa-mãe pode dar curto. (vilão + dano)
 - nível: FÁCIL
-- teste: avatar
+- teste: avatar (personagem NARRANDO, boca e braço com a voz; arquivo refeito 31/12 10:30, mesmo link)
 - data e horário: qui 31/12/2026, 08:30
 - entra no episódio das 19h: sim
 - status: pronto

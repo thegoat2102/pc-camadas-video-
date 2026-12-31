@@ -5,7 +5,8 @@ Uso:
   python3 tools/personagem.py ENTRADA.mp4 SAIDA.mp4 [--avatar] [--pausa SEGUNDOS] [--plataforma instagram|tiktok|youtube]
                               [--skill CAMINHO_DA_SKILL_videos-animados]
 
---avatar   o personagem fica no canto de baixo à direita, trocando de pose a cada ~4 s.
+--avatar   o personagem NARRA num cartão no canto de baixo à direita: boca sincronizada com a voz, braço e corpo
+           mexendo, pose trocando nas pausas da fala (tools/avatar_fala.py).
 --pausa T  em T segundos o vídeo congela, o personagem aparece grande e pede para seguir/inscrever (fala curta),
            e o vídeo volta do mesmo ponto. Use T logo depois da primeira revelação e antes da resposta final.
 As poses ficam em assets/personagem/*.png (personagem aprovado pelo Diogo em 30/12/2026).
@@ -42,20 +43,8 @@ def pose(nome, altura):
 
 
 def avatar(src, out, tmp):
-    """Overlay das poses no canto, trocando a cada 4 s, com um leve balanço."""
-    D = dur(src); n = max(1, int(D // 4) + 1)
-    ins, chain, last = [], [], '0:v'
-    for k in range(n):
-        nome = 'comemorando' if k == n - 1 else CICLO[k % len(CICLO)]
-        p = os.path.join(tmp, f'av_{nome}.png')
-        if not os.path.exists(p):
-            pose(nome, 460).save(p)
-        ins += ['-i', p]
-        a, b = k * 4, min(D, (k + 1) * 4)
-        chain.append(f"[{last}][{k + 1}:v]overlay=x=W-w-24:y=1180+8*sin(t*3):enable='between(t,{a},{b})'[o{k}]")
-        last = f'o{k}'
-    run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', src] + ins +
-        ['-filter_complex', ';'.join(chain), '-map', f'[{last}]', '-map', '0:a?'] + ENC + [out])
+    """Personagem NARRANDO no cartão do canto: boca com a voz, braço e corpo mexendo (tools/avatar_fala.py)."""
+    run(['python3', os.path.join(AQUI, 'avatar_fala.py'), src, out, '--card'])
 
 
 def pausa(base, original, T, out, plataforma, skill, tmp):

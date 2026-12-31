@@ -597,3 +597,6 @@ Arquivo: ALGORITMO.md. A tarefa de métricas das 18:47 de toda sexta faz a "Revi
 - Episódio: a capa segue o modelo do banco (GANCHOS 31/12 e): acusação curta + peça/vilão grande + número de perda em vermelho. Título com conflito,
   não só "qual o seu nível". Número da capa só se for verdadeiro e estiver no episódio.
 - ENTREGA.md: blocos já postados ficam "postado" assim que o Orion informar (91, 32, 31 e 110 atualizados em 31/12), para não haver risco de duplicado.
+
+## Personagem narrando (Diogo, 31/12 09:45)
+O personagem não é enfeite: ele NARRA. `--avatar` agora chama tools/avatar_fala.py: cartão no canto de baixo à direita (460x600, borda amarela), personagem do joelho pra cima, boca abrindo e fechando com o volume da voz em cada quadro, braço do "apontando" e do "comemorando" mexendo, corpo balançando, pose trocando nas pausas da fala e "comemorando" nos últimos 2,5 s. Sem IA de imagem e sem custo. Vale para os testes de 31/12 que ainda vão sair (item 68 avatar+pausa).
