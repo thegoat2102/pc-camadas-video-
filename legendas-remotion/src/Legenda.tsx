@@ -40,7 +40,7 @@ export const Legenda: React.FC<Props> = ({ video, props }) => {
             const on = t >= w.a - 0.03 && t < Math.min(w.b + 0.05, nx ? nx.a - 0.03 : 1e9);
             return <span key={i} style={{ fontFamily: "InterB", fontSize: 84, lineHeight: 1.1, textTransform: "uppercase",
               color: w.kw || on ? YEL : "#FFFFFF", WebkitTextStroke: `10px ${INK}`, paintOrder: "stroke fill",
-              textShadow: "0 6px 0 rgba(0,0,0,.35)", display: "inline-block", padding: "0 4px", transform: on ? "scale(1.1)" : "none" }}>{w.s}</span>;
+              textShadow: "0 6px 0 rgba(0,0,0,.35)", display: "inline-block", padding: "0 4px", transform: "none" }}>{w.s}</span>;
           })}
         </div>
       )}
