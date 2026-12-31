@@ -319,3 +319,10 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 - Título: `Esqueceu o SSD? Vai ter que desmontar o PC inteiro`
 - Legenda: Esqueceu o SSD? Vai ter que desmontar o PC inteiro 🔧 Com a placa-mãe ainda fora do gabinete: processador, SSD M.2 e memória (muitas vezes o cooler de ar também). Depois: gabinete, fonte e, por último, a placa de vídeo. Quantos PCs você já montou? Comenta o número! Procura PC em Camadas no YouTube pro vídeo completo. #montagemdepc #pcgamer #hardware #setup #pcemcamadas
 - Comentário para fixar: `Quantos PCs você já montou? Comenta só o número.`
+
+## 2026-12-31 08:30 — O PARAFUSO MAIS PERIGOSO DO SEU PC (item 90, 1 PARAFUSO A MAIS PODE QUEIMAR SUA PLACA-MÃE, teste: avatar)
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/90-parafuso-a-mais-placa-mae-tiktok.mp4
+- Título: `O parafuso mais perigoso do seu PC tá embaixo da placa-mãe`
+- Legenda: O parafuso mais perigoso do seu PC tá embaixo da placa-mãe 🔥 O espaçador que sobra onde a placa não tem furo encosta nas trilhas de baixo e pode dar curto. Checklist: conta os furos da placa, um espaçador por furo, tira o que sobrar, placa assenta sem forçar. Quantos PCs você já montou? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #montagempc #placamae #pcgamer #pcemcamadas
+- Comentário para fixar: `Quantos PCs você já montou? Comenta só o número.`
