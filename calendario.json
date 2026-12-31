@@ -3566,5 +3566,165 @@
   "gancho_tipo": "vilão + dano (encaixa perfeito e frita)",
   "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/68-cabo-mesma-marca-youtube.mp4",
   "nota": "Corte do YouTube feito pela produção dos Reels (ROTINA, Testes do personagem, teste 3). Não publicado pela produção: o Orion posta pelo ENTREGA.md. Chamada adaptada para depois das 19h: 'o nível ultra difícil tá no episódio de hoje, aqui no canal'. title.py não rodou nesta sessão."
+ },
+ {
+  "canal": "youtube",
+  "data": "2027-01-01",
+  "dia": "Sex",
+  "status": "pendente",
+  "n": 121,
+  "hora": "17:30",
+  "tema": "Película plástica esquecida na base do water cooler/cooler (o calor atravessa plástico antes do bloco)",
+  "titulo_tela": "ESFRIANDO PLÁSTICO?",
+  "falas": [
+   "Seu water cooler pode estar esfriando um plástico, não o processador.",
+   "Olha o seu aí: a base do bloco vem de fábrica com uma capinha de plástico de proteção. Ela é embalagem, não peça.",
+   "Se ela fica no meio, o calor tem que atravessar o plástico. A fan grita, o radiador sua a camisa... e o processador segue quente.",
+   "E na hora de remontar tem um detalhe que muita gente pula.",
+   "Desliga, tira da tomada e olha a base. Achou a película? Tira, remove a pasta velha, passa pasta nova e aperta em cruz, um pouco de cada canto.",
+   "Manda pra quem acabou de montar PC.",
+   "Quantos graus seu processador bate jogando? Comenta só o número.",
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
+  ],
+  "legenda": "Montou water cooler (ou cooler de ar) novo e o processador ficou quente demais? Confere a base: muito bloco vem com uma película plástica de proteção que tem que sair antes de montar. Com ela no meio, o calor atravessa plástico antes de chegar no bloco. Checklist: desliga e tira da tomada, remove o bloco, tira a película se ainda estiver lá, remove a pasta velha, pasta nova, aperta em cruz. Manda pra quem acabou de montar PC. Quantos graus seu processador bate jogando? Comenta só o número.\n\nFonte: manual/FAQ Corsair (ao reinstalar, remover a pasta pré-aplicada e aplicar nova camada). O vídeo não promete quantos graus cai.\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#watercooler #montagempc #pcgamer #hardware #shorts",
+  "legenda_tiktok": "",
+  "youtube_titulo": "Seu water cooler pode estar esfriando 1 PLÁSTICO #shorts",
+  "cenas": "Visual bancada, base modelo-short/, gabinete transparente. 0-2s pullback: bloco do water cooler sobre o processador, termômetro subindo em vermelho (sem número), película plástica brilhando entre os dois (vilão, rótulo PLÁSTICO); texto grande ESFRIANDO PLÁSTICO? 2-9s câmera mergulha entre processador e bloco e revela a película; texto É EMBALAGEM. 9-17s ondas de calor batendo na película e voltando, fans girando à toa, radiador 'suando'; texto CALOR BARRADO. 17-20s loop aberto: bloco levantando devagar, congela antes de mostrar a base (mask reveal parcial); texto DETALHE NA REMONTAGEM. 20-31s checklist em 3D, um item por vez: tomada fora, bloco removido, película saindo, pasta velha fora + pasta nova, parafusos em cruz (setas diagonais). 31-38s card: TIRA A PELÍCULA / PASTA NOVA / APERTA EM CRUZ / MANDA PRA QUEM ACABOU DE MONTAR; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: QUANTOS GRAUS? escrito grande, parado 1 s, volta ao termômetro subindo (loop). Nenhum número de graus na tela.",
+  "animacao_3d": "Bancada padrão, gabinete transparente, processador no soquete, bloco de water cooler genérico (sem marca) com mangueiras e radiador de 2 fans, película plástica translúcida com reflexo, termômetro 3D, ondas de calor laranja.",
+  "formato": "erro_conferivel",
+  "nivel": "FÁCIL",
+  "gancho": "Seu water cooler pode estar esfriando um plástico, não o processador.",
+  "gancho_tipo": "vergonha_de_montagem_conferivel",
+  "origem": "Orion 31/12 17:28 (roteiros YouTube 01/01/2027, slot 17:30), melhorado pelo Ultron",
+  "nota": "31/12 Ultron: fala enxugada para caber em ~35 s com o fecho padrão (o roteiro original dava ~41 s sem o fecho); piada leve ('o radiador sua a camisa'); 'quase todo mundo erra' virou 'muita gente pula' (sem base para 'quase todo mundo'); 'limpa a pasta' virou 'remove a pasta velha' (texto da Corsair); motivo de compartilhar falado; título com número (regra do title.py). Nível FÁCIL (o Orion não mandou nível). Fontes abertas em 31/12: a página da Corsair do Titan RX confirma 'retirar a pasta pré-aplicada e aplicar nova camada' ao reinstalar, mas só fala de película na placa traseira, não na base do bloco. Antes do áudio, a produção confere a película da base na outra página do Orion (https://www.corsair.com/es/ls/explorer/diy-builder/custom-cooling/icue-link-xc7-rgb-elite-water-block/) ou no manual do bloco; se não achar, troca a fonte por um manual que diga isso. O '+20 °C' do vídeo de referência não foi verificado e fica fora. Entra no episódio das 19h de 01/01 (slot 17:30)."
+ },
+ {
+  "canal": "youtube",
+  "data": "2027-01-01",
+  "dia": "Sex",
+  "status": "pendente",
+  "n": 122,
+  "hora": "20:30",
+  "tema": "Jogo rodando na placa integrada em vez da dedicada (preferência de gráficos por app no Windows 11)",
+  "titulo_tela": "PLACA ERRADA?",
+  "falas": [
+   "Você pagou a placa forte. Seu jogo pode estar usando a fraca.",
+   "Muito notebook e PC tem duas: a integrada, que mora dentro do processador, e a dedicada, a que você pagou pra jogar.",
+   "Quem escolhe é o Windows. E ele pode deixar o jogo na fraquinha, com a forte do lado de braços cruzados, recebendo sem trabalhar.",
+   "Mas dá pra mandar o jogo pra placa certa... olha onde fica.",
+   "Configurações, Sistema, Tela, Gráficos. Acha o jogo, Opções, Alto desempenho, e abre o jogo de novo. Se o FPS pular, era isso.",
+   "Manda pra quem tem placa forte e jogo travando.",
+   "Quantos FPS você pega no seu jogo principal? Comenta só o número.",
+   "E se inscreve. O nível ultra difícil tá no episódio de hoje, aqui no canal."
+  ],
+  "legenda": "PC ou notebook com duas placas de vídeo (a integrada, no processador, e a dedicada) pode deixar o jogo na fraca. Confere no Windows 11: Configurações > Sistema > Tela > Gráficos, acha o jogo, Opções, marca Alto desempenho e abre o jogo de novo. Só vale se o seu tiver mais de uma placa. Manda pra quem tem placa forte e jogo travando. Quantos FPS você pega no seu jogo principal? Comenta só o número.\n\nFonte: suporte da Microsoft (preferência de gráficos por app, para PCs com mais de uma GPU): https://support.microsoft.com/en-us/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#placadevideo #windows #pcgamer #dicasdepc #shorts",
+  "legenda_tiktok": "",
+  "youtube_titulo": "Jogo na placa de vídeo ERRADA? Confere em 1 minuto #shorts",
+  "cenas": "Visual bancada, base modelo-short/. 0-2s pullback: placa dedicada gigante dormindo (Zzz), jogo travando numa plaquinha dentro do processador (vilão em vermelho, rótulo INTEGRADA); texto grande PLACA ERRADA? 2-9s as duas lado a lado num ringue 3D, selos INTEGRADA e DEDICADA. 9-15s Windows como porteiro mandando o jogo pra plaquinha; dedicada de braços cruzados; texto WINDOWS ESCOLHEU. 15-18s loop aberto: janela de Configurações abrindo, congela antes da opção (mask reveal). 18-29s caminho copiável na tela, um passo por vez: CONFIGURAÇÕES > SISTEMA > TELA > GRÁFICOS > OPÇÕES > ALTO DESEMPENHO; jogo reabrindo liso na dedicada; letra pequena: vale se o PC tiver 2 placas. 29-36s card: 2 PLACAS? / GRÁFICOS > ALTO DESEMPENHO / REABRE O JOGO / MANDA PRA QUEM TEM PLACA FORTE; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: QUANTOS FPS? escrito grande, parado 1 s, volta à placa dormindo (loop). Nenhum número de FPS na tela.",
+  "animacao_3d": "Bancada padrão, processador com corte mostrando a plaquinha integrada, placa de vídeo genérica de 3 fans (sem marca), ringue low-poly, porteiro low-poly com o logo de janela genérico (sem marca da Microsoft), tela de configurações estilizada.",
+  "formato": "comparacao_binaria",
+  "nivel": "MÉDIO",
+  "gancho": "Você pagou a placa forte. Seu jogo pode estar usando a fraca.",
+  "gancho_tipo": "placa_errada_escolha_windows",
+  "origem": "Orion 31/12 17:28 (roteiros YouTube 01/01/2027, slot 20:30), melhorado pelo Ultron",
+  "nota": "31/12 Ultron: fonte da Microsoft aberta e conferida em 31/12 (caminho Configurações > Sistema > Tela > Gráficos > Opções personalizadas para apps > Opções; preferências 'Deixar o Windows decidir', 'Economia de energia', 'Alto desempenho'; vale se o PC tiver mais de uma GPU). Por isso a fala ganhou 'Opções' e saiu 'quatro cliques' (são mais de quatro). 'Muito PC' virou 'muito notebook e PC' (é mais comum em notebook). Fala enxugada: a causa (Windows escolhe) aparece até ~12 s e o caminho começa por volta dos 18 s; ~36 s com o fecho. Piada leve ('recebendo sem trabalhar'). Os 38 x 240 FPS do vídeo de referência não foram verificados e ficam fora. Não entra no episódio (slot 20:30). Fecho adaptado para depois das 19h (como o item 120): 'tá no episódio de hoje'."
+ },
+ {
+  "canal": "youtube",
+  "data": "2027-01-01",
+  "dia": "Sex",
+  "status": "pendente",
+  "n": 123,
+  "hora": "19:00",
+  "tema": "ULTRA DIFÍCIL do episódio de 01/01: filas do NVMe, USB-C 240 W com 5 A, canal de 320 MHz do Wi-Fi 7",
+  "titulo_tela": "NÍVEL ULTRA DIFÍCIL",
+  "falas": [],
+  "perguntas": [
+   {
+    "tela": [
+     "SSD NVMe: QUANTAS FILAS",
+     "DE COMANDO ELE ACEITA?"
+    ],
+    "opcoes": [
+     "1 FILA DE 32",
+     "64 FILAS",
+     "ATÉ 65.535"
+    ],
+    "certa": 2,
+    "pergunta_falada": "um SSD NVMe aceita quantas filas de comando ao mesmo tempo?",
+    "opcoes_faladas": [
+     "uma fila de trinta e dois",
+     "sessenta e quatro filas",
+     "até sessenta e cinco mil"
+    ],
+    "resposta_falada": "É a C: a especificação permite até sessenta e cinco mil quinhentas e trinta e cinco filas, cada uma com até sessenta e quatro mil comandos pendentes. Nenhum SSD de casa usa tudo isso: o truque é cada núcleo do processador ter a sua fila, sem disputar uma só.",
+    "visual": {
+     "tipo": "peca",
+     "peca": "ssd",
+     "rotulo": "NVMe"
+    },
+    "fonte": "https://nvmexpress.org/wp-content/uploads/NVM-Express-1_3c-2018.05.24-Ratified.pdf"
+   },
+   {
+    "tela": [
+     "USB-C: 240 W SEM PASSAR",
+     "DE 5 A. QUAL A TENSÃO?"
+    ],
+    "opcoes": [
+     "48 V",
+     "20 V",
+     "120 V"
+    ],
+    "certa": 0,
+    "pergunta_falada": "um cabo USB-C entrega duzentos e quarenta watts sem passar de cinco ampères. Com qual tensão?",
+    "opcoes_faladas": [
+     "quarenta e oito volts",
+     "vinte volts",
+     "cento e vinte volts"
+    ],
+    "resposta_falada": "É a A: quarenta e oito volts vezes cinco ampères dá duzentos e quarenta watts. O USB Power Delivery três ponto um criou as tensões de vinte e oito, trinta e seis e quarenta e oito volts; antes o teto era vinte volts e cem watts. E o cabo também tem regra própria pra duzentos e quarenta watts.",
+    "visual": {
+     "tipo": "peca",
+     "peca": "fonte",
+     "rotulo": "USB-C"
+    },
+    "fonte": "https://www.usb.org/sites/default/files/2021-05/USB%20PG%20USB%20PD%203.1%20DevUpdate%20Announcement_FINAL.pdf"
+   },
+   {
+    "tela": [
+     "WI-FI 7: O CANAL DE 320 MHz",
+     "FICA EM QUAL BANDA?"
+    ],
+    "opcoes": [
+     "2,4 GHz",
+     "6 GHz",
+     "5 GHz"
+    ],
+    "certa": 1,
+    "pergunta_falada": "o roteador Wi-Fi 7 promete canal de trezentos e vinte megahertz. Em qual banda ele fica?",
+    "opcoes_faladas": [
+     "dois vírgula quatro",
+     "seis gigahertz",
+     "cinco gigahertz"
+    ],
+    "resposta_falada": "É a B: na banda de seis gigahertz, segundo a Wi-Fi Alliance, com o dobro de vazão do Wi-Fi 6. E o MLO deixa o aparelho dividir o tráfego entre mais de um link ao mesmo tempo: mais vazão e mais estabilidade.",
+    "visual": {
+     "tipo": "peca",
+     "peca": "placa",
+     "rotulo": "WI-FI 7"
+    },
+    "fonte": "https://www.wi-fi.org/wi-fi-macphy"
+   }
+  ],
+  "legenda": "",
+  "youtube_titulo": "",
+  "cenas": "Só para a tarefa do episódio (modelo-quiz, visual bancada, título/selo NÍVEL ULTRA DIFÍCIL). NUNCA vira Short.",
+  "animacao_3d": "modelo-quiz, visual bancada: SSD M.2 com filas de comandos saindo de cada núcleo, cabo USB-C com medidor de volts/ampères, roteador com 3 faixas de banda.",
+  "formato": "ultra_episodio",
+  "nivel": "ULTRA DIFÍCIL",
+  "gancho": "Agora o nível ultra difícil, que só existe aqui no episódio.",
+  "gancho_tipo": "desafio",
+  "origem": "Orion 31/12 17:28 (3 perguntas ultra com fonte oficial e link, episódio das 19:00 de 01/01/2027)",
+  "nota": "31/12 Ultron: viraram quiz de 3 opções, respostas C, A, B; rótulos até 9 caracteres; opções faladas até 4 palavras. Fontes abertas e conferidas em 31/12: NVMe 1.3c seção 1.4 ('up to 65,535 I/O Queues with up to 64K outstanding commands per I/O Queue'); USB-IF, anúncio do PD 3.1 de 2021 ('up to 240W', '28V, 36V and 48V', Type-C 2.1 define os requisitos do cabo de 240 W); Wi-Fi Alliance ('320 MHz channels available in the 6 GHz band provide twice the throughput of Wi-Fi 6'; MLO com balanceamento entre links). Ajustes: a página da Wi-Fi Alliance não diz 'só' em 6 GHz nem 'o dobro da largura', então a fala diz 'na banda de 6 GHz' e 'o dobro de vazão'; 'cabo certificado e marcado' virou 'o cabo também tem regra própria pra 240 W' (o anúncio só diz que a especificação do cabo define os requisitos). 1 fila de 32 = NCQ do SATA/AHCI (distrator). QUIZ_BANCO tem USB 3.2 e NVMe x SATA, mas não estas perguntas."
  }
 ]

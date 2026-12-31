@@ -640,3 +640,14 @@ Teste aprovado: testes/teste-por-dentro-placa-mae.mp4 (projeto em testes/placa-m
 - Deslocamento: ele ANDA entre peças vizinhas e ESTALA O DEDO e se teletransporta para pular longe (ex.: da RAM para a placa de vídeo). No máximo 2 teleportes por vídeo, contando o da entrada. Nunca teleporta durante a frase da resposta. Ele só muda de tamanho pelo teleporte.
 - Ser cósmico (ideia do Diogo, o Questionador disse "vale testar"): só um brilho no contorno; entrar no monitor só em vídeo de software (FPS, BIOS, configuração).
 - Ainda NÃO está na produção automática: as tarefas usam tools/personagem_cena.py (60 quadros). Muda só quando o Diogo mandar pôr na produção.
+
+## Ajustes de 31/12 à noite (e-mails do Orion: roteiros do YouTube de sex 01/01 e cobrança do Diogo sobre o avatar)
+- YouTube sex 01/01/2027: 111 (08:30), 113 (11:30), 115 (14:30), 121 (17:30, erro_conferivel FÁCIL: película plástica na base do water cooler) e
+  122 (20:30, comparacao_binaria MÉDIO: jogo na placa integrada). Episódio das 19:00 = 111, 113, 115, 121 + item 123 (ultra_episodio: filas do NVMe,
+  USB-C 240 W com 5 A, canal de 320 MHz do Wi-Fi 7). Nenhum slot fica para quiz novo. Fontes do 122 e do 123 abertas e conferidas em 31/12; no 121,
+  a produção confere a película da base na página do XC7 ou no manual antes do áudio (nota do item).
+- Personagem (Diogo via Orion, 31/12 13:56): ele não gostou do andar, da boca sem relação com a narração e dos gestos soltos. Direção para os PRÓXIMOS vídeos
+  com personagem: 1) personagem 2D; 2) escala que muda (gigante na tela para a pessoa pausar, pequenininho junto das peças); 3) gesto e boca sincronizados
+  com a fala e com o que a cena explica, nada de movimento solto. Combina com o estilo "por dentro do PC" aprovado às 18:31 (aponta a peça na hora da palavra;
+  a mudança de tamanho acontece no teleporte; boca sincronizada pela folha de bocas quando ele estiver grande). Os testes 78 e 68 já tinham saído antes
+  desta direção. Continua: nenhum vídeo novo usa o personagem na produção automática até o Diogo mandar.
