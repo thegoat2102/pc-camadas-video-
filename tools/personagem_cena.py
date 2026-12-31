@@ -47,30 +47,40 @@ def sequencia(keys, entre, laco=False):
         seq.append(keys[-1])
     return [Image.fromarray(np.clip(q, 0, 255).astype(np.uint8), 'RGBA') for q in seq]
 
-FALA_1 = ['apontar_esq', 'maos', 'contando', 'polegar', 'pensando']
-FALA_2 = ['apontar_dir', 'maos', 'acenar', 'contando', 'polegar']
+FALA_1 = ['apontar_dir', 'explicando', 'contando', 'joinha', 'explicando']
+FALA_2 = ['apontar_esq', 'explicando', 'joinha', 'contando', 'explicando']
 
 
 def main():
     src, out = sys.argv[1], sys.argv[2]; a = sys.argv[3:]
     alt = int(a[a.index('--altura') + 1]) if '--altura' in a else 300
     chao = int(a[a.index('--chao') + 1]) if '--chao' in a else 1680
-    meta = json.load(open(os.path.join(CENA, 'quadros.json')))
-    esc = alt / 420.0
-    Q = {}
-    for k, fs in meta.items():
-        Q[k] = []
-        for m in fs:
-            im = Image.open(os.path.join(CENA, m['arq'])).convert('RGBA')
-            im = im.resize((max(1, int(im.width * esc)), max(1, int(im.height * esc))), Image.LANCZOS)
-            Q[k].append((im, int(m['pe_x'] * esc)))
-    Q['andar'] = Q['andar'][:4]
-    # tudo no mesmo canvas, pés no mesmo ponto, e com quadros intermediários (30 quadros/s, sem "pulo")
-    CW, CH = int(alt * 1.25), int(alt * 1.12)
+    ANIM = os.path.join(AQUI, '..', 'assets', 'personagem', 'anim')
+    meta = json.load(open(os.path.join(ANIM, 'quadros.json')))
+    esc = alt / 330.0
     S = {}
-    for k, fr in Q.items():
-        keys = [canvas(im, fx, CW, CH) for im, fx in fr]
-        S[k] = sequencia(keys, 5, laco=True) if k == 'andar' else (sequencia(keys, 3) if len(keys) > 1 else [Image.fromarray(keys[0].astype(np.uint8), 'RGBA')])
+    CW, CH = int(alt * 1.0), int(alt * 1.06)
+    for k, m in meta.items():
+        keys = []
+        for q in range(1, m['n'] + 1):
+            im = Image.open(os.path.join(ANIM, k, f'{q:02d}.png')).convert('RGBA')
+            im = im.resize((max(1, int(im.width * esc)), max(1, int(im.height * esc))), Image.LANCZOS)
+            keys.append(canvas(im, m['pe_x'] * esc, CW, CH))
+        if k.startswith('andar') or k == 'parado':
+            S[k] = sequencia(keys, 1, laco=True)  # 30 desenhados -> 60 quadros, em ciclo
+        else:
+            # gesto: usa o maior trecho sem "pulo" de pose (IoU da silhueta >= 0,8) e toca indo e voltando
+            iou = [((a[..., 3] > 40) & (b[..., 3] > 40)).sum() / max(1, ((a[..., 3] > 40) | (b[..., 3] > 40)).sum()) for a, b in zip(keys, keys[1:])]
+            best, cur, ini = (0, 0), 0, 0
+            for q, v_ in enumerate(iou):
+                if v_ >= 0.8:
+                    cur += 1
+                    if cur > best[1] - best[0]:
+                        best = (ini, ini + cur)
+                else:
+                    cur = 0; ini = q + 1
+            ida = sequencia(keys[best[0]:best[1] + 1], 1)
+            S[k] = ida + ida[-2:0:-1]
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout)
     n = int(dur * FPS)
     o, v = volume(src, n)
@@ -79,20 +89,20 @@ def main():
     X1, X2 = 230, 840
     t_in = min(1.4, dur * 0.15)
     plano = [(0, t_in, 'andar', -alt * 0.4, X1, None)]
-    t = t_in; fim = max(t_in + 1.0, dur - 1.6)
+    t = t_in; fim = max(t_in + 1.0, dur - 2.0)
     meio = dur * 0.5 if dur > 9 else None
     i_g = 0; lado = 1
     while t < fim:
         if meio and lado == 1 and t >= meio:
             tw = 2.0; plano.append((t, t + tw, 'andar', X1, X2, None)); t += tw; lado = 2; i_g = 0; continue
         lista = FALA_1 if lado == 1 else FALA_2
-        d = min(2.4, fim - t)
+        d = min(2.0, fim - t)
         if meio and lado == 1 and t + d > meio:
             d = max(0.6, meio - t)
         x = X1 if lado == 1 else X2
         plano.append((t, t + d, 'gesto', x, x, lista[i_g % len(lista)])); t += d; i_g += 1
     xf = X1 if lado == 1 else X2
-    plano.append((fim, dur + 1, 'gesto', xf, xf, 'comemorar'))
+    plano.append((fim, dur + 1, 'gesto', xf, xf, 'comemorando'))
 
     sombra = Image.new('RGBA', (int(alt * 0.55), int(alt * 0.09)), (0, 0, 0, 0))
     ImageDraw.Draw(sombra).ellipse((0, 0, sombra.width - 1, sombra.height - 1), fill=(0, 0, 0, 95))
@@ -109,30 +119,22 @@ def main():
         k = int((tt - t0) * FPS)
         if acao == 'andar':
             u = min(1.0, (tt - t0) / max(t1 - t0, 1e-3))
-            x = x0 + (x1 - x0) * (u * u * (3 - 2 * u))
-            seq = S['andar']; im = seq[k % len(seq)]
-            dy = -int(alt * 0.012 * abs(math.sin(k * math.pi * 2 / (len(seq) / 2))))
+            x = x0 + (x1 - x0) * u
+            seq = S['andar_dir']; im = seq[k % len(seq)]; dy = 0
         else:
-            seq = S[g]; x = x0; ent = len(seq) - 1
-            if k <= ent:
-                j = k
-            else:  # segura o gesto; com voz, vai e volta suave entre os 2 últimos quadros-chave (fala com as mãos)
-                span = min(4, ent)
-                ph = (k - ent) / 9.0
-                amp = 1.0 if v[i] > 0.12 else 0.0
-                j = ent - int(round(span * amp * (0.5 - 0.5 * math.cos(ph * math.pi))))
-            im = seq[j]
-            dy = -int(3 * o[i]) + int(alt * 0.006 * math.sin(tt * 2.2))
+            seq = S[g]; x = x0
+            im = seq[k % len(seq)]; dy = 0
         fx = im.width / 2
         can = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0))
         can.alpha_composite(sombra, (int(x - sombra.width / 2), int(chao - sombra.height / 2)))
+        if k < 5:  # troca de movimento: corte seco com um leve "estica e encolhe" (sem fantasma)
+            q = 1 + 0.05 * math.cos(k * math.pi / 4) * (1 - k / 5)
+            im = im.resize((int(im.width / q), int(im.height * q)), Image.BICUBIC); fx = im.width / 2
         can.alpha_composite(im, (int(x - fx), int(chao - im.height + dy)))
         if s != ant_seg and ant is not None:
             congela = ant; ant_seg = s; kk = 0
         elif s != ant_seg:
             congela = None; ant_seg = s; kk = 0
-        if congela is not None and kk < 6:
-            can = Image.blend(congela, can, (kk + 1) / 7)
         kk += 1
         proc.stdin.write(can.tobytes()); ant = can
     proc.stdin.close()
