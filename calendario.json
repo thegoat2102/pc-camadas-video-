@@ -1946,7 +1946,7 @@
   "canal": "instagram_tiktok",
   "data": "2026-12-31",
   "dia": "Qui",
-  "hora": "12:30",
+  "hora": "17:30",
   "tema": "Cabo de fonte da mesma marca também pode queimar (teste da gaveta)",
   "titulo_tela": "MESMA MARCA. QUEIMA?",
   "falas": [
@@ -1982,14 +1982,15 @@
   "instagram": null,
   "youtube": null,
   "formato": "erro_conferivel",
-  "nota": "27/12: movido de 2026-12-30 08:30 para 2026-12-31 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 08:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 08:30 para 2026-12-31 12:30: longe do item 56 (os dois têm cabo de outra fonte). | 30/12 Ultron: motivo de compartilhar falado, na última linha do card e na legenda; pergunta escrita grande no último quadro (faltava)."
+  "nota": "27/12: movido de 2026-12-30 08:30 para 2026-12-31 08:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 08:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 08:30 para 2026-12-31 12:30: longe do item 56 (os dois têm cabo de outra fonte). | 30/12 Ultron: motivo de compartilhar falado, na última linha do card e na legenda; pergunta escrita grande no último quadro (faltava). | 31/12: teste do personagem (Diogo/Orion, 30/12 21:17). Teste 3: avatar + pausa, IG + TikTok + YouTube 20:30.",
+  "teste": "avatar+pausa"
  },
  {
   "n": 69,
   "canal": "instagram_tiktok",
   "data": "2027-01-01",
   "dia": "Sex",
-  "hora": "08:30",
+  "hora": "12:30",
   "tema": "Espaço atrás do gabinete: teste do punho (parede, ângulo novo)",
   "titulo_tela": "SEU PUNHO PASSA AQUI?",
   "falas": [
@@ -2230,7 +2231,7 @@
   "canal": "instagram_tiktok",
   "data": "2026-12-31",
   "dia": "Qui",
-  "hora": "08:30",
+  "hora": "12:30",
   "tema": "Respondendo comentário: cidade de 40 graus esquenta o PC? (temperatura ambiente)",
   "titulo_tela": "CIDADE DE 40°?",
   "falas": [
@@ -2266,7 +2267,8 @@
   "instagram": null,
   "youtube": null,
   "formato": "respondendo_comentario",
-  "nota": "27/12: movido de 2027-01-01 17:30 para 2026-12-31 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 12:30 para 2026-12-31 08:30: longe do item 73 (mesmo tema de comentário de airflow). | 30/12 Ultron: motivo de compartilhar falado, no card e na legenda. Tema de fan saturado (item 73: skip 39,8%, 0 follows): a abertura segue no calor/temperatura do quarto, não na fan; não abrir com fan."
+  "nota": "27/12: movido de 2027-01-01 17:30 para 2026-12-31 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2026-12-31 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 12:30 para 2026-12-31 08:30: longe do item 73 (mesmo tema de comentário de airflow). | 30/12 Ultron: motivo de compartilhar falado, no card e na legenda. Tema de fan saturado (item 73: skip 39,8%, 0 follows): a abertura segue no calor/temperatura do quarto, não na fan; não abrir com fan. | 31/12: teste do personagem (Diogo/Orion, 30/12 21:17). Teste 2: só pausa, IG + TikTok + YouTube 14:30.",
+  "teste": "pausa"
  },
  {
   "n": 79,
@@ -2511,7 +2513,7 @@
   "canal": "instagram_tiktok",
   "data": "2026-12-31",
   "dia": "Qui",
-  "hora": "17:30",
+  "hora": "08:30",
   "tema": "Espaçador a mais embaixo da placa-mãe pode dar curto (formato de 7 s)",
   "titulo_tela": "1 PARAFUSO A MAIS PODE QUEIMAR SUA PLACA-MÃE",
   "falas": [
@@ -2524,11 +2526,12 @@
   "animacao_3d": "Placa-mãe com o nível de detalhe do modelo (trilhas finas, componentes pequenos, furos de fixação com anel metálico), espaçadores dourados hexagonais com rosca, chapa do gabinete escura. Motion design de 27/12: pullback, parallax, split text do Remotion, mask reveal e glitch só na virada, efeito sonoro curto no recuo e na faísca.",
   "origem": "Orion 27/12 06:27 (pedido direto do Diogo: vídeo de 7 s com gancho de curiosidade, conteúdo na legenda, formato da referência @afonsomolina sem copiar). Roteiro escrito pelo Ultron em 27/12: tema do banco de pautas (nº 12, espaçador a mais = curto), erro físico com dano, ainda não publicado; não repete tema dos vizinhos (31/12 17:30 CPU por dentro, 01/01 17:30 temperatura ambiente). Fato: espaçador sem furo correspondente pode encostar no verso da placa e causar curto; 'pode' porque nem sempre encosta numa trilha. Sem número na fala nem na tela. Pergunta de contagem que a pessoa sabe sem abrir o PC, só na legenda. Não saiu no domingo 27/12 como o e-mail pedia: a rotina não publica fora do calendário nem no fim de semana; ficou na primeira vaga livre da frente.",
   "legenda_tiktok": "Um parafuso a mais pode queimar sua placa-mãe 🔥 O espaçador que sobra onde a placa não tem furo encosta nas trilhas de baixo e pode dar curto. Checklist: conta os furos da placa, um espaçador por furo, tira o que sobrar, placa assenta sem forçar. Quantos PCs você já montou? Comenta o número. Procura PC em Camadas no YouTube pro vídeo completo. #montagempc #placamae #pcgamer #pcemcamadas",
-  "nota": "TikTok: mesmo vídeo de 7 s (o formato não comporta gancho falado diferente); se sobrar cota, troque só o texto da tela do corte do TikTok pelo veredito 'O PARAFUSO MAIS PERIGOSO DO SEU PC'. | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-01 08:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2027-01-01 08:30 para 2026-12-31 17:30: formatos alternados; continua o teste de 7 s.",
+  "nota": "TikTok: mesmo vídeo de 7 s (o formato não comporta gancho falado diferente); se sobrar cota, troque só o texto da tela do corte do TikTok pelo veredito 'O PARAFUSO MAIS PERIGOSO DO SEU PC'. | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-01 08:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2027-01-01 08:30 para 2026-12-31 17:30: formatos alternados; continua o teste de 7 s. | 31/12: teste do personagem (Diogo/Orion, 30/12 21:17). Teste 1: só avatar, IG + TikTok + YouTube 08:30.",
   "status": "pendente",
   "instagram": null,
   "youtube": null,
-  "formato": "sete_segundos"
+  "formato": "sete_segundos",
+  "teste": "avatar"
  },
  {
   "n": 91,
@@ -2790,7 +2793,7 @@
   "canal": "instagram_tiktok",
   "data": "2027-01-01",
   "dia": "Sex",
-  "hora": "12:30",
+  "hora": "08:30",
   "tema": "SSD: como guarda 1 TB sem nada girar (curiosidade impossível)",
   "titulo_tela": "1 TB E NADA GIRANDO?",
   "falas": [
@@ -3158,8 +3161,8 @@
  },
  {
   "canal": "youtube",
-  "data": "2026-12-31",
-  "dia": "Qui",
+  "data": "2027-01-01",
+  "dia": "Sex",
   "status": "pendente",
   "n": 111,
   "hora": "08:30",
@@ -3185,7 +3188,7 @@
   "gancho": "Sua placa de vídeo nova trava por causa de um cabo que nem é dela.",
   "gancho_tipo": "vilao_escondido_montagem",
   "origem": "Orion 30/12 17:30 (roteiros YouTube 31/12, slot 08:30), melhorado pelo Ultron",
-  "nota": "30/12 Ultron: 'placa e GPU' virou 'placa-mãe e placa de vídeo' (placa era ambíguo); pergunta final reescrita ('quantas gerações tem o extensor' não fazia sentido: extensor tem uma geração); motivo de compartilhar falado; fecho padrão com inscrição e aviso do ultra. Fontes (AMD PA-270, ASUS FAQ 1041931) não puderam ser abertas na sessão do Ultron de 30/12 (fetch bloqueado): a produção confere antes do áudio; se a página não disser isso, o vídeo não sai com o número da geração como fato."
+  "nota": "30/12 Ultron: 'placa e GPU' virou 'placa-mãe e placa de vídeo' (placa era ambíguo); pergunta final reescrita ('quantas gerações tem o extensor' não fazia sentido: extensor tem uma geração); motivo de compartilhar falado; fecho padrão com inscrição e aviso do ultra. Fontes (AMD PA-270, ASUS FAQ 1041931) não puderam ser abertas na sessão do Ultron de 30/12 (fetch bloqueado): a produção confere antes do áudio; se a página não disser isso, o vídeo não sai com o número da geração como fato. | 30/12: movido para 2027-01-01 08:30; os horários dele em 31/12 ficaram com os testes do personagem."
  },
  {
   "canal": "youtube",
@@ -3220,11 +3223,11 @@
  },
  {
   "canal": "youtube",
-  "data": "2026-12-31",
-  "dia": "Qui",
+  "data": "2027-01-01",
+  "dia": "Sex",
   "status": "pendente",
   "n": 113,
-  "hora": "14:30",
+  "hora": "11:30",
   "tema": "Modo de Jogo do Windows: cria FPS? (mito ou verdade)",
   "titulo_tela": "FPS GRÁTIS?",
   "falas": [
@@ -3247,7 +3250,7 @@
   "gancho": "Um botão do Windows promete FPS grátis. Mito ou verdade?",
   "gancho_tipo": "promessa_gratis_desmascarada",
   "origem": "Orion 30/12 17:30 (roteiros YouTube 31/12, slot 14:30), melhorado pelo Ultron",
-  "nota": "30/12 Ultron: tirada a frase 'se nada tá pesando atrás, ligar ou desligar quase não muda nada' (conclusão sem fonte); 'dependendo do jogo e do PC' na fala (é o que a Microsoft diz); piada leve ('não veio na caixa'); motivo de compartilhar falado; fecho padrão. Mito ou verdade continua fora só do Instagram/TikTok; no YouTube vale (resposta binária + autodiagnóstico). Fonte não aberta na sessão de 30/12 (fetch bloqueado): a produção confere."
+  "nota": "30/12 Ultron: tirada a frase 'se nada tá pesando atrás, ligar ou desligar quase não muda nada' (conclusão sem fonte); 'dependendo do jogo e do PC' na fala (é o que a Microsoft diz); piada leve ('não veio na caixa'); motivo de compartilhar falado; fecho padrão. Mito ou verdade continua fora só do Instagram/TikTok; no YouTube vale (resposta binária + autodiagnóstico). Fonte não aberta na sessão de 30/12 (fetch bloqueado): a produção confere. | 30/12: movido para 2027-01-01 11:30; os horários dele em 31/12 ficaram com os testes do personagem."
  },
  {
   "canal": "youtube",
@@ -3282,11 +3285,11 @@
  },
  {
   "canal": "youtube",
-  "data": "2026-12-31",
-  "dia": "Qui",
+  "data": "2027-01-01",
+  "dia": "Sex",
   "status": "pendente",
   "n": 115,
-  "hora": "20:30",
+  "hora": "14:30",
   "tema": "Quiz difícil de contas: pixels do 1080p, tempo de quadro a 60 Hz e pixels do 1440p",
   "titulo_tela": "QUIZ DE PC: SEM CHUTE",
   "falas": [
@@ -3352,7 +3355,7 @@
   "gancho": "Quiz de PC: quantos pixels tem seu mil e oitenta p, sem chutar?",
   "gancho_tipo": "desafio_sem_chute",
   "origem": "Orion 30/12 17:30 (roteiros YouTube 31/12, slot 20:30; único quiz do dia), melhorado pelo Ultron",
-  "nota": "30/12 Ultron: contas conferidas (2.073.600; 16,67 ms; 3.686.400; +77,8%). Tirado 'é esse tempo que seu olho espera entre um quadro e outro' (impreciso: é quanto cada quadro fica na tela). Perguntas não repetem o QUIZ_BANCO.md (lá tem 144 Hz = vezes por segundo, outra pergunta); entram no banco quando for produzido. Fala dá ~45 s com as revelações; o produtor corta respiros se passar de 50 s, nunca a conta. Não entra no episódio (slot 20:30)."
+  "nota": "30/12 Ultron: contas conferidas (2.073.600; 16,67 ms; 3.686.400; +77,8%). Tirado 'é esse tempo que seu olho espera entre um quadro e outro' (impreciso: é quanto cada quadro fica na tela). Perguntas não repetem o QUIZ_BANCO.md (lá tem 144 Hz = vezes por segundo, outra pergunta); entram no banco quando for produzido. Fala dá ~45 s com as revelações; o produtor corta respiros se passar de 50 s, nunca a conta. Não entra no episódio (slot 20:30). | 30/12: movido para 2027-01-01 14:30; os horários dele em 31/12 ficaram com os testes do personagem."
  },
  {
   "canal": "youtube",

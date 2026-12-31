@@ -568,3 +568,19 @@ Ordem na equipe: Roteirista → Produtor → Legendista → Questionador → Dir
 - Item 116: as 3 perguntas ultra_episodio do episódio das 19:00 de 31/12 (PCIe 5.0 x8 x 4.0 x16, DSC 3:1, false sharing). Episódio = Shorts 111 a 114 + 116.
 - As fontes oficiais desses itens não puderam ser abertas na sessão do Ultron de 30/12 à noite (fetch bloqueado). A tarefa do YouTube e a do episódio
   conferem cada link antes do áudio; link que não abre ou não diz o que o roteiro diz: troca a fonte ou a pergunta (vale a regra do ultra de 29/12 23h).
+
+## Testes do personagem, qui 31/12 (Diogo, 30/12 21:17 e 21:21)
+Personagem aprovado: técnico jovem de moletom preto e branco com fone gamer. As poses estão em assets/personagem/ (apontando, surpreso, pensando, comemorando, placa, confiante). Ferramenta: `python3 tools/personagem.py ENTRADA.mp4 SAIDA.mp4 [--avatar] [--pausa T] --plataforma instagram|tiktok|youtube --skill <skill videos-animados>`. Ela vai depois do vídeo pronto (com legenda e áudio), uma vez para cada plataforma.
+
+São 3 testes, e cada um sai nas 3 plataformas:
+| Teste | Item (Reel) | Instagram | TikTok | YouTube Shorts |
+| --- | --- | --- | --- | --- |
+| 1. só avatar (`--avatar`) | 90 | 08:30 | corte próprio | 08:30 |
+| 2. só pausa (`--pausa T`) | 78 | 12:30 | corte próprio | 14:30 |
+| 3. avatar + pausa (`--avatar --pausa T`) | 68 | 17:30 | corte próprio | 20:30 |
+
+- A produção dos Reels (08:12, 12:12, 17:12) faz, para esses 3 itens, TRÊS cortes: Instagram, TikTok (gancho e chamada próprios) e YouTube (chamada do Shorts: "o nível ultra difícil só sai no episódio das sete da noite, aqui no canal"). Aplica a ferramenta em cada corte com a --plataforma certa. Salva também <n>-<slug>-youtube.mp4.
+- T da pausa = começo da penúltima fala (voices/L.json), nunca antes de 8 s. É depois da primeira revelação e antes da resposta final. A fala da pausa é curta (~2 s).
+- ENTREGA.md: bloco do TikTok e bloco do YouTube Shorts (horário da tabela) com a linha "- teste: avatar | pausa | avatar+pausa". No calendário, o item leva "teste" e um item "youtube" novo para o corte do YouTube (status "pronto", mesmo "teste").
+- A tarefa do YouTube das 05:12 NÃO produz nada para 08:30, 14:30 e 20:30 de 31/12: esses horários são dos testes. Ela faz só os roteiros 112 (11:30) e 114 (17:30). Os roteiros 111, 113 e 115 foram para sex 01/01.
+- Nenhum outro vídeo usa o personagem até o Diogo decidir pelo número.
