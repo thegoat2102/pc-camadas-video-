@@ -51,3 +51,6 @@
 - DDR5: 1 SUBCANAL, BURST 16. QUANTOS BYTES?  (resposta: 64 BYTES) (ultra, episódio) fonte: https://www.kingston.com/unitedkingdom/en/blog/pc-performance/ddr5-overview (2 subcanais de 32 bits, BL16; 32 x 16 = 512 bits = 64 bytes)
 - USB 3.2 GEN 2x2: COMO CHEGA A 20 Gb/s?  (resposta: 2 VIAS DE 10 Gb/s) (ultra, episódio) fonte: https://www.usb.org/usb-32-0
 - HDMI 2.1 (48 Gb/s): QUE SINALIZAÇÃO NOVA?  (resposta: FRL) (ultra, episódio) fonte: https://www.hdmi.org/blog/detail/118
+- PCIe 5.0 x8 OU PCIe 4.0 x16: QUEM TEM MAIS?  (resposta: EMPATAM, ~31,5 GB/s) (ultra, episódio) fonte: https://americas.kioxia.com/en-ca/business/resources/faq/pcie-4-faq.html (PCIe 4.0 = 16 GT/s por pista, 5.0 = 32 GT/s, codificação 128b/130b)
+- 4K 240 Hz, 24 BITS, DSC 3:1: QUANTO PASSA NO CABO?  (resposta: ~15,9 Gb/s) (ultra, episódio) fonte: https://vesa.org/vesa-display-compression-codecs/ (3840 x 2160 x 240 x 24 = 47,8 Gb/s só de pixels; DSC 3:1 = 8 bits por pixel)
+- 2 NÚCLEOS, 2 VARIÁVEIS DIFERENTES. POR QUE BRIGAM?  (resposta: MESMA LINHA DE CACHE, false sharing) (ultra, episódio) fonte: https://www.intel.com/content/www/us/en/docs/vtune-profiler/user-guide/2026-1/cpu-metrics-reference.html (linha de cache de 64 bytes)

@@ -474,3 +474,36 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - data e horário: qui 31/12/2026, 14:30
 - entra no episódio das 19h: não (o episódio de 31/12 usa os Shorts 111 a 114 + 116, ROTINA 30/12 à noite)
 - status: pronto
+
+## Item 119: EPISÓDIO DO DIA 31/12 (7 perguntas, com NÍVEL ULTRA DIFÍCIL)
+- plataforma: YouTube (vídeo longo, NÃO é Short; deitado 1920x1080, 30 fps, 6:54, 41 MB)
+- item: 119 (calendario.json, formato episodio; Shorts 117, 112, 118 e 114 + ultra difícil do item 116)
+- arquivo: videos/episodio-2026-12-31.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2026-12-31.mp4
+- capa (miniatura personalizada, 1280x720): https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2026-12-31-capa.jpg
+- título: 7 perguntas de PC: você erra a ÚLTIMA?
+- descrição (copiar tudo entre as linhas):
+-----
+7 perguntas de PC, do fácil ao ultra difícil: no fim você descobre se é iniciante, montador ou técnico.
+O nível ULTRA DIFÍCIL (PCIe 5.0 x8, DSC 3:1 em 4K 240 Hz e false sharing) só existe aqui no episódio, nunca sai em Short.
+
+00:00 Abertura
+00:10 Desafio 1: o parafuso que dá curto
+00:23 Por que é isso? Desafio 1
+00:52 Desafio 2: a caixinha que mexe na sua mira
+01:33 Por que é isso? Desafio 2
+01:59 Desafio 3: cidade de 40 graus esquenta o PC?
+02:46 Por que é isso? Desafio 3
+03:11 Desafio 4: placa nova ou usada?
+03:55 Por que é isso? Desafio 4
+04:22 Desafio 5: NÍVEL ULTRA DIFÍCIL (só no episódio)
+06:05 Por que é isso? Desafio 5
+06:39 Fechamento
+
+Comenta o seu nível: iniciante, montador ou técnico?
+
+#quizdepc #hardware #pcgamer #montagemdepc #pcemcamadas
+-----
+- gancho: Sete perguntas de PC, do fácil ao ultra difícil. (desafio)
+- data e horário: qui 31/12/2026, 19:00
+- status: pronto

@@ -3415,7 +3415,7 @@
   "canal": "youtube",
   "data": "2026-12-31",
   "dia": "Qui",
-  "status": "pendente",
+  "status": "usado no episódio",
   "n": 116,
   "hora": "19:00",
   "tema": "ULTRA DIFÍCIL do episódio de 31/12: PCIe 5.0 x8 x PCIe 4.0 x16, DSC 3:1 em 4K 240 Hz, false sharing",
@@ -3428,9 +3428,9 @@
      "PCIe 4.0 x16: QUEM TEM MAIS?"
     ],
     "opcoes": [
-     "EMPATAM (~31,5 GB/s)",
-     "5.0 x8 (O DOBRO)",
-     "4.0 x16 (O DOBRO)"
+     "EMPATAM",
+     "5.0 x8 GANHA",
+     "4.0 x16 GANHA"
     ],
     "certa": 0,
     "pergunta_falada": "uma placa PCIe cinco em x8 e outra PCIe quatro em x16: qual tem mais banda teórica num sentido só?",
@@ -3443,7 +3443,7 @@
     "visual": {
      "tipo": "peca",
      "peca": "placa",
-     "rotulo": "PCIe 5.0 x8"
+     "rotulo": "5.0 x8"
     },
     "fonte": "https://americas.kioxia.com/en-ca/business/resources/faq/pcie-4-faq.html"
    },
@@ -3460,9 +3460,9 @@
     "certa": 2,
     "pergunta_falada": "um monitor 4K a duzentos e quarenta hertz, cor de vinte e quatro bits, com DSC três pra um: só os pixels da imagem viram quantos gigabits por segundo no cabo?",
     "opcoes_faladas": [
-     "quarenta e sete vírgula oito",
+     "quase quarenta e oito",
      "vinte e quatro",
-     "quinze vírgula nove"
+     "quase dezesseis"
     ],
     "resposta_falada": "É a C: sem compressão, só os pixels dão uns quarenta e sete vírgula oito gigabits. O DSC baixa vinte e quatro bits pra oito por pixel, e a VESA chama isso de visualmente sem perda.",
     "visual": {
@@ -3493,7 +3493,7 @@
     "visual": {
      "tipo": "peca",
      "peca": "cpu",
-     "rotulo": "CACHE 64 B"
+     "rotulo": "2 NÚCLEOS"
     },
     "fonte": "https://www.intel.com/content/www/us/en/docs/vtune-profiler/user-guide/2026-1/cpu-metrics-reference.html"
    }
@@ -3507,7 +3507,7 @@
   "gancho": "Agora o nível ultra difícil, que só existe aqui no episódio.",
   "gancho_tipo": "desafio",
   "origem": "Orion 30/12 17:30 (3 perguntas ultra com fonte oficial e link, episódio das 19:00 de 31/12)",
-  "nota": "30/12 Ultron: viraram quiz de 3 opções; respostas espalhadas A, C, B. Conferido: 5.0 x8 e 4.0 x16 dão ~31,5 GB/s por sentido (128b/130b); 3840x2160x240x24 = 47,8 Gb/s só de pixels ativos (sem blanking, por isso 'só os pixels' na fala), /3 = 15,9 Gb/s; linha de cache de 64 bytes. Ultra 1 é parente do 'PCIe 4.0 x16 ~32 GB/s' do QUIZ_BANCO: a fala não apresenta esse número como novidade, a pergunta é a comparação. Links não puderam ser abertos na sessão do Ultron de 30/12 (fetch bloqueado): a tarefa do episódio confere; o link da Intel tem versão '2026-1' na URL e pode mudar; se não abrir, usar a página atual do CPU Metrics Reference do VTune ou trocar a pergunta. A tarefa do episódio pode trocar pergunta sem fonte."
+  "nota": "30/12 Ultron: viraram quiz de 3 opções; respostas espalhadas A, C, B. Conferido: 5.0 x8 e 4.0 x16 dão ~31,5 GB/s por sentido (128b/130b); 3840x2160x240x24 = 47,8 Gb/s só de pixels ativos (sem blanking, por isso 'só os pixels' na fala), /3 = 15,9 Gb/s; linha de cache de 64 bytes. Ultra 1 é parente do 'PCIe 4.0 x16 ~32 GB/s' do QUIZ_BANCO: a fala não apresenta esse número como novidade, a pergunta é a comparação. Links não puderam ser abertos na sessão do Ultron de 30/12 (fetch bloqueado): a tarefa do episódio confere; o link da Intel tem versão '2026-1' na URL e pode mudar; se não abrir, usar a página atual do CPU Metrics Reference do VTune ou trocar a pergunta. A tarefa do episódio pode trocar pergunta sem fonte. | 31/12 tarefa do episódio: usado no episódio de 31/12 (item 119). Ajustes: opções da 1ª sem o número (não entregam a resposta), opções faladas da 2ª com até 4 palavras, rótulos até 9 caracteres. Fontes não abertas nesta sessão (fetch bloqueado por permissão); contas refeitas: 16 GT/s x 16 x 128/130 / 8 = 31,5 GB/s = 32 GT/s x 8; 3840x2160x240x24 = 47,8 Gb/s, /3 = 15,9."
  },
  {
   "canal": "youtube",
@@ -3526,5 +3526,22 @@
   "gancho_tipo": "respondendo comentário + dano físico (calor)",
   "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/78-cidade-de-40-graus-youtube.mp4",
   "nota": "Corte do YouTube feito pela produção dos Reels (ROTINA, Testes do personagem). Não publicado pela produção: o Orion posta pelo ENTREGA.md. title.py não rodou nesta sessão."
+ },
+ {
+  "n": 119,
+  "canal": "youtube",
+  "data": "2026-12-31",
+  "dia": "Qui",
+  "hora": "19:00",
+  "formato": "episodio",
+  "titulo_tela": "EPISÓDIO DO DIA: 7 PERGUNTAS",
+  "youtube_titulo": "7 perguntas de PC: você erra a ÚLTIMA?",
+  "legenda": "7 perguntas de PC, do fácil ao ultra difícil: no fim você descobre se é iniciante, montador ou técnico.\nO nível ULTRA DIFÍCIL (PCIe 5.0 x8, DSC 3:1 em 4K 240 Hz e false sharing) só existe aqui no episódio, nunca sai em Short.\n\n00:00 Abertura\n00:10 Desafio 1: o parafuso que dá curto\n00:23 Por que é isso? Desafio 1\n00:52 Desafio 2: a caixinha que mexe na sua mira\n01:33 Por que é isso? Desafio 2\n01:59 Desafio 3: cidade de 40 graus esquenta o PC?\n02:46 Por que é isso? Desafio 3\n03:11 Desafio 4: placa nova ou usada?\n03:55 Por que é isso? Desafio 4\n04:22 Desafio 5: NÍVEL ULTRA DIFÍCIL (só no episódio)\n06:05 Por que é isso? Desafio 5\n06:39 Fechamento\n\nComenta o seu nível: iniciante, montador ou técnico?\n\n#quizdepc #hardware #pcgamer #montagemdepc #pcemcamadas",
+  "gancho": "Sete perguntas de PC, do fácil ao ultra difícil.",
+  "gancho_tipo": "desafio",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2026-12-31.mp4",
+  "capa": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2026-12-31-capa.jpg",
+  "status": "pronto",
+  "nota": "Episódio 31/12: Shorts 117 (08:30), 112 (11:30), 118 (14:30), 114 (17:30) + ultra (item 116, do Orion, ajustado). 7 perguntas, 6:54, 1920x1080, 41 MB. Os Shorts 111 e 113 foram para 01/01, por isso entram 117 e 118. Capa no modelo de 31/12 (acusação '0 DE 3? NO NÍVEL ULTRA' + vilão espaçador grande + número em vermelho), par com o título; capa refeita à mão porque a do tools/episodio.py repetia 'INICIANTE OU TÉCNICO?'. title.py não rodou (seção de 31/12: nenhum código de terceiros do youtube-agent-skill). Quadros olhados (abertura, desafio 1, por que é isso 1, ultra, fim, capa): sem corte, sem sobreposição, sem resposta revelada. Revisão Gemini pulada: tarefa do episódio não tem a chave. Questionador: fraco = fontes do ultra não abertas nesta sessão e episódio abaixo de 8 min (só 4 Shorts curtos, um de 13 s); mudança = opções sem número e contas refeitas; oposto = trocar as 3 perguntas por outras com fonte aberta na hora (impossível aqui, fetch bloqueado)."
  }
 ]
