@@ -23,6 +23,12 @@ Papel: entender o que Instagram, TikTok e YouTube estão premiando NO NOSSO perf
 4. Escrever abaixo: 3 hipóteses, 1 teste para a semana seguinte e o que sai da fila.
 5. Mandar o resumo ao Orion (só ao Orion).
 
+## Pesquisa de 30/12 (o que as plataformas dizem)
+- YouTube Shorts: não usa CTR. Conta "Viu x deslizou" (no Studio: "Ficou para assistir"), duração média, % assistida, curtidas e pesquisas depois do vídeo. A partir de 24/08/2026, a view conta assim que o vídeo começa. Episódio longo: CTR da capa e duração média.
+- Instagram: os sinais que Mosseri nomeou são tempo assistido, curtidas por alcance e envios por alcance (DM). Em out/2026 ele pôs o envio em primeiro. Originalidade conta. Ele avisou que vai premiar conteúdo humano e real em vez de conteúdo feito por IA. RISCO para nós: manter a dica útil e conferível, voz própria, nada de vídeo genérico.
+- TikTok: assistir até o fim e reassistir vêm primeiro, depois envios, salvamentos e curtidas. Seguidores e vídeos que estouraram antes não entram direto na conta.
+- O que fazer: (1) o 1º segundo decide no Short: imagem forte + frase direta, sem intro; (2) dar motivo para MANDAR a um amigo ("manda pro amigo que monta PC"); (3) final que emenda no começo, para reassistir; (4) medir "ficou para assistir" e envios, não só views.
+
 ## Diário
 | Data | Plataforma | Achado | Prova (números) | Teste seguinte |
 | --- | --- | --- | --- | --- |
