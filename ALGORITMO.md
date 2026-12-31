@@ -34,6 +34,16 @@ Papel: entender o que Instagram, TikTok e YouTube estão premiando NO NOSSO perf
 - Na revisão de sexta, aplicar aos NOSSOS vídeos por plataforma e aos concorrentes que o Orion mandar. Dos 5 primeiros: qual fórmula de título ou gancho usaram e qual traço eles têm em comum. Isso diz algo sobre o título, não prova por que o vídeo foi bem.
 - Teste a fazer: fim com UM pedido só, contra o fim atual com dois pedidos (comentar o número e se inscrever, mais o anúncio do ultra).
 
+## Ideia na fila: dupla "erra x conserta" (Diogo, 31/12 16:46)
+Um segundo personagem faz o erro comum de PC e o técnico entra, mostra o que está errado e como consertar.
+Parecer do Questionador: ESPERAR, depois TESTAR. Primeiro o personagem atual precisa ser aprovado em 2 vídeos seguidos.
+Regras para quando for testar:
+- O erro aparece no 1º segundo. O técnico entra até o segundo 3 com um bordão fixo (ex.: "Para tudo!").
+- Ordem: erro, porquê, conserto. Total de 20 a 35 s.
+- Visual e nome bem diferentes (ex.: "Zé Gambiarra"). Ele nunca é humilhado: aprende e acerta no fim.
+- No começo ele é simples (só as mãos, só a silhueta ou só a voz). 3 vídeos de teste contra a média.
+- Alternativa que dá para testar já: o próprio técnico faz o erro como se fosse "você" ("você faz isso, né?") e depois conserta.
+
 ## Diário
 | Data | Plataforma | Achado | Prova (números) | Teste seguinte |
 | --- | --- | --- | --- | --- |
