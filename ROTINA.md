@@ -600,3 +600,11 @@ Arquivo: ALGORITMO.md. A tarefa de métricas das 18:47 de toda sexta faz a "Revi
 
 ## Personagem narrando (Diogo, 31/12 09:45)
 O personagem não é enfeite: ele NARRA. `--avatar` agora chama tools/avatar_fala.py: cartão no canto de baixo à direita (460x600, borda amarela), personagem do joelho pra cima, boca abrindo e fechando com o volume da voz em cada quadro, braço do "apontando" e do "comemorando" mexendo, corpo balançando, pose trocando nas pausas da fala e "comemorando" nos últimos 2,5 s. Sem IA de imagem e sem custo. Vale para os testes de 31/12 que ainda vão sair (item 68 avatar+pausa).
+
+## Regras trazidas do pacote youtube-agent-skill (31/12, estudo pedido pelo Diogo)
+Só as regras. Nenhum código de terceiros instalado ou rodado.
+1. Gancho: para cada item, escrever 5 ganchos diferentes (tipos do GANCHOS.md). Dar nota de 0 a 2 em 5 critérios: lacuna de curiosidade, coisa concreta (número, peça, erro), no máximo 8 palavras na tela, combina com a imagem do 1º segundo e o vídeo paga a promessa. Usar o de maior nota e registrar os 2 melhores em GANCHOS.md.
+2. Estrutura: gancho (0-2 s), virada (dizer em 1 frase o que o vídeo vai fazer e começar, sem "oi" e sem pedir inscrição no começo), corpo com 1 ideia por cena e o que aparece na tela, pagamento (entregar a promessa do gancho, dizendo que está entregando) e fim com UM pedido só.
+3. Reprender a atenção no meio: no vídeo de mais de 20 s, colocar uma virada ou revelação por volta da metade ("mas o pior é...").
+4. Episódio: título e capa são pensados juntos como um par. A capa não repete o título, ela completa.
+5. Nunca inventar número, resultado ou fonte.

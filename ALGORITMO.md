@@ -29,6 +29,11 @@ Papel: entender o que Instagram, TikTok e YouTube estão premiando NO NOSSO perf
 - TikTok: assistir até o fim e reassistir vêm primeiro, depois envios, salvamentos e curtidas. Seguidores e vídeos que estouraram antes não entram direto na conta.
 - O que fazer: (1) o 1º segundo decide no Short: imagem forte + frase direta, sem intro; (2) dar motivo para MANDAR a um amigo ("manda pro amigo que monta PC"); (3) final que emenda no começo, para reassistir; (4) medir "ficou para assistir" e envios, não só views.
 
+## Método do "fora da curva" (yt-viral, 31/12)
+- Nota do vídeo = views do vídeo ÷ mediana de views do canal. Com nota de 2,0 ou mais, ele é "fora da curva". O canal precisa ter pelo menos 4 vídeos para ter mediana.
+- Na revisão de sexta, aplicar aos NOSSOS vídeos por plataforma e aos concorrentes que o Orion mandar. Dos 5 primeiros: qual fórmula de título ou gancho usaram e qual traço eles têm em comum. Isso diz algo sobre o título, não prova por que o vídeo foi bem.
+- Teste a fazer: fim com UM pedido só, contra o fim atual com dois pedidos (comentar o número e se inscrever, mais o anúncio do ultra).
+
 ## Diário
 | Data | Plataforma | Achado | Prova (números) | Teste seguinte |
 | --- | --- | --- | --- | --- |
