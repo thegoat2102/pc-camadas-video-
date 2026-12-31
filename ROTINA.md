@@ -611,3 +611,10 @@ Só as regras. Nenhum código de terceiros instalado ou rodado.
 
 ## Personagem pequeno, livre na cena (Diogo, 31/12 10:32; vale sobre "Personagem narrando")
 Nada de cartão no canto nem meio corpo. O personagem é PEQUENO (300 px de altura num vídeo de 1920, menor que a peça) e de corpo inteiro. Ele entra andando pela esquerda, para do lado da peça, aponta para ela, gesticula enquanto a voz fala, atravessa a tela no meio do vídeo e comemora no fim. Ferramenta: tools/personagem_cena.py (chamada por `personagem.py --avatar`). Quadros: assets/personagem/cena/, da folha de poses do Orion (31/12). Na pausa, ele aparece com 520 px, apontando para a câmera. A boca não é desenhada, porque ele é pequeno demais para isso. Quem "fala" são as mãos e o corpo. Movimento fluido: quadros intermediários por fluxo óptico (5 entre cada passo, 3 entre cada gesto), 30 quadros por segundo.
+
+## Folha de poses parte 1 (e-mail do Orion, 31/12 10:02; Diogo aprovou)
+53 PNGs com fundo transparente, 1024 px de altura, guardados em assets/personagem/poses/:
+- bocas/ (9, cabeça e ombros de frente): boca_fechada, boca_A, boca_E, boca_I, boca_O, boca_U, boca_MBP, boca_FV, boca_sorriso. Servem para a boca sincronizada quando o personagem aparece grande (pausa, cartão).
+- gestos/ (10 gestos x 4 quadros, _1 a _4): braco_apontar_esq, braco_apontar_dir, braco_apontar_cima, acenar, comemorar, polegar_cima, maos_abertas, cocando_cabeca, chave_peca, bracos_cruzados.
+- vistas/ (4): frente, costas, perfil_esquerdo, perfil_direito.
+Cuidados: em braco_apontar_dir o _3 não segue a progressão; usar só _1, _2 e _4. Pode haver fio claro de 1 px na borda em fundo escuro. Motivo: o Diogo achou o personagem do vídeo de 31/12 "meio bugado"; a folha é para ele se mexer como desenho animado. Ainda não ligada em tools/personagem_cena.py (fica para a próxima produção, que testa e responde ao Orion o que funcionou). Parte 2 (três quartos, expressões, andando, inclinando) o Orion gera na sequência.
