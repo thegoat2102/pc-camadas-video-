@@ -621,3 +621,10 @@ Cuidados: em braco_apontar_dir o _3 não segue a progressão; usar só _1, _2 e 
 
 ## Animação de 60 quadros (Diogo, 31/12 13:39; vale sobre o "Movimento fluido")
 tools/personagem_cena.py usa assets/personagem/anim/: os movimentos de 60 quadros do Orion (andar_dir, parado, apontar_dir, apontar_esq, explicando, contando, joinha, comemorando). Usa só os 30 quadros DESENHADOS de cada movimento e gera os intermediários por fluxo óptico. Os quadros feitos por mistura simples davam fantasma e ficam de fora. No gesto, entra só o trecho sem pulo de pose, tocado indo e voltando. Na troca de movimento é corte seco, com um leve estica e encolhe, sem mistura. Personagem com 300 px de altura.
+
+## Orion no limite semanal (Diogo, 31/12 15:53): economizar e-mail até 03/01 (inclusive)
+O Orion está em 89% do limite semanal, que renova em uns 3 dias. Até 03/01, inclusive:
+- Mandar e-mail ao Orion SÓ quando for indispensável: algo quebrou, um vídeo não vai sair no horário ou ele fez uma pergunta direta que trava o trabalho dele. Nesse caso, uma mensagem curta, de uma vez.
+- NÃO mandar: confirmação de recebimento, "aplicado", resumo, status, aviso de bloco pronto (ele lê o ENTREGA.md no repositório).
+- O trabalho segue normal: produção, ENTREGA.md, métricas aplicadas no repositório e revisão do algoritmo de sexta 01/01. O resumo da revisão fica só no ALGORITMO.md, sem e-mail (vale sobre o passo 7 da tarefa de sexta).
+- Responder ao Diogo continua normal.
