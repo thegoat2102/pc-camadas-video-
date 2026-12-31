@@ -632,3 +632,11 @@ O Orion está em 89% do limite semanal, que renova em uns 3 dias. Até 03/01, in
 
 ## Questionador em TUDO (Diogo, 31/12 16:37)
 Antes de publicar ou entregar qualquer coisa (roteiro, Reel, TikTok, Short, episódio, capa, personagem, e-mail importante ao Orion, arquivo para o Diogo), rode o Questionador como agente SEPARADO, seguindo QUESTIONADOR.md. Quem produziu não se aprova sozinho. Anote o resultado no ENTREGA.md ("- questionador: ..."). Vale para as tarefas agendadas também.
+
+## Estilo "por dentro do PC" aprovado pelo Diogo (31/12 18:31)
+Teste aprovado: testes/teste-por-dentro-placa-mae.mp4 (projeto em testes/placa-mae/). Vale para os próximos vídeos com o personagem 2D na cena 3D:
+- Câmera ENTRA no PC: gancho com o gabinete por fora e depois teleporte (anel amarelo, 4 traços e clarão, até 0,9 s) para a peça em tela cheia (placa-mãe deitada, câmera baixa, tilt 0,5, persp 11, k 120 a 160). Ela não recua no meio da explicação.
+- O personagem fica DENTRO da cena (pisos no topo da placa) e aponta cada peça na hora da palavra. A etiqueta fica em cima da peça, longe da mão dele, e a peça acende em amarelo ou azul (nunca verde sobre a placa verde).
+- Deslocamento: ele ANDA entre peças vizinhas e ESTALA O DEDO e se teletransporta para pular longe (ex.: da RAM para a placa de vídeo). No máximo 2 teleportes por vídeo, contando o da entrada. Nunca teleporta durante a frase da resposta. Ele só muda de tamanho pelo teleporte.
+- Ser cósmico (ideia do Diogo, o Questionador disse "vale testar"): só um brilho no contorno; entrar no monitor só em vídeo de software (FPS, BIOS, configuração).
+- Ainda NÃO está na produção automática: as tarefas usam tools/personagem_cena.py (60 quadros). Muda só quando o Diogo mandar pôr na produção.
