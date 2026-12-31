@@ -78,16 +78,24 @@ def roteiro(words, dur):
         if k in SUSTO:
             cues.append([a - 0.15, b + 0.6, 'gigante', 'susto', 540])
         elif k in BAIXO:
-            cues.append([a - 0.1, b + 0.9, 'medio', 'baixo', 300])
+            cues.append([a - 0.1, b + 0.4, 'medio', 'baixo', 300])
         elif k in JOINHA:
-            cues.append([a - 0.1, b + 0.9, 'medio', 'joinha', 760])
+            cues.append([a - 0.1, b + 0.6, 'medio', 'joinha', 760])
         elif k in PECA:
             cues.append([a - 0.1, b + 1.2, 'pequeno', 'apontar', 250])
     cues.sort(key=lambda c: c[0])
     lin = []; t = 0.0
     fim_fala = words[-1][2] if words else dur
+    gancho_fim = cues[0][1] if cues and cues[0][2] == 'gigante' and cues[0][0] == 0 else 0
     for c in cues:
-        c[0] = max(c[0], t)
+        c[0] = max(0.0, c[0])
+        if c is not cues[0] and c[0] < gancho_fim:  # o gancho gigante do começo não é cortado
+            c[0] = gancho_fim
+        if lin and lin[-1][1] > c[0]:  # o gesto novo entra na hora da palavra e corta o anterior
+            lin[-1][1] = c[0]
+            if lin[-1][1] - lin[-1][0] < 0.25:
+                lin.pop()
+        t = lin[-1][1] if lin else 0.0
         if c[0] > t + 0.05:
             lin.append([t, c[0], 'pequeno', 'explicar', 250])
         if c[1] > c[0]:
@@ -99,6 +107,9 @@ def roteiro(words, dur):
     for c in lin:
         if not andou and c[3] == 'explicar' and c[0] >= dur * 0.45 and c[1] - c[0] >= 1.6:
             c[3] = 'andar'; c.append(830 if x < 540 else 250); andou = True
+            if c[1] - c[0] > 2.4:  # anda em ~2,2 s e depois volta a explicar do outro lado
+                resto = [c[0] + 2.2, c[1], 'pequeno', 'explicar', c[5]]; c[1] = c[0] + 2.2
+                lin.insert(lin.index(c) + 1, resto)
         if c[3] == 'andar':
             c[4] = x; x = c[5]
         elif c[2] == 'pequeno':

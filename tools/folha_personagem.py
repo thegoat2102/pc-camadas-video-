@@ -81,7 +81,7 @@ def cabeca(ctx, cx, cy, expr='neutro', inc=0.0, visema=None, pisca=0.0, olhar=0.
     suave(ctx, [(0, -100), (56, -94), (82, -62), (88, -14), (84, 30), (70, 62), (42, 90), (0, 100), (-42, 90), (-70, 62), (-84, 30), (-88, -14), (-82, -62), (-56, -94)])
     pinta(ctx, PELE, 5.5, PELE_S)
     # sobrancelhas
-    sob = {'feliz': -4, 'susto': -14, 'pensando': -6, 'preocupado': 0}.get(expr, 0)
+    sob = {'feliz': -4, 'susto': -26, 'pensando': -6, 'preocupado': 0}.get(expr, 0)
     for lado in (-1, 1):
         ex = lado * 38
         incl = {'preocupado': -0.22, 'pensando': 0.18 if lado > 0 else -0.05}.get(expr, 0.06) * lado
@@ -90,7 +90,7 @@ def cabeca(ctx, cx, cy, expr='neutro', inc=0.0, visema=None, pisca=0.0, olhar=0.
     # olhos: amendoados, pálpebra, brilho; a 45% da cabeça (y = +10)
     for lado in (-1, 1):
         ex, ey = lado * 36, 10
-        ab = {'feliz': 0.55, 'susto': 1.25, 'pensando': 0.8}.get(expr, 1.0) * max(0.06, 1 - pisca)
+        ab = {'feliz': 0.55, 'susto': 1.5, 'pensando': 0.8}.get(expr, 1.0) * max(0.06, 1 - pisca)
         ctx.save(); ctx.translate(ex, ey)
         ctx.new_path(); ctx.move_to(-18, 2); ctx.curve_to(-12, -16 * ab, 12, -16 * ab, 19, -1); ctx.curve_to(12, 11 * ab, -10, 11 * ab, -18, 2); ctx.close_path()
         ctx.set_source_rgb(*BRANCO); ctx.fill_preserve(); ctx.save(); ctx.clip()

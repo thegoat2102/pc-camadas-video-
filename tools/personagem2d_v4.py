@@ -11,6 +11,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
 from personagem2d import roteiro, visemas, Mola, ESCALA, FORMA, ik, suave, pinta, FPS
 from personagem2d import MOL, MOL_S, MOL_L, BRANCO, CINZA, CALCA, CALCA_S, PELE, PELE_S, OUT
 import folha_personagem as F
+import perfil_v4 as PF
 
 OE, OD = (-122, -680), (122, -680)
 
@@ -20,7 +21,7 @@ def corpo(ctx, P):
     qe = (-56 * math.cos(pel), -390 + 56 * math.sin(pel)); qd = (56 * math.cos(pel), -390 - 56 * math.sin(pel))
     for q, pe, lado in ((qe, P['pe_e'], -1), (qd, P['pe_d'], 1)):
         tor = (pe[0], pe[1] - 40)
-        joe, _ = ik(q, tor, 182, 176, lado)
+        joe, _ = ik(q, tor, 176, 172, lado)
         F.membro_curvo(ctx, q, joe, tor, 44, 30, CALCA, CALCA_S)
         x, y = pe[0] + lado * 10, pe[1]
         suave(ctx, [(x - 50, y - 6), (x - 42, y - 46), (x - 4, y - 58), (x + 38, y - 46), (x + 54, y - 8), (x, y + 2)]); pinta(ctx, BRANCO, 5, CINZA)
@@ -32,7 +33,12 @@ def corpo(ctx, P):
     bracos = {}
     for k, om, lado in (('e', (OE[0] + 6, OE[1] + 14), -1), ('d', (OD[0] - 6, OD[1] + 14), 1)):
         alvo = (P['mao_' + k][0] - lean, P['mao_' + k][1])
-        cot, pul = ik(om, alvo, 160, 150, lado, baixo=alvo[1] > om[1] - 60)
+        if P.get('joinha') and k == 'd':
+            cot = (214, -560); pul = alvo
+        elif P.get('explica'):  # falando com as mãos: cotovelo junto do corpo, um pouco para fora; antebraço vem para frente
+            cot = (lado * 204, -556 + (P['mao_' + k][1] + 600) * 0.3); pul = alvo
+        else:
+            cot, pul = ik(om, alvo, 160, 150, lado)  # cotovelo sempre para FORA (nunca entra na barriga)
         F.membro_curvo(ctx, om, ((om[0] + cot[0]) / 2 + lado * 6, (om[1] + cot[1]) / 2), cot, 33, 29, MOL, MOL_S)
         bracos[k] = (cot, pul, lado)
     # capuz, camiseta, casaco aberto
@@ -58,6 +64,8 @@ def corpo(ctx, P):
         cot, pul, lado = bracos[k]
         F.membro_curvo(ctx, cot, ((cot[0] + pul[0]) / 2 + lado * 5, (cot[1] + pul[1]) / 2 + 4), pul, 29, 25, MOL, MOL_S)
         ang = math.atan2(pul[1] - cot[1], pul[0] - cot[0]); tipo = P['tipo_' + k]
+        if tipo == 'joinha':
+            ang = -math.pi / 2
         if tipo == 'palma':
             ang = -math.pi / 2 + lado * 0.45; tipo = 'aberta'
         F.mao_luva(ctx, (pul[0] + 4 * math.cos(ang), pul[1] + 4 * math.sin(ang)), ang, tipo, lado)
@@ -67,15 +75,15 @@ def corpo(ctx, P):
 def alvos(gesto, t, falando, alvo_local):
     sw = math.sin(t * 9)
     if gesto == 'explicar':
-        b = 16 * math.sin(t * 8.5) if falando else 0
-        return (-230, -600 + b), (230, -600 - b), 'palma', 'palma'
+        b = 16 * math.sin(t * 8.5) if falando else 0; b2 = 14 * math.sin(t * 6.1 + 1.3) if falando else 0
+        return (-262, -620 + b), (276, -578 + b2), 'palma', 'palma'
     if gesto == 'susto':
-        return (-170, -930), (170, -930), 'aberta', 'aberta'
+        return (-214, -860), (236, -930), 'aberta', 'aberta'
     if gesto == 'comemorar':
-        p = 36 * math.sin(t * 10)
-        return (-190, -990 + p), (190, -990 - p), 'punho', 'punho'
+        p = 40 * math.sin(t * 10)
+        return (-210, -720 + p * 0.3), (180, -1010 - p), 'punho', 'punho'
     if gesto == 'joinha':
-        return (-160, -392), (96, -610 + 8 * math.sin(t * 6)), 'relaxada', 'joinha'
+        return (-160, -392), (236, -720 + 8 * math.sin(t * 6)), 'relaxada', 'joinha'
     if gesto == 'andar':
         return (-162 + 26 * sw, -396), (162 + 26 * sw, -396), 'relaxada', 'relaxada'
     if gesto in ('apontar', 'baixo'):
@@ -123,6 +131,7 @@ def main():
         P = {'t': t}
         P['mao_e'] = (MX['ex'].passo(me[0]), MX['ey'].passo(me[1])); P['mao_d'] = (MX['dx'].passo(md[0]), MX['dy'].passo(md[1]))
         P['tipo_e'], P['tipo_d'] = te, td
+        P['explica'] = gesto == 'explicar'; P['joinha'] = gesto == 'joinha'
         P['lean'] = LEAN.passo(14 if td == 'aponta' else (-14 if te == 'aponta' else 0))
         cp = gesto in ('explicar', 'apontar', 'joinha', 'baixo')
         P['pel'] = PEL.passo(math.radians(4) if cp else 0); P['omb'] = OMB.passo(math.radians(-3) if cp else 0)
@@ -133,22 +142,30 @@ def main():
         P['olhar'] = OLH.passo(1 if (gesto == 'apontar' and alvo[0] > x) else (-1 if gesto == 'apontar' else 0))
         P['expr'] = {'susto': 'susto', 'comemorar': 'feliz'}.get(gesto, 'neutro')
         bw, bh = FORMA[vis[i]]
-        if gesto == 'susto' and not falando:
-            bw, bh = FORMA['O']
+        if gesto == 'susto':
+            bw, bh = FORMA['O'][0] * 1.1, FORMA['O'][1] * 1.3
         P['visema'] = (BW.passo(bw * 0.9), BH.passo(bh * 0.9), vis[i])
         P['cordao'] = 3 * math.sin(t * 4)
         if gesto == 'andar':
             ph = t * 9
-            P['pe_e'] = (-66, -max(0, math.sin(ph)) * 42); P['pe_d'] = (66, -max(0, -math.sin(ph)) * 42); y -= abs(math.cos(ph)) * 10 * s
+            fase = math.pi * abs(x - c[4]) / max(1e-3, s) / 290.0
+            y -= (1 - abs(math.sin(fase))) * 12 * s; P['pe_e'], P['pe_d'] = (-62, 0), (62, 0)
         else:
             P['pe_e'], P['pe_d'] = ((-62, 0), (78, -4)) if cp else ((-62, 0), (62, 0))
+        if gesto == 'comemorar':
+            y -= 26 * s * max(0, math.sin((t - c[0]) * 7))
         if gesto == 'susto':
             y -= 40 * s * max(0, math.sin((t - c[0]) * 12)) * math.exp(-(t - c[0]) * 3)
         ctx = cairo.Context(surf); ctx.set_operator(cairo.OPERATOR_CLEAR); ctx.paint(); ctx.set_operator(cairo.OPERATOR_OVER)
         ctx.save(); ctx.translate(x, y); ctx.scale(s * 150, s * 22); ctx.arc(0, 0, 1, 0, 2 * math.pi); ctx.restore()
         ctx.set_source_rgba(0, 0, 0, 0.30); ctx.fill()
         ctx.translate(x, y); ctx.scale(s, s * (1 + 0.008 * math.sin(t * 2.3)))
-        corpo(ctx, P)
+        if gesto == 'andar':  # anda DE LADO (perfil), virado para onde vai
+            dirx = 1 if c[5] >= c[4] else -1
+            fase = math.pi * abs(x - c[4]) / max(1e-3, s) / 290.0
+            ctx.scale(dirx, 1); PF.corpo_perfil(ctx, P, fase)
+        else:
+            corpo(ctx, P)
         surf.flush()
         A = np.ndarray((H, W, 4), np.uint8, buffer=surf.get_data())
         al = A[..., 3]; r = max(5, int(7 * min(1.0, s * 1.6)))
