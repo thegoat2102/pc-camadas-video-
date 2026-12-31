@@ -584,3 +584,6 @@ São 3 testes, e cada um sai nas 3 plataformas:
 - ENTREGA.md: bloco do TikTok e bloco do YouTube Shorts (horário da tabela) com a linha "- teste: avatar | pausa | avatar+pausa". No calendário, o item leva "teste" e um item "youtube" novo para o corte do YouTube (status "pronto", mesmo "teste").
 - A tarefa do YouTube das 05:12 NÃO produz nada para 08:30, 14:30 e 20:30 de 31/12: esses horários são dos testes. Ela faz só os roteiros 112 (11:30) e 114 (17:30). Os roteiros 111, 113 e 115 foram para sex 01/01.
 - Nenhum outro vídeo usa o personagem até o Diogo decidir pelo número.
+
+## Decifrador do algoritmo (Diogo, 30/12 21:30)
+Arquivo: ALGORITMO.md. A tarefa de métricas das 18:47 de toda sexta faz a "Revisão" descrita lá: fontes oficiais buscadas na hora, nossos números contra a média, 3 hipóteses, 1 teste por semana, e manda o resumo ao Orion. As tarefas de produção leem a última linha do "Diário" e aplicam o teste da semana.
