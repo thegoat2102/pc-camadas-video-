@@ -1,0 +1,93 @@
+{
+ "tag": "POR DENTRO",
+ "bancada": {
+  "yParede": -1.0,
+  "zMesa": -0.4,
+  "x0": -12,
+  "lx": 40,
+  "matX": -2.5,
+  "matY": 0.5,
+  "matL": 24,
+  "matD": 16,
+  "persp": 11
+ },
+ "tela": {
+  "l01": [
+   "BORA ENTRAR",
+   "NO SEU PC?"
+  ],
+  "l02": [
+   "SOQUETE DA CPU",
+   "O PROCESSADOR ENCAIXA AQUI",
+   "cool"
+  ],
+  "l03": [
+   "SLOTS DE RAM",
+   "OS TRILHOS DO LADO",
+   "cool"
+  ]
+ },
+ "virada": null,
+ "pergunta": null,
+ "final": [
+  "QUANTOS",
+  "PINOS?"
+ ],
+ "cam": {
+  "open": [
+   4.2,
+   6.6,
+   5.0,
+   30
+  ],
+  "def": [
+   15,
+   10.8,
+   -0.2,
+   60,
+   0.5
+  ],
+  "l01": [
+   4.2,
+   6.6,
+   5.2,
+   44,
+   0.6
+  ],
+  "l02": [
+   12.4,
+   10.2,
+   -0.2,
+   125,
+   0.5
+  ],
+  "l03": [
+   14.6,
+   12.6,
+   -0.2,
+   160,
+   0.5
+  ]
+ },
+ "pisos": [
+  [
+   -0.22,
+   9.6,
+   20.8,
+   6.6,
+   15.2
+  ]
+ ],
+ "alvos": {
+  "l02": [
+   12.6,
+   10.6,
+   -0.1
+  ],
+  "l03": [
+   14.8,
+   13.7,
+   0.1
+  ]
+ }
+}
