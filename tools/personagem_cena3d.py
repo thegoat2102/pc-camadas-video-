@@ -47,16 +47,18 @@ class Cena:
         C = self.spec['cam']; d = C.get('def', [4, 6, 5, 40]); tg = lambda i: C.get(i, d)
         i, k, lt = self.at(t); a = tg(self.ids[max(0, k - 1)]); b = tg(i); f = eio(seg(lt, -.25, .9)) if k else 1
         x, y, z = (a[j] + (b[j] - a[j]) * f for j in range(3)); kk = math.exp(math.log(a[3]) + (math.log(b[3]) - math.log(a[3])) * f)
+        tl = (a[4] if len(a) > 4 else 1) + ((b[4] if len(b) > 4 else 1) - (a[4] if len(a) > 4 else 1)) * f
         if k == 0:
             p = eio(seg(t, 0, 2.0)); o = C.get('open', b)
             x, y, z = (o[j] + (b[j] - o[j]) * p for j in range(3)); kk = math.exp(math.log(o[3]) + (math.log(b[3]) - math.log(o[3])) * p)
+            tl = (o[4] if len(o) > 4 else 1) + ((b[4] if len(b) > 4 else 1) - (o[4] if len(o) > 4 else 1)) * p
         kk *= 1 + .02 * math.sin(t * .5)
-        return {'x': x, 'y': y, 'z': z - (880 - H / 2) / kk, 'k': kk}  # setCam(iso, c, 880)
+        return {'x': x, 'y': y, 'z': z - (880 - H / 2) / kk, 'k': kk, 'tilt': tl}  # setCam(iso, c, 880)
 
     def P(self, c, x, y, z):
         X, Y = x - c['x'], y - c['y']; k = c['k']
         f = self.persp / max(self.persp * .25, self.persp - ((X + Y) * .62 + (z - c['z']) * .5)) if self.persp else 1
-        return (W / 2 + (X - Y) * C30 * k * f, H / 2 + ((X + Y) * S30 - (z - c['z'])) * k * f), k * f
+        return (W / 2 + (X - Y) * C30 * k * f, H / 2 + ((X + Y) * S30 * c.get('tilt', 1) - (z - c['z'])) * k * f), k * f
 
     def unP(self, c, sx, sy, z):
         """Ponto da mesa que cai no pixel (sx, sy): Newton com derivada numérica (aguenta a perspectiva)."""
@@ -213,7 +215,7 @@ def main():
                 for p in pts[1:]:
                     ctx.line_to(*p)
                 ctx.close_path(); ctx.set_source_rgba(0, 0, 0, alfa * esc_sombra); ctx.fill()
-        ctx.translate(x, y - pulo); ctx.scale(s, s * 0.9 * (1 + 0.008 * math.sin(t * 2.3)))  # visto um pouco de cima
+        ctx.translate(x, y - pulo); ctx.scale(s, s * (0.9 + 0.1 * (1 - c.get('tilt', 1))) * (1 + 0.008 * math.sin(t * 2.3)))  # visto um pouco de cima
         if gesto == 'andar':
             dirx = 1 if (andando and andando[1][0] - andando[0][0] - (andando[1][1] - andando[0][1]) >= 0) else -1
             ctx.scale(dirx, 1); PF.corpo_perfil(ctx, P, math.pi * dist / (0.29 * HW))

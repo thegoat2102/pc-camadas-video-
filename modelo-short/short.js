@@ -20,9 +20,9 @@ export function camAt(t) {
   const C = S.spec.cam, ids = S.ids, def = C.def || [4, 6, 5, 40];
   const tg = id => C[id] || def;
   const cur = at(t), a = tg(ids[Math.max(0, cur.k - 1)]), b = tg(cur.id), f = cur.k ? eio(seg(cur.lt, -.25, .9)) : 1;
-  let x = lerp(a[0], b[0], f), y = lerp(a[1], b[1], f), z = lerp(a[2], b[2], f), k = Math.exp(lerp(Math.log(a[3]), Math.log(b[3]), f));
-  if (cur.k === 0) { const p = eio(seg(t, 0, 2.0)), o = C.open || b; x = lerp(o[0], b[0], p); y = lerp(o[1], b[1], p); z = lerp(o[2], b[2], p); k = Math.exp(lerp(Math.log(o[3]), Math.log(b[3]), p)); }
-  return { x, y, z, k: k * (1 + .02 * Math.sin(t * .5)) };
+  let x = lerp(a[0], b[0], f), y = lerp(a[1], b[1], f), z = lerp(a[2], b[2], f), k = Math.exp(lerp(Math.log(a[3]), Math.log(b[3]), f)), tilt = lerp(a[4] ?? 1, b[4] ?? 1, f);
+  if (cur.k === 0) { const p = eio(seg(t, 0, 2.0)), o = C.open || b; x = lerp(o[0], b[0], p); y = lerp(o[1], b[1], p); z = lerp(o[2], b[2], p); k = Math.exp(lerp(Math.log(o[3]), Math.log(b[3]), p)); tilt = lerp(o[4] ?? 1, b[4] ?? 1, p); }
+  return { x, y, z, k: k * (1 + .02 * Math.sin(t * .5)), tilt };
 }
 function topBar(g, a) {
   if (a <= 0) return; g.save(); g.globalAlpha = a;
@@ -77,7 +77,7 @@ export function baseEvents(extra = []) {
 // quadro: fundo da bancada → cena 3D do item → camada 2D (barra, título, cartão final)
 export function frame(g, t, scene, over) {
   g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#22252C'; g.fillRect(0, 0, W, H);
-  const iso = new Iso(g, W, H), cur = at(t); setCam(iso, camAt(t), 880);
+  const iso = new Iso(g, W, H), cur = at(t), cc = camAt(t); setCam(iso, cc, 880); iso.tilt = cc.tilt;
   bancada(iso, g, S.spec.bancada || {});
   scene(iso, g, t, cur); iso.flush();
   if (over) over(iso, g, t, cur);

@@ -65,10 +65,10 @@ export class Iso {
   P(x, y, z) { const c = this.cam, k = c.k, X = x - c.x, Y = y - c.y;
     // perspectiva opcional: iso.persp = distância da câmera (em unidades do mundo); perto fica maior
     const f = this.persp ? this.persp / Math.max(this.persp * .25, this.persp - ((X + Y) * .62 + (z - c.z) * .5)) : 1;
-    return [this.W / 2 + (X - Y) * C30 * k * f, this.H / 2 + ((X + Y) * S30 - (z - c.z)) * k * f]; }
+    return [this.W / 2 + (X - Y) * C30 * k * f, this.H / 2 + ((X + Y) * S30 * (this.tilt ?? 1) - (z - c.z)) * k * f]; }  // tilt < 1 = câmera mais baixa (mais de frente)
   L(x, y, z) { const [a, b, c] = this.w(x, y, z); return this.P(a, b, c); } // local → screen
   // inverse of P on plane z
-  unP(sx, sy, z = 0) { const c = this.cam, k = c.k; const u = (sx - this.W / 2) / (C30 * k), v = (sy - this.H / 2) / k + (z - c.z); const X = v + u / 2, Y = v - u / 2; return [X + c.x, Y + c.y]; }
+  unP(sx, sy, z = 0) { const c = this.cam, k = c.k, tl = this.tilt ?? 1; const u = (sx - this.W / 2) / (C30 * k), v = ((sy - this.H / 2) / k + (z - c.z)) / tl; const X = v + u / 2, Y = v - u / 2; return [X + c.x, Y + c.y]; }
   vis(x, y, z, r) { const [sx, sy] = this.P(x, y, z), R = r * this.cam.k * 1.2 + 4; return sx > -R && sx < this.W + R && sy > -R && sy < this.H + R; }
   // ---- colour pipeline (desaturation with one-colour exception) ----
   col(c, a = 1) {
