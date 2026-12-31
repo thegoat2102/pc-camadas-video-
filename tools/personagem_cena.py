@@ -17,6 +17,35 @@ CENA = os.path.join(AQUI, '..', 'assets', 'personagem', 'cena')
 FPS = 30
 sys.path.insert(0, AQUI)
 from avatar_fala import volume  # noqa: E402
+import cv2  # noqa: E402
+
+
+def canvas(im, fx, W, H):
+    c = Image.new('RGBA', (W, H), (0, 0, 0, 0)); c.alpha_composite(im, (int(W / 2 - fx), H - im.height)); return np.array(c).astype(np.float32)
+
+
+def meio(A, B, t):
+    """Quadro intermediário entre A e B (RGBA float) por fluxo óptico nos dois sentidos."""
+    ga = cv2.cvtColor(A[..., :3].astype(np.uint8), cv2.COLOR_RGB2GRAY) * (A[..., 3] > 20)
+    gb = cv2.cvtColor(B[..., :3].astype(np.uint8), cv2.COLOR_RGB2GRAY) * (B[..., 3] > 20)
+    fab = cv2.calcOpticalFlowFarneback(ga.astype(np.uint8), gb.astype(np.uint8), None, 0.5, 4, 21, 4, 7, 1.5, 0)
+    fba = cv2.calcOpticalFlowFarneback(gb.astype(np.uint8), ga.astype(np.uint8), None, 0.5, 4, 21, 4, 7, 1.5, 0)
+    h, w = ga.shape; gx, gy = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
+    wa = cv2.remap(A, gx + t * fba[..., 0], gy + t * fba[..., 1], cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
+    wb = cv2.remap(B, gx + (1 - t) * fab[..., 0], gy + (1 - t) * fab[..., 1], cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
+    return wa * (1 - t) + wb * t
+
+
+def sequencia(keys, entre, laco=False):
+    seq = []
+    pares = list(zip(keys, keys[1:] + ([keys[0]] if laco else [])))
+    for A, B in pares:
+        seq.append(A)
+        for j in range(1, entre + 1):
+            seq.append(meio(A, B, j / (entre + 1)))
+    if not laco:
+        seq.append(keys[-1])
+    return [Image.fromarray(np.clip(q, 0, 255).astype(np.uint8), 'RGBA') for q in seq]
 
 FALA_1 = ['apontar_esq', 'maos', 'contando', 'polegar', 'pensando']
 FALA_2 = ['apontar_dir', 'maos', 'acenar', 'contando', 'polegar']
@@ -36,6 +65,12 @@ def main():
             im = im.resize((max(1, int(im.width * esc)), max(1, int(im.height * esc))), Image.LANCZOS)
             Q[k].append((im, int(m['pe_x'] * esc)))
     Q['andar'] = Q['andar'][:4]
+    # tudo no mesmo canvas, pés no mesmo ponto, e com quadros intermediários (30 quadros/s, sem "pulo")
+    CW, CH = int(alt * 1.25), int(alt * 1.12)
+    S = {}
+    for k, fr in Q.items():
+        keys = [canvas(im, fx, CW, CH) for im, fx in fr]
+        S[k] = sequencia(keys, 5, laco=True) if k == 'andar' else (sequencia(keys, 3) if len(keys) > 1 else [Image.fromarray(keys[0].astype(np.uint8), 'RGBA')])
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout)
     n = int(dur * FPS)
     o, v = volume(src, n)
@@ -74,15 +109,21 @@ def main():
         k = int((tt - t0) * FPS)
         if acao == 'andar':
             u = min(1.0, (tt - t0) / max(t1 - t0, 1e-3))
-            x = x0 + (x1 - x0) * (u * u * (3 - 2 * u)) if (x1 - x0) > 400 else x0 + (x1 - x0) * u
-            im, fx = Q['andar'][(k // 3) % 4]; dy = 0
+            x = x0 + (x1 - x0) * (u * u * (3 - 2 * u))
+            seq = S['andar']; im = seq[k % len(seq)]
+            dy = -int(alt * 0.012 * abs(math.sin(k * math.pi * 2 / (len(seq) / 2))))
         else:
-            fr = Q[g]; x = x0
-            if k < 4 * 3:  # entra no gesto: 1 -> 4 a 10 quadros/s
-                j = min(len(fr) - 1, k // 3)
-            else:  # segura o gesto; com voz, alterna 3 e 4 (fala com as mãos)
-                j = len(fr) - 1 if len(fr) < 3 else (len(fr) - 2 + ((k // 5) % 2) if v[i] > 0.15 else len(fr) - 1)
-            im, fx = fr[j]; dy = -int(4 * o[i])
+            seq = S[g]; x = x0; ent = len(seq) - 1
+            if k <= ent:
+                j = k
+            else:  # segura o gesto; com voz, vai e volta suave entre os 2 últimos quadros-chave (fala com as mãos)
+                span = min(4, ent)
+                ph = (k - ent) / 9.0
+                amp = 1.0 if v[i] > 0.12 else 0.0
+                j = ent - int(round(span * amp * (0.5 - 0.5 * math.cos(ph * math.pi))))
+            im = seq[j]
+            dy = -int(3 * o[i]) + int(alt * 0.006 * math.sin(tt * 2.2))
+        fx = im.width / 2
         can = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0))
         can.alpha_composite(sombra, (int(x - sombra.width / 2), int(chao - sombra.height / 2)))
         can.alpha_composite(im, (int(x - fx), int(chao - im.height + dy)))
@@ -90,8 +131,8 @@ def main():
             congela = ant; ant_seg = s; kk = 0
         elif s != ant_seg:
             congela = None; ant_seg = s; kk = 0
-        if congela is not None and kk < 3 and plano[s][2] == 'gesto':
-            can = Image.blend(congela, can, (kk + 1) / 4)
+        if congela is not None and kk < 6:
+            can = Image.blend(congela, can, (kk + 1) / 7)
         kk += 1
         proc.stdin.write(can.tobytes()); ant = can
     proc.stdin.close()
