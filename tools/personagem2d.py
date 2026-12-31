@@ -138,11 +138,16 @@ def suave(ctx, pts):
 
 
 def pinta(ctx, cor, lw=5, sombra=None):
-    """Preenche, aplica sombra de desenho animado (lado direito) e contorna."""
+    """Preenche; sombra em meia-lua na borda direita (não corta o rosto ao meio); contorno."""
+    cam = ctx.copy_path()
     ctx.set_source_rgb(*cor); ctx.fill_preserve()
     if sombra:
-        ctx.save(); ctx.clip_preserve(); x0, y0, x1, y1 = ctx.path_extents()
-        w = x1 - x0; ctx.new_path(); ctx.rectangle(x0 + w * 0.62, y0 - 5, w, (y1 - y0) + 10); ctx.set_source_rgb(*sombra); ctx.fill(); ctx.restore()
+        x0, y0, x1, y1 = ctx.path_extents(); w = x1 - x0
+        ctx.save(); ctx.clip()
+        ctx.set_source_rgb(*sombra); ctx.paint()
+        ctx.translate(-w * 0.14, -w * 0.04); ctx.new_path(); ctx.append_path(cam); ctx.set_source_rgb(*cor); ctx.fill()
+        ctx.restore()
+        ctx.new_path(); ctx.append_path(cam)
     ctx.set_source_rgb(*OUT); ctx.set_line_width(lw); ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.stroke()
 
 
