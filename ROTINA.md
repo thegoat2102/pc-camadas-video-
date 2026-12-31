@@ -587,3 +587,13 @@ São 3 testes, e cada um sai nas 3 plataformas:
 
 ## Decifrador do algoritmo (Diogo, 30/12 21:30)
 Arquivo: ALGORITMO.md. A tarefa de métricas das 18:47 de toda sexta faz a "Revisão" descrita lá: fontes oficiais buscadas na hora, nossos números contra a média, 3 hipóteses, 1 teste por semana, e manda o resumo ao Orion. As tarefas de produção leem a última linha do "Diário" e aplicam o teste da semana.
+
+## Ajustes de 31/12 (e-mails do Orion: métricas e checagem das 06:30)
+- Antes do áudio (APRENDIZADOS 31/12): erro de montagem abre pela vergonha + consequência ("agora desmonta"); número teórico só depois do "olha o seu aí",
+  traduzido em prejuízo sentido; pergunta de contagem FALADA e escrita no último quadro, nunca binária e nunca só na legenda.
+- Formato construção → resultado (item 91) perdeu para o controle 84: não estender a outros itens.
+- Itens de sex 01/01 ajustados nessas regras: 69 (pergunta passou/travou virou "quantos dedos cabem atrás do seu?"; card com 4ª linha; motivo de compartilhar
+  falado), 102 e 103 (motivo de compartilhar falado no lugar da chamada do link). Os três ganharam "gancho" e "gancho_tipo".
+- Episódio: a capa segue o modelo do banco (GANCHOS 31/12 e): acusação curta + peça/vilão grande + número de perda em vermelho. Título com conflito,
+  não só "qual o seu nível". Número da capa só se for verdadeiro e estiver no episódio.
+- ENTREGA.md: blocos já postados ficam "postado" assim que o Orion informar (91, 32, 31 e 110 atualizados em 31/12), para não haver risco de duplicado.

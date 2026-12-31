@@ -225,6 +225,21 @@ Sinal de 21/12: folha 25.110 views (+9.600 num dia), skip caiu para 33,6%. Segue
   ranking/comparação binária que gera torcida (TikTok @ryanvanin.tech, 680 comentários). Casa com o item 96 (Intel x Ryzen).
   Só entra com passo que o vídeo mostra e número com fonte.
 
+### Entradas de 31/12/2026 (métricas e pesquisa do Orion; banco de fórmulas pedido pelo Orion)
+- (a) Vergonha de montagem + consequência imediata + ordem salvável = melhor taxa: SSD esquecido (item 31, 30/12) like rate 4,5%, save rate 0,9%,
+  skip 38,1%, 2 follows. Mesma família da ventoinha: erro binário universal + "agora desmonta tudo" + checklist.
+- (b) Número teórico sem prejuízo sentido = skip alto: RAM 48 x 96 GB/s (item 91, 30/12) skip 47,3%, watch 10 s. Traduzir em FPS, segundos ou graus.
+- (c) Pergunta só na legenda = 0 comentários (itens 91, 32 e 31, 30/12, Instagram e TikTok). A pergunta de contagem é falada e escrita no último quadro.
+- (d) YouTube Shorts: dano concreto no título passou de 1.100 views (104 "pode fritar", 107 "morre em 100 m", 108 "teclado doido"); quiz puro 171 (105), 30/12.
+- (e) Episódio sem capa que converte: 206 impressões, 0% de cliques, 5 views (item 110, 30/12). Capa é formato, não enfeite. Modelo de referência
+  (pesquisa 31/12, números como vieram do Orion): "TÁ TE ROUBANDO!" + "-82 FPS" em vermelho + peça grande + rosto reagindo (Ingenuo, 151 mil views).
+  Nós não temos rosto real: o personagem/peça faz esse papel.
+- (f) Pesquisa 31/12 (números como vieram do Orion, afirmações dos vídeos não conferidas): vilão escondido do Windows com nome próprio
+  (@octaneoptimizer, 177.698 e 162.866 views) e número contra número com perda do espectador (60 x 30 FPS, @juninhopichau, 821.014 views;
+  38 x 240 FPS, @falcofps, 138.437). Para nós: só com número conferido e sem repetir o Modo de Jogo.
+- (g) Pergunta-diagnóstico no próprio gabinete ("sua placa de vídeo tá torta?", @mundo_avesso, 17,9 mil curtidas) e erro com dano medido
+  (plástico do cooler esquecido, +20 °C, @juninhopichau, 147.000 views): candidatos a roteiro de erro conferível; número só depois de conferido.
+
 ### Entradas de 30/12/2026 (métricas e virais do Orion; banco de fórmulas pedido pelo Orion)
 - (a) Erro conferível + vilão com número + "olha o seu aí" em 5 s = menor skip: cabo em Y (item 33), skip 30,6%, watch 15 s.
 - (b) Curiosidade abstrata sem vilão = skip alto: ciclo da CPU (item 18), skip 57,9%, watch 7 s. Não repetir sem autodiagnóstico.

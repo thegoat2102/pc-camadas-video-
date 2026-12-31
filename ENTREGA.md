@@ -336,7 +336,7 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - comentário para fixar: Quantos pentes tem no seu PC? Comenta só o número.
 - data e horário: qua 30/12/2026, 08:30
 - rótulo de IA: sim
-- status: pronto
+- status: postado (Orion: TikTok 30/12 19:50, informado na coleta de 31/12; link não informado)
 
 ## Item 32: SLOT DE BAIXO = ARMADILHA
 - plataforma: TikTok
@@ -348,7 +348,7 @@ Situação em 29/12: VAZIO. A produção monta 2 a 3 Reels aqui quando sobrar co
 - comentário para fixar: Contando de cima, sua placa tá no slot 1, 2 ou 3? Comenta o número.
 - data e horário: qua 30/12/2026, 12:30
 - rótulo de IA: sim
-- status: pronto
+- status: postado (Orion: TikTok 30/12 20:30, informado na coleta de 31/12; link não informado)
 
 ## Item 110: EPISÓDIO DO DIA 30/12 (9 perguntas, com NÍVEL ULTRA DIFÍCIL)
 - plataforma: YouTube (vídeo longo, NÃO é Short; deitado 1920x1080, 30 fps, 8:08, 43,6 MB)
@@ -381,7 +381,7 @@ Comenta o seu nível: iniciante, montador ou técnico?
 -----
 - gancho: Nove perguntas de PC, e a última rodada é tão difícil que só existe aqui no episódio. (desafio)
 - data e horário: qua 30/12/2026, 19:00
-- status: pronto
+- status: postado (Orion: YouTube 30/12 19:00, medido na coleta de 31/12; link não informado)
 
 ## Item 31: TikTok — ESQUECEU O SSD? DESMONTA TUDO
 - plataforma: TikTok
@@ -393,7 +393,7 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - comentário para fixar: Quantos PCs você já montou? Comenta só o número.
 - data e horário: qua 30/12/2026, 17:30
 - rótulo de IA: sim
-- status: pronto
+- status: postado (Orion: TikTok 30/12 20:53, informado na coleta de 31/12; link não informado)
 
 ## Item 112: MIRA MUDA SOZINHA? (fácil)
 - plataforma: YouTube Shorts

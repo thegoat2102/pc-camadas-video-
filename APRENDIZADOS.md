@@ -2,6 +2,52 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2026-12-31 (quinta; coleta 05:20–05:44, America/Sao_Paulo)
+Números como vieram do Orion. Instagram pela conta conectada (período de 30 dias até 30/12); YouTube pelo canal + Studio; TikTok pelo perfil público.
+- Instagram: 713 seguidores. Conta em 30 dias: 283.357 views, 169.056 viewers, 5.289 likes, 129 comentários, 1.292 compartilhamentos,
+  2.164 salvamentos, 9.113 interações com o conteúdo, 734 visitas ao perfil, 18 toques no link da bio.
+  Dia 30/12: 5.645 views e 210 interações (29/12: 5.987 views e 201 interações, como o Orion mandou hoje).
+  Publicados em 30/12 (3/3, formatos alternados, os três com loop aberto):
+  - Mesmos 32 GB, um entrega o dobro (item 91, 08:30, construcao_resultado): 889 views, 9 likes, 0 comentários, 1 compartilhamento,
+    2 salvamentos, skip 47,3%, watch médio 10 s, 1 follow, like rate 1,1%.
+  - Placa de vídeo no slot certo (item 32, 12:30, erro_conferivel): 1.249 views, 16 likes, 0 comentários, 2 compartilhamentos,
+    4 salvamentos, skip 41,5%, watch médio 10 s, 0 follows, like rate 1,4%.
+  - Esqueceu o SSD, desmonta tudo (item 31, 17:30, tutorial): 1.233 views, 50 likes, 0 comentários, 3 compartilhamentos,
+    10 salvamentos, skip 38,1%, watch médio 12 s, 2 follows, like rate 4,5%, save rate 0,9%.
+  - Ventoinha virada (item 43): 164.801 views, 2.984 likes, 78 comentários, 903 compartilhamentos, 1.442 salvamentos, skip 34,8%, watch médio 15 s,
+    502 follows no total.
+- YouTube (Studio): 25 inscritos, 31 vídeos. Inscritos ganhos em 30/12: indisponível (Insights só até 29/12).
+  Shorts de 30/12: 104 ache o erro, cabos de 8 pinos 1.150 views/16 likes/0 comentários; 105 quiz fonte/FPS 171/2/0; 106 HD x SSD 516/10/2;
+  107 cabo de rede morre em 100 m 1.128/31/0; 108 teclado doido 1.275/18/1. Total 4.240 views.
+  Episódio 110 (19:00, 8:08): 5 views em ~10h40, 0 likes, 0 comentários, 0 inscritos, duração média 0:24 (4%), 206 impressões, CTR da miniatura 0%,
+  tráfego 100% de sugeridos. Retenção: indisponível.
+- TikTok (público): 6 seguidores, 7 seguindo, 141 curtidas no total. Postados em 30/12 à noite: item 91 102 views/4 likes/0 comentários (19:50);
+  item 32 101/4/0 (20:30); item 31 51/2/0 (20:53). Ainda nas primeiras horas.
+Comparação com 30/12: seguidores 709 → 713; conta em 30 dias 277.709 → 283.357 views, viewers 166.757 → 169.056, likes 5.160 → 5.289,
+comentários 118 → 129, compartilhamentos 1.278 → 1.292, salvamentos 2.127 → 2.164, interações 8.915 → 9.113, visitas ao perfil 729 → 734, link da bio 18 → 18;
+ventoinha 163.070 → 164.801 views, 1.422 → 1.442 salvamentos, 895 → 903 compartilhamentos, 501 → 502 follows.
+YouTube inscritos 25 → 25, vídeos 25 → 31, Shorts do dia 1.365 → 4.240 views. TikTok 6 seguidores/130 curtidas → 6/141.
+Melhor vídeo do dia anterior (publicados em 30/12, views + salvamentos no Instagram): slot certo (item 32), 1.249 + 4 = 1.253
+(item 31: 1.233 + 10 = 1.243; item 91: 889 + 2 = 891). Em taxa (skip, like, save, follows) o melhor foi o item 31.
+Por gancho ("gancho_tipo"):
+- Instagram: "erro engraçado + consequência" (31, "esqueceu o SSD? agora desmonta tudo") = menor skip (38,1%), like rate 4,5%, 10 saves, 2 follows;
+  "erro conferível (vilão + número) + olha o seu aí" (32, "4 pistas em vez de 16") = mais views (1.249), skip 41,5%, 0 follows;
+  "curiosidade (construção → resultado)" (91, "mesmos 32 GB, o dobro") = pior (skip 47,3%, 889 views).
+- YouTube: "erro conferível" 108 (1.275) e 104 (1.150) e "número chocante" 107 (1.128) > "comparação binária" 106 (516) > "pergunta impossível" quiz 105 (171);
+  "desafio" do episódio 110: 5 views.
+Testes: construção → resultado (item 91) contra o 84 (1.761 views, 10 comentários): pior em tudo. Não estender o formato. Loop aberto já tem 5 itens
+(73, 33, 91, 32, 31) e não baixou o skip contra 54 e 67 (37,8% e 33,5%): segue EM TESTE só quando não custa tempo de fala.
+Regras novas ou ajustadas:
+1. Erro de montagem abre pela vergonha + consequência imediata ("montou e esqueceu X? agora desmonta") e fecha com a ordem salvável
+   (item 31: skip 38,1%, like rate 4,5%, save rate 0,9%, 2 follows; itens 91 e 32: like rate 1,1% e 1,4%).
+2. Número teórico só depois do "olha o seu aí" e traduzido em prejuízo sentido (FPS, segundos, graus) (item 91, 48 x 96 GB/s: skip 47,3%, watch 10 s).
+3. A pergunta de contagem é FALADA e escrita grande no último quadro, nunca só na legenda; pergunta binária (passou/travou, sim/não) vira contagem
+   (3 reels de 30/12: 0 comentários no Instagram e no TikTok).
+4. YouTube Shorts: prejuízo concreto no título e no quadro 1 (frita, morre, doido) é o padrão; quiz puro no máximo 1 por dia
+   (104, 107, 108: 1.128 a 1.275 views; quiz 105: 171).
+5. Episódio: a capa é parte do formato. Modelo: acusação curta (2 a 3 palavras) + peça/vilão grande + número de perda em vermelho; título com conflito,
+   não só "qual o seu nível" (episódio 110: 206 impressões, 0% de cliques, 5 views). Medir 31/12 e 01/01 antes de mudar o formato (critério do Diogo, 30/12).
+
 ## 2026-12-30 (quarta; coleta 05:20–05:27, America/Sao_Paulo)
 Números como vieram do Orion. Instagram pela conta conectada (período de 30 dias até 29/12); YouTube e TikTok públicos (TikTok com CAPTCHA na grade).
 - Instagram: 709 seguidores. Conta em 30 dias: 277.709 views, 166.757 viewers, 5.160 likes, 118 comentários, 1.278 compartilhamentos,
