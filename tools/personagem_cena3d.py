@@ -131,17 +131,28 @@ def main():
     proc = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-i', src, '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', 'pipe:0',
                              '-filter_complex', '[0:v][1:v]overlay=0:0:shortest=1[v]', '-map', '[v]', '-map', '0:a?',
                              '-c:v', 'libx264', '-crf', '19', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-r', '30', '-c:a', 'copy', out + '.tmp.mp4'], stdin=subprocess.PIPE)
+    tele = set(cena.spec.get('teleporte', []))  # falas em que o Bob ESTALA O DEDO e se teletransporta (máx. 1-2 por vídeo)
+    cosmico = cena.spec.get('cosmico', True)
+    tele_de = None; fid_ant = None
     ult_frente = -9; ult_grande = 0.0; primeiro = next(v for v in pe.values() if v); pos = list(pe[cena.ids[0]] or primeiro); andando = None
     for i in range(n):
         t = i / FPS; c = cena.cam(t); fid, fk, lt = cena.at(t)
         alvo_pe = pe[fid]
+        if fid != fid_ant:
+            tele_de = tuple(pos) if (fid in tele and alvo_pe is not None) else None; fid_ant = fid
+        tp = None  # fase do teleporte: ('sai', u) no ponto velho, ('entra', u) no ponto novo
+        if tele_de is not None and lt < 0.6:
+            if lt < 0.34:
+                pos = list(tele_de); andando = None; tp = ('estalo', lt / 0.22) if lt < 0.22 else ('sai', (lt - 0.22) / 0.12)
+            else:
+                pos = list(alvo_pe); andando = None; tp = ('entra', (lt - 0.34) / 0.26)
         frente = alvo_pe is None
         if frente:
             alvo_pe = tuple(pos); ult_frente = t
         elif t - ult_frente < 1 / FPS + 1e-6:  # saiu do primeiro plano: já aparece no ponto novo (sem andar fora da tela)
             pos = list(alvo_pe); andando = None
         pulo_mundo = 0.0
-        if math.hypot(alvo_pe[0] - pos[0], alvo_pe[1] - pos[1]) > 0.05 or abs(alvo_pe[2] - pos[2]) > 0.01:  # vai até o ponto da fala nova
+        if tp is None and (math.hypot(alvo_pe[0] - pos[0], alvo_pe[1] - pos[1]) > 0.05 or abs(alvo_pe[2] - pos[2]) > 0.01):  # vai até o ponto da fala nova
             if andando is None or andando[1] != alvo_pe:
                 andando = (tuple(pos), alvo_pe, t)
             a0, a1, t0 = andando; L = math.hypot(a1[0] - a0[0], a1[1] - a0[1])
@@ -157,6 +168,8 @@ def main():
             andar = False; andando = None; dist = 0
         (fx, fy), kf = cena.P(c, pos[0], pos[1], pos[2] + pulo_mundo)
         esc, gesto, g0 = gesto_em(t)
+        if tp is not None:
+            esc, gesto = 'chao', ('joinha' if tp[0] in ('estalo', 'sai') else 'explicar')
         if esc == 'gigante' or frente:
             ult_grande = t
         if andar:
@@ -215,7 +228,27 @@ def main():
                 for p in pts[1:]:
                     ctx.line_to(*p)
                 ctx.close_path(); ctx.set_source_rgba(0, 0, 0, alfa * esc_sombra); ctx.fill()
-        ctx.translate(x, y - pulo); ctx.scale(s, s * (0.9 + 0.1 * (1 - c.get('tilt', 1))) * (1 + 0.008 * math.sin(t * 2.3)))  # visto um pouco de cima
+        fx_tp, fy_tp = 1.0, 1.0
+        if tp is not None:
+            if tp[0] == 'estalo' and tp[1] > 0.6:  # faísca do estalo na mão de cima
+                hx, hy = x + 236 * s * 0.9, y - 760 * s
+                ctx.set_source_rgba(0.95, 0.76, 0.19, 1); ctx.set_line_width(max(2, 5 * s)); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+                for q in range(6):
+                    an = q * math.pi / 3 + 0.3; r0, r1 = 40 * s, (40 + 70 * (tp[1] - 0.6) / 0.4) * s
+                    ctx.move_to(hx + math.cos(an) * r0, hy + math.sin(an) * r0); ctx.line_to(hx + math.cos(an) * r1, hy + math.sin(an) * r1)
+                ctx.stroke()
+            u = clamp(tp[1])
+            if tp[0] in ('sai', 'entra'):
+                rr = (60 + 260 * (u if tp[0] == 'sai' else 1 - u * 0.4)) * s * 1.2
+                ctx.save(); ctx.translate(x, y - 380 * s); ctx.scale(1, 0.55 + 0.45 * (1 - c.get('tilt', 1)) if c.get('tilt', 1) < 1 else 0.55)
+                ctx.arc(0, 0, rr, 0, 2 * math.pi); ctx.restore()
+                ctx.set_source_rgba(0.95, 0.76, 0.19, 0.9 * (1 - u) if tp[0] == 'sai' else 0.9 * (1 - u)); ctx.set_line_width(max(3, 16 * s * (1 - u) + 3)); ctx.stroke()
+            if tp[0] == 'sai':
+                fx_tp, fy_tp = 1 + 0.6 * u, max(0.02, 1 - u)
+            elif tp[0] == 'entra':
+                k = clamp(u / 0.5); fx_tp = 1.6 - 0.6 * k if u < 0.5 else 1 - 0.08 * math.sin((u - 0.5) / 0.5 * math.pi)
+                fy_tp = 0.02 + 1.13 * k if u < 0.5 else 1.15 - 0.15 * (u - 0.5) / 0.5
+        ctx.translate(x, y - pulo); ctx.scale(fx_tp, fy_tp); ctx.scale(s, s * (0.9 + 0.1 * (1 - c.get('tilt', 1))) * (1 + 0.008 * math.sin(t * 2.3)))  # visto um pouco de cima
         if gesto == 'andar':
             dirx = 1 if (andando and andando[1][0] - andando[0][0] - (andando[1][1] - andando[0][1]) >= 0) else -1
             ctx.scale(dirx, 1); PF.corpo_perfil(ctx, P, math.pi * dist / (0.29 * HW))
@@ -231,6 +264,11 @@ def main():
         al = A[..., 3]
         borda = cv2.dilate(al, np.ones((3, 3), np.uint8)) if esc not in ('gigante', 'frente') else al
         A[..., 3] = np.maximum(al, borda * 0.85)
+        if cosmico and esc not in ('gigante',) and A[..., 3].max() > 0:  # Bob é um ser cósmico: brilho fino ciano no contorno
+            gl = cv2.GaussianBlur(cv2.dilate(A[..., 3], np.ones((5, 5), np.uint8)), (0, 0), 5 + 4 * s) * (0.55 + 0.1 * math.sin(t * 3))
+            fora = A[..., 3] < 8
+            A[..., 0][fora] = 255; A[..., 1][fora] = 232; A[..., 2][fora] = 150  # BGR (#96E8FF)
+            A[..., 3] = np.where(fora, gl, A[..., 3])
         proc.stdin.write(np.clip(A, 0, 255).astype(np.uint8).tobytes())
     proc.stdin.close()
     if proc.wait() != 0:
