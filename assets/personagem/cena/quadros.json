@@ -1,0 +1,234 @@
+{
+ "andar": [
+  {
+   "arq": "andar_1.png",
+   "pe_x": 120,
+   "h": 420
+  },
+  {
+   "arq": "andar_2.png",
+   "pe_x": 104,
+   "h": 417
+  },
+  {
+   "arq": "andar_3.png",
+   "pe_x": 120,
+   "h": 419
+  },
+  {
+   "arq": "andar_4.png",
+   "pe_x": 108,
+   "h": 417
+  },
+  {
+   "arq": "andar_5.png",
+   "pe_x": 105,
+   "h": 366
+  },
+  {
+   "arq": "andar_6.png",
+   "pe_x": 90,
+   "h": 365
+  },
+  {
+   "arq": "andar_7.png",
+   "pe_x": 109,
+   "h": 369
+  },
+  {
+   "arq": "andar_8.png",
+   "pe_x": 97,
+   "h": 368
+  }
+ ],
+ "apontar_dir": [
+  {
+   "arq": "apontar_dir_1.png",
+   "pe_x": 96,
+   "h": 420
+  },
+  {
+   "arq": "apontar_dir_2.png",
+   "pe_x": 148,
+   "h": 416
+  },
+  {
+   "arq": "apontar_dir_3.png",
+   "pe_x": 181,
+   "h": 415
+  },
+  {
+   "arq": "apontar_dir_4.png",
+   "pe_x": 213,
+   "h": 416
+  }
+ ],
+ "apontar_esq": [
+  {
+   "arq": "apontar_esq_1.png",
+   "pe_x": 95,
+   "h": 420
+  },
+  {
+   "arq": "apontar_esq_2.png",
+   "pe_x": 102,
+   "h": 416
+  },
+  {
+   "arq": "apontar_esq_3.png",
+   "pe_x": 106,
+   "h": 415
+  },
+  {
+   "arq": "apontar_esq_4.png",
+   "pe_x": 109,
+   "h": 420
+  }
+ ],
+ "contando": [
+  {
+   "arq": "contando_1.png",
+   "pe_x": 131,
+   "h": 420
+  },
+  {
+   "arq": "contando_2.png",
+   "pe_x": 137,
+   "h": 419
+  },
+  {
+   "arq": "contando_3.png",
+   "pe_x": 141,
+   "h": 419
+  },
+  {
+   "arq": "contando_4.png",
+   "pe_x": 155,
+   "h": 419
+  }
+ ],
+ "polegar": [
+  {
+   "arq": "polegar_1.png",
+   "pe_x": 97,
+   "h": 420
+  },
+  {
+   "arq": "polegar_2.png",
+   "pe_x": 143,
+   "h": 420
+  },
+  {
+   "arq": "polegar_3.png",
+   "pe_x": 139,
+   "h": 419
+  },
+  {
+   "arq": "polegar_4.png",
+   "pe_x": 141,
+   "h": 419
+  }
+ ],
+ "acenar": [
+  {
+   "arq": "acenar_1.png",
+   "pe_x": 154,
+   "h": 420
+  },
+  {
+   "arq": "acenar_2.png",
+   "pe_x": 151,
+   "h": 421
+  },
+  {
+   "arq": "acenar_3.png",
+   "pe_x": 160,
+   "h": 424
+  },
+  {
+   "arq": "acenar_4.png",
+   "pe_x": 162,
+   "h": 421
+  }
+ ],
+ "pensando": [
+  {
+   "arq": "pensando_1.png",
+   "pe_x": 95,
+   "h": 420
+  },
+  {
+   "arq": "pensando_2.png",
+   "pe_x": 95,
+   "h": 416
+  },
+  {
+   "arq": "pensando_3.png",
+   "pe_x": 95,
+   "h": 418
+  },
+  {
+   "arq": "pensando_4.png",
+   "pe_x": 95,
+   "h": 416
+  }
+ ],
+ "maos": [
+  {
+   "arq": "maos_1.png",
+   "pe_x": 100,
+   "h": 420
+  },
+  {
+   "arq": "maos_2.png",
+   "pe_x": 182,
+   "h": 420
+  },
+  {
+   "arq": "maos_3.png",
+   "pe_x": 198,
+   "h": 420
+  },
+  {
+   "arq": "maos_4.png",
+   "pe_x": 165,
+   "h": 420
+  }
+ ],
+ "comemorar": [
+  {
+   "arq": "comemorar_1.png",
+   "pe_x": 94,
+   "h": 420
+  },
+  {
+   "arq": "comemorar_2.png",
+   "pe_x": 154,
+   "h": 420
+  },
+  {
+   "arq": "comemorar_3.png",
+   "pe_x": 147,
+   "h": 416
+  },
+  {
+   "arq": "comemorar_4.png",
+   "pe_x": 160,
+   "h": 416
+  }
+ ],
+ "camera": [
+  {
+   "arq": "camera_1.png",
+   "pe_x": 94,
+   "h": 420
+  }
+ ],
+ "parado": [
+  {
+   "arq": "parado_1.png",
+   "pe_x": 92,
+   "h": 420
+  }
+ ]
+}

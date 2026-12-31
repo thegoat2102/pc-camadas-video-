@@ -43,8 +43,8 @@ def pose(nome, altura):
 
 
 def avatar(src, out, tmp):
-    """Personagem NARRANDO no cartão do canto: boca com a voz, braço e corpo mexendo (tools/avatar_fala.py)."""
-    run(['python3', os.path.join(AQUI, 'avatar_fala.py'), src, out, '--card'])
+    """Personagem PEQUENO de corpo inteiro andando na cena e explicando (tools/personagem_cena.py)."""
+    run(['python3', os.path.join(AQUI, 'personagem_cena.py'), src, out])
 
 
 def pausa(base, original, T, out, plataforma, skill, tmp):
@@ -57,7 +57,7 @@ def pausa(base, original, T, out, plataforma, skill, tmp):
     fr = os.path.join(tmp, 'fr.png')
     run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-ss', str(T), '-i', original, '-frames:v', '1', fr])
     bg = ImageEnhance.Brightness(Image.open(fr).convert('RGB')).enhance(.45).convert('RGBA')
-    bg.alpha_composite(pose('apontando', 840), (40, 860))
+    cam = Image.open(os.path.join(POSES, 'cena', 'camera_1.png')).convert('RGBA'); cam = cam.resize((int(cam.width * 520 / cam.height), 520)); bg.alpha_composite(cam, (120, 1100))
     g = ImageDraw.Draw(bg); f1, f2, f3 = ImageFont.truetype(FONT, 64), ImageFont.truetype(FONT, 80), ImageFont.truetype(FONT, 44)
     g.rounded_rectangle((60, 300, 1020, 760), 48, fill='#FFFDF7')
     g.polygon([(300, 760), (420, 760), (330, 880)], fill='#FFFDF7')

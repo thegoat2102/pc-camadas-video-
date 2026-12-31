@@ -608,3 +608,6 @@ Só as regras. Nenhum código de terceiros instalado ou rodado.
 3. Reprender a atenção no meio: no vídeo de mais de 20 s, colocar uma virada ou revelação por volta da metade ("mas o pior é...").
 4. Episódio: título e capa são pensados juntos como um par. A capa não repete o título, ela completa.
 5. Nunca inventar número, resultado ou fonte.
+
+## Personagem pequeno, livre na cena (Diogo, 31/12 10:32; vale sobre "Personagem narrando")
+Nada de cartão no canto nem meio corpo. O personagem é PEQUENO (300 px de altura num vídeo de 1920, menor que a peça) e de corpo inteiro. Ele entra andando pela esquerda, para do lado da peça, aponta para ela, gesticula enquanto a voz fala, atravessa a tela no meio do vídeo e comemora no fim. Ferramenta: tools/personagem_cena.py (chamada por `personagem.py --avatar`). Quadros: assets/personagem/cena/, da folha de poses do Orion (31/12). Na pausa, ele aparece com 520 px, apontando para a câmera. A boca não é desenhada, porque ele é pequeno demais para isso. Quem "fala" são as mãos e o corpo.
