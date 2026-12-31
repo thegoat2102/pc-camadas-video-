@@ -394,3 +394,16 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - data e horário: qua 30/12/2026, 17:30
 - rótulo de IA: sim
 - status: pronto
+
+## Item 112: MIRA MUDA SOZINHA? (fácil)
+- plataforma: YouTube Shorts
+- arquivo: videos/112-mira-muda-sozinha.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/112-mira-muda-sozinha.mp4
+- formato: erro_conferivel (vertical 1080x1920, 30 fps, ~42 s)
+- título: Mira MUDA sozinha? 1 caixinha do Windows 🎯 #shorts
+- descrição: Mira mudando sozinha no jogo? A opção "Aprimorar precisão do ponteiro" do Windows faz o cursor andar diferente conforme a velocidade da mão: devagar anda pouco, rápido anda muito. Confere em Configurações > Bluetooth e dispositivos > Mouse > Configurações adicionais do mouse > aba Opções de ponteiro e testa com a caixinha marcada e desmarcada. Manda pro amigo que culpa o mouse. Quantos DPI você usa? Comenta só o número. Fonte: suporte da Microsoft, "Altere as configurações do mouse". Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #dicasdepc #mouse #pcgamer #windows #shorts
+- gancho: Sua mira muda sozinha? O Windows tá mexendo nela. (culpa_transferida_autoteste)
+- nível: FÁCIL
+- data e horário: qui 31/12/2026, 11:30
+- entra no episódio das 19h: sim
+- status: pronto
