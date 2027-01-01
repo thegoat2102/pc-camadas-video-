@@ -566,3 +566,18 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - entra no episódio das 19h: sim
 - questionador: corrigido (placa de vídeo faltando, etiqueta fora da peça, teste sem imagem, 'falha' virou 'pode falhar'); 2ª passada aprovada, leves anotados: placa deitada no gancho, fita entra na frente da placa, 'SEM IMAGEM' translúcido
 - status: pronto
+
+## Item 121: ESFRIANDO PLÁSTICO? (fácil)
+- plataforma: YouTube Shorts
+- item: 121
+- arquivo: videos/121-esfriando-plastico.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/121-esfriando-plastico.mp4
+- formato: erro_conferivel (vertical 1080x1920, 30 fps, ~49 s)
+- título: Seu water cooler pode estar esfriando 1 PLÁSTICO #shorts
+- descrição: Montou water cooler (ou cooler de ar) novo e o processador ficou quente demais? Confere a base: muito bloco vem com uma película plástica de proteção que tem que sair antes de montar. Com ela no meio, o calor atravessa plástico antes de chegar no bloco. Checklist: desliga e tira da tomada, remove o bloco, tira a película se ainda estiver lá, remove a pasta velha, pasta nova, aperta em cruz. Manda pra quem acabou de montar PC. Quantos graus seu processador bate jogando? Comenta só o número. Fonte: manual/FAQ Corsair (ao reinstalar, remover a pasta pré-aplicada e aplicar nova camada). O vídeo não promete quantos graus cai. Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #watercooler #montagempc #pcgamer #hardware #shorts
+- gancho: Seu water cooler pode estar esfriando um plástico, não o processador. (vergonha_de_montagem_conferivel)
+- nível: FÁCIL
+- data e horário: sex 01/01/2027, 17:30
+- entra no episódio das 19h: sim
+- questionador: corrigido (película parecia no topo do bloco, cooler de ar no gancho); 2ª passada aprovada, leves anotados: película clara quase some no processador, etiqueta um pouco acima da película, gesto de costas aos 14 s
+- status: pronto

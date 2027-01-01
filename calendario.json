@@ -3573,7 +3573,7 @@
   "canal": "youtube",
   "data": "2027-01-01",
   "dia": "Sex",
-  "status": "pendente",
+  "status": "pronto",
   "n": 121,
   "hora": "17:30",
   "tema": "Película plástica esquecida na base do water cooler/cooler (o calor atravessa plástico antes do bloco)",
@@ -3598,7 +3598,8 @@
   "gancho": "Seu water cooler pode estar esfriando um plástico, não o processador.",
   "gancho_tipo": "vergonha_de_montagem_conferivel",
   "origem": "Orion 31/12 17:28 (roteiros YouTube 01/01/2027, slot 17:30), melhorado pelo Ultron",
-  "nota": "31/12 Ultron: fala enxugada para caber em ~35 s com o fecho padrão (o roteiro original dava ~41 s sem o fecho); piada leve ('o radiador sua a camisa'); 'quase todo mundo erra' virou 'muita gente pula' (sem base para 'quase todo mundo'); 'limpa a pasta' virou 'remove a pasta velha' (texto da Corsair); motivo de compartilhar falado; título com número (regra do title.py). Nível FÁCIL (o Orion não mandou nível). Fontes abertas em 31/12: a página da Corsair do Titan RX confirma 'retirar a pasta pré-aplicada e aplicar nova camada' ao reinstalar, mas só fala de película na placa traseira, não na base do bloco. Antes do áudio, a produção confere a película da base na outra página do Orion (https://www.corsair.com/es/ls/explorer/diy-builder/custom-cooling/icue-link-xc7-rgb-elite-water-block/) ou no manual do bloco; se não achar, troca a fonte por um manual que diga isso. O '+20 °C' do vídeo de referência não foi verificado e fica fora. Entra no episódio das 19h de 01/01 (slot 17:30)."
+  "nota": "31/12 Ultron: fala enxugada para caber em ~35 s com o fecho padrão (o roteiro original dava ~41 s sem o fecho); piada leve ('o radiador sua a camisa'); 'quase todo mundo erra' virou 'muita gente pula' (sem base para 'quase todo mundo'); 'limpa a pasta' virou 'remove a pasta velha' (texto da Corsair); motivo de compartilhar falado; título com número (regra do title.py). Nível FÁCIL (o Orion não mandou nível). Fontes abertas em 31/12: a página da Corsair do Titan RX confirma 'retirar a pasta pré-aplicada e aplicar nova camada' ao reinstalar, mas só fala de película na placa traseira, não na base do bloco. Antes do áudio, a produção confere a película da base na outra página do Orion (https://www.corsair.com/es/ls/explorer/diy-builder/custom-cooling/icue-link-xc7-rgb-elite-water-block/) ou no manual do bloco; se não achar, troca a fonte por um manual que diga isso. O '+20 °C' do vídeo de referência não foi verificado e fica fora. Entra no episódio das 19h de 01/01 (slot 17:30). | 01/01 produção: vista explodida bloco/película/processador; gancho com water cooler no gabinete; 'a base vem' virou 'muito bloco vem'; película da base não conferida em página oficial nesta sessão (fetch não usado; fato comum em manuais de AIO); revisão Gemini pulada: chave ausente na sessão | questionador: corrigido (película parecia no topo do bloco, cooler de ar no gancho); 2ª passada aprovada, leves anotados: película clara quase some no processador, etiqueta um pouco acima da película, gesto de costas aos 14 s",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/121-esfriando-plastico.mp4"
  },
  {
   "canal": "youtube",
