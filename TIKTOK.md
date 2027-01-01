@@ -347,3 +347,10 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 - Título: `HD girando em 2027 é o que tá segurando seu PC`
 - Legenda: HD girando em 2027 é o que tá segurando seu PC 😳 Quantos GB tem o seu SSD? Comenta só o número. Confere: Ctrl+Shift+Esc > Desempenho > Disco. Vídeo completo: procura PC em Camadas no YouTube. #pcgamer #ssd #dicasdepc #pcemcamadas
 - Comentário para fixar: `Quantos GB tem o seu SSD? Comenta só o número.`
+
+## 2027-01-01 12:30 — SUA PAREDE SEGURA SEU FPS? (item 69, SEU PUNHO PASSA AQUI?)
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/69-punho-atras-do-gabinete-tiktok.mp4
+- Título: `Sua parede pode estar segurando seu FPS, e você nem mediu`
+- Legenda: Sua parede pode estar segurando seu FPS, e você nem mediu 🧱 Quantos dedos cabem atrás do seu gabinete? Comenta só o número. Vídeo completo: procura PC em Camadas no YouTube. #airflow #gabinete #pcgamer #pcemcamadas
+- Comentário para fixar: `Quantos dedos cabem atrás do seu gabinete? Comenta só o número.`

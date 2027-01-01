@@ -624,3 +624,16 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - rótulo de IA: sim
 - questionador: corrigido (faixa do caminho tapada pelo Bob, card incompleto no "Printa isso aqui", termo nível/degrau); 2ª passada aprovada, leve: card completa ~0,3 s depois do início do "Printa"
 - status: pronto
+
+## Item 69: TikTok — SUA PAREDE SEGURA SEU FPS?
+- plataforma: TikTok
+- arquivo: videos/69-punho-atras-do-gabinete-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/69-punho-atras-do-gabinete-tiktok.mp4
+- formato: erro_conferivel (vertical 1080x1920, 30 fps, ~56 s)
+- legenda: Sua parede pode estar segurando seu FPS, e você nem mediu 🧱 Quantos dedos cabem atrás do seu gabinete? Comenta só o número. Vídeo completo: procura PC em Camadas no YouTube. #airflow #gabinete #pcgamer #pcemcamadas
+- gancho: Sua parede pode estar segurando seu FPS, e você nem mediu. (veredito, Fórmula 5)
+- comentário para fixar: Quantos dedos cabem atrás do seu gabinete? Comenta só o número.
+- data e horário: sex 01/01/2027, 12:30
+- rótulo de IA: sim
+- questionador: aprovado na 1ª passada (Reel: corrigido pano, vão e loop; 2ª aprovada); leves: fenda escura do vão passa um pouco da lateral depois de afastar, régua longe do vão, "Printa isso aqui" com o card ainda montando, Bob comemora na última frase
+- status: pronto

@@ -2027,14 +2027,17 @@
   ],
   "cenas_tiktok": "Versão só do TikTok, 45 a 60 s, mesmas peças. 0-3s veredito na tela: SUA PAREDE SEGURA SEU FPS?, parede com mãos segurando o gabinete, ar vermelho preso. Depois ar voltando, placa de vídeo ficando vermelha e desacelerando (sem número), teste do punho com mais tempo, régua. Card final (as mesmas 3 linhas) parado por pelo menos 3 s. Final volta à parede segurando o gabinete (loop). Nada importante na faixa de baixo nem colado na borda direita.",
   "legenda_tiktok": "Sua parede pode estar segurando seu FPS, e você nem mediu 🧱 Quantos dedos cabem atrás do seu gabinete? Comenta só o número. Vídeo completo: procura PC em Camadas no YouTube. #airflow #gabinete #pcgamer #pcemcamadas",
-  "status": "pendente",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "18113880221362230",
   "youtube": null,
   "formato": "erro_conferivel",
-  "nota": "27/12: movido de 2026-12-31 08:30 para 2027-01-01 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-01 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 17:30 para 2027-01-01 08:30: formatos alternados. | 31/12 Ultron (métricas do Orion de 31/12): pergunta binária (passou/travou) virou contagem (dedos), falada e escrita no último quadro; motivo de compartilhar falado no lugar da chamada do link (CTA único); card ganhou a 4ª linha.",
+  "nota": "27/12: movido de 2026-12-31 08:30 para 2027-01-01 17:30 pela regra do Diogo (não repetir formato em sequência no IG/TikTok). | 27/12 21:30: ritmo novo do Diogo (3 Reels/dia: 08:30, 12:30, 17:30); antes 2027-01-01 17:30 pendente. | 29/12 (Orion, métricas 29/12): movido de 2026-12-30 17:30 para 2027-01-01 08:30: formatos alternados. | 31/12 Ultron (métricas do Orion de 31/12): pergunta binária (passou/travou) virou contagem (dedos), falada e escrita no último quadro; motivo de compartilhar falado no lugar da chamada do link (CTA único); card ganhou a 4ª linha. | 01/01 Ultron (rotina 12:12): Reel publicado no Instagram às ~13:05 (atraso de produção). Base modelo-short/ com o Bob na mesa (tema fora da placa: pisos z 0,06, altura_mundo 3,0). Voz Inworld, velocidade 1,05 (pedido da tarefa). loop aberto: 'E a parede nem é o único vilão.' (fala nova l04, virada com mask reveal). Card de 4 linhas + QUANTOS DEDOS? grande no último quadro; loop volta ao punho entalado. Motion: pullback curto na abertura, teleporte de câmera (zap) na 2ª fala, parallax da bancada, mask reveal na virada, zoom lento. Corte do TikTok com as falas_tiktok; a fala 'os outros erros tão no vídeo completo' virou 'Procura PC em Camadas no YouTube pro vídeo completo das peças.' (não prometer erro que não conferimos no longo). Diretor OK | Juiz: revisão Gemini pulada: chave do Gemini ausente nesta sessão (~/.config/watch/.env) | Questionador (agente separado): Reel reprovado 1x (pano parecia placa, vão não aparecia no 'travou', loop pulava), aprovado na 2ª; TikTok aprovado na 1ª; leves anotados no ENTREGA.md | CEO: sem trocas | repositório de vídeos: videos/ deste repositório (sem add_repo nesta sessão para pc-camadas-videos-2027-01)",
   "comentario_fixar": "Quantos dedos cabem atrás do seu gabinete? Comenta só o número.",
   "gancho": "Se o seu punho não passa atrás do gabinete, seu PC pode estar sufocando.",
-  "gancho_tipo": "erro conferível (prejuízo + olha o seu aí)"
+  "gancho_tipo": "erro conferível (prejuízo + olha o seu aí)",
+  "arquivo": "videos/69-punho-atras-do-gabinete.mp4",
+  "arquivo_tiktok": "videos/69-punho-atras-do-gabinete-tiktok.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/69-punho-atras-do-gabinete.mp4"
  },
  {
   "n": 70,
