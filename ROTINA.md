@@ -671,3 +671,14 @@ O personagem do canal se chama BOB: técnico 2D (casaco preto aberto, camiseta b
   123 19:00). A menção a 12:30 na "origem" do 102 é histórica; vale o campo "hora". O item do episódio (formato "episodio") só é criado pela tarefa das 15:12.
 
 - 01/01: e-mail único ao Orion sobre o Bob e o estilo por dentro do PC enviado (inclui o pedido do Diogo: números da semana de YouTube e TikTok até as 19:00 de sexta, para a análise das 19:23).
+
+## Ajustes de 01/01 à noite (e-mail do Orion: roteiros do YouTube de seg 04/01)
+- YouTube seg 04/01/2027: os 5 slots têm roteiro do Orion (itens 125 a 129). Ordem trocada pelo Ultron para não ter três Shorts de SSD em sequência
+  (o Orion tinha SSD em 11:30, 14:30 e 17:30): 125 quiz "SSD de 1 TB mostra 931" (08:30, MÉDIO), 126 ache o erro da chave 115/230 da fonte (11:30, FÁCIL),
+  127 comparação SATA x NVMe (14:30, MÉDIO), 128 curiosidade 0,1 + 0,2 (17:30, DIFÍCIL) e 129 mito ou verdade de desfragmentar SSD (20:30, FÁCIL).
+  O 125 é quiz de 1 pergunta NARRADA: sai pela base modelo-short/ com o Bob, não pelo modelo-quiz. Nenhum slot fica para quiz novo.
+- Item 130: as 3 perguntas ultra_episodio do episódio das 19:00 de 04/01 (8b/10b x 128b/130b do PCIe, banda útil do HDMI 2.1 com 16b/18b, níveis do QLC).
+  Episódio = Shorts 125 a 128 + 130; o 129 fica fora. A pergunta do HDMI tem reserva (SATA 8b/10b) se a fração 16b/18b não aparecer em fonte oficial.
+- As fontes desses itens não puderam ser abertas na sessão do Ultron de 01/01 à noite (fetch bloqueado por permissão). Contas refeitas na sessão.
+  A tarefa do YouTube e a do episódio conferem cada link antes do áudio (regra de 30/12 à noite).
+- Instagram seg 04/01 continua 96 (08:30), 56 (12:30) e 24 (17:30, controle). O item 91 já saiu em 30/12.

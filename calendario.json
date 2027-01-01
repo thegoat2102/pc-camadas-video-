@@ -3757,5 +3757,278 @@
   "capa": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2027-01-01-capa.jpg",
   "status": "pronto",
   "nota": "Episódio 01/01: Shorts 111 (08:30), 113 (11:30), 115 (14:30), 121 (17:30) + ultra (item 123, do Orion, ajustado). 9 perguntas, 8:22, 1920x1080, 51 MB. Nos Shorts do episódio foi cortada a fala final ('se inscreve... episódio das sete da noite') e o selo 'ULTRA DIFÍCIL: EPISÓDIO DAS 19H' virou 'ULTRA DIFÍCIL: NO FIM DO EPISÓDIO' (arquivos originais intactos). Fim fala 'segunda, às sete da noite' (sexta; sem episódio no fim de semana). Capa à mão no modelo de 31/12: 'VOCÊ FAZ / 3 DE 3? / NO NÍVEL ULTRA' + gabinete do ultra (par com o título). title.py não rodou (ROTINA 31/12: nenhum código de terceiros). Repositório de janeiro sem acesso nesta sessão: vídeo em videos/. Revisão Gemini pulada: sem chave. Questionador: 3 passadas (reprovou P1 do ultra, fala/selo do fim dos Shorts e capa '9 PERGUNTAS'/'0 DE 3?'); aprovado na 3ª, leves anotados: caixa '0' do placar do 115 parece zerado, legenda 'COMENTA O' cortada no corte seco aos 4:02, fantasma de legenda aos 0:57, rótulos NVMe/WI-FI 7 soltos no quiz ultra."
+ },
+ {
+  "canal": "youtube",
+  "data": "2027-01-04",
+  "dia": "Seg",
+  "status": "pendente",
+  "n": 125,
+  "hora": "08:30",
+  "tema": "SSD de 1 TB mostrando 931 GB no Windows: TB decimal x GiB binário (ninguém roubou nada)",
+  "titulo_tela": "ROUBARAM 69 GB?",
+  "falas": [
+   "Quiz de PC: seu SSD de 1 TB mostra 931. Roubaram 69 GB?",
+   "Olha o seu aí: Este Computador, o disco C. A caixa conta em terabyte decimal: um TB é um trilhão de bytes, redondinho.",
+   "Já o Windows conta em gibibyte, uma unidade maior, mas escreve GB na tela. Régua maior, número menor. Os bytes são os mesmos, ninguém mexeu em nada.",
+   "E a conta fecha certinha. Olha.",
+   "Um trilhão dividido por um gibibyte dá 931 e pouquinho. É o número que aparece aí, ou bem pertinho. Não foi roubo: trocaram a régua.",
+   "Manda pra quem achou que foi enganado na compra.",
+   "Quantos GB seu SSD mostra aí? Comenta só o número.",
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
+  ],
+  "legenda": "SSD de 1 TB aparecendo com cerca de 931 GB no Windows não perdeu espaço: a caixa conta em terabyte decimal (1 TB = 1.000.000.000.000 bytes) e o Windows conta em gibibyte (1 GiB = 1.073.741.824 bytes), mas escreve GB. Mesmos bytes, régua maior, número menor: 10^12 ÷ 2^30 = 931,3. Manda pra quem achou que foi enganado na compra. Quantos GB seu SSD mostra aí? Comenta só o número.\n\nFonte: NIST, prefixos binários: https://pml.nist.gov/cuu/Units/binary.html\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#ssd #quizpc #pcgamer #hardware #shorts",
+  "youtube_titulo": "SSD de 1TB mostra 931GB: ROUBARAM você? #shorts",
+  "cenas": "Base modelo-short/ com o Bob (1 pergunta narrada; NÃO é o modelo-quiz de 3 perguntas). 0-2s gancho de fora do PC: caixa '1 TB' de um lado, tela do Windows '931 GB' do outro, 69 GB em vermelho 'sumindo' (vilão), texto grande ROUBARAM 69 GB?. 2-9s teleporte para dentro: SSD M.2 em tela cheia, duas réguas medindo o mesmo SSD (DECIMAL e BINÁRIA), caminho na tela: ESTE COMPUTADOR > DISCO C. 9-17s régua binária com marcas maiores, contando menos unidades no mesmo espaço; selo MESMOS BYTES. 17-20s loop aberto: conta gigante montando, congela antes do resultado (mask reveal). 20-29s 1.000.000.000.000 ÷ 1.073.741.824 = 931,3 em 3D, selo NADA SUMIU. Card: 1) CAIXA: TB DECIMAL 2) WINDOWS: GiB (ESCREVE GB) 3) 1 TB = 931 GiB 4) MANDA PRA QUEM ACHOU QUE FOI ROUBADO; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: QUANTOS GB? escrito grande, parado 1 s, volta à caixa 1 TB (loop).",
+  "animacao_3d": "Bob na placa, SSD M.2 genérico sem marca, caixa de SSD genérica, janela do Windows estilizada (sem logo da Microsoft), duas réguas 3D.",
+  "formato": "quiz",
+  "nivel": "MÉDIO",
+  "gancho": "Quiz de PC: seu SSD de 1 TB mostra 931. Roubaram 69 GB?",
+  "gancho_tipo": "numero_sumido_conta_de_unidade",
+  "nota": "01/01 Ultron: ordem do dia trocada (era 11:30): três Shorts de SSD em 11:30, 14:30 e 17:30 saíam em sequência; agora nenhum SSD fica colado no outro. 'É exatamente o que aparece' virou 'ou bem pertinho' (SSD real pode ter alguns bytes a mais ou a menos). Conta conferida: 10^12 / 2^30 = 931,32. Autodiagnóstico com caminho (Este Computador > disco C) nos 5 s. Fontes não puderam ser abertas na sessão do Ultron de 01/01 à noite (fetch bloqueado por permissão): a tarefa do YouTube confere cada link antes do áudio; link que não abre ou não diz o que o roteiro diz: troca a fonte ou tira o número (vira 'exemplo ilustrativo' na tela e sai da fala).",
+  "legenda_tiktok": "",
+  "origem": "Orion 01/01 17:30 (roteiros YouTube 04/01/2027), melhorado pelo Ultron",
+  "arquivo": ""
+ },
+ {
+  "canal": "youtube",
+  "data": "2027-01-04",
+  "dia": "Seg",
+  "status": "pendente",
+  "n": 126,
+  "hora": "11:30",
+  "tema": "Chave seletora 115V/230V atrás da fonte: conferir ANTES de ligar (ache o erro)",
+  "titulo_tela": "CHAVINHA VERMELHA",
+  "falas": [
+   "Uma chavinha vermelha atrás da fonte pode matar seu PC na tomada.",
+   "Olha o seu aí: fonte mais simples tem esse seletor. Ele avisa a fonte se a tomada é de 115 ou de 230 volts.",
+   "Chave na baixa e tomada na alta? A fonte leva quase o dobro do que esperava. O estrago é na hora de plugar.",
+   "E tem um jeito errado de corrigir que piora tudo. Segura.",
+   "O certo: cabo fora da tomada, confere a voltagem da casa e só aí mexe na chave. E fonte bivolt automática nem tem essa chave.",
+   "Manda pra quem mudou de cidade ou comprou PC usado.",
+   "Sua tomada aí é 127 ou 220? Comenta só o número.",
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
+  ],
+  "legenda": "Fonte com chave seletora 115V/230V tem que estar na voltagem da sua tomada ANTES de ligar: na posição errada, a fonte pode ser danificada ao plugar. Olha atrás do seu PC: tem a chavinha? Confere com o PC fora da tomada, nunca mexe nela com o cabo ligado. Fonte bivolt automática nem tem essa chave. Manda pra quem mudou de cidade ou comprou PC usado. Sua tomada é 127 ou 220? Comenta só o número.\n\nFonte: Hitachi Vantara, seletor de voltagem da fonte (115V/230V conforme o ambiente, para evitar dano): https://docs.hitachivantara.com/r/en-us/mk-97hm85049/latest/hardware-description/voltage-selector-switch?contentId=9Hyi5hev7wqKZigwbK~X8w\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#fonte #montagempc #pcgamer #hardware #shorts",
+  "youtube_titulo": "Chave 115/230 da fonte: confere ANTES de ligar ⚡ #shorts",
+  "cenas": "Base modelo-short/ com o Bob (tema fora da placa: pisos na mesa, z -0.4, altura_mundo 3.0, fonte em close). 0-2s gancho de fora: traseira do gabinete, chavinha vermelha 115/230 pulsando (vilão em vermelho), tomada gigante se aproximando; texto CHAVINHA VERMELHA. 2-9s teleporte: fonte aberta em 3D, a chave escolhendo entre dois caminhos de energia; Bob aponta a chave na palavra 'seletor'. 9-17s chave em 115, tomada de 220 entrando, fonte soltando faísca e apagando (sem explosão exagerada); texto DANO AO PLUGAR. 17-21s loop aberto: mão indo pra chave com o cabo ainda ligado, congela antes de tocar, X vermelho NÃO MEXE ASSIM. 21-31s checklist 3D: cabo fora da tomada, conferir a voltagem da casa, ajustar a chave, só então ligar; ao lado fonte bivolt automática sem chave (selo NEM TEM CHAVE). Card: 1) CABO FORA DA TOMADA 2) CONFERE 127 OU 220 3) CHAVE NA FAIXA CERTA 4) MANDA PRA QUEM COMPROU PC USADO; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: 127 OU 220? escrito grande, parado 1 s, volta à chavinha pulsando (loop). Bob nunca encosta na chave com o cabo ligado.",
+  "animacao_3d": "Fonte ATX genérica sem marca, com chave seletora vermelha 115/230 na traseira; tomada brasileira de 3 pinos; fonte bivolt genérica sem chave; faísca curta.",
+  "formato": "ache_o_erro",
+  "nivel": "FÁCIL",
+  "gancho": "Uma chavinha vermelha atrás da fonte pode matar seu PC na tomada.",
+  "gancho_tipo": "interruptor_escondido_dano_eletrico",
+  "nota": "01/01 Ultron: ordem do dia trocada (era 08:30). 'O dobro' virou 'quase o dobro' (115 x 230 é dobro; 127 x 220 é ~1,7x, que é o caso do Brasil). Fala enxugada para ~36 s. Segurança mantida: nunca mexer com o cabo ligado. Fontes não puderam ser abertas na sessão do Ultron de 01/01 à noite (fetch bloqueado por permissão): a tarefa do YouTube confere cada link antes do áudio; link que não abre ou não diz o que o roteiro diz: troca a fonte ou tira o número (vira 'exemplo ilustrativo' na tela e sai da fala).",
+  "legenda_tiktok": "",
+  "origem": "Orion 01/01 17:30 (roteiros YouTube 04/01/2027), melhorado pelo Ultron",
+  "arquivo": ""
+ },
+ {
+  "canal": "youtube",
+  "data": "2027-01-04",
+  "dia": "Seg",
+  "status": "pendente",
+  "n": 127,
+  "hora": "14:30",
+  "tema": "SSD SATA x SSD NVMe: teto de leitura sequencial (Samsung 870 EVO 560 MB/s x 990 PRO 7.450 MB/s) e por que não é FPS",
+  "titulo_tela": "13 VEZES MAIS?",
+  "falas": [
+   "Dois SSDs, dois encaixes: um lê 13 vezes mais que o outro.",
+   "Olha o seu aí: o SATA, de caixinha com cabo, bate no teto da interface. No Samsung 870 EVO, até 560 megas por segundo.",
+   "O NVMe mora direto na placa-mãe, na pista PCIe. No 990 PRO, a leitura chega a 7.450. Outra estrada.",
+   "Mas espera: se lê 13 vezes mais, o jogo abre 13 vezes mais rápido? Segura essa.",
+   "Não. Os 13 vezes são no arquivo gigante. Jogo abrindo é um monte de leitura pequena, e a diferença encolhe. Número de caixa não é FPS.",
+   "Manda pra quem vai trocar de SSD.",
+   "Quantos MB por segundo seu SSD faz aí? Comenta só o número.",
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
+  ],
+  "legenda": "SSD SATA e SSD NVMe não mudam só o encaixe: o teto de leitura sequencial muda muito. Nos modelos da Samsung usados de exemplo, o 870 EVO (SATA) lê até 560 MB/s e o 990 PRO (NVMe PCIe 4.0) até 7.450 MB/s, mais de 13 vezes na leitura sequencial máxima. Isso não quer dizer jogo 13 vezes mais rápido: abrir jogo é muita leitura pequena. Manda pra quem vai trocar de SSD. Quantos MB/s seu SSD faz aí? Comenta só o número.\n\nFontes: Samsung 870 EVO: https://news.samsung.com/us/storage-memory-sata-ssd-870-evo/ ; Samsung 990 PRO: https://news.samsung.com/global/samsung-electronics-unveils-high-performance-990-pro-ssd-optimized-for-gaming-and-creative-applications\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#ssd #nvme #sata #pcgamer #shorts",
+  "youtube_titulo": "SSD SATA x NVMe: 560 contra 7.450 MB/s 🚀 #shorts",
+  "cenas": "Base modelo-short/ com o Bob. 0-2s gancho de fora: dois SSDs lado a lado, velocímetros 560 e 7.450 (selos legíveis SAMSUNG 870 EVO e SAMSUNG 990 PRO), o SATA preso num teto de vidro em vermelho (vilão); texto 13 VEZES MAIS?. 2-9s SSD SATA de 2,5 polegadas com cabo, teto de vidro em 560 MB/s; Bob aponta o cabo SATA. 9-16s teleporte para a placa: NVMe palitinho no slot M.2, pista PCIe larga, velocímetro subindo a 7.450 MB/s. 16-20s loop aberto: jogo abrindo nos dois, cronômetros quase empatando, congela; texto ABRE 13x?. 20-30s arquivo gigante voando no NVMe; depois milhares de arquivinhos pequenos nos dois, diferença encolhendo; selo NÃO É FPS. Card: 1) SATA: ATÉ 560 MB/s (870 EVO) 2) NVMe: ATÉ 7.450 (990 PRO) 3) 13x SÓ NO ARQUIVO GIGANTE 4) MANDA PRA QUEM VAI TROCAR DE SSD; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: QUANTOS MB/s? escrito grande, parado 1 s, volta aos dois velocímetros (loop). Nenhum tempo de carregamento em número (cronômetros sem valor ou com 'exemplo ilustrativo').",
+  "animacao_3d": "Placa-mãe do Bob (placa.json real), SSD SATA 2,5 genérico com cabo, SSD M.2 NVMe genérico, velocímetros low-poly, teto de vidro.",
+  "formato": "comparacao_binaria",
+  "nivel": "MÉDIO",
+  "gancho": "Dois SSDs, dois encaixes: um lê 13 vezes mais que o outro.",
+  "gancho_tipo": "mesmo_nome_teto_diferente",
+  "nota": "01/01 Ultron: ordem do dia trocada (era 17:30). Gancho corrigido: 'Mesmo SSD, dois encaixes' era falso (são dois modelos diferentes); virou 'Dois SSDs, dois encaixes'. 7.450 / 560 = 13,3 (conta refeita). Os dois números já entraram em itens anteriores (106: 870 EVO 560 MB/s; 102: 990 PRO 7.450 MB/s), sempre com o nome do modelo do lado. 'Leitura sequencial' virou 'leitura em fila' na fala (mais claro), o termo técnico fica na legenda. Fontes não puderam ser abertas na sessão do Ultron de 01/01 à noite (fetch bloqueado por permissão): a tarefa do YouTube confere cada link antes do áudio; link que não abre ou não diz o que o roteiro diz: troca a fonte ou tira o número (vira 'exemplo ilustrativo' na tela e sai da fala). Fala enxugada para ~36 s.",
+  "legenda_tiktok": "",
+  "origem": "Orion 01/01 17:30 (roteiros YouTube 04/01/2027), melhorado pelo Ultron",
+  "arquivo": ""
+ },
+ {
+  "canal": "youtube",
+  "data": "2027-01-04",
+  "dia": "Seg",
+  "status": "pendente",
+  "n": 128,
+  "hora": "17:30",
+  "tema": "0,1 + 0,2 = 0,30000000000000004: ponto flutuante binário (curiosidade impossível)",
+  "titulo_tela": "0,1 + 0,2 = ?",
+  "falas": [
+   "Pro seu PC, 0,1 mais 0,2 não dá 0,3.",
+   "Pode testar aí: no navegador, aperta F12, abre o Console e digita zero ponto um mais zero ponto dois.",
+   "Por dentro, o PC guarda número com vírgula em binário, e 0,1 não cabe exato. Ele guarda o mais perto, igual um terço vira 0,333 e para.",
+   "Aí soma duas aproximações... e o resultado escapa por um fio. Olha o tamanho do fio.",
+   "Dá 0,30000000000000004. Não é defeito nem vírus: é a aproximação aparecendo. Pra dinheiro, programador usa outro tipo de número.",
+   "Manda pra quem programa ou vive de planilha.",
+   "Quantos zeros você contou depois do três? Comenta só o número.",
+   "E se inscreve. O nível ultra difícil só sai no episódio das sete da noite, aqui no canal."
+  ],
+  "legenda": "Em ponto flutuante binário, 0,1 não existe exato: o PC guarda a fração binária mais perto dele. Por isso 0,1 + 0,2 mostra 0,30000000000000004 em vez de 0,3. Testa aí: no navegador, F12 > Console > 0.1 + 0.2. Não é defeito do seu PC, é o jeito que número com vírgula mora na máquina. Manda pra quem programa ou vive de planilha. Quantos zeros você contou depois do três? Comenta só o número.\n\nFonte: documentação oficial do Python (aritmética de ponto flutuante): https://docs.python.org/release/3.4.5/tutorial/floatingpoint.html\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#curiosidadespc #programacao #pcgamer #hardware #shorts",
+  "youtube_titulo": "0,1 + 0,2 NÃO dá 0,3 no seu PC 🤯 #shorts",
+  "cenas": "Base modelo-short/ com o Bob; vídeo de software: o Bob pode entrar no monitor. 0-2s gancho: calculadora/console gigante mostrando 0.1 + 0.2 = 0.30000000000000004 com o 4 em vermelho (vilão), alarme de erro; texto 0,1 + 0,2 = ?. 2-7s autodiagnóstico: navegador genérico, tecla F12, aba CONSOLE, digitando 0.1 + 0.2 (caminho copiável na tela: F12 > CONSOLE > 0.1 + 0.2). 7-16s teleporte para dentro do processador: número 0,1 tentando caber numa grade de zeros e uns, sobrando ponta; ao lado 1/3 = 0,333... cortado. 16-20s loop aberto: duas aproximações se somando, congela antes do resultado (mask reveal). 20-29s resultado com os zeros contados um a um, selo NÃO É DEFEITO. Card: 1) 0,1 NÃO CABE EXATO EM BINÁRIO 2) PC GUARDA A MAIS PERTO 3) TESTA: F12 > CONSOLE 4) MANDA PRA QUEM PROGRAMA; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: QUANTOS ZEROS? escrito grande, parado 1 s, volta ao 4 vermelho (loop). Resposta (não falada): 15 zeros depois do 3.",
+  "animacao_3d": "Monitor com navegador genérico (sem marca), teclado com F12 acendendo, grade binária 3D, processador com corte.",
+  "formato": "curiosidade_impossivel",
+  "nivel": "DIFÍCIL",
+  "gancho": "Pro seu PC, 0,1 mais 0,2 não dá 0,3.",
+  "gancho_tipo": "conta_facil_resultado_impossivel",
+  "nota": "01/01 Ultron: ordem do dia trocada (era 20:30); agora entra no episódio. Gancho ajustado: 'Seu PC erra a conta mais fácil do mundo' contradizia o 'não é defeito' do fim; virou 'Pro seu PC, 0,1 mais 0,2 não dá 0,3.' 'Olha o seu aí' sem objeto virou autodiagnóstico real: F12 > Console > 0.1 + 0.2 (JavaScript usa o mesmo ponto flutuante binário de 64 bits e mostra 0.30000000000000004). Conta conferida no Python da sessão: 0.1 + 0.2 = 0.30000000000000004 (15 zeros depois do 3). Pergunta ficou 'depois do três' (antes era 'depois da vírgula', que conta o 3 junto e confunde). Fontes não puderam ser abertas na sessão do Ultron de 01/01 à noite (fetch bloqueado por permissão): a tarefa do YouTube confere cada link antes do áudio; link que não abre ou não diz o que o roteiro diz: troca a fonte ou tira o número (vira 'exemplo ilustrativo' na tela e sai da fala).",
+  "legenda_tiktok": "",
+  "origem": "Orion 01/01 17:30 (roteiros YouTube 04/01/2027), melhorado pelo Ultron",
+  "arquivo": ""
+ },
+ {
+  "canal": "youtube",
+  "data": "2027-01-04",
+  "dia": "Seg",
+  "status": "pendente",
+  "n": 129,
+  "hora": "20:30",
+  "tema": "Desfragmentar SSD deixa rápido? Mito: no SSD o Windows faz TRIM, sozinho, uma vez por semana",
+  "titulo_tela": "DESFRAGMENTAR SSD?",
+  "falas": [
+   "Desfragmentar o SSD deixa ele rápido. Mito ou verdade?",
+   "No HD fazia sentido: a agulha corre atrás dos pedaços do arquivo, e desfragmentar junta tudo pra ela viajar menos.",
+   "Olha o seu aí: SSD não tem agulha nem disco girando. Não tem viagem pra encurtar. O ritual perdeu o motivo, mas segue por tradição.",
+   "Mas o Windows cuida do SSD sim, de outro jeito, e sozinho. Olha.",
+   "É o TRIM: o Windows avisa quais blocos estão livres pra limpeza, e por padrão otimiza as unidades sozinho, uma vez por semana.",
+   "Então é mito: desfragmentar SSD não é o caminho. Manda pra quem ainda desfragmenta tudo.",
+   "Quantos anos tem seu SSD aí? Comenta só o número.",
+   "E se inscreve. O nível ultra difícil tá no episódio de hoje, aqui no canal."
+  ],
+  "legenda": "No HD, desfragmentar reorganiza os arquivos. No SSD, o Windows faz outra coisa: o TRIM, que avisa ao SSD quais blocos podem ser limpos, e por padrão a otimização já roda sozinha uma vez por semana. Não precisa de desfragmentador de terceiros pro SSD. Manda pra quem ainda desfragmenta tudo. Quantos anos tem seu SSD aí? Comenta só o número.\n\nFonte: suporte da Microsoft (otimizar unidades no Windows): https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/defragment-optimize-your-data-drives-in-windows\n\nNível ultra difícil: no episódio de hoje, às 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#ssd #windows #mitospc #pcgamer #shorts",
+  "youtube_titulo": "Desfragmentar SSD: ajuda ou é MITO? #shorts",
+  "cenas": "Base modelo-short/ com o Bob. 0-2s gancho: SSD em 3D com arquivos espalhados, botão DESFRAGMENTAR gigante piscando em vermelho (vilão); texto DESFRAGMENTAR SSD?. 2-9s HD antigo aberto com a agulha correndo atrás de pedaços de arquivo, depois alinhando tudo. 9-16s teleporte para a placa: SSD M.2 sem partes móveis, blocos acendendo ao mesmo tempo; selo SEM AGULHA. 16-20s loop aberto: janela Otimizar Unidades do Windows (estilizada) abrindo, congela antes de mostrar a opção. 20-29s blocos livres sendo marcados, SSD limpando em segundo plano, calendário semanal; selo TRIM SEMANAL. Card: 1) HD: DESFRAGMENTA 2) SSD: TRIM 3) WINDOWS FAZ SOZINHO, 1x POR SEMANA 4) MANDA PRA QUEM AINDA DESFRAGMENTA; faixa amarela ULTRA DIFÍCIL: NO EPISÓDIO DE HOJE. Carimbo MITO antes do card. Último quadro: QUANTOS ANOS? escrito grande, parado 1 s, volta ao botão piscando (loop).",
+  "animacao_3d": "HD 3,5 aberto genérico, SSD M.2 genérico, janela de otimização estilizada (sem logo da Microsoft), calendário low-poly.",
+  "formato": "mito_ou_verdade",
+  "nivel": "FÁCIL",
+  "gancho": "Desfragmentar o SSD deixa ele rápido. Mito ou verdade?",
+  "gancho_tipo": "ritual_antigo_midia_nova",
+  "nota": "01/01 Ultron: ordem do dia trocada (era 14:30); saiu do episódio (slot depois das 19h), por isso o fecho 'tá no episódio de hoje' e a faixa 'NO EPISÓDIO DE HOJE' (como os itens 120 e 122). Piada leve ('por tradição'). Mito ou verdade fora do Instagram/TikTok continua valendo; no YouTube segue permitido (item 113). Binário e conferível; não afirma que desfragmentar estraga o SSD. Fontes não puderam ser abertas na sessão do Ultron de 01/01 à noite (fetch bloqueado por permissão): a tarefa do YouTube confere cada link antes do áudio; link que não abre ou não diz o que o roteiro diz: troca a fonte ou tira o número (vira 'exemplo ilustrativo' na tela e sai da fala).",
+  "legenda_tiktok": "",
+  "origem": "Orion 01/01 17:30 (roteiros YouTube 04/01/2027), melhorado pelo Ultron",
+  "arquivo": ""
+ },
+ {
+  "canal": "youtube",
+  "data": "2027-01-04",
+  "dia": "Seg",
+  "status": "pendente",
+  "n": 130,
+  "hora": "19:00",
+  "tema": "ULTRA DIFÍCIL do episódio de 04/01: codificação 8b/10b x 128b/130b do PCIe, banda útil do HDMI 2.1 (16b/18b), níveis de carga do QLC",
+  "titulo_tela": "NÍVEL ULTRA DIFÍCIL",
+  "falas": [],
+  "perguntas": [
+   {
+    "tela": [
+     "PCIe 2.0 → 3.0: SINAL SÓ +60%.",
+     "POR QUE A BANDA QUASE DOBROU?"
+    ],
+    "opcoes": [
+     "MAIS PISTAS",
+     "CODIFICAÇÃO NOVA",
+     "CLOCK DOBRADO"
+    ],
+    "certa": 1,
+    "pergunta_falada": "do PCIe dois pro três, o sinal subiu de cinco pra oito gigatransferências, só sessenta por cento. Por que a banda útil por pista quase dobrou?",
+    "opcoes_faladas": [
+     "mais pistas",
+     "codificação nova",
+     "clock dobrado"
+    ],
+    "resposta_falada": "É a B: trocou a codificação. O PCIe dois usa oito bê dez bê: de cada dez bits no fio, dois são de controle, vinte por cento perdidos, e sobram quatro gigabits úteis por pista. O três usa cento e vinte e oito bê cento e trinta bê: só dois bits a cada cento e trinta. Sobram quase oito gigabits úteis, perto de um giga por segundo por pista.",
+    "visual": {
+     "tipo": "peca",
+     "peca": "placa",
+     "rotulo": "PCIe"
+    },
+    "fonte": "https://pcisig.com/faq?keys=5.0"
+   },
+   {
+    "tela": [
+     "HDMI 2.1: 48 Gb/s NO CABO,",
+     "16b/18b. QUANTO É DADO?"
+    ],
+    "opcoes": [
+     "48 Gb/s",
+     "36 Gb/s",
+     "42,7 Gb/s"
+    ],
+    "certa": 2,
+    "pergunta_falada": "o HDMI dois ponto um passa quarenta e oito gigabits no cabo, com codificação dezesseis bê dezoito bê. Quanto sobra de dado de verdade?",
+    "opcoes_faladas": [
+     "quarenta e oito",
+     "trinta e seis",
+     "quarenta e dois e pouco"
+    ],
+    "resposta_falada": "É a C: quarenta e oito vezes dezesseis dezoito avos dá uns quarenta e dois vírgula sete gigabits. A cada dezoito bits no cabo, dezesseis são dado e dois são da codificação. O número da caixa é a taxa bruta, não a útil.",
+    "visual": {
+     "tipo": "peca",
+     "peca": "placa",
+     "rotulo": "HDMI 2.1"
+    },
+    "fonte": "https://www.hdmi.org/blog/detail/118",
+    "reserva_se_sem_fonte": {
+     "tela": [
+      "SATA III: 6 Gb/s E 8b/10b.",
+      "QUANTO SOBRA POR SEGUNDO?"
+     ],
+     "opcoes": [
+      "750 MB/s",
+      "600 MB/s",
+      "6 GB/s"
+     ],
+     "certa": 1,
+     "resposta": "6 Gb/s x 8/10 = 4,8 Gb/s = 600 MB/s (por isso o 870 EVO para em 560). Usar só se a fonte oficial do SATA-IO confirmar 6 Gb/s com 8b/10b."
+    }
+   },
+   {
+    "tela": [
+     "SSD QLC: 4 BITS POR CÉLULA.",
+     "QUANTOS NÍVEIS DE CARGA?"
+    ],
+    "opcoes": [
+     "16",
+     "8",
+     "32"
+    ],
+    "certa": 0,
+    "pergunta_falada": "um SSD QLC guarda quatro bits em cada célula. Quantos níveis de carga a célula precisa separar?",
+    "opcoes_faladas": [
+     "dezesseis",
+     "oito",
+     "trinta e dois"
+    ],
+    "resposta_falada": "É a A: dois elevado a quatro, dezesseis níveis. O TLC, com três bits, tem oito. Um bit a mais dobra os níveis na mesma faixa de carga: eles ficam mais apertados e a leitura mais delicada. Em troca, segundo a Micron, o QLC guarda trinta e três por cento mais que o TLC.",
+    "visual": {
+     "tipo": "peca",
+     "peca": "ssd",
+     "rotulo": "QLC"
+    },
+    "fonte": "https://investors.micron.com/news/press-release/2018/Micron-and-Intel-Extend-their-Leadership-in-3D-NAND-Flash-memory-05-21-2018/default.aspx"
+   }
+  ],
+  "legenda": "",
+  "youtube_titulo": "",
+  "cenas": "Só para a tarefa do episódio (modelo-quiz, visual bancada, título/selo NÍVEL ULTRA DIFÍCIL). NUNCA vira Short.",
+  "animacao_3d": "modelo-quiz, visual bancada: pista PCIe com bits de controle em vermelho, cabo HDMI com faixa bruta x útil, célula de SSD com 8 e 16 degraus.",
+  "formato": "ultra_episodio",
+  "nivel": "ULTRA DIFÍCIL",
+  "gancho": "Agora o nível ultra difícil, que só existe aqui no episódio.",
+  "gancho_tipo": "desafio",
+  "nota": "01/01 Ultron: viraram quiz de 3 opções, respostas B, C, A. Contas refeitas na sessão: 5 x 8/10 = 4 Gb/s (500 MB/s); 8 x 128/130 = 7,88 Gb/s (985 MB/s); 48 x 16/18 = 42,67 Gb/s; 2^3 = 8, 2^4 = 16. Opções da 1ª sem número (não entregam a resposta). Episódio de 04/01 = Shorts 125 (08:30), 126 (11:30), 127 (14:30), 128 (17:30) + este item; o 129 (20:30) fica fora. Parentes no QUIZ_BANCO: 'HDMI 2.1: banda máxima 48 Gb/s' e 'HDMI 2.1: sinalização FRL' (esta pergunta é a conta útil, diferente); 'PCIe 5.0 x8 x 4.0 x16' (128b/130b, outra pergunta). HDMI: o Orion avisou que o blog 118 confirma o FRL de 48 Gbps, mas talvez não a fração 16b/18b; se a tarefa do episódio não achar 16b/18b numa fonte oficial (HDMI.org), troca pela reserva SATA (campo reserva_se_sem_fonte) ou por outra pergunta com fonte. Fontes não puderam ser abertas na sessão do Ultron de 01/01 à noite (fetch bloqueado por permissão): a tarefa do YouTube confere cada link antes do áudio; link que não abre ou não diz o que o roteiro diz: troca a fonte ou tira o número (vira 'exemplo ilustrativo' na tela e sai da fala).",
+  "legenda_tiktok": "",
+  "origem": "Orion 01/01 17:30 (roteiros YouTube 04/01/2027), melhorado pelo Ultron",
+  "arquivo": ""
  }
 ]
