@@ -611,3 +611,16 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - entra no episódio das 19h: não
 - questionador: corrigido (ressalva '2 placas' ilegível, faltava o passo do jogo no caminho, título afirmava 'escolheu'); 2ª passada aprovada, leves anotados: fitas do extensor parecem dissipador, legenda cobre as pernas do Bob aos 30-33 s
 - status: pronto
+
+## Item 102: TikTok — HD GIRANDO SEGURA SEU PC
+- plataforma: TikTok
+- arquivo: videos/102-ssd-1tb-nada-girando-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/102-ssd-1tb-nada-girando-tiktok.mp4
+- formato: curiosidade_impossivel (vertical 1080x1920, 30 fps, ~55 s)
+- legenda: HD girando em 2027 é o que tá segurando seu PC 😳 Quantos GB tem o seu SSD? Comenta só o número. Confere: Ctrl+Shift+Esc > Desempenho > Disco. Vídeo completo: procura PC em Camadas no YouTube. #pcgamer #ssd #dicasdepc #pcemcamadas
+- gancho: HD girando em 2027 é o que tá segurando seu PC. Pronto, falei. (veredito, Fórmula 5)
+- comentário para fixar: Quantos GB tem o seu SSD? Comenta só o número.
+- data e horário: sex 01/01/2027, 08:30
+- rótulo de IA: sim
+- questionador: corrigido (faixa do caminho tapada pelo Bob, card incompleto no "Printa isso aqui", termo nível/degrau); 2ª passada aprovada, leve: card completa ~0,3 s depois do início do "Printa"
+- status: pronto

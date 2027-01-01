@@ -340,3 +340,10 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 - Título: `O cabo que encaixa perfeito é o que mais me preocupa`
 - Legenda: O cabo que encaixa perfeito é o que mais me preocupa ⚠️ Quantos cabos sem dono tem na sua gaveta? Vídeo completo: procura PC em Camadas no YouTube. #fonte #montagempc #pcgamer #pcemcamadas
 - Comentário para fixar: `Quantos cabos sem dono tem na sua gaveta? Comenta o número.`
+
+## 2027-01-01 08:30 — HD GIRANDO SEGURA SEU PC (item 102, 1 TB E NADA GIRANDO?)
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/102-ssd-1tb-nada-girando-tiktok.mp4
+- Título: `HD girando em 2027 é o que tá segurando seu PC`
+- Legenda: HD girando em 2027 é o que tá segurando seu PC 😳 Quantos GB tem o seu SSD? Comenta só o número. Confere: Ctrl+Shift+Esc > Desempenho > Disco. Vídeo completo: procura PC em Camadas no YouTube. #pcgamer #ssd #dicasdepc #pcemcamadas
+- Comentário para fixar: `Quantos GB tem o seu SSD? Comenta só o número.`

@@ -2877,15 +2877,18 @@
   "cenas_tiktok": "Versão só do TikTok, 45 a 55 s, mesmas peças. 0-3s veredito na tela: HD GIRANDO SEGURA SEU PC, HD vermelho girando e uma barra de carregamento travada (sem número). Depois a comparação disco x células, os 8 degraus (TLC = 3 BITS), o loop, as células acesas com o PC desligado e o Gerenciador de Tarefas com a etiqueta SSD/HDD. Sem o número de 7.450 MB/s. Card final (as mesmas 4 linhas) parado por pelo menos 3 s. Último quadro QUANTOS GB? e volta ao HD girando (loop).",
   "legenda_tiktok": "HD girando em 2027 é o que tá segurando seu PC 😳 Quantos GB tem o seu SSD? Comenta só o número. Confere: Ctrl+Shift+Esc > Desempenho > Disco. Vídeo completo: procura PC em Camadas no YouTube. #pcgamer #ssd #dicasdepc #pcemcamadas",
   "comentario_fixar": "Quantos GB tem o seu SSD? Comenta só o número.",
-  "status": "pendente",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "18125060444064494",
   "youtube": null,
   "formato": "curiosidade_impossivel",
   "origem": "Orion 29/12 (roteiro do SSD de 25/12, aprovado pelo Diogo em 29/12 para sex 01/01 12:30), melhorado pelo Ultron em 29/12",
   "fontes": "0 peças móveis e NAND retém sem energia: Kingston (SSD vs HDD). TLC = 3 bits por célula = 8 níveis: Samsung 990 PRO (V-NAND 3-bit TLC) + 2^3 = 8. Até 7.450 MB/s: Samsung 990 PRO (PCIe 4.0), só com o nome do modelo. Etiqueta SSD/HDD: Gerenciador de Tarefas do Windows 10/11, aba Desempenho.",
-  "nota": "29/12 Ultron: 'bilhões de células' saiu (número não conferido); quadro 1 ganhou vilão (HD girando) + número (0 peças, 1 TB); autoteste no Gerenciador de Tarefas até os 6 s (regra 28/12); loop aberto: 'E o mais impossível nem é isso.'; CTA único = pergunta de GB (a legenda do Orion tinha salva + segue + comenta); 'segue pra próxima camada' trocado pela chamada do longo; motivo de compartilhar nomeando quem tem HD; pergunta do TikTok trocada de 'SSD ou HD' (binária) para GB (contagem); 7.450 MB/s fora do TikTok para o veredito não parecer promessa de todo SSD. | 31/12 Ultron (métricas do Orion de 31/12): motivo de compartilhar falado no lugar da chamada do link (regra 30/12 nº 3; a legenda mantém o link).",
+  "nota": "29/12 Ultron: 'bilhões de células' saiu (número não conferido); quadro 1 ganhou vilão (HD girando) + número (0 peças, 1 TB); autoteste no Gerenciador de Tarefas até os 6 s (regra 28/12); loop aberto: 'E o mais impossível nem é isso.'; CTA único = pergunta de GB (a legenda do Orion tinha salva + segue + comenta); 'segue pra próxima camada' trocado pela chamada do longo; motivo de compartilhar nomeando quem tem HD; pergunta do TikTok trocada de 'SSD ou HD' (binária) para GB (contagem); 7.450 MB/s fora do TikTok para o veredito não parecer promessa de todo SSD. | 31/12 Ultron (métricas do Orion de 31/12): motivo de compartilhar falado no lugar da chamada do link (regra 30/12 nº 3; a legenda mantém o link). | 01/01 Ultron (rotina 08:12): Reel publicado no Instagram às ~10:05 (atraso de produção). Base modelo-short/ com o Bob (ROTINA 'Bob na produção'). Falas cortadas para 36,7 s de fala: 'e o controlador lê em qual degrau ela parou' e a fala dos 7.450 MB/s saíram (passava de 50 s); '7.450 MB/s' fora da tela também. Gerenciador de Tarefas entra aos ~4,2 s (autodiagnóstico até 5 s). SSD M.2 deitado entre os slots PCIe, com conector curto e parafuso. Motion: pullback na abertura, teleporte, mask reveal na virada, zoom lento. loop aberto: 'E o mais impossível nem é isso.' | Diretor OK | Juiz: revisão Gemini pulada: chave do Gemini ausente nesta sessão (~/.config/watch/.env) | Questionador (agente separado): Reel reprovado 3x (SSD atravessando conector/slot, 'exemplo ilustrativo' tapado, autodiagnóstico depois de 5 s), aprovado na 4ª; TikTok reprovado 1x, aprovado na 2ª | CEO: sem trocas | repositório de vídeos: videos/ deste repositório (sem add_repo nesta sessão para pc-camadas-videos-2027-01)",
   "gancho": "Seu SSD guarda um tera inteiro com zero peças girando. Como assim?",
-  "gancho_tipo": "curiosidade impossível (número + olha o seu aí)"
+  "gancho_tipo": "curiosidade impossível (número + olha o seu aí)",
+  "arquivo": "videos/102-ssd-1tb-nada-girando.mp4",
+  "arquivo_tiktok": "videos/102-ssd-1tb-nada-girando-tiktok.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/102-ssd-1tb-nada-girando.mp4"
  },
  {
   "n": 103,
