@@ -2,6 +2,34 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2027-01-01 (sexta; coleta 05:20–05:25, America/Sao_Paulo; versão enxuta do Orion)
+Números como vieram do Orion. Pesquisa das 04:00 pausada até 03/01 (decisão do Diogo): sem virais hoje. Sem skip, watch médio e salvamentos por item nos três de 31/12 (não vieram).
+- Instagram: 727 seguidores (+14 vs 713), 53 posts.
+  - Ventoinha virada (item 43, fixado): 166.739 views (+1.938 no dia), 3.023 likes, 910 compartilhamentos, 1.462 salvamentos, 512 follows, skip 34,7%.
+  Publicados em 31/12 (3/3):
+  - Espaçador/parafuso a mais (item 90, 08:30, sete_segundos, teste "avatar"): 762 views, 4 likes, 5 compartilhamentos, 0 comentários.
+  - Calor no quarto (item 78, 12:30, respondendo_comentario, teste "pausa"): 1.633 views, 45 likes, 2 compartilhamentos, 0 comentários (like rate ~2,8%).
+  - Cabos da mesma marca (item 68, 17:30, erro_conferivel, teste "avatar+pausa"): 506 views, 5 likes, 0 compartilhamentos, 0 comentários.
+- TikTok: último conhecido 6 seguidores / 141 curtidas (31/12). 31/12 fechou 1/3: só o item 90 saiu; 78 e 68 não (sessão deslogada, regra de uma tentativa). Hoje não coletado.
+- YouTube: último conhecido 25 inscritos (31/12). Episódio 2 (item 119) saiu 31/12 às 19:00 com capa personalizada; views não coletadas. Critério segue: medir episódio 2 e o de 01/01
+  (~300 views/24h seria o sinal bom; episódio 1 ficou bem abaixo).
+Comparação com 31/12: seguidores 713 → 727; ventoinha 164.801 → 166.739 views, 2.984 → 3.023 likes, 903 → 910 compartilhamentos, 1.442 → 1.462 salvamentos,
+502 → 512 follows, skip 34,8% → 34,7%. Reels do dia: 30/12 = 889 / 1.249 / 1.233 views; 31/12 = 762 / 1.633 / 506 views. Comentários nos três: 0 de novo.
+Melhor vídeo do dia anterior (publicados em 31/12, views + salvamentos; salvamentos não vieram, então só views): calor no quarto (item 78), 1.633 views
+(item 90: 762; item 68: 506). Em compartilhamento por view o melhor foi o item 90 (5 em 762).
+Por gancho ("gancho_tipo"):
+- "respondendo comentário + dano físico (calor)" (78, "Mora numa cidade de 40 graus? Seu PC já acorda suado.") = mais views (2,1x o 90 e 3,2x o 68) e like rate ~2,8%.
+- "vilão + dano (7 s)" (90, "parafusinho intrometido ... pode dar curto") = poucas views, mas share rate alto (5 em 762): erro de montagem com dano é "manda pra quem vai montar".
+- 68 (erro conferível, cabo da mesma marca; item sem campo "gancho") = pior (506 views, 0 shares).
+- Os três eram testes do personagem antigo (avatar, pausa, avatar+pausa): amostra de um por variação, sinal fraco; o personagem antigo já saiu da produção (Bob desde 01/01).
+Regras novas ou ajustadas:
+1. Gancho de autodiagnóstico sazonal/conferível nos 5 s ("olha o seu aí" + número do próprio quarto/PC) é o padrão quando o tema permitir (item 78: 1.633 views contra 762 e 506).
+2. Erro de montagem com dano: o motivo de compartilhar é FALADO ("manda pra quem vai montar") e repetido no card (item 90: 5 shares em 762 views).
+3. Pergunta de contagem sozinha não puxou comentário (0 nos três de 31/12 e nos três de 30/12): falada + grande no último quadro, com número do próprio espectador
+   ("quantos graus aí agora?"), nunca sim/não.
+4. Personagem: só o Bob (ROTINA, "Bob na produção"); os números dos testes do personagem antigo não decidem nada sobre o Bob.
+5. Todo item novo precisa de "gancho" e "gancho_tipo" preenchidos (o 68 saiu sem e ficou fora da comparação).
+
 ## 2026-12-31 (quinta; coleta 05:20–05:44, America/Sao_Paulo)
 Números como vieram do Orion. Instagram pela conta conectada (período de 30 dias até 30/12); YouTube pelo canal + Studio; TikTok pelo perfil público.
 - Instagram: 713 seguidores. Conta em 30 dias: 283.357 views, 169.056 viewers, 5.289 likes, 129 comentários, 1.292 compartilhamentos,

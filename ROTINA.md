@@ -661,3 +661,12 @@ O personagem do canal se chama BOB: técnico 2D (casaco preto aberto, camiseta b
 - Se o Bob falhar (arquivo personagem_falhou.txt na pasta), o vídeo sai sem personagem e isso vai anotado no ENTREGA.md. Nunca volte ao personagem antigo.
 - Quiz (modelo-quiz/) continua sem o Bob por enquanto.
 - Questionador: checklist obrigatório de 10 itens do QUESTIONADOR.md, com quadros em tamanho cheio e recortes 2x dos pés do Bob e das peças. Com item grave aberto, não publica nem entrega.
+
+## Ajustes de 01/01/2027 (e-mails do Orion: métricas e vigilância das 06:30)
+- Antes do áudio (APRENDIZADOS 01/01): autodiagnóstico sazonal/conferível nos 5 s quando o tema permitir; erro de montagem com dano leva o motivo de
+  compartilhar falado ("manda pra quem vai montar"); pergunta final pede um número do próprio espectador. Fórmulas novas no banco do GANCHOS.md (01/01).
+- ENTREGA.md: 90 (TikTok) e 119 marcados "postado" (confirmados pelo Orion). 78 e 68 do TikTok marcados "NÃO postado" (sessão deslogada em 31/12):
+  só voltam com horário novo no bloco, depois que o Diogo logar. Os demais blocos de 31/12 e 29/12 ficam "pronto" até o Orion confirmar a postagem.
+- Calendário de 01/01 conferido: todos os itens têm "hora" (102 08:30, 69 12:30, 103 17:30; YouTube 111 08:30, 113 11:30, 115 14:30, 121 17:30, 122 20:30;
+  123 19:00). A menção a 12:30 na "origem" do 102 é histórica; vale o campo "hora". O item do episódio (formato "episodio") só é criado pela tarefa das 15:12.
+

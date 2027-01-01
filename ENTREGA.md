@@ -432,7 +432,7 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - teste: avatar (personagem pequeno com animação de 60 quadros; refeito 31/12 13:45, APROVADO pelo Diogo para postar, mesmo link)
 - data e horário: qui 31/12/2026, 08:30
 - rótulo de IA: sim
-- status: pronto
+- status: postado (TikTok, 31/12, confirmado pelo Orion no e-mail de métricas de 01/01; link não informado)
 
 ## Item 117 (corte do item 90): 1 PARAFUSO A MAIS (fácil)
 - plataforma: YouTube Shorts
@@ -459,7 +459,7 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - teste: pausa (o vídeo congela no começo da pergunta final e o personagem pede para seguir)
 - data e horário: qui 31/12/2026, 12:30
 - rótulo de IA: sim
-- status: pronto
+- status: NÃO postado (TikTok 31/12: sessão deslogada, regra de uma tentativa). Aguarda o Diogo logar; se for reaproveitado, precisa de horário novo neste bloco antes de postar
 
 ## Item 118 (corte do item 78): CIDADE DE 40°? (fácil)
 - plataforma: YouTube Shorts
@@ -506,7 +506,7 @@ Comenta o seu nível: iniciante, montador ou técnico?
 -----
 - gancho: Sete perguntas de PC, do fácil ao ultra difícil. (desafio)
 - data e horário: qui 31/12/2026, 19:00
-- status: pronto
+- status: postado (YouTube, 31/12 19:00, com capa personalizada; confirmado pelo Orion em 01/01; link não informado)
 
 ## Item 68: TikTok — ENCAIXA PERFEITO? AÍ QUE MORA O PERIGO
 - plataforma: TikTok
@@ -520,7 +520,7 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - data e horário: qui 31/12/2026, 17:30
 - rótulo de IA: sim
 - questionador: reprovado no Reel por padrão da casa (legenda em y=1720, 4 pedidos no fim); sem erro de conteúdo; leves anotados no calendário
-- status: pronto
+- status: NÃO postado (TikTok 31/12: sessão deslogada, regra de uma tentativa). Aguarda o Diogo logar; se for reaproveitado, precisa de horário novo neste bloco antes de postar
 
 ## Item 120 (corte do item 68): MESMA MARCA. QUEIMA? (fácil)
 - plataforma: YouTube Shorts

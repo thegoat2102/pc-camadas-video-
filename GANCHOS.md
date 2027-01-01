@@ -225,6 +225,15 @@ Sinal de 21/12: folha 25.110 views (+9.600 num dia), skip caiu para 33,6%. Segue
   ranking/comparação binária que gera torcida (TikTok @ryanvanin.tech, 680 comentários). Casa com o item 96 (Intel x Ryzen).
   Só entra com passo que o vídeo mostra e número com fonte.
 
+### Entradas de 01/01/2027 (métricas do Orion; banco de fórmulas pedido pelo Orion: o que os números provaram)
+- (a) Ventoinha (Fórmula 1) segue sendo o motor: 166.739 views, 1.462 salvamentos, 910 compartilhamentos, 512 follows, skip 34,7% (01/01).
+  Erro binário + vilão com número + checklist salvável continua sendo a base de tudo.
+- (b) Calor sazonal com autodiagnóstico ("Mora numa cidade de 40 graus? Seu PC já acorda suado.", item 78, 31/12): 1.633 views, like rate ~2,8%,
+  2 a 3 vezes os outros dois do dia. Tema de temporada + número que o espectador confere no próprio quarto.
+- (c) Share de erro de montagem com dano ("parafusinho ... pode dar curto", item 90, 31/12): 5 compartilhamentos em 762 views.
+  Erro de montagem com dano gera envio mesmo com view baixa: falar "manda pra quem vai montar".
+- (d) Pergunta de contagem sem número do próprio espectador = 0 comentários (3 de 30/12 e 3 de 31/12). Ainda sem fórmula que puxe comentário.
+
 ### Entradas de 31/12/2026 (métricas e pesquisa do Orion; banco de fórmulas pedido pelo Orion)
 - (a) Vergonha de montagem + consequência imediata + ordem salvável = melhor taxa: SSD esquecido (item 31, 30/12) like rate 4,5%, save rate 0,9%,
   skip 38,1%, 2 follows. Mesma família da ventoinha: erro binário universal + "agora desmonta tudo" + checklist.
