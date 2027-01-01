@@ -670,3 +670,4 @@ O personagem do canal se chama BOB: técnico 2D (casaco preto aberto, camiseta b
 - Calendário de 01/01 conferido: todos os itens têm "hora" (102 08:30, 69 12:30, 103 17:30; YouTube 111 08:30, 113 11:30, 115 14:30, 121 17:30, 122 20:30;
   123 19:00). A menção a 12:30 na "origem" do 102 é histórica; vale o campo "hora". O item do episódio (formato "episodio") só é criado pela tarefa das 15:12.
 
+- 01/01: e-mail único ao Orion sobre o Bob e o estilo por dentro do PC enviado (inclui o pedido do Diogo: números da semana de YouTube e TikTok até as 19:00 de sexta, para a análise das 19:23).
