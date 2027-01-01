@@ -637,3 +637,37 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - rótulo de IA: sim
 - questionador: aprovado na 1ª passada (Reel: corrigido pano, vão e loop; 2ª aprovada); leves: fenda escura do vão passa um pouco da lateral depois de afastar, régua longe do vão, "Printa isso aqui" com o card ainda montando, Bob comemora na última frase
 - status: pronto
+
+## Item 124: EPISÓDIO DO DIA 01/01 (9 perguntas, com NÍVEL ULTRA DIFÍCIL)
+- plataforma: YouTube (vídeo longo, NÃO é Short; deitado 1920x1080, 30 fps, 8:22, 51 MB)
+- item: 124 (calendario.json, formato episodio; Shorts 111, 113, 115 e 121 + ultra difícil do item 123)
+- arquivo: videos/episodio-2027-01-01.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2027-01-01.mp4
+- capa (miniatura personalizada, 1280x720): https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2027-01-01-capa.jpg
+- título: 9 perguntas de PC: iniciante, montador ou técnico?
+- descrição (copiar tudo entre as linhas):
+-----
+9 perguntas de PC, misturando fácil, médio e difícil: no fim você descobre se é iniciante, montador ou técnico.
+O nível ULTRA DIFÍCIL (filas do NVMe, USB-C de 240 W e canal de 320 MHz do Wi-Fi 7) só existe aqui no episódio, nunca sai em Short.
+
+00:00 Abertura
+00:13 Desafio 1: o cabo que trava a placa nova
+00:59 Por que é isso? Desafio 1
+01:30 Desafio 2: o botão de FPS grátis
+02:14 Por que é isso? Desafio 2
+02:42 Desafio 3: quiz de pixels sem chute
+04:03 Por que é isso? Desafio 3
+04:37 Desafio 4: o water cooler que esfria plástico
+05:19 Por que é isso? Desafio 4
+05:46 Desafio 5: NÍVEL ULTRA DIFÍCIL (só no episódio)
+07:36 Por que é isso? Desafio 5
+08:07 Fechamento
+
+Comenta o seu nível: iniciante, montador ou técnico?
+
+#quizdepc #hardware #pcgamer #montagemdepc #pcemcamadas
+-----
+- gancho: Nove perguntas de PC, misturando fácil, médio e difícil. (desafio)
+- data e horário: sex 01/01/2027, 19:00
+- questionador: corrigido (pergunta 1 do ultra falsa para SSD real; fala e selo "episódio das 19h" no fim dos Shorts; capa "9 PERGUNTAS"/"0 DE 3?"); 3ª passada aprovada; leves: caixa "0" do placar do quiz 115 parece zerado (4:01), legenda "COMENTA O" cortada no corte seco (4:02), fantasma de legenda (0:57)
+- status: pronto

@@ -3737,5 +3737,22 @@
   "gancho_tipo": "desafio",
   "origem": "Orion 31/12 17:28 (3 perguntas ultra com fonte oficial e link, episódio das 19:00 de 01/01/2027)",
   "nota": "31/12 Ultron: viraram quiz de 3 opções, respostas C, A, B; rótulos até 9 caracteres; opções faladas até 4 palavras. Fontes abertas e conferidas em 31/12: NVMe 1.3c seção 1.4 ('up to 65,535 I/O Queues with up to 64K outstanding commands per I/O Queue'); USB-IF, anúncio do PD 3.1 de 2021 ('up to 240W', '28V, 36V and 48V', Type-C 2.1 define os requisitos do cabo de 240 W); Wi-Fi Alliance ('320 MHz channels available in the 6 GHz band provide twice the throughput of Wi-Fi 6'; MLO com balanceamento entre links). Ajustes: a página da Wi-Fi Alliance não diz 'só' em 6 GHz nem 'o dobro da largura', então a fala diz 'na banda de 6 GHz' e 'o dobro de vazão'; 'cabo certificado e marcado' virou 'o cabo também tem regra própria pra 240 W' (o anúncio só diz que a especificação do cabo define os requisitos). 1 fila de 32 = NCQ do SATA/AHCI (distrator). QUIZ_BANCO tem USB 3.2 e NVMe x SATA, mas não estas perguntas. | 01/01 tarefa do episódio: Questionador reprovou a P1 ('um SSD NVMe aceita' era falso para SSD real; 65.535 é o teto da norma) e a P2 fácil demais; P1 virou 'quantas filas a norma permite?' com opções 1, 64, 65.535; P2 com distratores 28 V e 36 V (também do PD 3.1); P3 com o dobro de vazão atribuído ao canal de 320 MHz. Usado no episódio de 01/01."
+ },
+ {
+  "n": 124,
+  "canal": "youtube",
+  "data": "2027-01-01",
+  "dia": "Sex",
+  "hora": "19:00",
+  "formato": "episodio",
+  "titulo_tela": "EPISÓDIO DO DIA: 9 PERGUNTAS",
+  "youtube_titulo": "9 perguntas de PC: iniciante, montador ou técnico?",
+  "legenda": "9 perguntas de PC, misturando fácil, médio e difícil: no fim você descobre se é iniciante, montador ou técnico.\nO nível ULTRA DIFÍCIL (filas do NVMe, USB-C de 240 W e canal de 320 MHz do Wi-Fi 7) só existe aqui no episódio, nunca sai em Short.\n\n00:00 Abertura\n00:13 Desafio 1: o cabo que trava a placa nova\n00:59 Por que é isso? Desafio 1\n01:30 Desafio 2: o botão de FPS grátis\n02:14 Por que é isso? Desafio 2\n02:42 Desafio 3: quiz de pixels sem chute\n04:03 Por que é isso? Desafio 3\n04:37 Desafio 4: o water cooler que esfria plástico\n05:19 Por que é isso? Desafio 4\n05:46 Desafio 5: NÍVEL ULTRA DIFÍCIL (só no episódio)\n07:36 Por que é isso? Desafio 5\n08:07 Fechamento\n\nComenta o seu nível: iniciante, montador ou técnico?\n\n#quizdepc #hardware #pcgamer #montagemdepc #pcemcamadas",
+  "gancho": "Nove perguntas de PC, misturando fácil, médio e difícil.",
+  "gancho_tipo": "desafio",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2027-01-01.mp4",
+  "capa": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/episodio-2027-01-01-capa.jpg",
+  "status": "pronto",
+  "nota": "Episódio 01/01: Shorts 111 (08:30), 113 (11:30), 115 (14:30), 121 (17:30) + ultra (item 123, do Orion, ajustado). 9 perguntas, 8:22, 1920x1080, 51 MB. Nos Shorts do episódio foi cortada a fala final ('se inscreve... episódio das sete da noite') e o selo 'ULTRA DIFÍCIL: EPISÓDIO DAS 19H' virou 'ULTRA DIFÍCIL: NO FIM DO EPISÓDIO' (arquivos originais intactos). Fim fala 'segunda, às sete da noite' (sexta; sem episódio no fim de semana). Capa à mão no modelo de 31/12: 'VOCÊ FAZ / 3 DE 3? / NO NÍVEL ULTRA' + gabinete do ultra (par com o título). title.py não rodou (ROTINA 31/12: nenhum código de terceiros). Repositório de janeiro sem acesso nesta sessão: vídeo em videos/. Revisão Gemini pulada: sem chave. Questionador: 3 passadas (reprovou P1 do ultra, fala/selo do fim dos Shorts e capa '9 PERGUNTAS'/'0 DE 3?'); aprovado na 3ª, leves anotados: caixa '0' do placar do 115 parece zerado, legenda 'COMENTA O' cortada no corte seco aos 4:02, fantasma de legenda aos 0:57, rótulos NVMe/WI-FI 7 soltos no quiz ultra."
  }
 ]
