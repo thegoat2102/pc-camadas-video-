@@ -354,3 +354,10 @@ atrasados 40, 44 e 41, um por noite, se sobrar janela.
 - Título: `Sua parede pode estar segurando seu FPS, e você nem mediu`
 - Legenda: Sua parede pode estar segurando seu FPS, e você nem mediu 🧱 Quantos dedos cabem atrás do seu gabinete? Comenta só o número. Vídeo completo: procura PC em Camadas no YouTube. #airflow #gabinete #pcgamer #pcemcamadas
 - Comentário para fixar: `Quantos dedos cabem atrás do seu gabinete? Comenta só o número.`
+
+## 2027-01-01 17:30 — ANTES DO BOTÃO, 4 TECLAS (item 103, TELA PRETA? 4 TECLAS)
+
+- Vídeo: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/103-tela-preta-4-teclas-tiktok.mp4
+- Título: `Antes de desligar no botão, tenta 4 teclas`
+- Legenda: Antes de desligar no botão, tenta 4 teclas 🖥️ Quantas vezes sua tela já apagou do nada? Comenta só o número. Win+Ctrl+Shift+B, PC ligado, cabo na placa de vídeo. Vídeo completo: procura PC em Camadas no YouTube. #telapreta #windows #pcgamer #pcemcamadas
+- Comentário para fixar: `Quantas vezes sua tela já apagou do nada? Comenta só o número.`

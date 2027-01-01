@@ -2932,15 +2932,18 @@
   "cenas_tiktok": "Versão só do TikTok, 40 a 50 s, mesmas peças. 0-3s veredito na tela: ANTES DO BOTÃO, 4 TECLAS, dedo 3D indo no botão de desligar do gabinete e parando. Depois as 4 teclas, a tela voltando, o loop, ligado x desligado e o cabo do monitor. Card final (as mesmas 4 linhas) parado por pelo menos 3 s. Último quadro QUANTAS VEZES? e volta ao dedo no botão (loop).",
   "legenda_tiktok": "Antes de desligar no botão, tenta 4 teclas 🖥️ Quantas vezes sua tela já apagou do nada? Comenta só o número. Win+Ctrl+Shift+B, PC ligado, cabo na placa de vídeo. Vídeo completo: procura PC em Camadas no YouTube. #telapreta #windows #pcgamer #pcemcamadas",
   "comentario_fixar": "Quantas vezes sua tela já apagou do nada? Comenta só o número.",
-  "status": "pendente",
-  "instagram": null,
+  "status": "publicado",
+  "instagram": "17992879025886502",
   "youtube": null,
   "formato": "tutorial",
   "origem": "Ultron 29/12, pedido do Orion/Diogo para o slot 17:30 de 01/01 (formato diferente do 69, erro_conferivel, e do 102, curiosidade_impossivel; o 96 de seg 04/01 08:30 é comparacao_binaria e mito ou verdade está fora do IG/TikTok desde 28/12)",
   "fontes": "Win+Ctrl+Shift+B acorda o PC de tela preta ou em branco: suporte da Microsoft, 'Atalhos de teclado no Windows'. Monitor na saída da placa de vídeo quando há placa dedicada: manuais das placas-mãe/placas de vídeo. Único número: 4 teclas.",
-  "nota": "29/12 Ultron: tema novo (tela preta não está na fila nem no QUIZ_BANCO); nada de número de tempo ou de FPS; 'bipe' não entrou por não estar conferido; loop aberto: 'E tem um detalhe que muita gente erra.'; autoteste no próprio teclado até os 7 s. | 31/12 Ultron (métricas do Orion de 31/12): motivo de compartilhar falado no lugar da chamada do link (regra 30/12 nº 3; a legenda mantém o link).",
+  "nota": "29/12 Ultron: tema novo (tela preta não está na fila nem no QUIZ_BANCO); nada de número de tempo ou de FPS; 'bipe' não entrou por não estar conferido; loop aberto: 'E tem um detalhe que muita gente erra.'; autoteste no próprio teclado até os 7 s. | 31/12 Ultron (métricas do Orion de 31/12): motivo de compartilhar falado no lugar da chamada do link (regra 30/12 nº 3; a legenda mantém o link). | 01/01 Ultron (rotina 17:12): Reel publicado no Instagram às ~18:08 (atraso de produção). Base modelo-short/ com o Bob na mesa, sem teleporte; monitor com jogo congelando e tela preta, teclado 3D com WIN/CTRL/SHIFT/B acendendo na hora da palavra, flash na volta da imagem, gabinete ligado x apagado, detalhe em círculo 'atrás do gabinete' (cabo da placa-mãe para a placa de vídeo), card de 4 linhas, QUANTAS VEZES? até o último quadro. Falas encurtadas (l01, l03, l05, l06): 37,4 s de fala, voz 1.05. Legenda Remotion em y=1250. Pílula 'REINICIA O DRIVER DE VÍDEO'. Motor local: arcTo de quina redonda fazia linhas soltas (corrigido); aletas do cooler subidas para abrir folga sobre a placa de vídeo. loop aberto: 'E tem um detalhe que muita gente erra.' | Diretor OK | Juiz: revisão Gemini pulada: chave do Gemini ausente nesta sessão | Questionador (agente separado), Reel: 1ª passada REPROVADO (legenda sobre o Bob, linhas soltas, fim sem QUANTAS VEZES?), corrigido; 2ª passada REPROVADO com 1 grave (cooler parecendo apoiado na GPU), corrigido e conferido só pelo produtor no quadro, SEM 3ª passada do Questionador antes de publicar; leves abertos: 'O' solto na legenda aos 12 s, legenda perto da cabeça do Bob aos 16,5 e 36 s, 'luz e fan' repetido. TikTok: 1ª passada REPROVADO (pílula TELA PRETA solta no zoom final), corrigido; 2ª passada APROVADO (leves: título do loop sem o vermelho do 0,1 s, 'MUITA' perto da cabeça do Bob aos 17 s, 'CALMA!' na etiqueta e na legenda) | CEO: sem trocas | repositório de vídeos: videos/ deste repositório (sem add_repo nesta sessão para pc-camadas-videos-2027-01)",
   "gancho": "Tela preta no meio do jogo, e o PC ainda ligado? Quatro teclas podem trazer a imagem de volta.",
-  "gancho_tipo": "erro conferível (dor + solução de 4 teclas)"
+  "gancho_tipo": "erro conferível (dor + solução de 4 teclas)",
+  "arquivo": "videos/103-tela-preta-4-teclas.mp4",
+  "arquivo_tiktok": "videos/103-tela-preta-4-teclas-tiktok.mp4",
+  "link": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/103-tela-preta-4-teclas.mp4"
  },
  {
   "n": 104,

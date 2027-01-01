@@ -638,6 +638,19 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - questionador: aprovado na 1ª passada (Reel: corrigido pano, vão e loop; 2ª aprovada); leves: fenda escura do vão passa um pouco da lateral depois de afastar, régua longe do vão, "Printa isso aqui" com o card ainda montando, Bob comemora na última frase
 - status: pronto
 
+## Item 103: TikTok — ANTES DO BOTÃO, 4 TECLAS
+- plataforma: TikTok
+- arquivo: videos/103-tela-preta-4-teclas-tiktok.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/103-tela-preta-4-teclas-tiktok.mp4
+- formato: tutorial (vertical 1080x1920, 30 fps, ~46 s)
+- legenda: Antes de desligar no botão, tenta 4 teclas 🖥️ Quantas vezes sua tela já apagou do nada? Comenta só o número. Win+Ctrl+Shift+B, PC ligado, cabo na placa de vídeo. Vídeo completo: procura PC em Camadas no YouTube. #telapreta #windows #pcgamer #pcemcamadas
+- gancho: Tela preta e já vai no botão? Calma! Quatro teclas antes. (veredito, Fórmula 5)
+- comentário para fixar: Quantas vezes sua tela já apagou do nada? Comenta só o número.
+- data e horário: sex 01/01/2027, 17:30
+- rótulo de IA: sim
+- questionador: corrigido (pílula TELA PRETA solta no zoom final); 2ª passada aprovada; leves: título do loop sem o vermelho do início, "MUITA" perto da cabeça do Bob aos 17 s, "CALMA!" na etiqueta e na legenda
+- status: pronto
+
 ## Item 124: EPISÓDIO DO DIA 01/01 (9 perguntas, com NÍVEL ULTRA DIFÍCIL)
 - plataforma: YouTube (vídeo longo, NÃO é Short; deitado 1920x1080, 30 fps, 8:22, 51 MB)
 - item: 124 (calendario.json, formato episodio; Shorts 111, 113, 115 e 121 + ultra difícil do item 123)
