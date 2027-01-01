@@ -639,7 +639,7 @@ Teste aprovado: testes/teste-por-dentro-placa-mae.mp4 (projeto em testes/placa-m
 - O personagem fica DENTRO da cena (pisos no topo da placa) e aponta cada peça na hora da palavra. A etiqueta fica em cima da peça, longe da mão dele, e a peça acende em amarelo ou azul (nunca verde sobre a placa verde).
 - Deslocamento: ele ANDA entre peças vizinhas e ESTALA O DEDO e se teletransporta para pular longe (ex.: da RAM para a placa de vídeo). No máximo 2 teleportes por vídeo, contando o da entrada. Nunca teleporta durante a frase da resposta. Ele só muda de tamanho pelo teleporte.
 - Ser cósmico (ideia do Diogo, o Questionador disse "vale testar"): só um brilho no contorno; entrar no monitor só em vídeo de software (FPS, BIOS, configuração).
-- Ainda NÃO está na produção automática: as tarefas usam tools/personagem_cena.py (60 quadros). Muda só quando o Diogo mandar pôr na produção.
+- Entrou na produção em 01/01/2027 (seção "Bob na produção", no fim).
 
 ## Ajustes de 31/12 à noite (e-mails do Orion: roteiros do YouTube de sex 01/01 e cobrança do Diogo sobre o avatar)
 - YouTube sex 01/01/2027: 111 (08:30), 113 (11:30), 115 (14:30), 121 (17:30, erro_conferivel FÁCIL: película plástica na base do water cooler) e
@@ -651,3 +651,13 @@ Teste aprovado: testes/teste-por-dentro-placa-mae.mp4 (projeto em testes/placa-m
   com a fala e com o que a cena explica, nada de movimento solto. Combina com o estilo "por dentro do PC" aprovado às 18:31 (aponta a peça na hora da palavra;
   a mudança de tamanho acontece no teleporte; boca sincronizada pela folha de bocas quando ele estiver grande). Os testes 78 e 68 já tinham saído antes
   desta direção. Continua: nenhum vídeo novo usa o personagem na produção automática até o Diogo mandar.
+
+## Bob na produção (Diogo, 31/12 22:11): vale sobre todas as seções anteriores de personagem
+O personagem do canal se chama BOB: técnico 2D (casaco preto aberto, camiseta branca, fone gamer, 4,5 cabeças), ser cósmico (brilho fino no contorno). A partir de 01/01/2027, TODO vídeo de formato livre sai com ele, no estilo "por dentro do PC". Teste aprovado: testes/teste-bob-placa-real.mp4.
+- Reels (Instagram/TikTok) e Shorts de formato livre do YouTube: base modelo-short/ (LEIA.md, seção "Com o Bob"; exemplo em modelo-short/exemplo-bob/). NÃO usar mais modelo/ nem tools/personagem.py (--avatar, --pausa) nesses vídeos.
+- Estrutura: gancho com problema ou desafio (não convite), de fora do PC; teleporte da câmera para dentro (placa em tela cheia, câmera baixa que se aproxima devagar); o Bob em pé em área livre da placa, apontando cada peça na hora da palavra; a peça acende; etiqueta em cima da peça, longe da mão. Anda entre peças vizinhas; estala o dedo e se teletransporta para peça longe (máx. 2 teleportes por vídeo contando a entrada, nunca durante a resposta). Peças: placa.json com medidas reais (PLACA-REFERENCIA.md); peça nova = medir numa foto real, sem logo de marca.
+- Tema fora da placa (cabo, fonte, monitor, gabinete): mesma regra, com "pisos" na mesa (z -0.4), "altura_mundo" 3.0 e a peça em close; em vídeo de software (FPS, BIOS, configuração) ele pode entrar no monitor.
+- Corte do TikTok: renderize de novo com o gancho e a chamada do TikTok (só muda o lines.json), com o Bob igual.
+- Se o Bob falhar (arquivo personagem_falhou.txt na pasta), o vídeo sai sem personagem e isso vai anotado no ENTREGA.md. Nunca volte ao personagem antigo.
+- Quiz (modelo-quiz/) continua sem o Bob por enquanto.
+- Questionador: checklist obrigatório de 10 itens do QUESTIONADOR.md, com quadros em tamanho cheio e recortes 2x dos pés do Bob e das peças. Com item grave aberto, não publica nem entrega.

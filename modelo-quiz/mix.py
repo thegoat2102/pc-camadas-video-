@@ -22,6 +22,10 @@ for e in ev['ev']:
     elif ty=='lift': a=tt(.5); add(t,np.sin(2*np.pi*(300+500*a)*a)*np.sin(np.pi*a/.5)**2,.12)
     elif ty=='whoosh':
         a=tt(.7); s=np.convolve(rng.standard_normal(len(a)),np.ones(40)/40,'same'); add(t,s*np.sin(np.pi*a/.7)**2*3,.15)
+    elif ty=='snap':   # estalo de dedo do Bob
+        a=tt(.08); add(t,np.diff(np.concatenate([[0],rng.standard_normal(len(a))]))*np.exp(-a*90)+np.sin(2*np.pi*2600*a)*np.exp(-a*120)*.5,.55)
+    elif ty=='zap':    # teleporte: subida rápida
+        a=tt(.3); add(t,np.sin(2*np.pi*(400+2400*a/.3)*a)*np.sin(np.pi*a/.3)**2,.18)
     elif ty=='chime':
         for f,dl in [(784,0),(988,.12),(1175,.24)]: a=tt(1.2); add(t+dl,np.sin(2*np.pi*f*a)*np.exp(-a*3),.18)
 sfx=np.clip(sfx,-1,1)*0.35   # effects well under the voice

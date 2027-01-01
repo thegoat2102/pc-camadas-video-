@@ -10,11 +10,23 @@ cd /root/lemo-opuscar
 node core/render/events.mjs "$P" --size 1080x1920
 node core/render/video.mjs "$P" --size 1080x1920 --fps 30 --workers 2 --out "$P/out/video.mp4"
 cd "$P" && python3 mix.py
+# Bob (personagem 2D na cena 3D) quando o spec tem "pisos" (ROTINA.md, "Bob na produção")
+BASE="$P/out/video.mp4"
+if python3 -c "import json,sys;sys.exit(0 if json.load(open('$P/spec.json')).get('pisos') else 1)"; then
+  python3 -c "import cairo, cv2" 2>/dev/null || pip install -q --break-system-packages pycairo opencv-python-headless
+  AM=$(python3 -c "import json;print(json.load(open('$P/spec.json')).get('altura_mundo',3.0))")
+  if python3 "$REPO/tools/personagem_cena3d.py" "$P" "$P/out/video.mp4" "$P/out/video_p.mp4" --altura-mundo "$AM"; then
+    BASE="$P/out/video_p.mp4"; rm -f "$P/personagem_falhou.txt"
+  else
+    echo "AVISO: o Bob falhou; o vídeo segue sem personagem" | tee "$P/personagem_falhou.txt"
+  fi
+fi
 cd "$REPO/legendas-remotion"
 [ -d node_modules ] || npm i --silent
-cp "$P/out/video.mp4" public/video.mp4
+cp "$BASE" public/video.mp4
 python3 props.py "$P" ${KW}
-python3 -c "import json;p='public/props.json';d=json.load(open(p));d['y']=1720;[g.pop('y',None) for g in d['groups']];json.dump(d,open(p,'w'),ensure_ascii=False)"
+LY=$(python3 -c "import json;print(json.load(open('$P/spec.json')).get('legenda_y',1720))")
+python3 -c "import json;p='public/props.json';d=json.load(open(p));d['y']=$LY;[g.pop('y',None) for g in d['groups']];json.dump(d,open(p,'w'),ensure_ascii=False)"
 rm -f out/leg.mp4
 npx remotion render Legenda out/leg.mp4 --log=error --concurrency=1 --offthreadvideo-cache-size-in-bytes=400000000
 python3 -c "import json,subprocess,sys;d=json.load(open('public/props.json'))['dur'];v=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','out/leg.mp4']));sys.exit(0 if abs(v-d)<.5 else 'legenda incompleta: %.1f de %.1f s'%(v,d))"
