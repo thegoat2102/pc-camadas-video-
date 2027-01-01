@@ -57,3 +57,6 @@
 - 1080p (1920x1080): QUANTOS PIXELS?  (resposta: 2 MILHÕES)
 - MONITOR A 60 Hz: QUANTO DURA 1 QUADRO?  (resposta: 16,7 ms)
 - 1440p (2560x1440): QUANTOS PIXELS?  (resposta: 3,7 MILHÕES)
+- NVMe: QUANTAS FILAS A NORMA PERMITE?  (resposta: 65.535) (ultra, episódio) fonte: https://nvmexpress.org/wp-content/uploads/NVM-Express-1_3c-2018.05.24-Ratified.pdf (seção 1.4: até 65.535 filas de E/S, até 64K comandos por fila)
+- USB-C: 240 W SEM PASSAR DE 5 A. QUAL A TENSÃO?  (resposta: 48 V) (ultra, episódio) fonte: https://www.usb.org/sites/default/files/2021-05/USB%20PG%20USB%20PD%203.1%20DevUpdate%20Announcement_FINAL.pdf (PD 3.1: 28, 36 e 48 V; até 240 W)
+- WI-FI 7: O CANAL DE 320 MHz FICA EM QUAL BANDA?  (resposta: 6 GHz) (ultra, episódio) fonte: https://www.wi-fi.org/wi-fi-macphy (320 MHz na banda de 6 GHz)

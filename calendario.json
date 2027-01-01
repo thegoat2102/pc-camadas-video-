@@ -3644,7 +3644,7 @@
   "canal": "youtube",
   "data": "2027-01-01",
   "dia": "Sex",
-  "status": "pendente",
+  "status": "usado no episódio",
   "n": 123,
   "hora": "19:00",
   "tema": "ULTRA DIFÍCIL do episódio de 01/01: filas do NVMe, USB-C 240 W com 5 A, canal de 320 MHz do Wi-Fi 7",
@@ -3653,22 +3653,22 @@
   "perguntas": [
    {
     "tela": [
-     "SSD NVMe: QUANTAS FILAS",
-     "DE COMANDO ELE ACEITA?"
+     "NVMe: QUANTAS FILAS",
+     "A NORMA PERMITE?"
     ],
     "opcoes": [
-     "1 FILA DE 32",
-     "64 FILAS",
-     "ATÉ 65.535"
+     "1",
+     "64",
+     "65.535"
     ],
     "certa": 2,
-    "pergunta_falada": "um SSD NVMe aceita quantas filas de comando ao mesmo tempo?",
+    "pergunta_falada": "a especificação NVMe permite quantas filas de comando?",
     "opcoes_faladas": [
-     "uma fila de trinta e dois",
-     "sessenta e quatro filas",
-     "até sessenta e cinco mil"
+     "uma",
+     "sessenta e quatro",
+     "sessenta e cinco mil"
     ],
-    "resposta_falada": "É a C: a especificação permite até sessenta e cinco mil quinhentas e trinta e cinco filas, cada uma com até sessenta e quatro mil comandos pendentes. Nenhum SSD de casa usa tudo isso: o truque é cada núcleo do processador ter a sua fila, sem disputar uma só.",
+    "resposta_falada": "É a C: a norma permite até sessenta e cinco mil quinhentas e trinta e cinco filas, cada uma com até sessenta e quatro mil comandos pendentes. O SSD de casa usa bem menos, mas o truque é cada núcleo do processador ter a sua própria fila. O SATA com AHCI tem uma fila só, de trinta e dois comandos.",
     "visual": {
      "tipo": "peca",
      "peca": "ssd",
@@ -3683,17 +3683,17 @@
     ],
     "opcoes": [
      "48 V",
-     "20 V",
-     "120 V"
+     "28 V",
+     "36 V"
     ],
     "certa": 0,
-    "pergunta_falada": "um cabo USB-C entrega duzentos e quarenta watts sem passar de cinco ampères. Com qual tensão?",
+    "pergunta_falada": "um carregador USB-C manda duzentos e quarenta watts sem passar de cinco ampères. Com qual tensão?",
     "opcoes_faladas": [
      "quarenta e oito volts",
-     "vinte volts",
-     "cento e vinte volts"
+     "vinte e oito volts",
+     "trinta e seis volts"
     ],
-    "resposta_falada": "É a A: quarenta e oito volts vezes cinco ampères dá duzentos e quarenta watts. O USB Power Delivery três ponto um criou as tensões de vinte e oito, trinta e seis e quarenta e oito volts; antes o teto era vinte volts e cem watts. E o cabo também tem regra própria pra duzentos e quarenta watts.",
+    "resposta_falada": "É a A: quarenta e oito volts vezes cinco ampères dá duzentos e quarenta watts. O USB Power Delivery três ponto um criou as tensões de vinte e oito, trinta e seis e quarenta e oito volts; com cinco ampères, as outras duas dão cento e quarenta e cento e oitenta watts. Antes, o teto era vinte volts e cem watts.",
     "visual": {
      "tipo": "peca",
      "peca": "fonte",
@@ -3718,7 +3718,7 @@
      "seis gigahertz",
      "cinco gigahertz"
     ],
-    "resposta_falada": "É a B: na banda de seis gigahertz, segundo a Wi-Fi Alliance, com o dobro de vazão do Wi-Fi 6. E o MLO deixa o aparelho dividir o tráfego entre mais de um link ao mesmo tempo: mais vazão e mais estabilidade.",
+    "resposta_falada": "É a B: seis gigahertz. Segundo a Wi-Fi Alliance, esse canal de trezentos e vinte dá o dobro da vazão do Wi-Fi 6. E o MLO deixa o aparelho dividir o tráfego entre mais de um link ao mesmo tempo.",
     "visual": {
      "tipo": "peca",
      "peca": "placa",
@@ -3736,6 +3736,6 @@
   "gancho": "Agora o nível ultra difícil, que só existe aqui no episódio.",
   "gancho_tipo": "desafio",
   "origem": "Orion 31/12 17:28 (3 perguntas ultra com fonte oficial e link, episódio das 19:00 de 01/01/2027)",
-  "nota": "31/12 Ultron: viraram quiz de 3 opções, respostas C, A, B; rótulos até 9 caracteres; opções faladas até 4 palavras. Fontes abertas e conferidas em 31/12: NVMe 1.3c seção 1.4 ('up to 65,535 I/O Queues with up to 64K outstanding commands per I/O Queue'); USB-IF, anúncio do PD 3.1 de 2021 ('up to 240W', '28V, 36V and 48V', Type-C 2.1 define os requisitos do cabo de 240 W); Wi-Fi Alliance ('320 MHz channels available in the 6 GHz band provide twice the throughput of Wi-Fi 6'; MLO com balanceamento entre links). Ajustes: a página da Wi-Fi Alliance não diz 'só' em 6 GHz nem 'o dobro da largura', então a fala diz 'na banda de 6 GHz' e 'o dobro de vazão'; 'cabo certificado e marcado' virou 'o cabo também tem regra própria pra 240 W' (o anúncio só diz que a especificação do cabo define os requisitos). 1 fila de 32 = NCQ do SATA/AHCI (distrator). QUIZ_BANCO tem USB 3.2 e NVMe x SATA, mas não estas perguntas."
+  "nota": "31/12 Ultron: viraram quiz de 3 opções, respostas C, A, B; rótulos até 9 caracteres; opções faladas até 4 palavras. Fontes abertas e conferidas em 31/12: NVMe 1.3c seção 1.4 ('up to 65,535 I/O Queues with up to 64K outstanding commands per I/O Queue'); USB-IF, anúncio do PD 3.1 de 2021 ('up to 240W', '28V, 36V and 48V', Type-C 2.1 define os requisitos do cabo de 240 W); Wi-Fi Alliance ('320 MHz channels available in the 6 GHz band provide twice the throughput of Wi-Fi 6'; MLO com balanceamento entre links). Ajustes: a página da Wi-Fi Alliance não diz 'só' em 6 GHz nem 'o dobro da largura', então a fala diz 'na banda de 6 GHz' e 'o dobro de vazão'; 'cabo certificado e marcado' virou 'o cabo também tem regra própria pra 240 W' (o anúncio só diz que a especificação do cabo define os requisitos). 1 fila de 32 = NCQ do SATA/AHCI (distrator). QUIZ_BANCO tem USB 3.2 e NVMe x SATA, mas não estas perguntas. | 01/01 tarefa do episódio: Questionador reprovou a P1 ('um SSD NVMe aceita' era falso para SSD real; 65.535 é o teto da norma) e a P2 fácil demais; P1 virou 'quantas filas a norma permite?' com opções 1, 64, 65.535; P2 com distratores 28 V e 36 V (também do PD 3.1); P3 com o dobro de vazão atribuído ao canal de 320 MHz. Usado no episódio de 01/01."
  }
 ]

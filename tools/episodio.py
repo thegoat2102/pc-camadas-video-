@@ -13,7 +13,8 @@ episodio.json:
      "nivel": "FÁCIL | MÉDIO | DIFÍCIL | ULTRA DIFÍCIL (só o último, exclusivo do episódio)", "perguntas": 3, "pontos": ["frase curta 1", "frase curta 2", "frase curta 3"],
      "aprofundar_falada": "explicação mais funda das 3 respostas (20 a 45 s de fala)"}
   ],
-  "fim_falado": "fechamento pedindo inscrição e avisando que amanhã às 21h tem mais"
+  "fim_falado": "fechamento pedindo inscrição e avisando que amanhã às 19h tem mais",
+  "aviso_fim": "opcional: faixa amarela do fim (padrão 'COMENTA SEU NÍVEL · AMANHÃ ÀS 19H TEM MAIS')"
 }
 
 Gera em SAIDA_DIR: episodio.mp4, capa.jpg (1280x720) e capitulos.txt (para a descrição do YouTube).
@@ -199,7 +200,8 @@ def main():
         d.text((x + 230, 430), faixa, font=font(64), fill='#FFFFFF', anchor='mm')
         d.text((x + 230, 550), nome, font=fit(d, nome, 420, 70), fill=cor, anchor='mm')
     card(d, 360, 730, 1200, 120, '#FFD21F', 60)
-    d.text((W // 2, 790), 'COMENTA SEU NÍVEL · AMANHÃ ÀS 19H TEM MAIS', font=fit(d, 'COMENTA SEU NÍVEL · AMANHÃ ÀS 19H TEM MAIS', 1120, 54), fill='#1E2127', anchor='mm')
+    AV = E.get('aviso_fim', 'COMENTA SEU NÍVEL · AMANHÃ ÀS 19H TEM MAIS')  # sexta: 'SEGUNDA ÀS 19H'
+    d.text((W // 2, 790), AV, font=fit(d, AV, 1120, 54), fill='#1E2127', anchor='mm')
     bg.save(os.path.join(tmp, 'fim.png'))
     segs.append(os.path.join(tmp, 's99.mp4')); caps.append((t, 'Fechamento'))
     t += still(os.path.join(tmp, 'fim.png'), os.path.join(vdir, 'fim.wav'), segs[-1], 1.5, words=W_['fim'])
