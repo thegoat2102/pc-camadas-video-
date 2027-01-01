@@ -76,7 +76,9 @@ def alvos(gesto, t, falando, alvo_local):
     sw = math.sin(t * 9)
     if gesto == 'explicar':
         b = 16 * math.sin(t * 8.5) if falando else 0; b2 = 14 * math.sin(t * 6.1 + 1.3) if falando else 0
-        return (-262, -620 + b), (276, -578 + b2), 'palma', 'palma'
+        if int(t / 1.7) % 2 == 0:  # assimétrico: uma mão explica, a outra descansa (troca a cada 1,7 s)
+            return (-262, -630 + b), (170, -420 + 4 * math.sin(t * 2)), 'palma', 'relaxada'
+        return (-150, -412 + 4 * math.sin(t * 2)), (282, -598 + b2), 'relaxada', 'palma'
     if gesto == 'susto':
         return (-214, -860), (236, -930), 'aberta', 'aberta'
     if gesto == 'comemorar':

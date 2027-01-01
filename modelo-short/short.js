@@ -22,6 +22,9 @@ export function camAt(t) {
   const cur = at(t), a = tg(ids[Math.max(0, cur.k - 1)]), b = tg(cur.id), f = cur.k ? eio(seg(cur.lt, -.25, .9)) : 1;
   let x = lerp(a[0], b[0], f), y = lerp(a[1], b[1], f), z = lerp(a[2], b[2], f), k = Math.exp(lerp(Math.log(a[3]), Math.log(b[3]), f)), tilt = lerp(a[4] ?? 1, b[4] ?? 1, f);
   if (cur.k === 0) { const p = eio(seg(t, 0, 2.0)), o = C.open || b; x = lerp(o[0], b[0], p); y = lerp(o[1], b[1], p); z = lerp(o[2], b[2], p); k = Math.exp(lerp(Math.log(o[3]), Math.log(b[3]), p)); tilt = lerp(o[4] ?? 1, b[4] ?? 1, p); }
+  // câmera que se aproxima devagar durante a fala: cam[id][5] = taxa por segundo
+  const zb = (b[5] || 0) * Math.max(0, cur.lt), za = cur.k ? (a[5] || 0) * Math.max(0, t - S.L[ids[cur.k - 1]]) : 0;
+  k *= cur.k ? Math.exp(Math.log(1 + za) * (1 - f) + Math.log(1 + zb) * f) : 1 + zb;
   return { x, y, z, k: k * (1 + .02 * Math.sin(t * .5)), tilt };
 }
 function topBar(g, a) {
