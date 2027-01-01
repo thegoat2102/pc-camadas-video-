@@ -581,3 +581,18 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - entra no episódio das 19h: sim
 - questionador: corrigido (película parecia no topo do bloco, cooler de ar no gancho); 2ª passada aprovada, leves anotados: película clara quase some no processador, etiqueta um pouco acima da película, gesto de costas aos 14 s
 - status: pronto
+
+## Item 113: FPS GRÁTIS? (fácil)
+- plataforma: YouTube Shorts
+- item: 113
+- arquivo: videos/113-fps-gratis-modo-de-jogo.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/113-fps-gratis-modo-de-jogo.mp4
+- formato: mito_ou_verdade (vertical 1080x1920, 30 fps, ~52 s)
+- título: 1 botão dá FPS grátis? Modo de Jogo 🎮 #shorts
+- descrição: Mito: o Modo de Jogo do Windows não cria FPS. Ele impede o Windows Update de instalar driver e de mandar aviso de reinício durante a partida e pode ajudar numa taxa de quadros mais estável, dependendo do jogo e do PC. Manda pra quem jura que o modo de jogo dobrou o FPS. Quantos programas ficam abertos atrás do seu jogo? Comenta só o número. Fonte: suporte Xbox/Microsoft, "Use o Modo de Jogo ao jogar no seu dispositivo Windows". Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #mitoouverdade #windows #fps #pcgamer #shorts
+- gancho: Um botão do Windows promete FPS grátis. Mito ou verdade? (promessa_gratis_desmascarada)
+- nível: FÁCIL
+- data e horário: sex 01/01/2027, 11:30
+- entra no episódio das 19h: sim
+- questionador: corrigido (carimbo VERDADE espelhado, etiquetas sobrepostas, cartão final estourado, 'não é mais alta' virou 'não quer dizer mais alta'); 2ª passada aprovada, leves anotados: fitas do extensor parecem aletas, linha estável um pouco acima da média
+- status: pronto

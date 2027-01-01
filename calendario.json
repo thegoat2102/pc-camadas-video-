@@ -3283,7 +3283,7 @@
   "canal": "youtube",
   "data": "2027-01-01",
   "dia": "Sex",
-  "status": "pendente",
+  "status": "pronto",
   "n": 113,
   "hora": "11:30",
   "tema": "Modo de Jogo do Windows: cria FPS? (mito ou verdade)",
@@ -3300,7 +3300,7 @@
   ],
   "legenda": "Mito: o Modo de Jogo do Windows não cria FPS. Ele impede o Windows Update de instalar driver e de mandar aviso de reinício durante a partida e pode ajudar numa taxa de quadros mais estável, dependendo do jogo e do PC. Manda pra quem jura que o modo de jogo dobrou o FPS. Quantos programas ficam abertos atrás do seu jogo? Comenta só o número.\n\nFonte: suporte Xbox/Microsoft, \"Use o Modo de Jogo ao jogar no seu dispositivo Windows\".\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#mitoouverdade #windows #fps #pcgamer #shorts",
   "legenda_tiktok": "",
-  "youtube_titulo": "Modo de Jogo do Windows dá FPS? Mito ou verdade 🎮 #shorts",
+  "youtube_titulo": "1 botão dá FPS grátis? Modo de Jogo 🎮 #shorts",
   "cenas": "Visual bancada, base modelo-short/. 0-2s pullback: botão gigante MODO DE JOGO com número de FPS subindo em névoa; texto grande FPS GRÁTIS? 2-10s atrás do jogo, Windows Update tentando instalar driver e aviso de reinício pulando, os dois barrados por uma placa PAUSADO; rótulo SEGURA O UPDATE. 10-18s gráfico de FPS com quedas virando linha mais lisa, sem subir de patamar (sem número; se aparecer número, 'exemplo ilustrativo'); texto ESTÁVEL ≠ MAIS ALTO. 18-23s loop aberto: carimbo MITO x VERDADE girando, congela. 23-33s carimbo MITO cai com glitch curto; placa de vídeo e processador do mesmo tamanho antes/depois; lista X: NÃO ACELERA A PLACA, NÃO CRIA MEMÓRIA, NÃO MUDA O GRÁFICO. 33-40s alt-tab mostrando janelas abertas atrás do jogo, contador; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: QUANTOS ABERTOS? escrito grande, parado 1 s, volta ao botão MODO DE JOGO (loop).",
   "animacao_3d": "Bancada padrão, monitor com jogo genérico, botão 3D grande, placa de vídeo e processador com o acabamento de sempre, janelas empilhadas atrás do jogo.",
   "formato": "mito_ou_verdade",
@@ -3308,7 +3308,8 @@
   "gancho": "Um botão do Windows promete FPS grátis. Mito ou verdade?",
   "gancho_tipo": "promessa_gratis_desmascarada",
   "origem": "Orion 30/12 17:30 (roteiros YouTube 31/12, slot 14:30), melhorado pelo Ultron",
-  "nota": "30/12 Ultron: tirada a frase 'se nada tá pesando atrás, ligar ou desligar quase não muda nada' (conclusão sem fonte); 'dependendo do jogo e do PC' na fala (é o que a Microsoft diz); piada leve ('não veio na caixa'); motivo de compartilhar falado; fecho padrão. Mito ou verdade continua fora só do Instagram/TikTok; no YouTube vale (resposta binária + autodiagnóstico). Fonte não aberta na sessão de 30/12 (fetch bloqueado): a produção confere. | 30/12: movido para 2027-01-01 11:30; os horários dele em 31/12 ficaram com os testes do personagem."
+  "nota": "30/12 Ultron: tirada a frase 'se nada tá pesando atrás, ligar ou desligar quase não muda nada' (conclusão sem fonte); 'dependendo do jogo e do PC' na fala (é o que a Microsoft diz); piada leve ('não veio na caixa'); motivo de compartilhar falado; fecho padrão. Mito ou verdade continua fora só do Instagram/TikTok; no YouTube vale (resposta binária + autodiagnóstico). Fonte não aberta na sessão de 30/12 (fetch bloqueado): a produção confere. | 30/12: movido para 2027-01-01 11:30; os horários dele em 31/12 ficaram com os testes do personagem. | 01/01 produção: Bob na placa; placa de vídeo em pé ligada por extensor; title.py 100; fonte Microsoft (suporte Xbox, Modo de Jogo) não aberta nesta sessão (fato estável); revisão Gemini pulada: chave ausente na sessão | questionador: corrigido (carimbo VERDADE espelhado, etiquetas sobrepostas, cartão final estourado, 'não é mais alta' virou 'não quer dizer mais alta'); 2ª passada aprovada, leves anotados: fitas do extensor parecem aletas, linha estável um pouco acima da média",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/113-fps-gratis-modo-de-jogo.mp4"
  },
  {
   "canal": "youtube",
