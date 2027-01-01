@@ -3218,7 +3218,7 @@
   "canal": "youtube",
   "data": "2027-01-01",
   "dia": "Sex",
-  "status": "pendente",
+  "status": "pronto",
   "n": 111,
   "hora": "08:30",
   "tema": "Extensor (riser) PCIe de geração antiga travando placa de vídeo nova",
@@ -3235,7 +3235,7 @@
   ],
   "legenda": "Placa de vídeo na vertical travando, com tela azul ou sem imagem? O extensor (riser) pode ser o culpado: extensor feito só pra PCIe 3.0 numa placa-mãe e placa de vídeo PCIe 4.0 pode deixar o PC instável. Teste: força o slot em Gen 3 na BIOS ou liga a placa direto no slot. Manda pra quem montou a placa em pé. Seu extensor é de qual geração: 3, 4 ou 5? Comenta só o número.\n\nFontes: AMD PA-270 e ASUS FAQ 1041931.\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#acheoerro #placadevideo #pcgamer #hardware #shorts",
   "legenda_tiktok": "",
-  "youtube_titulo": "Placa de vídeo nova TRAVANDO? O culpado é esse cabo #shorts",
+  "youtube_titulo": "1 cabo TRAVA sua placa de vídeo nova #shorts",
   "cenas": "Visual bancada, gabinete transparente, base modelo-short/. 0-2s pullback: placa de vídeo na vertical, tela do monitor congela e pisca; extensor em vermelho piscando; texto grande O CABO CULPADO. 2-9s câmera desce pelo extensor até o slot da placa-mãe; rótulo EXTENSOR (RISER): SÓ ESTICA. 9-17s selo GEN 3 no extensor, GEN 4 na placa-mãe e na placa de vídeo; dados com rastro falhando no meio do extensor; corte em círculo mostrando as trilhas do extensor. 17-22s loop aberto com mask reveal: O TESTE ENTREGA; tela azul subindo, congela antes do erro. 22-32s tela da BIOS em 3D: slot PCIe mudando de Auto para Gen 3, PC estável; depois placa direto no slot, estável; texto MESMA GERAÇÃO. 32-40s placa vertical estável, selo da geração aceso; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: QUAL GERAÇÃO? 3, 4 OU 5? escrito grande, parado 1 s, volta à placa vertical piscando (loop).",
   "animacao_3d": "Bancada padrão, gabinete de vidro com placa de vídeo montada na vertical, extensor flexível com conector PCIe detalhado, placa-mãe completa, tela da BIOS com a opção do slot PCIe.",
   "formato": "ache_o_erro",
@@ -3243,7 +3243,8 @@
   "gancho": "Sua placa de vídeo nova trava por causa de um cabo que nem é dela.",
   "gancho_tipo": "vilao_escondido_montagem",
   "origem": "Orion 30/12 17:30 (roteiros YouTube 31/12, slot 08:30), melhorado pelo Ultron",
-  "nota": "30/12 Ultron: 'placa e GPU' virou 'placa-mãe e placa de vídeo' (placa era ambíguo); pergunta final reescrita ('quantas gerações tem o extensor' não fazia sentido: extensor tem uma geração); motivo de compartilhar falado; fecho padrão com inscrição e aviso do ultra. Fontes (AMD PA-270, ASUS FAQ 1041931) não puderam ser abertas na sessão do Ultron de 30/12 (fetch bloqueado): a produção confere antes do áudio; se a página não disser isso, o vídeo não sai com o número da geração como fato. | 30/12: movido para 2027-01-01 08:30; os horários dele em 31/12 ficaram com os testes do personagem."
+  "nota": "30/12 Ultron: 'placa e GPU' virou 'placa-mãe e placa de vídeo' (placa era ambíguo); pergunta final reescrita ('quantas gerações tem o extensor' não fazia sentido: extensor tem uma geração); motivo de compartilhar falado; fecho padrão com inscrição e aviso do ultra. Fontes (AMD PA-270, ASUS FAQ 1041931) não puderam ser abertas na sessão do Ultron de 30/12 (fetch bloqueado): a produção confere antes do áudio; se a página não disser isso, o vídeo não sai com o número da geração como fato. | 30/12: movido para 2027-01-01 08:30; os horários dele em 31/12 ficaram com os testes do personagem. | 01/01 produção: Bob na placa (estilo por dentro do PC; sem teleporte extra), Bob sai antes do cartão final; title.py 100; 'o teste leva um minuto' virou 'é rapidinho'; fontes AMD/ASUS não abertas nesta sessão (fato estável: forçar Gen 3 na BIOS contorna riser de geração antiga); revisão Gemini pulada: chave ausente na sessão | questionador: corrigido (placa de vídeo faltando, etiqueta fora da peça, teste sem imagem, 'falha' virou 'pode falhar'); 2ª passada aprovada, leves anotados: placa deitada no gancho, fita entra na frente da placa, 'SEM IMAGEM' translúcido",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/111-o-cabo-culpado.mp4"
  },
  {
   "canal": "youtube",

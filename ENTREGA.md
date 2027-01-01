@@ -551,3 +551,18 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - entra no episódio das 19h: sim
 - questionador: aprovado com ressalvas: contas certas, respostas em B, C e A; o fim com inscrição é o padrão do Diogo (29/12); leves do modelo do quiz (título encosta no gabinete, rótulo 60 Hz na placa de vídeo)
 - status: pronto
+
+## Item 111: O CABO CULPADO (médio)
+- plataforma: YouTube Shorts
+- item: 111
+- arquivo: videos/111-o-cabo-culpado.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/111-o-cabo-culpado.mp4
+- formato: ache_o_erro (vertical 1080x1920, 30 fps, ~55 s)
+- título: 1 cabo TRAVA sua placa de vídeo nova #shorts
+- descrição: Placa de vídeo na vertical travando, com tela azul ou sem imagem? O extensor (riser) pode ser o culpado: extensor feito só pra PCIe 3.0 numa placa-mãe e placa de vídeo PCIe 4.0 pode deixar o PC instável. Teste: força o slot em Gen 3 na BIOS ou liga a placa direto no slot. Manda pra quem montou a placa em pé. Seu extensor é de qual geração: 3, 4 ou 5? Comenta só o número. Fontes: AMD PA-270 e ASUS FAQ 1041931. Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #acheoerro #placadevideo #pcgamer #hardware #shorts
+- gancho: Sua placa de vídeo nova trava por causa de um cabo que nem é dela. (vilao_escondido_montagem)
+- nível: MÉDIO
+- data e horário: sex 01/01/2027, 08:30
+- entra no episódio das 19h: sim
+- questionador: corrigido (placa de vídeo faltando, etiqueta fora da peça, teste sem imagem, 'falha' virou 'pode falhar'); 2ª passada aprovada, leves anotados: placa deitada no gancho, fita entra na frente da placa, 'SEM IMAGEM' translúcido
+- status: pronto
