@@ -105,7 +105,7 @@ def main():
                             best = (d, qx, qy, z)
         pe[i] = best[1:] if best else None
         if i in cena.spec.get('pe', {}):
-            pe[i] = tuple(cena.spec['pe'][i])  # None = primeiro plano (pés fora da tela, mais perto da câmera)
+            pe[i] = tuple(cena.spec['pe'][i]) if cena.spec['pe'][i] is not None else None  # None = primeiro plano (pés fora da tela, mais perto da câmera)
     # gestos pelas palavras (absolutos), gigante no gancho e no susto
     gest = []
     if words:
