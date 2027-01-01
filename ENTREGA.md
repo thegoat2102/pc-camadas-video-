@@ -596,3 +596,18 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - entra no episódio das 19h: sim
 - questionador: corrigido (carimbo VERDADE espelhado, etiquetas sobrepostas, cartão final estourado, 'não é mais alta' virou 'não quer dizer mais alta'); 2ª passada aprovada, leves anotados: fitas do extensor parecem aletas, linha estável um pouco acima da média
 - status: pronto
+
+## Item 122: PLACA ERRADA? (médio)
+- plataforma: YouTube Shorts
+- item: 122
+- arquivo: videos/122-placa-errada.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/122-placa-errada.mp4
+- formato: comparacao_binaria (vertical 1080x1920, 30 fps, ~49 s)
+- título: Placa de vídeo ERRADA? 1 ajuste no Windows #shorts
+- descrição: PC ou notebook com duas placas de vídeo (a integrada, no processador, e a dedicada) pode deixar o jogo na fraca. Confere no Windows 11: Configurações > Sistema > Tela > Gráficos, acha o jogo, Opções, marca Alto desempenho e abre o jogo de novo. Só vale se o seu tiver mais de uma placa. Manda pra quem tem placa forte e jogo travando. Quantos FPS você pega no seu jogo principal? Comenta só o número. Fonte: suporte da Microsoft (preferência de gráficos por app, para PCs com mais de uma GPU): https://support.microsoft.com/en-us/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11 Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #placadevideo #windows #pcgamer #dicasdepc #shorts
+- gancho: Você pagou a placa forte. Seu jogo pode estar usando a fraca. (placa_errada_escolha_windows)
+- nível: MÉDIO
+- data e horário: sex 01/01/2027, 20:30
+- entra no episódio das 19h: não
+- questionador: corrigido (ressalva '2 placas' ilegível, faltava o passo do jogo no caminho, título afirmava 'escolheu'); 2ª passada aprovada, leves anotados: fitas do extensor parecem dissipador, legenda cobre as pernas do Bob aos 30-33 s
+- status: pronto

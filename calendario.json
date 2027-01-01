@@ -3606,7 +3606,7 @@
   "canal": "youtube",
   "data": "2027-01-01",
   "dia": "Sex",
-  "status": "pendente",
+  "status": "pronto",
   "n": 122,
   "hora": "20:30",
   "tema": "Jogo rodando na placa integrada em vez da dedicada (preferência de gráficos por app no Windows 11)",
@@ -3623,7 +3623,7 @@
   ],
   "legenda": "PC ou notebook com duas placas de vídeo (a integrada, no processador, e a dedicada) pode deixar o jogo na fraca. Confere no Windows 11: Configurações > Sistema > Tela > Gráficos, acha o jogo, Opções, marca Alto desempenho e abre o jogo de novo. Só vale se o seu tiver mais de uma placa. Manda pra quem tem placa forte e jogo travando. Quantos FPS você pega no seu jogo principal? Comenta só o número.\n\nFonte: suporte da Microsoft (preferência de gráficos por app, para PCs com mais de uma GPU): https://support.microsoft.com/en-us/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#placadevideo #windows #pcgamer #dicasdepc #shorts",
   "legenda_tiktok": "",
-  "youtube_titulo": "Jogo na placa de vídeo ERRADA? Confere em 1 minuto #shorts",
+  "youtube_titulo": "Placa de vídeo ERRADA? 1 ajuste no Windows #shorts",
   "cenas": "Visual bancada, base modelo-short/. 0-2s pullback: placa dedicada gigante dormindo (Zzz), jogo travando numa plaquinha dentro do processador (vilão em vermelho, rótulo INTEGRADA); texto grande PLACA ERRADA? 2-9s as duas lado a lado num ringue 3D, selos INTEGRADA e DEDICADA. 9-15s Windows como porteiro mandando o jogo pra plaquinha; dedicada de braços cruzados; texto WINDOWS ESCOLHEU. 15-18s loop aberto: janela de Configurações abrindo, congela antes da opção (mask reveal). 18-29s caminho copiável na tela, um passo por vez: CONFIGURAÇÕES > SISTEMA > TELA > GRÁFICOS > OPÇÕES > ALTO DESEMPENHO; jogo reabrindo liso na dedicada; letra pequena: vale se o PC tiver 2 placas. 29-36s card: 2 PLACAS? / GRÁFICOS > ALTO DESEMPENHO / REABRE O JOGO / MANDA PRA QUEM TEM PLACA FORTE; faixa amarela ULTRA DIFÍCIL: EPISÓDIO DAS 19H. Último quadro: QUANTOS FPS? escrito grande, parado 1 s, volta à placa dormindo (loop). Nenhum número de FPS na tela.",
   "animacao_3d": "Bancada padrão, processador com corte mostrando a plaquinha integrada, placa de vídeo genérica de 3 fans (sem marca), ringue low-poly, porteiro low-poly com o logo de janela genérico (sem marca da Microsoft), tela de configurações estilizada.",
   "formato": "comparacao_binaria",
@@ -3631,7 +3631,8 @@
   "gancho": "Você pagou a placa forte. Seu jogo pode estar usando a fraca.",
   "gancho_tipo": "placa_errada_escolha_windows",
   "origem": "Orion 31/12 17:28 (roteiros YouTube 01/01/2027, slot 20:30), melhorado pelo Ultron",
-  "nota": "31/12 Ultron: fonte da Microsoft aberta e conferida em 31/12 (caminho Configurações > Sistema > Tela > Gráficos > Opções personalizadas para apps > Opções; preferências 'Deixar o Windows decidir', 'Economia de energia', 'Alto desempenho'; vale se o PC tiver mais de uma GPU). Por isso a fala ganhou 'Opções' e saiu 'quatro cliques' (são mais de quatro). 'Muito PC' virou 'muito notebook e PC' (é mais comum em notebook). Fala enxugada: a causa (Windows escolhe) aparece até ~12 s e o caminho começa por volta dos 18 s; ~36 s com o fecho. Piada leve ('recebendo sem trabalhar'). Os 38 x 240 FPS do vídeo de referência não foram verificados e ficam fora. Não entra no episódio (slot 20:30). Fecho adaptado para depois das 19h (como o item 120): 'tá no episódio de hoje'."
+  "nota": "31/12 Ultron: fonte da Microsoft aberta e conferida em 31/12 (caminho Configurações > Sistema > Tela > Gráficos > Opções personalizadas para apps > Opções; preferências 'Deixar o Windows decidir', 'Economia de energia', 'Alto desempenho'; vale se o PC tiver mais de uma GPU). Por isso a fala ganhou 'Opções' e saiu 'quatro cliques' (são mais de quatro). 'Muito PC' virou 'muito notebook e PC' (é mais comum em notebook). Fala enxugada: a causa (Windows escolhe) aparece até ~12 s e o caminho começa por volta dos 18 s; ~36 s com o fecho. Piada leve ('recebendo sem trabalhar'). Os 38 x 240 FPS do vídeo de referência não foram verificados e ficam fora. Não entra no episódio (slot 20:30). Fecho adaptado para depois das 19h (como o item 120): 'tá no episódio de hoje'. | 01/01 produção: Bob na placa; placa dedicada em pé ligada por extensor; caminho conferido com a página da Microsoft aberta pelo Ultron em 31/12; title.py 100; fecho 'tá no episódio de hoje' (slot depois das 19h); revisão Gemini pulada: chave ausente na sessão | questionador: corrigido (ressalva '2 placas' ilegível, faltava o passo do jogo no caminho, título afirmava 'escolheu'); 2ª passada aprovada, leves anotados: fitas do extensor parecem dissipador, legenda cobre as pernas do Bob aos 30-33 s",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/122-placa-errada.mp4"
  },
  {
   "canal": "youtube",
