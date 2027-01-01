@@ -536,3 +536,18 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - entra no episódio das 19h: não
 - questionador: ver bloco do TikTok acima
 - status: pronto
+
+## Item 115: QUIZ DE PC: SEM CHUTE (difícil)
+- plataforma: YouTube Shorts
+- item: 115
+- arquivo: videos/115-quiz-pixels-sem-chute.mp4
+- link: https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/115-quiz-pixels-sem-chute.mp4
+- formato: quiz (vertical 1080x1920, 30 fps, ~88 s)
+- título: Quiz de PC: 1080p tem quantos pixels? Acerta as 3? 🔥 #shorts
+- descrição: Quiz de PC nível difícil, só de conta: pixels do 1080p, tempo de cada quadro a 60 Hz e pixels do 1440p. Quantas você acertou? Comenta o número: 0, 1, 2 ou 3. Contas: 1920 x 1080 = 2.073.600 pixels; 1000 ms / 60 = 16,7 ms; 2560 x 1440 = 3.686.400 pixels (cerca de 78% a mais). Nível ultra difícil: só no episódio das 19h. Vídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg #quizdepc #monitor #pcgamer #hardware #shorts
+- gancho: Quiz de PC: quantos pixels tem seu mil e oitenta p, sem chutar? (desafio_sem_chute)
+- nível: DIFÍCIL
+- data e horário: sex 01/01/2027, 14:30
+- entra no episódio das 19h: sim
+- questionador: aprovado com ressalvas: contas certas, respostas em B, C e A; o fim com inscrição é o padrão do Diogo (29/12); leves do modelo do quiz (título encosta no gabinete, rótulo 60 Hz na placa de vídeo)
+- status: pronto

@@ -3346,7 +3346,7 @@
   "canal": "youtube",
   "data": "2027-01-01",
   "dia": "Sex",
-  "status": "pendente",
+  "status": "pronto",
   "n": 115,
   "hora": "14:30",
   "tema": "Quiz difícil de contas: pixels do 1080p, tempo de quadro a 60 Hz e pixels do 1440p",
@@ -3406,7 +3406,7 @@
   ],
   "legenda": "Quiz de PC nível difícil, só de conta: pixels do 1080p, tempo de cada quadro a 60 Hz e pixels do 1440p. Quantas você acertou? Comenta o número: 0, 1, 2 ou 3.\n\nContas: 1920 x 1080 = 2.073.600 pixels; 1000 ms / 60 = 16,7 ms; 2560 x 1440 = 3.686.400 pixels (cerca de 78% a mais).\n\nNível ultra difícil: só no episódio das 19h.\n\nVídeo completo aqui no canal: https://www.youtube.com/watch?v=RNcUENTbrRg\n\n#quizdepc #monitor #pcgamer #hardware #shorts",
   "legenda_tiktok": "",
-  "youtube_titulo": "Quiz de PC: quantos pixels tem o 1080p? Acerta as 3? #shorts",
+  "youtube_titulo": "Quiz de PC: 1080p tem quantos pixels? Acerta as 3? 🔥 #shorts",
   "cenas": "modelo-quiz, visual bancada. Pausa de 2 s com contagem antes de cada revelação (pausa no vídeo, não na fala). 0-2s monitor 1080p enchendo de pontinhos; texto grande SEM CHUTE. P1 monitor com grade de pixels, resposta B, conta 1920 x 1080 na tela. P2 relógio dividindo 1 segundo em 60 fatias, resposta B, conta 1000 / 60. Loop aberto com mask reveal: SÓ UM POUQUINHO MAIOR? (monitor 1440p crescendo ao lado do 1080p, congela). P3 resposta B, conta 2560 x 1440 e +78%. Placar 0-3 em 3D. Último quadro: QUANTAS ACERTOU? escrito grande, parado 1 s, volta ao monitor enchendo de pontinhos (loop).",
   "animacao_3d": "modelo-quiz com visual bancada; monitores 3D com grade de pixels, relógio 3D.",
   "formato": "quiz",
@@ -3414,7 +3414,8 @@
   "gancho": "Quiz de PC: quantos pixels tem seu mil e oitenta p, sem chutar?",
   "gancho_tipo": "desafio_sem_chute",
   "origem": "Orion 30/12 17:30 (roteiros YouTube 31/12, slot 20:30; único quiz do dia), melhorado pelo Ultron",
-  "nota": "30/12 Ultron: contas conferidas (2.073.600; 16,67 ms; 3.686.400; +77,8%). Tirado 'é esse tempo que seu olho espera entre um quadro e outro' (impreciso: é quanto cada quadro fica na tela). Perguntas não repetem o QUIZ_BANCO.md (lá tem 144 Hz = vezes por segundo, outra pergunta); entram no banco quando for produzido. Fala dá ~45 s com as revelações; o produtor corta respiros se passar de 50 s, nunca a conta. Não entra no episódio (slot 20:30). | 30/12: movido para 2027-01-01 14:30; os horários dele em 31/12 ficaram com os testes do personagem."
+  "nota": "30/12 Ultron: contas conferidas (2.073.600; 16,67 ms; 3.686.400; +77,8%). Tirado 'é esse tempo que seu olho espera entre um quadro e outro' (impreciso: é quanto cada quadro fica na tela). Perguntas não repetem o QUIZ_BANCO.md (lá tem 144 Hz = vezes por segundo, outra pergunta); entram no banco quando for produzido. Fala dá ~45 s com as revelações; o produtor corta respiros se passar de 50 s, nunca a conta. Não entra no episódio (slot 20:30). | 30/12: movido para 2027-01-01 14:30; os horários dele em 31/12 ficaram com os testes do personagem. | 01/01 produção: respostas espalhadas (B, C, A); 'piscou, perdeu uns vinte quadros' trocado por 'bem mais rápido que uma piscada' (sem fonte); 88 s; revisão Gemini pulada: chave ausente na sessão | questionador: aprovado com ressalvas: contas certas, respostas em B, C e A; o fim com inscrição é o padrão do Diogo (29/12); leves do modelo do quiz (título encosta no gabinete, rótulo 60 Hz na placa de vídeo)",
+  "arquivo": "https://raw.githubusercontent.com/thegoat2102/pc-camadas-video-/main/videos/115-quiz-pixels-sem-chute.mp4"
  },
  {
   "canal": "youtube",
