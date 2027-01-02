@@ -2,6 +2,34 @@
 
 A rotina de vídeos segue estas regras ANTES do modelo e do guia de ganchos. Regras novas entram no topo.
 
+## 2027-01-02 (sábado; coleta 05:20–05:22, America/Sao_Paulo; versão enxuta do Orion)
+Números como vieram do Orion. Pesquisa das 04:00 pausada até 03/01 (decisão do Diogo): sem virais hoje. Skip, watch médio e salvamentos dos três de 01/01 não vieram.
+- Instagram: 733 seguidores (+6 vs 727), 56 posts (+3).
+  - Ventoinha virada (item 43, fixado): 168.289 views (+1.550 no dia), 3.055 likes, 917 compartilhamentos, 1.467 salvamentos, 516 follows (+4), skip 34,7%.
+  Publicados em 01/01 (3/3):
+  - SSD 1 TB sem nada girando (item 102, 08:30, curiosidade_impossivel): 1.292 views, 25 likes, 0 compartilhamentos, 0 comentários.
+  - Parede/teste do punho (item 69, 12:30, erro_conferivel): 1.891 views, 26 likes, 6 compartilhamentos, 0 comentários.
+  - Tela preta, Win+Ctrl+Shift+B (item 103, 17:30, tutorial): 4.682 views, 109 likes, 29 compartilhamentos, 9 reposts, 6 comentários.
+- TikTok: último conhecido 6 seguidores / 141 curtidas (31/12); hoje não coletado. 01/01 fechou 0/3: 102, 69 e 103 prontos, tentativa única travou em login/CAPTCHA
+  (aguardando o Diogo logar, sem repetir). 78 e 68 de 31/12 seguem sem horário novo.
+- YouTube: último conhecido 25 inscritos (31/12); views de hoje não coletadas. Em 01/01 saíram os 5 Shorts e o episódio das 19:00 (item 124).
+  Critério dos 3 primeiros episódios segue antes de trocar de estratégia; episódio 1 ficou bem abaixo do sinal bom (~300 views/24h).
+Comparação com 01/01: seguidores 727 → 733; ventoinha 166.739 → 168.289 views, 3.023 → 3.055 likes, 910 → 917 compartilhamentos, 1.462 → 1.467 salvamentos,
+512 → 516 follows, skip 34,7% → 34,7%. Reels do dia: 31/12 = 762 / 1.633 / 506 views, 0 comentários; 01/01 = 1.292 / 1.891 / 4.682 views, 6 comentários (todos no 103).
+Melhor vídeo do dia anterior (publicados em 01/01, views + salvamentos; salvamentos não vieram, então só views): tela preta (item 103), 4.682 views,
+29 compartilhamentos, 6 comentários. Melhor do dia desde a ventoinha em views por Reel novo.
+Por gancho ("gancho_tipo"):
+- "erro conferível (dor + solução de 4 teclas)" (103, "Tela preta no meio do jogo, e o PC ainda ligado? Quatro teclas podem trazer a imagem de volta.") = 2,5x o 69 e 3,6x o 102
+  em views, 29 shares e os primeiros comentários em dias (pergunta de contagem sobre o caso da pessoa: "Quantas vezes sua tela já apagou do nada?").
+- "erro conferível (prejuízo + olha o seu aí)" (69, punho atrás do gabinete) = 1.891 views e 6 shares ("manda pra quem tem o PC colado na parede" falado), 0 comentários.
+- "curiosidade impossível (número + olha o seu aí)" (102, SSD) = menos views e 0 shares: curiosidade sem dor sentida não é enviada.
+Regras novas ou ajustadas:
+1. Sintoma que a pessoa já viveu + conserto curto (atalho, 1 passo) + checklist de 3 pontos é o padrão das manhãs/tardes com erro conferível (item 103: 4.682 views, 29 shares, 6 comentários).
+2. Motivo de compartilhar falado e nomeado pelo sintoma ("manda pra quem vive com tela preta", "manda pra quem vai montar") em todo erro conferível (103: 29 shares; 69: 6; 102 sem dor: 0).
+3. Pergunta final = contagem sobre o caso da pessoa ("quantas vezes...", "quantos...?"), falada + grande no último quadro, nunca sim/não. Primeiro sinal de que funciona: 6 comentários no 103.
+4. Curiosidade sem vilão físico fica fora das manhãs de erro; quando entrar, precisa de dor sentida ou motivo de envio (102: 0 shares).
+5. Personalização (pedido do Orion): fila de seg 04/01 (96, 56) ajustada com as regras 2 e 3 sem mudar horário nem tema; o 24 é CONTROLE e fica sem fórmula.
+
 ## 2027-01-01 (sexta; coleta 05:20–05:25, America/Sao_Paulo; versão enxuta do Orion)
 Números como vieram do Orion. Pesquisa das 04:00 pausada até 03/01 (decisão do Diogo): sem virais hoje. Sem skip, watch médio e salvamentos por item nos três de 31/12 (não vieram).
 - Instagram: 727 seguidores (+14 vs 713), 53 posts.

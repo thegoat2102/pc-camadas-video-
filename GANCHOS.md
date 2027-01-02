@@ -225,6 +225,17 @@ Sinal de 21/12: folha 25.110 views (+9.600 num dia), skip caiu para 33,6%. Segue
   ranking/comparação binária que gera torcida (TikTok @ryanvanin.tech, 680 comentários). Casa com o item 96 (Intel x Ryzen).
   Só entra com passo que o vídeo mostra e número com fonte.
 
+### Entradas de 02/01/2027 (métricas do Orion; banco de fórmulas pedido pelo Orion: o que os números provaram)
+- (a) Sintoma + atalho com checklist de 3 pontos (tela preta, item 103, 01/01): 4.682 views, 109 likes, 29 compartilhamentos, 9 reposts, 6 comentários.
+  Gancho: dor que a pessoa já viveu + "quatro teclas" no quadro 1; conserto de 1 passo; checklist (atalho, PC ligado?, cabo na placa de vídeo);
+  motivo de envio falado ("manda pra quem vive com tela preta no jogo"); pergunta de contagem sobre o caso dela ("Quantas vezes sua tela já apagou do nada?").
+- (b) Calor sazonal com autodiagnóstico (item 78, 31/12): 1.633 views, like rate ~2,8%, 2 a 3 vezes os outros do dia. Confirmado de novo pela leitura da semana do Orion.
+- (c) Share de erro de montagem/posição com dano falado: item 90 (5 shares em 762 views, 31/12) e item 69 (6 shares em 1.891 views, 01/01, "manda pra quem tem o PC colado na parede").
+- (d) Capa do episódio como gargalo medido: 206 impressões e 0% de cliques no episódio 1 (item 110); Shorts em formatos variados triplicaram o total diário
+  (1.274 em 28/12 → 4.240 em 30/12). O próximo ganho no YouTube é capa/título do episódio que gera clique.
+- (e) Correção do "0 comentários": pergunta de contagem sobre o caso da pessoa, falada + grande no último quadro, nunca sim/não. Primeiro acerto: 6 comentários no 103
+  (antes, 0 em quase todos os novos). Em teste: confirmar em mais 2 vídeos antes de virar fórmula fechada.
+
 ### Entradas de 01/01/2027 (métricas do Orion; banco de fórmulas pedido pelo Orion: o que os números provaram)
 - (a) Ventoinha (Fórmula 1) segue sendo o motor: 166.739 views, 1.462 salvamentos, 910 compartilhamentos, 512 follows, skip 34,7% (01/01).
   Erro binário + vilão com número + checklist salvável continua sendo a base de tudo.

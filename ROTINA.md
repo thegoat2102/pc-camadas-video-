@@ -682,3 +682,14 @@ O personagem do canal se chama BOB: técnico 2D (casaco preto aberto, camiseta b
 - As fontes desses itens não puderam ser abertas na sessão do Ultron de 01/01 à noite (fetch bloqueado por permissão). Contas refeitas na sessão.
   A tarefa do YouTube e a do episódio conferem cada link antes do áudio (regra de 30/12 à noite).
 - Instagram seg 04/01 continua 96 (08:30), 56 (12:30) e 24 (17:30, controle). O item 91 já saiu em 30/12.
+
+## Ajustes de 02/01/2027 (e-mail do Orion: métricas de sábado + pacote de sexta 01/01)
+- APRENDIZADOS 02/01: melhor de 01/01 = tela preta (item 103, 4.682 views, 29 shares, 6 comentários). Padrão para erro conferível: sintoma vivido + conserto curto
+  + checklist de 3 + motivo de compartilhar falado e nomeado + pergunta de contagem falada e grande no último quadro.
+- GANCHOS.md, banco de fórmulas, "Entradas de 02/01/2027": (a) sintoma+atalho com checklist, (b) calor sazonal, (c) share de erro com dano, (d) capa do episódio
+  como gargalo (0% CTR), (e) pergunta de contagem falada+grande (em teste).
+- Fila de seg 04/01 no Instagram personalizada sem mudar horário nem tema: 96 (CTA falado virou "manda pra quem vai montar ou trocar de PC"; pergunta final só contagem
+  de núcleos; QUANTOS NÚCLEOS? grande no fim), 56 ("Vira seu PC agora" no 1º segundo; "manda pra quem vai montar PC" no lugar do link; QUANTOS ACHOU? grande no fim),
+  24 = CONTROLE, sem mudança. Os três ganharam "gancho" e "gancho_tipo". Os falas_tiktok não mudaram.
+- Sem mudança (condicional, sem aceite direto do Diogo): fim de semana 5+5, slot do carrossel e longo de sábado. Avatar/estilo novo segue pendente da palavra do Diogo.
+- TikTok: 102, 69 e 103 prontos aguardando o Diogo logar (uma tentativa só); 78 e 68 sem horário novo.
