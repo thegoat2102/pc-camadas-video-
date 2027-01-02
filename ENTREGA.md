@@ -684,3 +684,4 @@ Comenta o seu nível: iniciante, montador ou técnico?
 - data e horário: sex 01/01/2027, 19:00
 - questionador: corrigido (pergunta 1 do ultra falsa para SSD real; fala e selo "episódio das 19h" no fim dos Shorts; capa "9 PERGUNTAS"/"0 DE 3?"); 3ª passada aprovada; leves: caixa "0" do placar do quiz 115 parece zerado (4:01), legenda "COMENTA O" cortada no corte seco (4:02), fantasma de legenda (0:57)
 - status: pronto
+- questionador (02/01, itens 96 e 56 personalizados): 56 aprovado; 96 reprovado por duração (~55 s) e por 'placa AMD só aceita Ryzen'; corrigido no calendário.

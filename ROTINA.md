@@ -690,6 +690,6 @@ O personagem do canal se chama BOB: técnico 2D (casaco preto aberto, camiseta b
   como gargalo (0% CTR), (e) pergunta de contagem falada+grande (em teste).
 - Fila de seg 04/01 no Instagram personalizada sem mudar horário nem tema: 96 (CTA falado virou "manda pra quem vai montar ou trocar de PC"; pergunta final só contagem
   de núcleos; QUANTOS NÚCLEOS? grande no fim), 56 ("Vira seu PC agora" no 1º segundo; "manda pra quem vai montar PC" no lugar do link; QUANTOS ACHOU? grande no fim),
-  24 = CONTROLE, sem mudança. Os três ganharam "gancho" e "gancho_tipo". Os falas_tiktok não mudaram.
+  e o 96 cortado para ~35 s pelo Questionador (sai a piada do goleiro). 24 = CONTROLE, sem mudança. Os três ganharam "gancho" e "gancho_tipo". Os falas_tiktok não mudaram.
 - Sem mudança (condicional, sem aceite direto do Diogo): fim de semana 5+5, slot do carrossel e longo de sábado. Avatar/estilo novo segue pendente da palavra do Diogo.
 - TikTok: 102, 69 e 103 prontos aguardando o Diogo logar (uma tentativa só); 78 e 68 sem horário novo.
